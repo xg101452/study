@@ -1,16 +1,16 @@
-name: Unpack 1.4.15 site bundle
+name: Unpack 1.4.16 site bundle
 
 on:
   workflow_dispatch:
   push:
     paths:
-      - site-bundle-1.4.15.zip
+      - site-bundle-1.4.16.zip
 
 permissions:
   contents: write
 
 concurrency:
-  group: unpack-site-1.4.15
+  group: unpack-site-1.4.16
   cancel-in-progress: false
 
 jobs:
@@ -23,13 +23,13 @@ jobs:
 
       - name: Unpack site bundle
         run: |
-          unzip -o site-bundle-1.4.15.zip -d .
-          rm site-bundle-1.4.15.zip
+          unzip -o site-bundle-1.4.16.zip -d .
+          rm site-bundle-1.4.16.zip
 
       - name: Commit unpacked site
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "fix: 1.4.15 去掉四道重复自测题、背诵册自测计数改为动态" || echo "no changes"
+          git commit -m "feat: 1.4.16 第五至七章专项练习补 14 题、题量同步 436" || echo "no changes"
           git push
