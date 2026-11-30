@@ -190,10 +190,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
     </h1>
     <p class="lead">本章只占 <b>5%≈7 分</b>，却是"<b>最划算</b>"的一章：概念不多、题型固定，<b>把术语理清就能全拿</b>。重点只有三块——<b>数据库系统组成、关系模型术语、SQL 四类语句</b>。</p>
     <div class="stat">
-      <span>专项练习 <b>12</b> 题</span>
+      <span>专项练习 <b>16</b> 题</span>
       <span>章末复习 <b>8</b> 题</span>
       <span>冲刺测试 <b>20</b> 题 / <b>53</b> 分</span>
-      <span>合计 <b>40</b> 题</span>
+      <span>合计 <b>44</b> 题</span>
     </div>
   </div>
 </header>
@@ -213,7 +213,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 <section class="mod" id="l1">
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#0e6b8a,#2c93b0)">1</div>
-    <div><h2>第 1 课　数据库系统与关系模型</h2><span class="tag">专项 6 题 · 概念 / 术语 / 主键外键</span></div>
+    <div><h2>第 1 课　数据库系统与关系模型</h2><span class="tag">专项 8 题 · 概念 / 术语 / 主键外键</span></div>
   </div>
   <div class="hr"></div>
   <div class="sbar"><span class="sbar-t">0/6</span><div class="track"><i></i></div></div>
@@ -259,12 +259,24 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="ansbox"><div class="ans"><b>C。</b><b>一个表最多一个主键</b>，但主键可由<b>多个字段组合</b>（2024 判断 15 就是考"主键不能由多字段组成"——错）。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
+  <div class="qi" data-q="l1-7" data-type="multi" data-ans="ABC">
+  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="tp">多选</span>关系数据库的完整性约束包括（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>实体完整性</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>参照完整性</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>用户定义完整性</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>冗余完整性</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>ABC。</b>实体完整性＝主键非空不重；参照完整性＝外键必须有效；用户定义完整性＝业务规则。</div></div>
+  <div class="qfoot"><button type="button" class="mini act-submit">提交答案</button><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
+</div>
+  <div class="qi" data-q="l1-8" data-type="single" data-ans="A">
+  <div class="qhead"><span class="qn">8</span><div class="qh">用 E-R 图描述实体及其联系，属于数据模型的（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>概念模型</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>逻辑模型</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>物理模型</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>外部模型</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>A。</b>三层模型：概念（E-R 图）、逻辑（层次/网状/关系）、物理（存储与存取方式）。</div></div>
+  <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
+</div>
 </section>
 
 <section class="mod" id="l2">
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#9a6b1f,#c08b33)">2</div>
-    <div><h2>第 2 课　SQL 语句与数据库设计</h2><span class="tag">专项 6 题 · SQL 四类 / 关系运算 / 设计步骤</span></div>
+    <div><h2>第 2 课　SQL 语句与数据库设计</h2><span class="tag">专项 8 题 · SQL 四类 / 关系运算 / 设计步骤</span></div>
   </div>
   <div class="hr"></div>
   <div class="sbar"><span class="sbar-t">0/6</span><div class="track"><i></i></div></div>
@@ -306,6 +318,18 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="qhead"><span class="qn">12</span><div class="qh">数据库设计的第一步是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>逻辑结构设计</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>需求分析</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>物理结构设计</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>编写程序</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>五步：<b>需求分析 → 概念结构（E-R 图）→ 逻辑结构（关系模式）→ 物理结构 → 实施与维护</b>。</div></div>
+  <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
+</div>
+  <div class="qi" data-q="l2-7" data-type="single" data-ans="B">
+  <div class="qhead"><span class="qn">7</span><div class="qh">关系 R 有 3 列 4 行、S 有 2 列 3 行，R×S 的结果是（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>5 列 7 行</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>5 列 12 行</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>6 列 12 行</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>2 列 12 行</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>笛卡尔积列相加（3+2＝5）、行相乘（4×3＝12）。</div></div>
+  <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
+</div>
+  <div class="qi" data-q="l2-8" data-type="single" data-ans="D">
+  <div class="qhead"><span class="qn">8</span><div class="qh">按公共字段把两表匹配起来、并去掉重复列的运算是（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>并</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>交</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>笛卡尔积</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>自然连接</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>D。</b>自然连接＝等值连接＋去掉重复的公共列；并、交、差只改变行数，不改变列数。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 </section>
