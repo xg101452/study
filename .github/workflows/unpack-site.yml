@@ -1,16 +1,16 @@
-name: Unpack 1.4.16 site bundle
+name: Unpack 1.4.17 site bundle
 
 on:
   workflow_dispatch:
   push:
     paths:
-      - site-bundle-1.4.16.zip
+      - site-bundle-1.4.17.zip
 
 permissions:
   contents: write
 
 concurrency:
-  group: unpack-site-1.4.16
+  group: unpack-site-1.4.17
   cancel-in-progress: false
 
 jobs:
@@ -23,13 +23,13 @@ jobs:
 
       - name: Unpack site bundle
         run: |
-          unzip -o site-bundle-1.4.16.zip -d .
-          rm site-bundle-1.4.16.zip
+          unzip -o site-bundle-1.4.17.zip -d .
+          rm site-bundle-1.4.17.zip
 
       - name: Commit unpacked site
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "feat: 1.4.16 第五至七章专项练习补 14 题、题量同步 436" || echo "no changes"
+          git commit -m "feat: 1.4.17 第五至七章专项练习补 14 题、题量同步 436" || echo "no changes"
           git push
