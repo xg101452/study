@@ -219,8 +219,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <a href="#s5">⑤ 性能指标</a>
     <a href="#s6">2026 真题</a>
     <a href="#s7">易错清单</a>
-    <a href="#s8">必背 14 条</a>
-    <a href="#s9">自测 15 题</a>
+    <a href="#s8">必背 15 条</a>
+    <a href="#s9">自测 16 题</a>
   
     <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">显示全部</button>
   </div>
@@ -386,6 +386,17 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
   <span class="no">→ <b>正确</b>。硬盘按<b>簇</b>分配，簇通常为 4KB，文件还要占目录项等开销，所以实际占用会略大于 4KB。</span></div>
   <div class="qz"><span class="lb">真题</span><b>2025 · 判断 22</b>　外存容量越大，读写速度越快。<br>
   <span class="no">→ <b>错</b>。容量与速度无必然关系；决定速度的是接口、转速/闪存类型、缓存等。</span></div>
+
+  <div class="tip"><b>外存五类（考纲"存储器的分类"直接考归类）：</b>凡是在主机外面、CPU 不能直接访问、<b>断电不丢</b>的，都是外存，也都算<b>外部设备</b>（不属于"主机"）。</div>
+  <table style="margin-top:10px">
+    <tr><th style="width:150px">外存</th><th>介质与读写方式</th><th>一句话特点</th></tr>
+    <tr><td><b>硬盘 HDD</b></td><td>磁性盘片 + 机械磁头寻道</td><td>容量大、单位容量便宜；有机械结构，怕震动、速度受转速限制</td></tr>
+    <tr><td><b>固态硬盘 SSD</b></td><td>闪存芯片，无机械部件</td><td>读写快、抗震、静音；价格高于同容量硬盘，写入次数有寿命</td></tr>
+    <tr><td><b>U 盘 / 移动硬盘</b></td><td>闪存 + USB 接口</td><td>便携、即插即用，常用作移动存储与备份</td></tr>
+    <tr><td><b>光盘 CD / DVD</b></td><td>激光读写盘片</td><td>容量小（CD 约 700MB、DVD 约 4.7GB），适合归档、分发；有只读与可刻录之分</td></tr>
+    <tr><td><b>磁带</b></td><td>磁介质，<b>顺序存取</b></td><td>单位容量最便宜，适合海量冷备份；不能像磁盘那样随机定位，查一个文件可能要走完整盘</td></tr>
+  </table>
+  <div class="tip"><b>存取时间 vs 存取周期（一字之差，判断题最爱挖）：</b>存取时间＝完成<b>一次</b>读出或写入所需的时间；存取周期＝<b>存取时间 ＋ 恢复时间</b>，是连续两次访问同一存储单元的最小间隔，所以<b>存取周期总是略大于存取时间</b>。看到"存取周期越长，存储器越快"→ 错，越短才越快。</div>
 </section>
 
 <section class="mod" id="s4">
@@ -495,7 +506,7 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#8a5a00,#b8860b)">★</div>
     <div>
-      <h2>本课必背 14 条</h2>
+      <h2>本课必背 15 条</h2>
       <span class="tag">进考场前扫一眼</span>
     </div>
   </div>
@@ -516,6 +527,7 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
     <tr><td class="c">12</td><td>运算对照：算术 <b>1+1=10</b>；逻辑与 <b>1∧1=1</b>，有 0 则 0</td></tr>
       <tr><td class="c">13</td><td>主机＝<b>CPU＋内存</b>；外设＝<b>外存＋I/O</b>；硬盘属外存，<b>不是主机</b></td></tr>
     <tr><td class="c">14</td><td>主频＝<b>外频×倍频</b>；<b>MIPS</b>＝每秒百万条指令；存取周期越短越快；<b>流水线/多核</b>是提速两条主线</td></tr>
+    <tr><td class="c">15</td><td>外存五类：<b>硬盘 HDD、固态硬盘 SSD、U 盘/移动硬盘、光盘、磁带</b>，断电都不丢、都属外设；<b>存取周期＝存取时间＋恢复时间</b>，略大于存取时间</td></tr>
 
   </table>
 </section>
@@ -524,7 +536,7 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#22663a,#3f8a56)">✓</div>
     <div>
-      <h2>自测 15 题</h2>
+      <h2>自测 16 题</h2>
       <span class="tag">点题目看答案 · 判断错一条就回原文重看那一节</span>
     </div>
   </div>
@@ -541,7 +553,7 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
 
       <details><summary>6. 硬盘安装在主机箱内，因此属于主机的一部分。</summary><div class="ans"><b>错误。</b>主机只含 <b>CPU 与内存</b>；硬盘属于<b>外存</b>，算外部设备。</div></details>
 
-  <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>二、单项选择题（6 题）</b></p>
+  <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>二、单项选择题（7 题）</b></p>
   <div class="qa">
     <details><summary>7. 下列设备中，既是输入设备又是输出设备的是（　）<br>A. 键盘　B. 显示器　C. 触摸屏　D. 打印机</summary><div class="ans"><b>C。</b>2025 单选第 1 题同款。</div></details>
     <details><summary>8. CPU 由（　）组成<br>A. 运算器和存储器　B. 运算器和控制器　C. 控制器和存储器　D. 寄存器和外存</summary><div class="ans"><b>B。</b></div></details>
@@ -551,12 +563,13 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
   </div>
 
       <details><summary>12. CPU 的主频、外频与倍频之间的关系是（　）<br>A. 主频＝外频＋倍频　B. 主频＝外频×倍频　C. 外频＝主频×倍频　D. 三者没有关系</summary><div class="ans"><b>B。</b>外频是系统总线频率，倍频是 CPU 内部放大的倍数，二者相乘得主频。</div></details>
+      <details><summary>13. 下列存储器中，全部属于外存储器的一组是（　）<br>A. 硬盘、U 盘、光盘　B. RAM、ROM、Cache　C. 寄存器、Cache、内存　D. 硬盘、内存、U 盘</summary><div class="ans"><b>A。</b>外存＝主机之外、CPU 不能直接访问、断电不丢：硬盘、U 盘、光盘、磁带、SSD 都算；RAM、ROM、Cache、寄存器都在主机内。</div></details>
 
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>三、填空题（3 题）</b></p>
   <div class="qa">
-    <details><summary>13. 计算机的存储器层次中，速度最快的是 ______。</summary><div class="ans"><b>寄存器</b>（CPU 内部，比 Cache 更快）。</div></details>
-    <details><summary>14. 逻辑运算中，1 与 1 的结果是 ______。</summary><div class="ans"><b>1。</b>逻辑与"有 0 则 0，全 1 才 1"，不进位；算术加法 1+1 才是 10。</div></details>
-  <details><summary>15. 表示计算机运算速度、含义为"每秒百万条指令"的单位是 ______。</summary><div class="ans"><b>MIPS。</b>每秒十亿条是 BIPS；主频的单位是 Hz/GHz，容量的单位是 B/KB/MB。</div></details>
+    <details><summary>14. 计算机的存储器层次中，速度最快的是 ______。</summary><div class="ans"><b>寄存器</b>（CPU 内部，比 Cache 更快）。</div></details>
+    <details><summary>15. 逻辑运算中，1 与 1 的结果是 ______。</summary><div class="ans"><b>1。</b>逻辑与"有 0 则 0，全 1 才 1"，不进位；算术加法 1+1 才是 10。</div></details>
+  <details><summary>16. 表示计算机运算速度、含义为"每秒百万条指令"的单位是 ______。</summary><div class="ans"><b>MIPS。</b>每秒十亿条是 BIPS；主频的单位是 Hz/GHz，容量的单位是 B/KB/MB。</div></details>
   </div>
 
   <div class="btnrow">
