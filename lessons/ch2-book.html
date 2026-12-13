@@ -117,7 +117,12 @@ footer b{color:var(--ink2)}
 .ejudge{font-size:11.8px;color:#5a6975}
 .ejudge.ok{color:#1f6b4a;font-weight:700}
 .ejudge.bad{color:#a32a1c;font-weight:700}
-.qstyle{display:inline-block;font-size:11px;font-weight:700;color:#b4476b;background:#ffe8ef;border:1px solid #f4b8cb;border-radius:5px;padding:1px 5px;margin-right:6px;vertical-align:1px}</style>
+.qstyle{display:inline-block;font-size:11px;font-weight:700;color:#b4476b;background:#ffe8ef;border:1px solid #f4b8cb;border-radius:5px;padding:1px 5px;margin-right:6px;vertical-align:1px}.qlevel{display:inline-block;font-size:10.5px;font-weight:700;border-radius:4px;padding:1px 5px;margin-right:6px;vertical-align:1px}
+.qlevel.lv1{color:#0b5a75;background:#e9f2f6;border:1px solid #cfe2ea}
+.qlevel.lv2{color:#8a5a00;background:#fbf3dd;border:1px solid #ecd9a5}
+.qlevel.lv3{color:#a32a1c;background:#fbeeec;border:1px solid #efc4bc}
+.qtype{display:inline-block;font-size:10.5px;font-weight:700;color:#2b4a8b;background:#eaeef7;border:1px solid #c3d0ea;border-radius:4px;padding:1px 5px;margin-right:6px;vertical-align:1px}
+</style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
 :root{--muted:#5b6976}
@@ -195,7 +200,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
       <span>专项练习 <b>59</b> 题</span>
       <span>章末复习 <b>8</b> 题</span>
       <span>冲刺测试 <b>20</b> 题 / <b>53</b> 分</span>
-      <span>合计 <b>87</b> 题</span>
+      <span>合计 <b>87</b> 题</span><span>基础 <b>15</b> · 中档 <b>60</b> · 拔高 <b>12</b></span><span>单选 <b>48</b> · 多选 <b>4</b> · 填空 <b>10</b> · 判断 <b>21</b> · 简答/综合 <b>4</b></span>
     </div>
   </div>
 </header>
@@ -215,7 +220,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 
 <main class="wrap">
 
-<div class="warnbox"><b>真题风格改造：</b>本册每课至少 1 道、章末复习与冲刺各 8 道最直白的题，已改成“情境化／先算一步／相邻概念干扰／反向设问”的问法，带「真题」标记。建议先遮住选项，自己写出答案，再点开解析核对。</div>
+<div class="warnbox"><b>难度分层已重做：</b>本册每题都标了「基础／中档／拔高」。冲刺测试客观题全部按四川卷问法重写，章末复习重点题和专项练习每课至少 1 道也改成“情境化／先算一步／相邻概念干扰／反向设问”，带「真题」标记。建议先遮住选项写答案，再展开解析核对。</div>
   <section class="mod" id="l1">
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#0e6b8a,#2c93b0)">1</div>
@@ -228,82 +233,82 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="sbar"><span class="sbar-t">0/10</span><div class="track"><i></i></div></div>
 
   <div class="sub">小节一　硬件系统与软件系统</div>
-  <div class="qi" data-q="l1-1" data-type="fill" data-key="硬件系统、软件系统">
-  <div class="qhead"><span class="qn">1</span><div class="qh">一个完整的计算机系统由 ______ 和 ______ 两大部分组成。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l1-1" data-type="fill" data-key="硬件系统、软件系统" data-level="中档">
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qlevel lv2">中档</span>一个完整的计算机系统由 ______ 和 ______ 两大部分组成。</div><span class="st">未做</span></div>
   
   <div class="fillrow"><input class="fill" type="text" autocomplete="off" spellcheck="false" placeholder="在这里输入答案，写完点右侧「核对」"><button type="button" class="mini act-check">核对</button><button type="button" class="mini act-retry">再答一次</button></div>
   <div class="ansbox"><div class="ans"><b>硬件系统、软件系统。</b>只有硬件的机器称<b>裸机</b>，不能直接为用户所用。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看参考答案</button></div>
 </div>
-  <div class="qi" data-q="l1-2" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="qstyle">真题</span>某同学只买了主机、显示器、键盘和鼠标，尚未安装任何软件。此时的计算机称为（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l1-2" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某同学只买了主机、显示器、键盘和鼠标，尚未安装任何软件。此时的计算机称为（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>裸机</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>工作站</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>服务器</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>嵌入式系统</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b>没有软件只有硬件的计算机称裸机，无法完成实际工作。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 
   <div class="sub">小节二　冯·诺依曼结构与指令</div>
-  <div class="qi" data-q="l1-3" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">3</span><div class="qh">一条计算机指令通常由（　）两部分组成。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l1-3" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">3</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某指令的高位部分指出“做加法”，低位部分给出参加运算的数据地址。这条指令由（　）组成</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>操作码和操作数</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>数据和地址</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>程序和数据</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>源程序和目标程序</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>A。</b>操作码说明"做什么"，操作数（地址码）说明"对谁做"。</div></div>
+  <div class="ansbox"><div class="ans"><b>A。</b>指令＝操作码＋操作数（地址码）；操作码指明操作种类，操作数指出数据或数据地址。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l1-4" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">4</span><div class="qh">指令的执行过程一般为（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l1-4" data-type="single" data-ans="C" data-level="中档">
+  <div class="qhead"><span class="qn">4</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>指令的执行过程一般为（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>取指令→执行指令→分析指令</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>分析指令→取指令→执行指令</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>取指令→分析指令→执行指令</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>执行指令→取指令→分析指令</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>C。</b>顺序固定：<b>取指（Fetch）→ 译码分析（Decode）→ 执行（Execute）</b>，然后写回结果。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l1-5" data-type="judge" data-ans="对">
-  <div class="qhead"><span class="qn">5</span><div class="qh"><span class="tp">判断</span>程序和数据都以二进制形式存放在存储器中，CPU 按地址自动逐条取出执行。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l1-5" data-type="judge" data-ans="对" data-level="基础">
+  <div class="qhead"><span class="qn">5</span><div class="qh"><span class="tp">判断</span><span class="qlevel lv1">基础</span>程序和数据都以二进制形式存放在存储器中，CPU 按地址自动逐条取出执行。</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>正确。</b>这正是"<b>存储程序</b>"原理的核心描述。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 
   <div class="sub">小节三　总线与主板</div>
-  <div class="qi" data-q="l1-6" data-type="fill" data-key="一次能传输的二进制位数（字长）、可寻址的内存空间大小">
-  <div class="qhead"><span class="qn">6</span><div class="qh">总线的宽度与作用：数据总线的宽度决定 ______，地址总线的宽度决定 ______。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l1-6" data-type="fill" data-key="一次能传输的二进制位数（字长）、可寻址的内存空间大小" data-level="中档">
+  <div class="qhead"><span class="qn">6</span><div class="qh"><span class="qlevel lv2">中档</span>总线的宽度与作用：数据总线的宽度决定 ______，地址总线的宽度决定 ______。</div><span class="st">未做</span></div>
   
   <div class="fillrow"><input class="fill" type="text" autocomplete="off" spellcheck="false" placeholder="在这里输入答案，写完点右侧「核对」"><button type="button" class="mini act-check">核对</button><button type="button" class="mini act-retry">再答一次</button></div>
   <div class="ansbox"><div class="ans"><b>一次能传输的二进制位数（字长）、可寻址的内存空间大小。</b>如 32 位地址总线可寻址 2³²＝4 GB。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看参考答案</button></div>
 </div>
-  <div class="qi" data-q="l1-7" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">7</span><div class="qh">CPU 与内存之间传输数据的总线称为（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l1-7" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>CPU 与内存之间传输数据的总线称为（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>数据总线</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>地址总线</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>控制总线</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>电源总线</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b>2025 填空 46 原题。<b>数据总线传数据、地址总线传地址、控制总线传控制信号</b>。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l1-8" data-type="judge" data-ans="对">
-  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="tp">判断</span>总线是连接 CPU、内存和 I/O 设备的一组公共信息传输线路。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l1-8" data-type="judge" data-ans="对" data-level="基础">
+  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="tp">判断</span><span class="qlevel lv1">基础</span>总线是连接 CPU、内存和 I/O 设备的一组公共信息传输线路。</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>正确。</b>总线＝"公共通道"，各部件<b>分时共享</b>。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 
   <div class="sub">易错辨析（B 组）</div>
-  <div class="qi" data-q="l1-9" data-type="judge" data-ans="错">
-  <div class="qhead"><span class="qn">9</span><div class="qh"><span class="tp">判断</span>主板上的 BIOS 属于操作系统。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l1-9" data-type="judge" data-ans="错" data-level="基础">
+  <div class="qhead"><span class="qn">9</span><div class="qh"><span class="tp">判断</span><span class="qlevel lv1">基础</span>主板上的 BIOS 属于操作系统。</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>错误。</b>BIOS 是<b>固化在 ROM 中的基本输入输出系统</b>，属<b>固件</b>，负责开机自检和引导，<b>不是 OS</b>（2025 判断 23 同类）。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l1-10" data-type="single" data-ans="D">
-  <div class="qhead"><span class="qn">10</span><div class="qh">下列不属于系统总线的组成部分的是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l1-10" data-type="single" data-ans="D" data-level="中档">
+  <div class="qhead"><span class="qn">10</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>下列不属于系统总线的组成部分的是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>数据总线</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>地址总线</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>控制总线</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>电源线</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>D。</b>三类系统总线：<b>数据、地址、控制</b>。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l1-11" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">11</span><div class="qh">没有安装任何软件的计算机称为（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l1-11" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">11</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>没有安装任何软件的计算机称为（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>裸机</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>主机</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>服务器</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>终端</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b>裸机＝只有硬件；装上操作系统后才成为可用的计算机系统。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l1-12" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">12</span><div class="qh">指令执行通常分为三步（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l1-12" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">12</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>指令执行通常分为三步（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>取指、译码、执行</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>输入、处理、输出</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>编译、链接、运行</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>读、写、改</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b>控制器取指令→译码分析→执行；数据流方向是输入→存储→运算→输出。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
@@ -322,87 +327,87 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="sbar"><span class="sbar-t">0/10</span><div class="track"><i></i></div></div>
 
   <div class="sub">小节一　CPU 与性能指标</div>
-  <div class="qi" data-q="l2-1" data-type="fill" data-key="运算器（ALU）、控制器（CU）">
-  <div class="qhead"><span class="qn">1</span><div class="qh">CPU 主要由 ______、______ 和寄存器组组成。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l2-1" data-type="fill" data-key="运算器（ALU）、控制器（CU）" data-level="中档">
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qlevel lv2">中档</span>CPU 主要由 ______、______ 和寄存器组组成。</div><span class="st">未做</span></div>
   
   <div class="fillrow"><input class="fill" type="text" autocomplete="off" spellcheck="false" placeholder="在这里输入答案，写完点右侧「核对」"><button type="button" class="mini act-check">核对</button><button type="button" class="mini act-retry">再答一次</button></div>
   <div class="ansbox"><div class="ans"><b>运算器（ALU）、控制器（CU）。</b>运算器算，控制器指挥，寄存器临时存放。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看参考答案</button></div>
 </div>
-  <div class="qi" data-q="l2-2" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="qstyle">真题</span>某 CPU 主频为 2.5 GHz，平均执行一条指令需要 2 个时钟周期。执行一条指令平均约需（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l2-2" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某 CPU 主频为 2.5 GHz，平均执行一条指令需要 2 个时钟周期。执行一条指令平均约需（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>0.4 ns</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>0.8 ns</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>2 ns</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>2.5 ns</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>一个时钟周期＝1/(2.5×10⁹)s＝0.4 ns；两个周期＝0.8 ns。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l2-3" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">3</span><div class="qh">字长 32 位表示 CPU（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l2-3" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">3</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某 CPU 标称“字长 32 位”，这表示它（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>一次能处理 32 位二进制数</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>内存容量为 32 GB</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>主频为 32 MHz</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>可连接 32 个外设</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>A。</b><b>字长＝CPU 一次能并行处理的二进制位数</b>，是衡量运算精度的重要指标。</div></div>
+  <div class="ansbox"><div class="ans"><b>A。</b>字长是 CPU 一次能并行处理的二进制位数，影响运算精度和数据处理能力，不等于内存容量或主频。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 
   <div class="sub">小节二　存储器层次</div>
-  <div class="qi" data-q="l2-4" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">4</span><div class="qh">下列存储器按存取速度由快到慢排列正确的是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l2-4" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">4</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>下列存储器按存取速度由快到慢排列正确的是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>内存→Cache→寄存器→外存</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>寄存器→Cache→内存→外存</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>Cache→寄存器→外存→内存</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>外存→内存→Cache→寄存器</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>速度：<b>寄存器 ＞ Cache ＞ 内存 ＞ 外存</b>；容量则相反，<b>越快的越小越贵</b>。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l2-5" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">5</span><div class="qh">计算机断电后，其中存储的信息会丢失的是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l2-5" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">5</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>计算机断电后，其中存储的信息会丢失的是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>ROM</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>RAM</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>硬盘</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>U 盘</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b><b>RAM 是易失性存储器</b>，断电即失（2026 单选 3）。ROM、硬盘、U 盘断电后数据保留。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l2-6" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">6</span><div class="qh">Cache（高速缓冲存储器）的主要作用是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l2-6" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">6</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>Cache（高速缓冲存储器）的主要作用是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>扩大内存容量</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>缓解 CPU 与内存之间的速度差异</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>长期保存用户文件</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>替代硬盘</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>Cache 存放 CPU <b>近期最常用的指令与数据</b>，靠"局部性原理"提速，<b>容量小但极快</b>。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 
   <div class="sub">小节三　虚拟内存与外存</div>
-  <div class="qi" data-q="l2-7" data-type="judge" data-ans="错">
-  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="tp">判断</span>虚拟内存是在硬盘上划出一块空间模拟内存，因此可以完全代替物理内存。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l2-7" data-type="judge" data-ans="错" data-level="基础">
+  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="tp">判断</span><span class="qlevel lv1">基础</span>虚拟内存是在硬盘上划出一块空间模拟内存，因此可以完全代替物理内存。</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>错误。</b>虚拟内存只是<b>缓解内存不足</b>，<b>速度远低于物理内存</b>，<b>不能代替</b>（2025 判断 24）。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l2-8" data-type="judge" data-ans="错">
-  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="tp">判断</span>外存的容量比内存大，所以存取速度也比内存快。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l2-8" data-type="judge" data-ans="错" data-level="基础">
+  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="tp">判断</span><span class="qlevel lv1">基础</span>外存的容量比内存大，所以存取速度也比内存快。</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>错误。</b><b>容量大 ≠ 速度快</b>：外存容量大但速度慢（2024 判断 22）。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 
   <div class="sub">易错辨析（B 组）</div>
-  <div class="qi" data-q="l2-9" data-type="judge" data-ans="错">
-  <div class="qhead"><span class="qn">9</span><div class="qh"><span class="tp">判断</span>ROM 中的内容在断电后会全部丢失。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l2-9" data-type="judge" data-ans="错" data-level="基础">
+  <div class="qhead"><span class="qn">9</span><div class="qh"><span class="tp">判断</span><span class="qlevel lv1">基础</span>ROM 中的内容在断电后会全部丢失。</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>错误。</b>ROM 是<b>只读存储器</b>，断电<b>不丢失</b>，常用来存放 BIOS 等固化程序。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l2-10" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">10</span><div class="qh">下列设备中，既可作为输入设备又可作为输出设备的是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l2-10" data-type="single" data-ans="C" data-level="中档">
+  <div class="qhead"><span class="qn">10</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>下列设备中，既可作为输入设备又可作为输出设备的是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>键盘</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>显示器</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>硬盘</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>打印机</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>C。</b>硬盘、U 盘、触摸屏<b>既可读也可写</b>；键盘、鼠标是输入；显示器、打印机是输出。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l2-11" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">11</span><div class="qh">存取周期是指（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l2-11" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">11</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>存取周期是指（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>读一次的时间</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>连续两次存取所需的最小时间间隔</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>开机自检时间</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>刷新周期</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>存取周期＝存取时间＋恢复时间，是连续两次访存的最小间隔，略大于存取时间。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l2-12" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">12</span><div class="qh">外频 100MHz、倍频 36，则主频为（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l2-12" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">12</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>外频 100MHz、倍频 36，则主频为（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>3.6GHz</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>136MHz</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>2.8GHz</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>36MHz</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b>主频＝外频×倍频＝100MHz×36＝3.6GHz。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l2-13" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">13</span><div class="qh">下列存储器中，全部属于外存储器的一组是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l2-13" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">13</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>下列存储器中，全部属于外存储器的一组是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>硬盘、U 盘、光盘</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>RAM、ROM、Cache</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>寄存器、Cache、内存</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>硬盘、内存、U 盘</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b>凡在主机之外、CPU 不能直接访问、断电不丢的都属外存：硬盘、U 盘、光盘、磁带、SSD；RAM/ROM/Cache/寄存器都在主机内。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
@@ -421,75 +426,75 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="sbar"><span class="sbar-t">0/10</span><div class="track"><i></i></div></div>
 
   <div class="sub">小节一　软件的概念与分类</div>
-  <div class="qi" data-q="l3-1" data-type="fill" data-key="数据">
-  <div class="qhead"><span class="qn">1</span><div class="qh">通常认为，软件 ＝ 程序 ＋ ______ ＋ 文档。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l3-1" data-type="fill" data-key="数据" data-level="中档">
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qlevel lv2">中档</span>通常认为，软件 ＝ 程序 ＋ ______ ＋ 文档。</div><span class="st">未做</span></div>
   
   <div class="fillrow"><input class="fill" type="text" autocomplete="off" spellcheck="false" placeholder="在这里输入答案，写完点右侧「核对」"><button type="button" class="mini act-check">核对</button><button type="button" class="mini act-retry">再答一次</button></div>
   <div class="ansbox"><div class="ans"><b>数据。</b>三者缺一不可；只有程序不算完整软件。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看参考答案</button></div>
 </div>
-  <div class="qi" data-q="l3-2" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="qstyle">真题</span>某机房安装了 Windows、硬件驱动程序和 MySQL，又安装了 WPS。下列全部属于系统软件的是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l3-2" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某机房安装了 Windows、硬件驱动程序和 MySQL，又安装了 WPS。下列全部属于系统软件的是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>Windows、驱动程序、MySQL</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>Windows、WPS、MySQL</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>驱动程序、WPS、MySQL</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>Windows、驱动程序、WPS</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b>操作系统、驱动程序、数据库管理系统属系统软件；WPS 是应用软件。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 
   <div class="sub">小节二　操作系统五大功能</div>
-  <div class="qi" data-q="l3-3" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">3</span><div class="qh">下列不属于操作系统基本功能的是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l3-3" data-type="single" data-ans="C" data-level="中档">
+  <div class="qhead"><span class="qn">3</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>下列不属于操作系统基本功能的是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>处理器管理</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>存储管理</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>作业管理</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>文件管理</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>C。</b>四川考纲的五大功能是<b>处理器管理、存储器管理、设备管理、文件管理、用户接口</b>（<b>不是"作业管理"</b>，这是常见混淆）。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l3-4" data-type="judge" data-ans="对">
-  <div class="qhead"><span class="qn">4</span><div class="qh"><span class="tp">判断</span>操作系统是最重要的系统软件，是用户与计算机硬件之间的接口。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l3-4" data-type="judge" data-ans="对" data-level="基础">
+  <div class="qhead"><span class="qn">4</span><div class="qh"><span class="tp">判断</span><span class="qlevel lv1">基础</span>操作系统是最重要的系统软件，是用户与计算机硬件之间的接口。</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>正确。</b>没有 OS，用户无法方便地使用硬件资源。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l3-5" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">5</span><div class="qh">分时操作系统的主要特点是（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>吞吐量大</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>交互性强、响应及时</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>实时性强、可靠性高</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>不需要调度</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b>批处理求<b>吞吐量</b>，分时求<b>交互与响应</b>，实时求<b>及时与可靠</b>。</div></div>
+  <div class="qi" data-q="l3-5" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">5</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某学校机房 50 人同时登录，每人轮流获得一个时间片，感觉各自独占一台电脑。这种操作系统属于（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>批处理系统</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>分时系统</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>实时系统</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>网络系统</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>分时系统把 CPU 时间分成时间片轮流分配给多个用户，交互性强、响应及时；批处理追求吞吐量，实时系统强调截止时间。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 
   <div class="sub">小节三　OS 分类与国产操作系统</div>
-  <div class="qi" data-q="l3-6" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">6</span><div class="qh">追求"单位时间内处理作业数量最多"的操作系统是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l3-6" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">6</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>追求"单位时间内处理作业数量最多"的操作系统是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>批处理系统</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>分时系统</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>实时系统</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>网络系统</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b>批处理把作业成批提交、成批处理，<b>吞吐率高但无交互</b>。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l3-7" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">7</span><div class="qh">航天控制、工业实时监控等场景应选用（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l3-7" data-type="single" data-ans="C" data-level="中档">
+  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>航天控制、工业实时监控等场景应选用（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>批处理系统</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>分时系统</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>实时系统</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>单用户系统</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>C。</b>实时系统的<b>及时性与可靠性</b>是硬指标，超时即失败。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l3-8" data-type="multi" data-ans="ABC">
-  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="tp">多选</span>下列属于我国自主研发的操作系统的有（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l3-8" data-type="multi" data-ans="ABC" data-level="中档">
+  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="tp">多选</span><span class="qlevel lv2">中档</span>下列属于我国自主研发的操作系统的有（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>麒麟</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>鸿蒙（HarmonyOS）</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>统信 UOS</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>Windows 11</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>ABC。</b>2025 多选 36。<b>国产 OS 三代表：麒麟、鸿蒙、UOS</b>；Windows 是微软的。</div></div>
   <div class="qfoot"><button type="button" class="mini act-submit">提交答案</button><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button><span class="tip" style="display:none"></span></div>
 </div>
 
   <div class="sub">易错辨析（B 组）</div>
-  <div class="qi" data-q="l3-9" data-type="judge" data-ans="错">
-  <div class="qhead"><span class="qn">9</span><div class="qh"><span class="tp">判断</span>Linux 是单用户单任务操作系统。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l3-9" data-type="judge" data-ans="错" data-level="基础">
+  <div class="qhead"><span class="qn">9</span><div class="qh"><span class="tp">判断</span><span class="qlevel lv1">基础</span>Linux 是单用户单任务操作系统。</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>错误。</b>Linux 是<b>多用户、多任务</b>、开源的操作系统。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l3-10" data-type="single" data-ans="D">
-  <div class="qhead"><span class="qn">10</span><div class="qh">下列软件中不属于操作系统的是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l3-10" data-type="single" data-ans="D" data-level="中档">
+  <div class="qhead"><span class="qn">10</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>下列软件中不属于操作系统的是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>Windows 10</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>Linux</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>HarmonyOS</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>Photoshop</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>D。</b>Photoshop 是<b>应用软件</b>（图像处理）。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l3-11" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">11</span><div class="qh">决定主板性能与扩展能力的核心部件是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l3-11" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">11</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>决定主板性能与扩展能力的核心部件是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>芯片组</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>内存条</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>电源</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>机箱</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b>芯片组连接 CPU、内存与各类接口，决定主板支持的 CPU 与扩展能力。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
@@ -508,73 +513,73 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="sbar"><span class="sbar-t">0/10</span><div class="track"><i></i></div></div>
 
   <div class="sub">小节一　窗口与快捷键</div>
-  <div class="qi" data-q="l4-1" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span>小李只想关闭当前的 Word 文档窗口，但不退出 Word 程序，应按（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l4-1" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>小李只想关闭当前的 Word 文档窗口，但不退出 Word 程序，应按（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>Ctrl+F4</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>Alt+F4</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>Ctrl+S</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>Alt+Tab</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b>Ctrl+F4 关闭文档子窗口；Alt+F4 关闭整个程序；Ctrl+S 保存；Alt+Tab 切换。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l4-2" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">2</span><div class="qh">要把"当前活动窗口"的画面复制到剪贴板，应按（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l4-2" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>要把"当前活动窗口"的画面复制到剪贴板，应按（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>PrintScreen</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>Alt+PrintScreen</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>Ctrl+PrintScreen</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>Shift+PrintScreen</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b><b>PrintScreen 复制整个屏幕，加 Alt 只复制活动窗口</b>（2025 单选 3）。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l4-3" data-type="judge" data-ans="错">
-  <div class="qhead"><span class="qn">3</span><div class="qh"><span class="tp">判断</span>Windows 中同一时刻可以有多个活动窗口。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l4-3" data-type="judge" data-ans="错" data-level="基础">
+  <div class="qhead"><span class="qn">3</span><div class="qh"><span class="tp">判断</span><span class="qlevel lv1">基础</span>Windows 中同一时刻可以有多个活动窗口。</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>错误。</b><b>活动窗口（前台窗口）同一时刻只有一个</b>，其标题栏高亮显示。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 
   <div class="sub">小节二　文件与文件夹管理</div>
-  <div class="qi" data-q="l4-4" data-type="judge" data-ans="对">
-  <div class="qhead"><span class="qn">4</span><div class="qh"><span class="tp">判断</span>Windows 文件名最多可达 255 个字符，且不区分大小写。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l4-4" data-type="judge" data-ans="对" data-level="基础">
+  <div class="qhead"><span class="qn">4</span><div class="qh"><span class="tp">判断</span><span class="qlevel lv1">基础</span>Windows 文件名最多可达 255 个字符，且不区分大小写。</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>正确。</b>同名的 A.txt 与 a.txt 视为同一文件。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l4-5" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">5</span><div class="qh">下列字符中，不能出现在 Windows 文件名中的是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l4-5" data-type="single" data-ans="C" data-level="中档">
+  <div class="qhead"><span class="qn">5</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某同学把作业命名为“实验:一?.docx”，系统拒绝保存。原因是文件名中不能出现（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>空格</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>下划线</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>问号</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>汉字</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>C。</b>禁用九个字符：<b>\ / : * ? " &lt; &gt; |</b>。空格可以，但不能只有空格。</div></div>
+  <div class="ansbox"><div class="ans"><b>C。</b>Windows 文件名不能含 \ / : * ? " < > |；空格、下划线、汉字都可以使用。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l4-6" data-type="fill" data-key="任意多个字符、任意一个字符">
-  <div class="qhead"><span class="qn">6</span><div class="qh">通配符中，<b>*</b> 表示 ______，<b>?</b> 表示 ______。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l4-6" data-type="fill" data-key="任意多个字符、任意一个字符" data-level="中档">
+  <div class="qhead"><span class="qn">6</span><div class="qh"><span class="qlevel lv2">中档</span>通配符中，<b>*</b> 表示 ______，<b>?</b> 表示 ______。</div><span class="st">未做</span></div>
   
   <div class="fillrow"><input class="fill" type="text" autocomplete="off" spellcheck="false" placeholder="在这里输入答案，写完点右侧「核对」"><button type="button" class="mini act-check">核对</button><button type="button" class="mini act-retry">再答一次</button></div>
   <div class="ansbox"><div class="ans"><b>任意多个字符、任意一个字符。</b>如 <b>*.txt</b> 匹配所有文本文件，<b>a?.docx</b> 匹配 a 开头的两个字符的文档。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看参考答案</button></div>
 </div>
-  <div class="qi" data-q="l4-7" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">7</span><div class="qh">Windows 中文件与文件夹的组织结构是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l4-7" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>Windows 中文件与文件夹的组织结构是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>网状结构</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>树形结构</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>环形结构</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>线性结构</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>从根目录（如 C:\）向下分层展开，<b>树形结构</b>（2026 单选 5）。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 
   <div class="sub">小节三　回收站与常用工具</div>
-  <div class="qi" data-q="l4-8" data-type="judge" data-ans="错">
-  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="tp">判断</span>Windows 回收站的容量大小是固定的，用户无法修改。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l4-8" data-type="judge" data-ans="错" data-level="基础">
+  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="tp">判断</span><span class="qlevel lv1">基础</span>Windows 回收站的容量大小是固定的，用户无法修改。</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>错误。</b>可右键回收站→属性，<b>按驱动器分别设置容量上限</b>（2025 判断 28）。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l4-9" data-type="judge" data-ans="错">
-  <div class="qhead"><span class="qn">9</span><div class="qh"><span class="tp">判断</span>从 U 盘中删除的文件会被放入回收站，可以还原。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l4-9" data-type="judge" data-ans="错" data-level="基础">
+  <div class="qhead"><span class="qn">9</span><div class="qh"><span class="tp">判断</span><span class="qlevel lv1">基础</span>从 U 盘中删除的文件会被放入回收站，可以还原。</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>错误。</b>回收站只对<b>本地硬盘</b>生效；<b>U 盘、移动硬盘、网络位置删除的文件不进回收站，无法还原</b>。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l4-10" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">10</span><div class="qh">某程序无响应、需要强制结束，应使用（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l4-10" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">10</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>某程序无响应、需要强制结束，应使用（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>控制面板</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>任务管理器</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>资源管理器</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>磁盘清理</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>任务管理器可查看进程、CPU/内存占用，<b>结束未响应任务</b>（Ctrl+Shift+Esc 可打开）。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l4-11" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">11</span><div class="qh">文件被分散存放、读写变慢，应使用（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l4-11" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">11</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>文件被分散存放、读写变慢，应使用（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>磁盘清理</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>磁盘碎片整理</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>格式化</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>系统还原</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>碎片整理把分散的簇重新排成连续块，提高读写效率；磁盘清理是删临时文件。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
@@ -593,80 +598,80 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="sbar"><span class="sbar-t">0/10</span><div class="track"><i></i></div></div>
 
   <div class="sub">小节一　位图与矢量图</div>
-  <div class="qi" data-q="l5-1" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span>某公司标志要印在招牌、名片和网页上，放大后不能出现锯齿。该标志应保存为（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l5-1" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某公司标志要印在招牌、名片和网页上，放大后不能出现锯齿。该标志应保存为（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>位图</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>矢量图</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>JPEG 照片</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>扫描图</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>矢量图用数学描述图形，放大不失真；位图由像素构成，放大会出现锯齿。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l5-2" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">2</span><div class="qh">下列文件格式中属于矢量图格式的是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l5-2" data-type="single" data-ans="C" data-level="中档">
+  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>下列文件格式中属于矢量图格式的是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>BMP</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>JPEG</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>WMF</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>GIF</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>C。</b><b>矢量：WMF、SVG、AI、CDR、EPS</b>；<b>位图：BMP、JPEG、GIF、PNG、TIFF</b>（2025 单选 4）。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l5-3" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">3</span><div class="qh">24 位真彩色能表示的颜色数约为（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l5-3" data-type="single" data-ans="C" data-level="中档">
+  <div class="qhead"><span class="qn">3</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某相机以 24 位真彩色记录，每个像素可区分的颜色数约为（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>256 种</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>65536 种</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>1677 万种</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>4 亿种</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>C。</b>2²⁴＝16 777 216 ≈ <b>1677 万</b>种，已超过人眼分辨能力。</div></div>
+  <div class="ansbox"><div class="ans"><b>C。</b>2²⁴＝16 777 216≈1677 万；8 位是 256 色，16 位是 65536 色。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 
   <div class="sub">小节二　常见图像格式</div>
-  <div class="qi" data-q="l5-4" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">4</span><div class="qh">下列格式中采用有损压缩的是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l5-4" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">4</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>下列格式中采用有损压缩的是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>BMP</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>JPEG</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>PNG</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>TIFF</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b><b>JPEG 有损压缩（照片常用）</b>；BMP 基本不压缩、PNG 无损、GIF 无损但限 256 色。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l5-5" data-type="judge" data-ans="对">
-  <div class="qhead"><span class="qn">5</span><div class="qh"><span class="tp">判断</span>GIF 格式支持透明背景和简单动画。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l5-5" data-type="judge" data-ans="对" data-level="基础">
+  <div class="qhead"><span class="qn">5</span><div class="qh"><span class="tp">判断</span><span class="qlevel lv1">基础</span>GIF 格式支持透明背景和简单动画。</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>正确。</b>GIF 最多 256 色，<b>支持透明与多帧动画</b>，常用于表情包。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 
   <div class="sub">小节三　音频数字化</div>
-  <div class="qi" data-q="l5-6" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">6</span><div class="qh">音频数字化的三个步骤依次是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l5-6" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">6</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>音频数字化的三个步骤依次是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>编码→采样→量化</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>采样→量化→编码</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>量化→编码→采样</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>采样→编码→量化</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b><b>采样（按时间取点）→ 量化（把幅度取整）→ 编码（转成二进制）</b>。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l5-7" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">7</span><div class="qh">CD 音质的采样率为 44.1 kHz、量化位 16 位、双声道，其未压缩数据率约为（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l5-7" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>CD 音质的采样率为 44.1 kHz、量化位 16 位、双声道，其未压缩数据率约为（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>88.2 KB/s</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>176.4 KB/s</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>44.1 KB/s</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>352.8 KB/s</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>44100×16×2÷8＝<b>176400 B/s ≈ 176.4 KB/s</b>。公式：<b>采样率×量化位×声道数÷8</b>。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l5-8" data-type="judge" data-ans="对">
-  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="tp">判断</span>采样率越高、量化位数越多，声音越接近原声，数据量也越大。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l5-8" data-type="judge" data-ans="对" data-level="基础">
+  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="tp">判断</span><span class="qlevel lv1">基础</span>采样率越高、量化位数越多，声音越接近原声，数据量也越大。</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>正确。</b>这是"质量与体积"的典型权衡，与图像分辨率同理。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 
   <div class="sub">小节四　视频基础</div>
-  <div class="qi" data-q="l5-9" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">9</span><div class="qh">视频能产生连续运动的感觉，利用的是人眼的（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l5-9" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">9</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>视频能产生连续运动的感觉，利用的是人眼的（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>视觉暂留</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>色彩恒常</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>立体视觉</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>明适应</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b>视觉暂留约 <b>0.1 秒</b>；常见帧率 <b>24/25/30 fps</b>，高于 24 帧/秒即显流畅。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l5-10" data-type="judge" data-ans="对">
-  <div class="qhead"><span class="qn">10</span><div class="qh"><span class="tp">判断</span>视频本质上是一系列连续播放的静态图像。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l5-10" data-type="judge" data-ans="对" data-level="基础">
+  <div class="qhead"><span class="qn">10</span><div class="qh"><span class="tp">判断</span><span class="qlevel lv1">基础</span>视频本质上是一系列连续播放的静态图像。</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>正确。</b>每幅称一"帧"，<b>帧率</b>即每秒帧数。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l5-11" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">11</span><div class="qh">1024×768、16 位色的位图，未压缩数据量约为（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l5-11" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">11</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>1024×768、16 位色的位图，未压缩数据量约为（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>1.5MB</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>2MB</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>3MB</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>768KB</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b>1024×768×2B＝1,572,864B≈1.5MB；公式：像素数×每像素字节数。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l5-12" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">12</span><div class="qh">CD 音质的采样频率是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l5-12" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">12</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>CD 音质的采样频率是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>22.05kHz</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>44.1kHz</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>48kHz</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>96kHz</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>CD 标准 44.1kHz、16 位、双声道；采样频率越高越接近原声。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
@@ -684,52 +689,52 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="hr"></div>
   <div class="sbar"><span class="sbar-t">0/8</span><div class="track"><i></i></div></div>
 
-  <div class="qi" data-q="rev-1" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span>某电脑运行时，运算器负责计算，输入设备负责送入数据。若要由某一部件统一发出取指、译码和控制信号，该部件是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="rev-1" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某电脑运行时，运算器负责计算，输入设备负责送入数据。若要由某一部件统一发出取指、译码和控制信号，该部件是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>运算器</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>控制器</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>存储器</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>输入设备</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>运算器算、控制器指挥、存储器存、输入输出负责进出。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="rev-2" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="qstyle">真题</span>某 CPU 的地址总线有 20 根，按字节编址。它最多可直接访问的存储空间是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="rev-2" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某 CPU 的地址总线有 20 根，按字节编址。它最多可直接访问的存储空间是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>1 MB</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>2 MB</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>512 KB</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>4 MB</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b>2²⁰ B＝1 MB；地址总线宽度决定寻址空间，数据总线宽度影响一次传送的位数。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="rev-3" data-type="fill" data-key="存储器">
-  <div class="qhead"><span class="qn">3</span><div class="qh">操作系统五大功能中，负责分配与回收内存的是 ______ 管理。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="rev-3" data-type="fill" data-key="存储器" data-level="拔高">
+  <div class="qhead"><span class="qn">3</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv3">拔高</span>某进程申请内存时，操作系统把不常用的页面换出到硬盘，需要时再换回。这项功能属于 ______ 管理。</div><span class="st">未做</span></div>
   
   <div class="fillrow"><input class="fill" type="text" autocomplete="off" spellcheck="false" placeholder="在这里输入答案，写完点右侧「核对」"><button type="button" class="mini act-check">核对</button><button type="button" class="mini act-retry">再答一次</button></div>
-  <div class="ansbox"><div class="ans"><b>存储器。</b>五大功能：处理器、存储器、设备、文件、用户接口。</div></div>
+  <div class="ansbox"><div class="ans"><b>存储器。</b>内存分配、回收、虚拟存储和页面调度都属存储管理；不要写成“硬盘管理”。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看参考答案</button></div>
 </div>
-  <div class="qi" data-q="rev-4" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">4</span><div class="qh"><span class="qstyle">真题</span>小李同时打开了浏览器、Word 和音乐播放器，要在三个窗口之间快速切换，应按（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="rev-4" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">4</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>小李同时打开了浏览器、Word 和音乐播放器，要在三个窗口之间快速切换，应按（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>Alt+F4</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>Alt+Tab</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>Ctrl+A</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>Win+E</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>Alt+Tab 切换任务；Alt+F4 关闭窗口，Ctrl+A 全选，Win+E 打开资源管理器。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="rev-5" data-type="judge" data-ans="对">
-  <div class="qhead"><span class="qn">5</span><div class="qh"><span class="tp">判断</span>文件的扩展名决定了文件的类型，改变扩展名可能使文件无法正常打开。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="rev-5" data-type="judge" data-ans="对" data-level="中档">
+  <div class="qhead"><span class="qn">5</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某同学把 .docx 文件改名为 .txt 后，发现文档排版全部丢失、无法正常打开。这说明扩展名决定文件类型（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>正确。</b>扩展名是系统识别"用什么程序打开"的依据。</div></div>
+  <div class="ansbox"><div class="ans"><b>正确。</b>扩展名标识文件类型，并关联默认打开程序；随意改扩展名可能导致文件无法正常识别。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="rev-6" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">6</span><div class="qh"><span class="qstyle">真题</span>某图像为 512×512 的 8 位图像，未压缩。若把它改为 24 位真彩色，其他不变，存储空间变为原来的（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="rev-6" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">6</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某图像为 512×512 的 8 位图像，未压缩。若把它改为 24 位真彩色，其他不变，存储空间变为原来的（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>2 倍</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>3 倍</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>4 倍</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>8 倍</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>8 位→24 位，色深变为 3 倍，像素数不变，故空间为 3 倍。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="rev-7" data-type="essay" data-ans="">
-  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="tp">简答</span>简述操作系统的五大基本功能。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="rev-7" data-type="essay" data-ans="" data-level="拔高">
+  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="qlevel lv3">拔高</span><span class="tp">简答</span>简述操作系统的五大基本功能。</div><span class="st">未做</span></div>
   
   <textarea class="essay" rows="3" spellcheck="false" placeholder="在这里写出你的答案：简答题请分点，综合题请写出步骤与结果"></textarea>
   <div class="ansbox"><div class="ans"><b>参考答案：</b>①<b>处理器管理</b>：分配与控制 CPU，进行进程调度；②<b>存储器管理</b>：内存分配、回收与保护；③<b>设备管理</b>：管理输入输出设备，实现设备与主机的并行工作；④<b>文件管理</b>：文件的组织、存取、共享与保护；⑤<b>用户接口</b>：提供命令界面或图形界面，供用户操作计算机。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看参考答案</button><button type="button" class="mini act-auto primary">自动判分</button><button type="button" class="mini act-rewrite">重写</button><span class="ejudge"></span></div>
 </div>
-  <div class="qi" data-q="rev-8" data-type="essay" data-ans="">
-  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="tp">辨析</span>为什么"内存越大越好"但不能靠虚拟内存取代？</div><span class="st">未做</span></div>
+  <div class="qi" data-q="rev-8" data-type="essay" data-ans="" data-level="拔高">
+  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="qtype">简答</span><span class="qlevel lv3">拔高</span><span class="tp">辨析</span>为什么"内存越大越好"但不能靠虚拟内存取代？</div><span class="st">未做</span></div>
   
   <textarea class="essay" rows="3" spellcheck="false" placeholder="在这里写出你的答案：简答题请分点，综合题请写出步骤与结果"></textarea>
   <div class="ansbox"><div class="ans"><b>参考答案：</b>①内存是 CPU <b>可直接访问</b>的存储器，容量大则能同时驻留更多程序，减少换入换出；②虚拟内存是在<b>硬盘</b>上划出的空间，靠页面调度"模拟"内存，<b>速度比物理内存慢几个数量级</b>；③因此虚拟内存只能<b>缓解</b>内存不足，<b>不能替代</b>物理内存（2025 判断 24 的考点）。</div></div>
@@ -750,128 +755,128 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="warnbox"><b>计分：</b>判断 5×1＝5；单选 6×2＝12；多选 3×3＝9（少选多选错选均不得分）；填空 4×3＝12；简答 1×5＝5；综合 1×10＝10。</div>
 
   <div class="sub">一、判断题（5 题，每题 1 分）</div>
-  <div class="qi" data-q="test-1" data-type="judge" data-ans="错">
-  <div class="qhead"><span class="qn">1</span><div class="qh">BIOS 是一种操作系统。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-1" data-type="judge" data-ans="错" data-level="中档">
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某同学开机按 Del 进入 BIOS 设置，便认为 BIOS 就是操作系统。这一认识（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>错。</b>BIOS 是固件，负责自检与引导。</div></div>
+  <div class="ansbox"><div class="ans"><b>错误。</b>BIOS 是固化在主板上的基本输入输出系统，负责开机自检和引导；它是硬件与操作系统之间的桥梁，本身不是操作系统。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="test-2" data-type="judge" data-ans="对">
-  <div class="qhead"><span class="qn">2</span><div class="qh">RAM 中的信息在断电后会丢失。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-2" data-type="judge" data-ans="对" data-level="中档">
+  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某同学把正在编辑的文档临时放在 RAM 中，突然断电后重新打开，发现内容丢失。这说明 RAM 断电会丢失信息（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>对。</b>2026 单选 3 的同源考点。</div></div>
+  <div class="ansbox"><div class="ans"><b>正确。</b>RAM 是易失性存储器，断电即丢失；ROM、硬盘、U 盘等断电后仍能保存。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="test-3" data-type="judge" data-ans="错">
-  <div class="qhead"><span class="qn">3</span><div class="qh">外存容量比内存大，因此速度也更快。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-3" data-type="judge" data-ans="错" data-level="中档">
+  <div class="qhead"><span class="qn">3</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某同学说：外存容量比内存大，所以外存的存取速度也一定比内存快。这一推理（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>错。</b>2024 判断 22。</div></div>
+  <div class="ansbox"><div class="ans"><b>错误。</b>容量大不等于速度快；存储器速度由寄存器→Cache→内存→外存递减，外存最慢。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="test-4" data-type="judge" data-ans="错">
-  <div class="qhead"><span class="qn">4</span><div class="qh">虚拟内存可以完全代替物理内存。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-4" data-type="judge" data-ans="错" data-level="中档">
+  <div class="qhead"><span class="qn">4</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某同学认为把虚拟内存设大后，就可以不再增加物理内存，因为虚拟内存能完全替代物理内存。这一说法（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>错。</b>2025 判断 24。</div></div>
+  <div class="ansbox"><div class="ans"><b>错误。</b>虚拟内存用硬盘空间模拟内存，速度远低于物理内存，只能缓解不足，不能完全替代。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="test-5" data-type="judge" data-ans="对">
-  <div class="qhead"><span class="qn">5</span><div class="qh">Windows 中文件名不区分大小写。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-5" data-type="judge" data-ans="对" data-level="中档">
+  <div class="qhead"><span class="qn">5</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>在 Windows 中，文件名为 Report.TXT 与 report.txt 被视为同一个文件。这一说法（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>对。</b></div></div>
+  <div class="ansbox"><div class="ans"><b>正确。</b>Windows 文件名不区分大小写；但 Linux 等系统区分大小写，注意系统差异。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 
   <div class="sub">二、单项选择题（6 题，每题 2 分）</div>
-  <div class="qi" data-q="test-6" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">6</span><div class="qh"><span class="qstyle">真题</span>某同学断电后重新开机，发现上次未保存的文档内容丢失。这些内容原先主要存放在（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-6" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">6</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某同学断电后重新开机，发现上次未保存的文档内容丢失。这些内容原先主要存放在（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>ROM</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>RAM</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>硬盘</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>光盘</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>RAM 断电即丢失；ROM、硬盘、光盘断电后仍能保存。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="test-7" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="qstyle">真题</span>CPU 从内存取指令时，先把地址送到地址总线，再把指令本身取回。传送指令本身使用的是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-7" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>CPU 从内存取指令时，先把地址送到地址总线，再把指令本身取回。传送指令本身使用的是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>数据总线</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>地址总线</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>控制总线</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>通信总线</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b>地址总线传地址，数据总线传指令/数据，控制总线传读/写等控制信号。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="test-8" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">8</span><div class="qh">文件与文件夹的组织结构是（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>网状</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>树形</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>环形</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>星形</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b>2026 单选 5。</div></div>
+  <div class="qi" data-q="test-8" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某同学在资源管理器中看到 C:\课程\第一章\笔记.docx，这种层层包含的组织关系属于（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>网状结构</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>树形结构</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>环形结构</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>线性结构</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>Windows 用树形目录：磁盘为根，文件夹为枝，文件为叶；路径体现层级关系。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="test-9" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">9</span><div class="qh"><span class="qstyle">真题</span>会议结束后，要关闭当前活动的演示文稿窗口，但保留其他已打开的程序，应按（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-9" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">9</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>会议结束后，要关闭当前活动的演示文稿窗口，但保留其他已打开的程序，应按（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>Ctrl+F4</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>Alt+F4</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>Alt+Tab</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>Win+D</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>Alt+F4 关闭当前活动窗口/程序；Ctrl+F4 只关文档子窗口；Alt+Tab 切换；Win+D 显示桌面。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="test-10" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">10</span><div class="qh">下列属于矢量图格式的是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-10" data-type="single" data-ans="C" data-level="中档">
+  <div class="qhead"><span class="qn">10</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某设计稿要输出可无限放大的公司标志，下列格式最合适的是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>BMP</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>JPEG</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>WMF</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>PNG</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>C。</b>2025 单选 4。</div></div>
+  <div class="ansbox"><div class="ans"><b>C。</b>WMF 是矢量图格式，放大不失真；BMP、JPEG、PNG 都是位图，放大会出现锯齿或模糊。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="test-11" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">11</span><div class="qh"><span class="qstyle">真题</span>某教材把操作系统功能列为处理器管理、存储器管理、设备管理、文件管理和用户接口五类。下列功能中不属于这五类的是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-11" data-type="single" data-ans="C" data-level="中档">
+  <div class="qhead"><span class="qn">11</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某教材把操作系统功能列为处理器管理、存储器管理、设备管理、文件管理和用户接口五类。下列功能中不属于这五类的是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>处理器管理</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>存储器管理</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>作业管理</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>用户接口</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>C。</b>本课程按四川考纲采用“用户接口”，不单列“作业管理”；这是相邻概念干扰。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 
   <div class="sub">三、多项选择题（3 题，每题 3 分）</div>
-  <div class="qi" data-q="test-12" data-type="multi" data-ans="ABC">
-  <div class="qhead"><span class="qn">12</span><div class="qh">下列属于国产操作系统的有（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>麒麟</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>鸿蒙</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>统信 UOS</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>macOS</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>ABC。</b>2025 多选 36，macOS 是苹果的。</div></div>
+  <div class="qi" data-q="test-12" data-type="multi" data-ans="ABC" data-level="拔高">
+  <div class="qhead"><span class="qn">12</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv3">拔高</span>某项目要求选用国产操作系统，下列可以选用的有（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>麒麟</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>鸿蒙（HarmonyOS）</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>统信 UOS</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>macOS</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>ABC。</b>麒麟、鸿蒙、统信 UOS 为国产操作系统；macOS 是美国苹果公司的产品。</div></div>
   <div class="qfoot"><button type="button" class="mini act-submit">提交答案</button><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button><span class="tip" style="display:none"></span></div>
 </div>
-  <div class="qi" data-q="test-13" data-type="multi" data-ans="ABC">
-  <div class="qhead"><span class="qn">13</span><div class="qh">下列设备中属于输入设备的有（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>键盘</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>鼠标</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>扫描仪</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>显示器</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>ABC。</b>显示器是输出设备。</div></div>
+  <div class="qi" data-q="test-13" data-type="multi" data-ans="ABC" data-level="拔高">
+  <div class="qhead"><span class="qn">13</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv3">拔高</span>某会议室要采集声音、纸质文件和手写签名，下列设备中属于输入设备的有（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>麦克风</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>扫描仪</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>手写板</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>投影仪</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>ABC。</b>麦克风、扫描仪、手写板把外界信息送入计算机；投影仪是输出设备。</div></div>
   <div class="qfoot"><button type="button" class="mini act-submit">提交答案</button><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button><span class="tip" style="display:none"></span></div>
 </div>
-  <div class="qi" data-q="test-14" data-type="multi" data-ans="ABCD">
-  <div class="qhead"><span class="qn">14</span><div class="qh">关于存储器，下列说法正确的有（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-14" data-type="multi" data-ans="ABCD" data-level="拔高">
+  <div class="qhead"><span class="qn">14</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv3">拔高</span>某同学整理存储器笔记：A Cache 速度高于内存；B ROM 断电不丢失；C 外存容量一般大于内存；D 寄存器速度最快。其中正确的有（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>Cache 速度高于内存</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>ROM 断电不丢失</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>外存容量一般大于内存</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>寄存器速度最快</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>ABCD。</b>四项均符合存取层次规律。</div></div>
+  <div class="ansbox"><div class="ans"><b>ABCD。</b>速度：寄存器＞Cache＞内存＞外存；容量：外存＞内存；ROM 非易失。四项均正确。</div></div>
   <div class="qfoot"><button type="button" class="mini act-submit">提交答案</button><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button><span class="tip" style="display:none"></span></div>
 </div>
 
   <div class="sub">四、填空题（4 题，每题 3 分）</div>
-  <div class="qi" data-q="test-15" data-type="fill" data-key="数据总线">
-  <div class="qhead"><span class="qn">15</span><div class="qh">CPU 与内存之间传输数据的总线称为 ______。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-15" data-type="fill" data-key="数据总线" data-level="拔高">
+  <div class="qhead"><span class="qn">15</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv3">拔高</span>CPU 从内存取指令时，地址经地址总线送出，指令本身经 ______ 传回。</div><span class="st">未做</span></div>
   
   <div class="fillrow"><input class="fill" type="text" autocomplete="off" spellcheck="false" placeholder="在这里输入答案，写完点右侧「核对」"><button type="button" class="mini act-check">核对</button><button type="button" class="mini act-retry">再答一次</button></div>
-  <div class="ansbox"><div class="ans"><b>数据总线</b>。</div></div>
+  <div class="ansbox"><div class="ans"><b>数据总线。</b>地址总线传地址，数据总线传指令／数据，控制总线传读／写等控制信号。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看参考答案</button></div>
 </div>
-  <div class="qi" data-q="test-16" data-type="fill" data-key="操作数（地址码）">
-  <div class="qhead"><span class="qn">16</span><div class="qh">一条指令由操作码和 ______ 组成。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-16" data-type="fill" data-key="地址码" data-level="拔高">
+  <div class="qhead"><span class="qn">16</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv3">拔高</span>一条指令中，指出操作数所在地址的部分称为 ______。</div><span class="st">未做</span></div>
   
   <div class="fillrow"><input class="fill" type="text" autocomplete="off" spellcheck="false" placeholder="在这里输入答案，写完点右侧「核对」"><button type="button" class="mini act-check">核对</button><button type="button" class="mini act-retry">再答一次</button></div>
-  <div class="ansbox"><div class="ans"><b>操作数（地址码）</b>。</div></div>
+  <div class="ansbox"><div class="ans"><b>地址码。</b>指令＝操作码＋地址码（操作数）；操作码指出“做什么”，地址码指出“对谁做”。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看参考答案</button></div>
 </div>
-  <div class="qi" data-q="test-17" data-type="fill" data-key="文档">
-  <div class="qhead"><span class="qn">17</span><div class="qh">软件 ＝ 程序 ＋ 数据 ＋ ______。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-17" data-type="fill" data-key="文档" data-level="拔高">
+  <div class="qhead"><span class="qn">17</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv3">拔高</span>某软件公司交付一套软件，除程序和数据外，还必须交付 ______ 等说明资料。</div><span class="st">未做</span></div>
   
   <div class="fillrow"><input class="fill" type="text" autocomplete="off" spellcheck="false" placeholder="在这里输入答案，写完点右侧「核对」"><button type="button" class="mini act-check">核对</button><button type="button" class="mini act-retry">再答一次</button></div>
-  <div class="ansbox"><div class="ans"><b>文档</b>。</div></div>
+  <div class="ansbox"><div class="ans"><b>文档。</b>软件＝程序＋数据＋文档；文档包括说明书、帮助文件、维护手册等。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看参考答案</button></div>
 </div>
-  <div class="qi" data-q="test-18" data-type="fill" data-key="|">
-  <div class="qhead"><span class="qn">18</span><div class="qh">Windows 文件名中不能使用的字符包括 \、/、:、*、?、"、&lt;、&gt; 和 ______。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-18" data-type="fill" data-key="?" data-level="拔高">
+  <div class="qhead"><span class="qn">18</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv3">拔高</span>某同学给文件命名“成绩:2027?.xlsx”，系统提示非法字符。其中不能用于文件名的符号包括 : 和 ______。</div><span class="st">未做</span></div>
   
   <div class="fillrow"><input class="fill" type="text" autocomplete="off" spellcheck="false" placeholder="在这里输入答案，写完点右侧「核对」"><button type="button" class="mini act-check">核对</button><button type="button" class="mini act-retry">再答一次</button></div>
-  <div class="ansbox"><div class="ans"><b>|</b>（竖线）。</div></div>
+  <div class="ansbox"><div class="ans"><b>?</b>Windows 文件名不能含 \ / : * ? " < > |；问号还是通配符，不能直接出现在文件名中。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看参考答案</button></div>
 </div>
 
   <div class="sub">五、简答题（1 题，5 分）</div>
-  <div class="qi" data-q="test-19" data-type="essay" data-ans="">
-  <div class="qhead"><span class="qn">19</span><div class="qh">简述计算机硬件的五大组成部分及各自作用。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-19" data-type="essay" data-ans="" data-level="拔高">
+  <div class="qhead"><span class="qn">19</span><div class="qh"><span class="qtype">简答</span><span class="qlevel lv3">拔高</span>简述计算机硬件的五大组成部分及各自作用。</div><span class="st">未做</span></div>
   
   <textarea class="essay" rows="3" spellcheck="false" placeholder="在这里写出你的答案：简答题请分点，综合题请写出步骤与结果"></textarea>
   <div class="ansbox"><div class="ans"><b>参考答案：</b>①<b>运算器</b>：完成算术与逻辑运算；②<b>控制器</b>：取指、译码、发出控制信号，指挥各部件协调工作；③<b>存储器</b>：存放程序与数据（内存与外存）；④<b>输入设备</b>：把外部信息送入计算机（键盘、鼠标、扫描仪）；⑤<b>输出设备</b>：把处理结果送出（显示器、打印机）。</div></div>
@@ -879,8 +884,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 </div>
 
   <div class="sub">六、综合应用题（1 题，10 分）</div>
-  <div class="qi" data-q="test-20" data-type="essay" data-ans="">
-  <div class="qhead"><span class="qn">20</span><div class="qh">某同学电脑配置为：CPU 3.0 GHz、字长 64 位、内存 16 GB、硬盘 1 TB、Cache 8 MB。<br>（1）说明"字长 64 位"的含义；<br>（2）按速度由快到慢排列 Cache、内存、硬盘；<br>（3）若一首 44.1 kHz、16 位、双声道的歌曲时长 3 分钟，未压缩约多少 MB？</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-20" data-type="essay" data-ans="" data-level="拔高">
+  <div class="qhead"><span class="qn">20</span><div class="qh"><span class="qtype">简答</span><span class="qlevel lv3">拔高</span>某同学电脑配置为：CPU 3.0 GHz、字长 64 位、内存 16 GB、硬盘 1 TB、Cache 8 MB。<br>（1）说明"字长 64 位"的含义；<br>（2）按速度由快到慢排列 Cache、内存、硬盘；<br>（3）若一首 44.1 kHz、16 位、双声道的歌曲时长 3 分钟，未压缩约多少 MB？</div><span class="st">未做</span></div>
   
   <textarea class="essay" rows="3" spellcheck="false" placeholder="在这里写出你的答案：简答题请分点，综合题请写出步骤与结果"></textarea>
   <div class="ansbox"><div class="ans"><b>参考答案：</b><br>（1）字长 64 位表示 <b>CPU 一次能并行处理 64 位二进制数据</b>，字长越大运算精度与处理能力越强。<br>（2）<b>Cache ＞ 内存 ＞ 硬盘</b>（容量恰好相反）。<br>（3）每秒字节数＝44100×16×2÷8＝176400 B；3 分钟＝180 s；176400×180＝31752000 B；÷1024÷1024 ≈ <b>30.28 MB</b>。（按步骤给分：写出公式、代入数值、换算单位。）</div></div>

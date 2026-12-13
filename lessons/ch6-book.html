@@ -115,7 +115,12 @@ footer b{color:var(--ink2)}
 .ejudge{font-size:11.8px;color:#5a6975}
 .ejudge.ok{color:#1f6b4a;font-weight:700}
 .ejudge.bad{color:#a32a1c;font-weight:700}
-.qstyle{display:inline-block;font-size:11px;font-weight:700;color:#b4476b;background:#ffe8ef;border:1px solid #f4b8cb;border-radius:5px;padding:1px 5px;margin-right:6px;vertical-align:1px}</style>
+.qstyle{display:inline-block;font-size:11px;font-weight:700;color:#b4476b;background:#ffe8ef;border:1px solid #f4b8cb;border-radius:5px;padding:1px 5px;margin-right:6px;vertical-align:1px}.qlevel{display:inline-block;font-size:10.5px;font-weight:700;border-radius:4px;padding:1px 5px;margin-right:6px;vertical-align:1px}
+.qlevel.lv1{color:#0b5a75;background:#e9f2f6;border:1px solid #cfe2ea}
+.qlevel.lv2{color:#8a5a00;background:#fbf3dd;border:1px solid #ecd9a5}
+.qlevel.lv3{color:#a32a1c;background:#fbeeec;border:1px solid #efc4bc}
+.qtype{display:inline-block;font-size:10.5px;font-weight:700;color:#2b4a8b;background:#eaeef7;border:1px solid #c3d0ea;border-radius:4px;padding:1px 5px;margin-right:6px;vertical-align:1px}
+</style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
 :root{--muted:#5b6976}
@@ -193,7 +198,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
       <span>专项练习 <b>16</b> 题</span>
       <span>章末复习 <b>8</b> 题</span>
       <span>冲刺测试 <b>20</b> 题 / <b>53</b> 分</span>
-      <span>合计 <b>44</b> 题</span>
+      <span>合计 <b>44</b> 题</span><span>基础 <b>1</b> · 中档 <b>32</b> · 拔高 <b>11</b></span><span>单选 <b>25</b> · 多选 <b>5</b> · 填空 <b>4</b> · 判断 <b>7</b> · 简答/综合 <b>3</b></span>
     </div>
   </div>
 </header>
@@ -210,7 +215,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 
 <main class="wrap">
 
-<div class="warnbox"><b>真题风格改造：</b>本册每课至少 1 道、章末复习与冲刺各 8 道最直白的题，已改成“情境化／先算一步／相邻概念干扰／反向设问”的问法，带「真题」标记。建议先遮住选项，自己写出答案，再点开解析核对。</div>
+<div class="warnbox"><b>难度分层已重做：</b>本册每题都标了「基础／中档／拔高」。冲刺测试客观题全部按四川卷问法重写，章末复习重点题和专项练习每课至少 1 道也改成“情境化／先算一步／相邻概念干扰／反向设问”，带「真题」标记。建议先遮住选项写答案，再展开解析核对。</div>
   <section class="mod" id="l1">
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#0e6b8a,#2c93b0)">1</div>
@@ -220,54 +225,54 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="sbar"><span class="sbar-t">0/6</span><div class="track"><i></i></div></div>
 
   <div class="sub">小节一　数据库系统的基本概念</div>
-  <div class="qi" data-q="l1-1" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span>某学校有学生数据库、Oracle 软件和数据库管理员。其中负责定义、操纵和管理数据的核心是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l1-1" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某学校有学生数据库、Oracle 软件和数据库管理员。其中负责定义、操纵和管理数据的核心是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>数据库</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>数据库管理系统</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>应用程序</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>数据库管理员</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>DBMS 是数据库系统的核心，负责定义、操纵、管理和控制数据。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l1-2" data-type="single" data-ans="D">
-  <div class="qhead"><span class="qn">2</span><div class="qh">下列<b>不属于</b>数据库管理系统的是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l1-2" data-type="single" data-ans="D" data-level="中档">
+  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>下列<b>不属于</b>数据库管理系统的是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>Access</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>MySQL</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>SQL Server</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>Chrome</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>D。</b>Chrome 是浏览器（2025 单选 5 原题）；另有 Oracle、DB2、SQLite。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l1-3" data-type="multi" data-ans="ABCD">
-  <div class="qhead"><span class="qn">3</span><div class="qh"><span class="tp">多选</span>数据库系统相比文件系统的主要优点有（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l1-3" data-type="multi" data-ans="ABCD" data-level="中档">
+  <div class="qhead"><span class="qn">3</span><div class="qh"><span class="tp">多选</span><span class="qlevel lv2">中档</span>数据库系统相比文件系统的主要优点有（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>数据结构化</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>数据共享、冗余低</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>数据独立性强</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>由 DBMS 统一控制</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>ABCD。</b>四项都是教材标准表述，<b>"冗余低"不等于"没有冗余"</b>。</div></div>
   <div class="qfoot"><button type="button" class="mini act-submit">提交答案</button><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button><span class="tip" style="display:none"></span></div>
 </div>
 
   <div class="sub">小节二　数据模型三要素</div>
-  <div class="qi" data-q="l1-4" data-type="judge" data-ans="对">
-  <div class="qhead"><span class="qn">4</span><div class="qh"><span class="tp">判断</span>数据模型由数据结构、数据操作和完整性约束三要素组成。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l1-4" data-type="judge" data-ans="对" data-level="基础">
+  <div class="qhead"><span class="qn">4</span><div class="qh"><span class="tp">判断</span><span class="qlevel lv1">基础</span>数据模型由数据结构、数据操作和完整性约束三要素组成。</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>正确。</b>2025 判断 29；常见数据模型：<b>层次、网状、关系、面向对象</b>。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 
   <div class="sub">小节三　关系模型的术语</div>
-  <div class="qi" data-q="l1-5" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">5</span><div class="qh">在关系模型中，一张二维表称为一个（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l1-5" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">5</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>在关系模型中，一张二维表称为一个（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>关系</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>元组</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>属性</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>字段</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b>2025 单选 6；<b>表＝关系，行＝元组（记录），列＝属性（字段）</b>。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l1-6" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">6</span><div class="qh">下列关于主键的说法，错误的是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l1-6" data-type="single" data-ans="C" data-level="中档">
+  <div class="qhead"><span class="qn">6</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某同学设计学生表时，把“学号”和“姓名”都设为主键。下列指出其错误的是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>主键值必须唯一</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>主键不能为空</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>一个表可以有多个主键</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>主键可由一个或多个字段组成</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>C。</b><b>一个表最多一个主键</b>，但主键可由<b>多个字段组合</b>（2024 判断 15 就是考"主键不能由多字段组成"——错）。</div></div>
+  <div class="ansbox"><div class="ans"><b>C。</b>一个表只能有一个主键；学号、姓名可组成一个复合主键，但不是两个主键。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l1-7" data-type="multi" data-ans="ABC">
-  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="tp">多选</span>关系数据库的完整性约束包括（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l1-7" data-type="multi" data-ans="ABC" data-level="中档">
+  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="tp">多选</span><span class="qlevel lv2">中档</span>关系数据库的完整性约束包括（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>实体完整性</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>参照完整性</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>用户定义完整性</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>冗余完整性</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>ABC。</b>实体完整性＝主键非空不重；参照完整性＝外键必须有效；用户定义完整性＝业务规则。</div></div>
   <div class="qfoot"><button type="button" class="mini act-submit">提交答案</button><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l1-8" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">8</span><div class="qh">用 E-R 图描述实体及其联系，属于数据模型的（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l1-8" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>用 E-R 图描述实体及其联系，属于数据模型的（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>概念模型</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>逻辑模型</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>物理模型</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>外部模型</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b>三层模型：概念（E-R 图）、逻辑（层次/网状/关系）、物理（存储与存取方式）。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
@@ -283,52 +288,52 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="sbar"><span class="sbar-t">0/6</span><div class="track"><i></i></div></div>
 
   <div class="sub">小节一　关系运算</div>
-  <div class="qi" data-q="l2-1" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="qstyle">真题</span>从学生表中挑出“性别为男”的行，属于关系运算中的（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l2-1" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>从学生表中挑出“性别为男”的行，属于关系运算中的（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>投影</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>选择</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>连接</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>并</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>选择按行筛（挑记录），投影按列筛（挑字段）。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l2-2" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">8</span><div class="qh">只显示学生表的"学号、姓名"两列，属于（　）运算</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l2-2" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>只显示学生表的"学号、姓名"两列，属于（　）运算</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>选择</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>投影</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>连接</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>差</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>口诀：<b>选择横着切（行），投影竖着切（列）</b>。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 
   <div class="sub">小节二　SQL 常用语句</div>
-  <div class="qi" data-q="l2-3" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">9</span><div class="qh">创建数据表的 SQL 语句是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l2-3" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">9</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>创建数据表的 SQL 语句是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>CREATE TABLE</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>INSERT INTO</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>UPDATE</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>SELECT</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b>2025 单选 7；四类：<b>DDL 定义（CREATE/ALTER/DROP）、DML 操纵（INSERT/UPDATE/DELETE）、DQL 查询（SELECT）、DCL 控制（GRANT/REVOKE）</b>。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l2-4" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">10</span><div class="qh">语句 <b>SELECT 姓名 FROM 学生 WHERE 年龄&gt;20</b> 的功能是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l2-4" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">10</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>语句 <b>SELECT 姓名 FROM 学生 WHERE 年龄&gt;20</b> 的功能是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>删除年龄大于 20 的记录</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>查询年龄大于 20 的学生姓名</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>修改年龄大于 20 的记录</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>统计年龄大于 20 的人数</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>SELECT 后是要显示的列，WHERE 后是筛选条件。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l2-5" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">11</span><div class="qh">删除表中<b>全部记录但保留表结构</b>，应使用（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l2-5" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">11</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>删除表中<b>全部记录但保留表结构</b>，应使用（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>DELETE FROM 表名</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>DROP TABLE 表名</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>ALTER TABLE 表名</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>CREATE TABLE 表名</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b><b>DELETE 删数据留表；DROP 连表结构一起删</b>——这是最高频的辨析点。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l2-6" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">12</span><div class="qh">数据库设计的第一步是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l2-6" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">12</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>数据库设计的第一步是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>逻辑结构设计</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>需求分析</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>物理结构设计</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>编写程序</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>五步：<b>需求分析 → 概念结构（E-R 图）→ 逻辑结构（关系模式）→ 物理结构 → 实施与维护</b>。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l2-7" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">7</span><div class="qh">关系 R 有 3 列 4 行、S 有 2 列 3 行，R×S 的结果是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l2-7" data-type="single" data-ans="B" data-level="拔高">
+  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv3">拔高</span>关系 R 有 3 列 4 行，关系 S 有 2 列 3 行。执行笛卡尔积 R×S，结果有（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>5 列 7 行</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>5 列 12 行</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>6 列 12 行</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>2 列 12 行</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b>笛卡尔积列相加（3+2＝5）、行相乘（4×3＝12）。</div></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>笛卡尔积列数相加 3＋2＝5，行数相乘 4×3＝12；自然连接才会去掉重复列。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l2-8" data-type="single" data-ans="D">
-  <div class="qhead"><span class="qn">8</span><div class="qh">按公共字段把两表匹配起来、并去掉重复列的运算是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l2-8" data-type="single" data-ans="D" data-level="中档">
+  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="qtype">单选</span><span class="qlevel lv2">中档</span>按公共字段把两表匹配起来、并去掉重复列的运算是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>并</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>交</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>笛卡尔积</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>自然连接</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>D。</b>自然连接＝等值连接＋去掉重复的公共列；并、交、差只改变行数，不改变列数。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
@@ -343,50 +348,50 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="hr"></div>
   <div class="sbar"><span class="sbar-t">0/8</span><div class="track"><i></i></div></div>
 
-  <div class="qi" data-q="rev-1" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span>某学校购买了 Oracle、建立了学生数据库，并配备数据库管理员。把硬件、软件、数据和管理人员合在一起，称为（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="rev-1" data-type="single" data-ans="C" data-level="中档">
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某学校购买了 Oracle、建立了学生数据库，并配备数据库管理员。把硬件、软件、数据和管理人员合在一起，称为（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>数据库</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>数据库管理系统</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>数据库系统</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>数据库管理员</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>C。</b>DBS 包含 DB、DBMS、应用程序和人员；DBMS 只是其中的核心软件。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="rev-2" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="qstyle">真题</span>某学生表有 50 行、8 列。按关系模型术语描述，它包含（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="rev-2" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某学生表有 50 行、8 列。按关系模型术语描述，它包含（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>50 个元组、8 个属性</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>8 个元组、50 个属性</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>50 个属性、8 个元组</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>400 个元组</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b>一行是一个元组，一列是一个属性；50 行 8 列即 50 个元组、8 个属性。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="rev-3" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">3</span><div class="qh"><span class="qstyle">真题</span>成绩表中的“学号”要引用学生表中的“学号”，以保证每条成绩都能找到对应学生。成绩表的“学号”应定义为（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="rev-3" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">3</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>成绩表中的“学号”要引用学生表中的“学号”，以保证每条成绩都能找到对应学生。成绩表的“学号”应定义为（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>主键</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>外键</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>索引</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>视图</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>外键引用另一张表的主键，用于建立两表联系并保证参照完整性。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="rev-4" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">4</span><div class="qh">视图的本质是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="rev-4" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">4</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某视图只保存 SELECT 定义，查询时才从基表取数据。视图的本质是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>一张实际存储数据的表</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>由查询定义的虚表</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>一个索引</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>一段存储过程</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b>视图<b>不存储数据</b>，数据仍来自基表。</div></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>视图是虚表，不实际存储数据；它保存查询定义，基表变化后视图结果也变化。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="rev-5" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">5</span><div class="qh"><span class="qstyle">真题</span>要统计学生表中共有多少名学生，下列 SQL 聚合函数最合适的是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="rev-5" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">5</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>要统计学生表中共有多少名学生，下列 SQL 聚合函数最合适的是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>SUM(姓名)</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>COUNT(*)</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>AVG(学号)</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>MAX(年龄)</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>COUNT(*) 统计行数；SUM/AVG 只能用于数值列，姓名、学号不能求和或平均。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="rev-6" data-type="judge" data-ans="错">
-  <div class="qhead"><span class="qn">6</span><div class="qh"><span class="tp">判断</span>DROP TABLE 与 DELETE FROM 的作用完全相同。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="rev-6" data-type="judge" data-ans="错" data-level="中档">
+  <div class="qhead"><span class="qn">6</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某同学说 DROP TABLE 与 DELETE FROM 作用完全相同。这一说法（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>错误。</b>前者删表连结构，后者只删数据。</div></div>
+  <div class="ansbox"><div class="ans"><b>错误。</b>DELETE 只删记录、保留结构；DROP TABLE 删除整张表（结构和数据）；两者不能混。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="rev-7" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">7</span><div class="qh">E-R 图属于数据库设计中的（　）阶段</div><span class="st">未做</span></div>
+  <div class="qi" data-q="rev-7" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某设计人员用 E-R 图描述“学生—选课—课程”及其联系，这属于数据库设计中的（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>需求分析</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>概念结构设计</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>逻辑结构设计</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>物理结构设计</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b>E-R 图＝实体-联系图，是<b>概念模型</b>；转成二维表才是逻辑设计。</div></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>E-R 图用于概念结构设计，独立于具体 DBMS；逻辑设计才把 E-R 转成关系模式。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="rev-8" data-type="essay" data-ans="">
-  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="tp">简答</span>简述数据库系统的主要特点。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="rev-8" data-type="essay" data-ans="" data-level="拔高">
+  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="qlevel lv3">拔高</span><span class="tp">简答</span>简述数据库系统的主要特点。</div><span class="st">未做</span></div>
   
   <textarea class="essay" rows="3" spellcheck="false" placeholder="在这里写出你的答案：简答题请分点，综合题请写出步骤与结果"></textarea>
   <div class="ansbox"><div class="ans"><b>参考答案：</b>①<b>数据结构化</b>，整体面向全组织；②<b>数据共享、冗余度低、易扩充</b>；③<b>数据独立性高</b>（物理独立性与逻辑独立性）；④<b>由 DBMS 统一管理和控制</b>（安全性、完整性、并发控制、故障恢复）。</div></div>
@@ -404,128 +409,128 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="warnbox"><b>计分：</b>判断 5×1＝5；单选 6×2＝12；多选 3×3＝9；填空 4×3＝12；简答 1×5＝5；综合 1×10＝10。</div>
 
   <div class="sub">一、判断题（5 题，每题 1 分）</div>
-  <div class="qi" data-q="test-1" data-type="judge" data-ans="错">
-  <div class="qhead"><span class="qn">1</span><div class="qh">一个数据表可以设置多个主键。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-1" data-type="judge" data-ans="错" data-level="中档">
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某表把“学号”和“课程号”都设为主键，并认为这就是“一个表设置多个主键”。这一说法（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>错。</b>最多一个主键，但可由多字段组成。</div></div>
+  <div class="ansbox"><div class="ans"><b>错误。</b>一个表只能有一个主键；把学号、课程号组合成一个复合主键仍是“一个主键”，不是多个主键。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="test-2" data-type="judge" data-ans="对">
-  <div class="qhead"><span class="qn">2</span><div class="qh">视图是一张虚表，不实际存储数据。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-2" data-type="judge" data-ans="对" data-level="中档">
+  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某视图由 SELECT 语句定义，查询时临时生成结果，本身不实际存储数据。这一说法（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>对。</b></div></div>
+  <div class="ansbox"><div class="ans"><b>正确。</b>视图是虚表，只保存定义；数据仍来自基表，基表变化后视图结果随之变化。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="test-3" data-type="judge" data-ans="对">
-  <div class="qhead"><span class="qn">3</span><div class="qh">数据模型包括数据结构、数据操作和完整性约束。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-3" data-type="judge" data-ans="对" data-level="中档">
+  <div class="qhead"><span class="qn">3</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>数据模型包括数据结构、数据操作和完整性约束三部分。这一说法（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>对。</b>2025 判断 29。</div></div>
+  <div class="ansbox"><div class="ans"><b>正确。</b>数据结构描述组织方式，数据操作描述增删改查，完整性约束保证数据正确有效。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="test-4" data-type="judge" data-ans="错">
-  <div class="qhead"><span class="qn">4</span><div class="qh">DELETE 语句会删除表结构。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-4" data-type="judge" data-ans="错" data-level="中档">
+  <div class="qhead"><span class="qn">4</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某同学用 DELETE FROM 学生 删除全部记录，发现表结构仍在，便认为 DELETE 会删除表结构。这一说法（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>错。</b>DELETE 只删数据。</div></div>
+  <div class="ansbox"><div class="ans"><b>错误。</b>DELETE 只删记录、保留表结构；DROP TABLE 才删除整张表（结构和数据一起删）。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="test-5" data-type="judge" data-ans="对">
-  <div class="qhead"><span class="qn">5</span><div class="qh">DBMS 是数据库系统的核心。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-5" data-type="judge" data-ans="对" data-level="中档">
+  <div class="qhead"><span class="qn">5</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某数据库系统中，DBMS 负责定义、操纵和管理数据，是系统的核心。这一说法（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>对。</b></div></div>
+  <div class="ansbox"><div class="ans"><b>正确。</b>数据库系统＝数据库＋DBMS＋应用程序＋人员；DBMS 是核心软件。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 
   <div class="sub">二、单项选择题（6 题，每题 2 分）</div>
-  <div class="qi" data-q="test-6" data-type="single" data-ans="D">
-  <div class="qhead"><span class="qn">6</span><div class="qh"><span class="qstyle">真题</span>下列软件中，不能作为数据库管理系统使用的是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-6" data-type="single" data-ans="D" data-level="中档">
+  <div class="qhead"><span class="qn">6</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>下列软件中，不能作为数据库管理系统使用的是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>Access</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>MySQL</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>Oracle</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>Chrome</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>D。</b>Access、MySQL、Oracle 都是 DBMS；Chrome 是浏览器。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="test-7" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="qstyle">真题</span>某关系中有 50 个元组、8 个属性。对应二维表的行列数是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-7" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某关系中有 50 个元组、8 个属性。对应二维表的行列数是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>50 行、8 列</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>8 行、50 列</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>50 行、50 列</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>8 行、8 列</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b>元组对应行，属性对应列。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="test-8" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="qstyle">真题</span>要在数据库中新建一张“学生”表，应使用的 SQL 语句是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-8" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>要在数据库中新建一张“学生”表，应使用的 SQL 语句是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>CREATE TABLE</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>INSERT</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>SELECT</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>UPDATE</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b>CREATE TABLE 建表；INSERT 插入，SELECT 查询，UPDATE 更新。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="test-9" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">9</span><div class="qh">查询"年龄大于 20 的女生"，WHERE 子句应写（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>年龄&gt;20 AND 性别='女'</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>年龄&gt;20 OR 性别='女'</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>年龄&gt;20 性别='女'</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>性别='女'</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>A。</b>两个条件都要满足，用 <b>AND</b>；OR 是"满足其一"。</div></div>
+  <div class="qi" data-q="test-9" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">9</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>查询“年龄大于 20 的女生”，WHERE 子句应写（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>年龄>20 AND 性别='女'</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>年龄>20 OR 性别='女'</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>年龄>20 性别='女'</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>性别='女'</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>A。</b>两个条件必须同时满足，用 AND；OR 表示满足任一条件，会查出年龄大于 20 的男生或所有女生。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="test-10" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">10</span><div class="qh">数据库设计的第一步是（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-10" data-type="single" data-ans="A" data-level="中档">
+  <div class="qhead"><span class="qn">10</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>某学校要开发选课系统，数据库设计的第一步应进行（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>需求分析</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>逻辑设计</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>物理设计</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>编码实现</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>A。</b></div></div>
+  <div class="ansbox"><div class="ans"><b>A。</b>先做需求分析，弄清要存什么、怎么用；再做概念设计（E-R）、逻辑设计、物理设计。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="test-11" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">11</span><div class="qh"><span class="qstyle">真题</span>查询学生表时只保留“姓名、年龄”两列，去掉其他列，这种运算称为（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-11" data-type="single" data-ans="B" data-level="中档">
+  <div class="qhead"><span class="qn">11</span><div class="qh"><span class="qtype">单选</span><span class="qstyle">真题</span><span class="qlevel lv2">中档</span>查询学生表时只保留“姓名、年龄”两列，去掉其他列，这种运算称为（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>选择</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>投影</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>连接</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>并</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>投影按列筛，选择按行筛，连接把两表按条件拼接。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 
   <div class="sub">三、多项选择题（3 题，每题 3 分）</div>
-  <div class="qi" data-q="test-12" data-type="multi" data-ans="ABCD">
-  <div class="qhead"><span class="qn">12</span><div class="qh">数据库系统的主要特点包括（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>数据结构化</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>数据共享</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>数据独立性</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>统一管理控制</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>ABCD。</b></div></div>
+  <div class="qi" data-q="test-12" data-type="multi" data-ans="ABCD" data-level="拔高">
+  <div class="qhead"><span class="qn">12</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv3">拔高</span>数据库系统相比文件系统的主要特点包括（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>数据结构化</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>数据共享、冗余低</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>数据独立性</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>统一管理控制</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>ABCD。</b>数据库系统实现结构化组织、共享、低冗余、独立性和统一控制；这是相对文件系统的核心优势。</div></div>
   <div class="qfoot"><button type="button" class="mini act-submit">提交答案</button><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button><span class="tip" style="display:none"></span></div>
 </div>
-  <div class="qi" data-q="test-13" data-type="multi" data-ans="ABC">
-  <div class="qhead"><span class="qn">13</span><div class="qh">下列属于 SQL 数据操纵语句的有（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-13" data-type="multi" data-ans="ABC" data-level="拔高">
+  <div class="qhead"><span class="qn">13</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv3">拔高</span>下列属于 SQL 数据操纵语句的有（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>INSERT</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>UPDATE</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>DELETE</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>SELECT</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>ABC。</b>SELECT 属查询（DQL），教材常单列；<b>按"操纵"分类只算增删改</b>。若题干问"数据操作"则四项皆可。</div></div>
+  <div class="ansbox"><div class="ans"><b>ABC。</b>INSERT、UPDATE、DELETE 属数据操纵；SELECT 通常单列为数据查询（DQL），本题按教材口径不选。</div></div>
   <div class="qfoot"><button type="button" class="mini act-submit">提交答案</button><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button><span class="tip" style="display:none"></span></div>
 </div>
-  <div class="qi" data-q="test-14" data-type="multi" data-ans="ABCD">
-  <div class="qhead"><span class="qn">14</span><div class="qh">关于主键，正确的有（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>值唯一</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>不能为空</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>可由多字段组成</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>一个表只能有一个</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>ABCD。</b>四项全对。</div></div>
+  <div class="qi" data-q="test-14" data-type="multi" data-ans="ABCD" data-level="拔高">
+  <div class="qhead"><span class="qn">14</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv3">拔高</span>关于主键，正确的有（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>值必须唯一</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>不能为空</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>可由多个字段组成</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>一个表只能有一个</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>ABCD。</b>主键唯一、非空，可单字段或复合字段，一个表只能有一个主键。</div></div>
   <div class="qfoot"><button type="button" class="mini act-submit">提交答案</button><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button><span class="tip" style="display:none"></span></div>
 </div>
 
   <div class="sub">四、填空题（4 题，每题 3 分）</div>
-  <div class="qi" data-q="test-15" data-type="fill" data-key="数据库管理系统（DBMS）">
-  <div class="qhead"><span class="qn">15</span><div class="qh">数据库系统的核心是 ______。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-15" data-type="fill" data-key="数据库管理系统（DBMS）" data-level="拔高">
+  <div class="qhead"><span class="qn">15</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv3">拔高</span>数据库系统的核心是 ______。</div><span class="st">未做</span></div>
   
   <div class="fillrow"><input class="fill" type="text" autocomplete="off" spellcheck="false" placeholder="在这里输入答案，写完点右侧「核对」"><button type="button" class="mini act-check">核对</button><button type="button" class="mini act-retry">再答一次</button></div>
-  <div class="ansbox"><div class="ans"><b>数据库管理系统（DBMS）</b>。</div></div>
+  <div class="ansbox"><div class="ans"><b>数据库管理系统（DBMS）。</b>DBMS 负责定义、操纵、管理和控制数据；数据库只是数据的集合。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看参考答案</button></div>
 </div>
-  <div class="qi" data-q="test-16" data-type="fill" data-key="属性（字段）">
-  <div class="qhead"><span class="qn">16</span><div class="qh">关系模型中，列称为 ______。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-16" data-type="fill" data-key="属性（字段）" data-level="拔高">
+  <div class="qhead"><span class="qn">16</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv3">拔高</span>关系模型中，二维表的列称为 ______。</div><span class="st">未做</span></div>
   
   <div class="fillrow"><input class="fill" type="text" autocomplete="off" spellcheck="false" placeholder="在这里输入答案，写完点右侧「核对」"><button type="button" class="mini act-check">核对</button><button type="button" class="mini act-retry">再答一次</button></div>
-  <div class="ansbox"><div class="ans"><b>属性（字段）</b>。</div></div>
+  <div class="ansbox"><div class="ans"><b>属性（字段）。</b>行是元组（记录），列是属性（字段）；表是关系。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看参考答案</button></div>
 </div>
-  <div class="qi" data-q="test-17" data-type="fill" data-key="DELETE FROM 表名">
-  <div class="qhead"><span class="qn">17</span><div class="qh">删除表中全部记录但保留结构的语句是 ______。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-17" data-type="fill" data-key="DELETE FROM 表名" data-level="拔高">
+  <div class="qhead"><span class="qn">17</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv3">拔高</span>删除表中全部记录但保留表结构的 SQL 语句是 ______。</div><span class="st">未做</span></div>
   
   <div class="fillrow"><input class="fill" type="text" autocomplete="off" spellcheck="false" placeholder="在这里输入答案，写完点右侧「核对」"><button type="button" class="mini act-check">核对</button><button type="button" class="mini act-retry">再答一次</button></div>
-  <div class="ansbox"><div class="ans"><b>DELETE FROM 表名</b>。</div></div>
+  <div class="ansbox"><div class="ans"><b>DELETE FROM 表名。</b>DELETE 只删记录；DROP TABLE 连表结构一起删。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看参考答案</button></div>
 </div>
-  <div class="qi" data-q="test-18" data-type="fill" data-key="需求分析">
-  <div class="qhead"><span class="qn">18</span><div class="qh">数据库设计的第一步是 ______。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-18" data-type="fill" data-key="需求分析" data-level="拔高">
+  <div class="qhead"><span class="qn">18</span><div class="qh"><span class="qstyle">真题</span><span class="qlevel lv3">拔高</span>数据库设计的第一步是 ______。</div><span class="st">未做</span></div>
   
   <div class="fillrow"><input class="fill" type="text" autocomplete="off" spellcheck="false" placeholder="在这里输入答案，写完点右侧「核对」"><button type="button" class="mini act-check">核对</button><button type="button" class="mini act-retry">再答一次</button></div>
-  <div class="ansbox"><div class="ans"><b>需求分析</b>。</div></div>
+  <div class="ansbox"><div class="ans"><b>需求分析。</b>顺序：需求分析→概念结构设计（E-R）→逻辑结构设计→物理结构设计→实施运行。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看参考答案</button></div>
 </div>
 
   <div class="sub">五、简答题（1 题，5 分）</div>
-  <div class="qi" data-q="test-19" data-type="essay" data-ans="">
-  <div class="qhead"><span class="qn">19</span><div class="qh">简述主键与外键的区别与作用。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-19" data-type="essay" data-ans="" data-level="拔高">
+  <div class="qhead"><span class="qn">19</span><div class="qh"><span class="qtype">简答</span><span class="qlevel lv3">拔高</span>简述主键与外键的区别与作用。</div><span class="st">未做</span></div>
   
   <textarea class="essay" rows="3" spellcheck="false" placeholder="在这里写出你的答案：简答题请分点，综合题请写出步骤与结果"></textarea>
   <div class="ansbox"><div class="ans"><b>参考答案：</b>主键是表中<b>唯一标识一条记录</b>的字段（或字段组合），<b>值唯一且非空</b>，用于保证实体完整性；外键是本表中<b>引用另一张表主键</b>的字段，用于建立两表之间的联系并保证<b>参照完整性</b>。一个表只能有一个主键，但可以有多个外键。</div></div>
@@ -533,8 +538,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 </div>
 
   <div class="sub">六、综合应用题（1 题，10 分）</div>
-  <div class="qi" data-q="test-20" data-type="essay" data-ans="">
-  <div class="qhead"><span class="qn">20</span><div class="qh">有学生表 S(学号, 姓名, 性别, 年龄, 班级) 和成绩表 C(学号, 课程, 分数)。<br>（1）写出查询"年龄大于 20 岁的女生姓名"的 SQL；<br>（2）写出查询"每个学生的平均分"的思路；<br>（3）说明两表通过什么字段建立联系。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-20" data-type="essay" data-ans="" data-level="拔高">
+  <div class="qhead"><span class="qn">20</span><div class="qh"><span class="qtype">简答</span><span class="qlevel lv3">拔高</span>有学生表 S(学号, 姓名, 性别, 年龄, 班级) 和成绩表 C(学号, 课程, 分数)。<br>（1）写出查询"年龄大于 20 岁的女生姓名"的 SQL；<br>（2）写出查询"每个学生的平均分"的思路；<br>（3）说明两表通过什么字段建立联系。</div><span class="st">未做</span></div>
   
   <textarea class="essay" rows="3" spellcheck="false" placeholder="在这里写出你的答案：简答题请分点，综合题请写出步骤与结果"></textarea>
   <div class="ansbox"><div class="ans"><b>参考答案：</b><br>（1）<b>SELECT 姓名 FROM S WHERE 年龄&gt;20 AND 性别='女';</b><br>（2）按学号分组求平均：<b>SELECT 学号, AVG(分数) FROM C GROUP BY 学号;</b>（若需姓名，再与 S 表按学号连接）<br>（3）通过 <b>学号</b>建立联系：S 表的学号是<b>主键</b>，C 表的学号是<b>外键</b>。<br><b>评分点：</b>SELECT/FROM/WHERE 结构完整（4 分）、AND 连接条件（2 分）、GROUP BY 思路（2 分）、主外键说明（2 分）。</div></div>
