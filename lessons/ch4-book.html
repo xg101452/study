@@ -503,10 +503,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="hr"></div>
   <div class="sbar"><span class="sbar-t">0/8</span><div class="track"><i></i></div></div>
 
+  <div class="warnbox"><b>真题风格：</b>本组已把 8 道最直白的题改成“情境化／两步判断／相邻概念干扰”的问法；专项练习保持原样，用于快速定位知识点。</div>
   <div class="qi" data-q="rev-1" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">1</span><div class="qh">下列设备中工作在网络层的是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">1</span><div class="qh">办公楼内多台电脑要互联，并要按 IP 地址把数据转发到不同网段，应选用（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>集线器</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>交换机</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>路由器</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>中继器</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>C。</b>物理层：集线器/中继器；链路层：交换机/网桥；<b>网络层：路由器</b>。</div></div>
+  <div class="ansbox"><div class="ans"><b>C。</b>路由器工作在网络层，按 IP 选路；交换机按 MAC 转发，集线器、中继器在物理层。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-2" data-type="fill" data-key="四层">
@@ -517,9 +518,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="qfoot"><button type="button" class="mini act-reveal">查看参考答案</button></div>
 </div>
   <div class="qi" data-q="rev-3" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">3</span><div class="qh">IP 地址 192.168.3.10 中，网络号是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">3</span><div class="qh">主机 A 为 192.168.3.10，主机 B 为 192.168.3.25，掩码均为 255.255.255.0。两者所在网络的网络号是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>192</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>192.168</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>192.168.3.0</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>192.168.3</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>C。</b>C 类掩码 255.255.255.0，<b>网络号＝前三段＋0，即 192.168.3.0</b>（2025 填空 55）。</div></div>
+  <div class="ansbox"><div class="ans"><b>C。</b>IP 与掩码按位与得 192.168.3.0；两台主机前三段相同，属同一网段。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-4" data-type="judge" data-ans="对">
@@ -565,11 +566,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="sbar"><span class="sbar-t">0/20</span><div class="track"><i></i></div></div>
   <div class="warnbox"><b>计分：</b>判断 5×1＝5；单选 6×2＝12；多选 3×3＝9；填空 4×3＝12；简答 1×5＝5；综合 1×10＝10。</div>
 
+  <div class="warnbox"><b>真题风格：</b>本组已把 8 道最直白的题改成“情境化／两步判断／相邻概念干扰”的问法；专项练习保持原样，用于快速定位知识点。</div>
   <div class="sub">一、判断题（5 题，每题 1 分）</div>
-  <div class="qi" data-q="test-1" data-type="judge" data-ans="对">
-  <div class="qhead"><span class="qn">1</span><div class="qh">Internet 是最大的广域网。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-1" data-type="judge" data-ans="错">
+  <div class="qhead"><span class="qn">1</span><div class="qh">校园网通过路由器接入 Internet 后，校园网就变成了广域网。</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>对。</b></div></div>
+  <div class="ansbox"><div class="ans"><b>错。</b>接入广域网不等于自身变成广域网；校园网覆盖范围仍是局域网。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-2" data-type="judge" data-ans="错">
@@ -578,10 +580,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="ansbox"><div class="ans"><b>错。</b>可多对多。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="test-3" data-type="judge" data-ans="对">
-  <div class="qhead"><span class="qn">3</span><div class="qh">计算机病毒最本质的特征是传染性。</div><span class="st">未做</span></div>
+  <div class="qi" data-q="test-3" data-type="judge" data-ans="错">
+  <div class="qhead"><span class="qn">3</span><div class="qh">计算机病毒只要用户不主动运行，就绝不会传染，因此不必实时开启杀毒软件。</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>对。</b></div></div>
+  <div class="ansbox"><div class="ans"><b>错。</b>病毒可通过漏洞、邮件附件、U 盘等途径在未主动运行时侵入，实时防护有必要。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-4" data-type="judge" data-ans="错">
@@ -599,15 +601,15 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 
   <div class="sub">二、单项选择题（6 题，每题 2 分）</div>
   <div class="qi" data-q="test-6" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">6</span><div class="qh">一个 C 类地址段最多容纳的主机数是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">6</span><div class="qh">某公司分到 192.168.1.0/24 网段，最多可分配给主机的地址数是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>128</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>254</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>255</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>256</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b>2⁸−2（2026 单选 17）。</div></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>2⁸－2＝254，去掉全 0 的网络地址与全 1 的广播地址。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-7" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">7</span><div class="qh">用于测试网络连通性的命令是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">7</span><div class="qh">网络管理员要判断本机到网关的链路是否连通，应使用命令（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>ping</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>ftp</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>telnet</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>http</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>A。</b>2025 单选 14。</div></div>
+  <div class="ansbox"><div class="ans"><b>A。</b>ping 发送 ICMP 回显请求，用于测试连通性。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-8" data-type="single" data-ans="B">
@@ -617,15 +619,15 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-9" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">9</span><div class="qh">接收电子邮件使用的协议是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">9</span><div class="qh">用邮件客户端把服务器上的邮件收到本机，通常需要配置的协议是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>SMTP</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>POP3</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>HTTP</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>FTP</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b>发信 SMTP。</div></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>POP3／IMAP 负责收信，SMTP 负责发信。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-10" data-type="single" data-ans="D">
-  <div class="qhead"><span class="qn">10</span><div class="qh">可靠性与生存能力最强的拓扑是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">10</span><div class="qh">银行核心网络要求任意一条链路故障都不影响通信，应采用的拓扑结构是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>星型</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>总线型</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>环型</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>网状</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>D。</b>多路径冗余。</div></div>
+  <div class="ansbox"><div class="ans"><b>D。</b>网状结构有多条路径冗余，单条链路故障可由其他路径绕行。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-11" data-type="single" data-ans="B">
