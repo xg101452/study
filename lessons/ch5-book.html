@@ -116,7 +116,7 @@ footer b{color:var(--ink2)}
 .ejudge{font-size:11.8px;color:#5a6975}
 .ejudge.ok{color:#1f6b4a;font-weight:700}
 .ejudge.bad{color:#a32a1c;font-weight:700}
-</style>
+.qstyle{display:inline-block;font-size:11px;font-weight:700;color:#b4476b;background:#ffe8ef;border:1px solid #f4b8cb;border-radius:5px;padding:1px 5px;margin-right:6px;vertical-align:1px}</style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
 :root{--muted:#5b6976}
@@ -211,7 +211,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 
 <main class="wrap">
 
-<section class="mod" id="l1">
+<div class="warnbox"><b>真题风格改造：</b>本册每课至少 1 道、章末复习与冲刺各 8 道最直白的题，已改成“情境化／先算一步／相邻概念干扰／反向设问”的问法，带「真题」标记。建议先遮住选项，自己写出答案，再点开解析核对。</div>
+  <section class="mod" id="l1">
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#0e6b8a,#2c93b0)">1</div>
     <div><h2>第 1 课　计算思维与算法基础</h2><span class="tag">专项 15 题 · 特性 / 复杂度 / 语言与翻译</span></div>
@@ -221,7 +222,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 
   <div class="sub">小节一　计算与计算思维</div>
   <div class="qi" data-q="l1-1" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">1</span><div class="qh">计算可以概括为（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span>某同学编写程序，把全班成绩读入、求平均并输出。这个过程可概括为（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>数据＋操作</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>硬件＋软件</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>程序＋文档</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>输入＋输出</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b>计算＝对数据按规则施加操作，得到结果。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
@@ -330,9 +331,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 
   <div class="sub">小节一　三种基本结构</div>
   <div class="qi" data-q="l2-1" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">1</span><div class="qh">结构化程序设计的三种基本结构是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span>某程序先读入成绩，再判断是否及格，不及格则继续读下一个。它主要用到的三种基本结构是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>顺序、选择、循环</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>顺序、跳转、循环</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>输入、处理、输出</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>主程序、子程序、函数</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>A。</b>三种结构共同点：<b>一个入口一个出口、无死代码、无死循环</b>。</div></div>
+  <div class="ansbox"><div class="ans"><b>A。</b>读入是顺序，判断及格是选择，继续读下一个是循环；没有“跳转结构”。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="l2-2" data-type="judge" data-ans="错">
@@ -438,21 +439,21 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="sbar"><span class="sbar-t">0/8</span><div class="track"><i></i></div></div>
 
   <div class="qi" data-q="rev-1" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">1</span><div class="qh">算法与程序的关系可表述为（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span>某同学说“算法就是程序”。老师纠正：算法是解法，程序是解法的实现，还要有数据结构支撑。下列公式最能表达这一关系的是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>程序＝算法＋数据结构</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>算法＝程序＋数据</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>程序＝算法＋文档</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>二者等价</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>A。</b>沃思公式；<b>算法是"解法"，程序是"解法的实现"</b>。</div></div>
+  <div class="ansbox"><div class="ans"><b>A。</b>沃思公式；算法是“解法”，程序是“解法的实现”。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-2" data-type="single" data-ans="D">
-  <div class="qhead"><span class="qn">2</span><div class="qh">下列复杂度中效率最高的是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="qstyle">真题</span>四个算法处理同一规模 n 的数据，耗时分别约为 1 次、log₂n 次、n 次、n² 次。当 n 很大时，效率最高的是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>O(n)</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>O(log n)</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>O(n²)</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>O(1)</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>D。</b>常数时间与问题规模无关。</div></div>
+  <div class="ansbox"><div class="ans"><b>D。</b>常数时间与问题规模无关，增长最慢，效率最高。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-3" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">3</span><div class="qh">把汇编语言源程序翻译成机器语言目标程序的程序是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">3</span><div class="qh"><span class="qstyle">真题</span>某程序员用汇编语言写好了源程序，要把它转换成机器语言目标程序，应使用（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>编译程序</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>汇编程序</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>解释程序</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>链接程序</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b><b>汇编程序对汇编语言，编译程序对高级语言</b>，别混。</div></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>汇编程序对汇编语言，编译程序对高级语言，解释程序逐条翻译执行。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-4" data-type="essay" data-ans="">
@@ -482,9 +483,9 @@ i ← 1
   <div class="qfoot"><button type="button" class="mini act-reveal">查看参考答案</button><button type="button" class="mini act-auto primary">自动判分</button><button type="button" class="mini act-rewrite">重写</button><span class="ejudge"></span></div>
 </div>
   <div class="qi" data-q="rev-6" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">6</span><div class="qh">二分查找 100 个有序元素，最多比较（　）次</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">6</span><div class="qh"><span class="qstyle">真题</span>在 100 个已排序数据中用二分查找，每次取中间值比较。最多需要比较（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>5</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>7</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>10</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>50</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b>2⁶＝64 不够，2⁷＝128 够，故 <b>7 次</b>。</div></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>2⁶＝64＜100≤128＝2⁷，故最多 7 次。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-7" data-type="essay" data-ans="">
@@ -546,21 +547,21 @@ i ← 1
 
   <div class="sub">二、单项选择题（6 题，每题 2 分）</div>
   <div class="qi" data-q="test-6" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">6</span><div class="qh">算法五特性中，表示"每步含义唯一"的是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">6</span><div class="qh"><span class="qstyle">真题</span>某算法对相同输入每次执行路径都相同，且每一步含义唯一。这主要体现算法的（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>有穷性</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>确定性</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>可行性</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>输出</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b></div></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>确定性要求每步含义唯一、同样输入得同样结果。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-7" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">7</span><div class="qh">O(2n²+3n) 应记为（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="qstyle">真题</span>某算法耗时 T(n)＝2n²＋3n。当 n 很大时，其时间复杂度应记为（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>O(n)</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>O(n²)</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>O(2n²)</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>O(n³)</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b></div></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>只保留最高阶项并去掉系数，故为 O(n²)。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-8" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">8</span><div class="qh">二分查找 1000 个元素最多比较（　）次</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="qstyle">真题</span>在 1000 个有序元素中用二分查找，最多比较次数约为（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>10</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>100</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>500</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>1000</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>A。</b></div></div>
+  <div class="ansbox"><div class="ans"><b>A。</b>2⁹＝512＜1000≤1024＝2¹⁰，故最多 10 次。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-9" data-type="single" data-ans="B">
@@ -570,9 +571,9 @@ i ← 1
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-10" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">10</span><div class="qh">流程图中菱形表示（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">10</span><div class="qh"><span class="qstyle">真题</span>某流程图中用菱形框判断“i≤n 是否成立”，菱形框表示（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>起止</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>处理</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>判断</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>输入输出</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>C。</b></div></div>
+  <div class="ansbox"><div class="ans"><b>C。</b>菱形框表示判断，矩形框表示处理，平行四边形表示输入输出。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-11" data-type="single" data-ans="B">

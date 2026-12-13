@@ -115,7 +115,7 @@ footer b{color:var(--ink2)}
 .ejudge{font-size:11.8px;color:#5a6975}
 .ejudge.ok{color:#1f6b4a;font-weight:700}
 .ejudge.bad{color:#a32a1c;font-weight:700}
-</style>
+.qstyle{display:inline-block;font-size:11px;font-weight:700;color:#b4476b;background:#ffe8ef;border:1px solid #f4b8cb;border-radius:5px;padding:1px 5px;margin-right:6px;vertical-align:1px}</style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
 :root{--muted:#5b6976}
@@ -210,7 +210,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 
 <main class="wrap">
 
-<section class="mod" id="l1">
+<div class="warnbox"><b>真题风格改造：</b>本册每课至少 1 道、章末复习与冲刺各 8 道最直白的题，已改成“情境化／先算一步／相邻概念干扰／反向设问”的问法，带「真题」标记。建议先遮住选项，自己写出答案，再点开解析核对。</div>
+  <section class="mod" id="l1">
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#0e6b8a,#2c93b0)">1</div>
     <div><h2>第 1 课　数据库系统与关系模型</h2><span class="tag">专项 8 题 · 概念 / 术语 / 主键外键</span></div>
@@ -220,9 +221,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 
   <div class="sub">小节一　数据库系统的基本概念</div>
   <div class="qi" data-q="l1-1" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">1</span><div class="qh">数据库系统的核心是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span>某学校有学生数据库、Oracle 软件和数据库管理员。其中负责定义、操纵和管理数据的核心是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>数据库</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>数据库管理系统</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>应用程序</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>数据库管理员</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b>DBS＝<b>数据库 + DBMS + 应用程序 + 人员</b>；<b>DBMS 是核心</b>，负责定义、操纵、管理数据。</div></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>DBMS 是数据库系统的核心，负责定义、操纵、管理和控制数据。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="l1-2" data-type="single" data-ans="D">
@@ -283,9 +284,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 
   <div class="sub">小节一　关系运算</div>
   <div class="qi" data-q="l2-1" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">7</span><div class="qh">从学生表中挑出"性别为男"的行，属于（　）运算</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="qstyle">真题</span>从学生表中挑出“性别为男”的行，属于关系运算中的（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>投影</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>选择</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>连接</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>并</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b><b>选择按行筛（挑记录），投影按列筛（挑字段）</b>；连接是把两张表按条件拼起来。</div></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>选择按行筛（挑记录），投影按列筛（挑字段）。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="l2-2" data-type="single" data-ans="B">
@@ -342,22 +343,22 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="hr"></div>
   <div class="sbar"><span class="sbar-t">0/8</span><div class="track"><i></i></div></div>
 
-  <div class="qi" data-q="rev-1" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">1</span><div class="qh">数据库（DB）、数据库管理系统（DBMS）、数据库系统（DBS）的关系是（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>DBS 包含 DB 和 DBMS</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>DB 包含 DBS</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>DBMS 包含 DBS</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>三者互不相关</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>A。</b>DBS 是含硬件、软件、数据、人员的大系统。</div></div>
+  <div class="qi" data-q="rev-1" data-type="single" data-ans="C">
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span>某学校购买了 Oracle、建立了学生数据库，并配备数据库管理员。把硬件、软件、数据和管理人员合在一起，称为（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>数据库</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>数据库管理系统</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>数据库系统</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>数据库管理员</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>C。</b>DBS 包含 DB、DBMS、应用程序和人员；DBMS 只是其中的核心软件。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-2" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">2</span><div class="qh">一张学生表有 50 条记录、8 个字段，则它包含（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="qstyle">真题</span>某学生表有 50 行、8 列。按关系模型术语描述，它包含（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>50 个元组、8 个属性</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>8 个元组、50 个属性</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>50 个属性、8 个元组</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>400 个元组</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>A。</b>记录数＝元组数，字段数＝属性数。</div></div>
+  <div class="ansbox"><div class="ans"><b>A。</b>一行是一个元组，一列是一个属性；50 行 8 列即 50 个元组、8 个属性。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-3" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">3</span><div class="qh">关于外键，正确的说法是（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>外键必须是本表的主键</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>外键用于建立两表之间的联系</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>外键值可以随意填写</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>一个表只能有一个外键</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b>外键是<b>另一张表的主键</b>，用来保证参照完整性；一个表可有多个外键。</div></div>
+  <div class="qhead"><span class="qn">3</span><div class="qh"><span class="qstyle">真题</span>成绩表中的“学号”要引用学生表中的“学号”，以保证每条成绩都能找到对应学生。成绩表的“学号”应定义为（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>主键</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>外键</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>索引</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>视图</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>外键引用另一张表的主键，用于建立两表联系并保证参照完整性。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-4" data-type="single" data-ans="B">
@@ -367,9 +368,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-5" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">5</span><div class="qh">统计学生表的总人数，应使用（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">5</span><div class="qh"><span class="qstyle">真题</span>要统计学生表中共有多少名学生，下列 SQL 聚合函数最合适的是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>SUM(姓名)</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>COUNT(*)</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>AVG(学号)</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>MAX(年龄)</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b>COUNT(*) 统计行数；SUM/AVG 只能用于数值列。</div></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>COUNT(*) 统计行数；SUM/AVG 只能用于数值列，姓名、学号不能求和或平均。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-6" data-type="judge" data-ans="错">
@@ -436,21 +437,21 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 
   <div class="sub">二、单项选择题（6 题，每题 2 分）</div>
   <div class="qi" data-q="test-6" data-type="single" data-ans="D">
-  <div class="qhead"><span class="qn">6</span><div class="qh">下列不属于 DBMS 的是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">6</span><div class="qh"><span class="qstyle">真题</span>下列软件中，不能作为数据库管理系统使用的是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>Access</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>MySQL</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>Oracle</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>Chrome</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>D。</b>2025 单选 5。</div></div>
+  <div class="ansbox"><div class="ans"><b>D。</b>Access、MySQL、Oracle 都是 DBMS；Chrome 是浏览器。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="test-7" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">7</span><div class="qh">关系模型中，二维表的一行称为（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>属性</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>元组</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>关系</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>域</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b></div></div>
+  <div class="qi" data-q="test-7" data-type="single" data-ans="A">
+  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="qstyle">真题</span>某关系中有 50 个元组、8 个属性。对应二维表的行列数是（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>50 行、8 列</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>8 行、50 列</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>50 行、50 列</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>8 行、8 列</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>A。</b>元组对应行，属性对应列。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-8" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">8</span><div class="qh">创建数据表应使用（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="qstyle">真题</span>要在数据库中新建一张“学生”表，应使用的 SQL 语句是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>CREATE TABLE</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>INSERT</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>SELECT</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>UPDATE</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>A。</b>2025 单选 7。</div></div>
+  <div class="ansbox"><div class="ans"><b>A。</b>CREATE TABLE 建表；INSERT 插入，SELECT 查询，UPDATE 更新。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-9" data-type="single" data-ans="A">
@@ -466,9 +467,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-11" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">11</span><div class="qh">只显示表中的部分列，使用的运算是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">11</span><div class="qh"><span class="qstyle">真题</span>查询学生表时只保留“姓名、年龄”两列，去掉其他列，这种运算称为（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>选择</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>投影</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>连接</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>并</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b></div></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>投影按列筛，选择按行筛，连接把两表按条件拼接。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 

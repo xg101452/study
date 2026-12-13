@@ -117,7 +117,7 @@ footer b{color:var(--ink2)}
 .ejudge{font-size:11.8px;color:#5a6975}
 .ejudge.ok{color:#1f6b4a;font-weight:700}
 .ejudge.bad{color:#a32a1c;font-weight:700}
-</style>
+.qstyle{display:inline-block;font-size:11px;font-weight:700;color:#b4476b;background:#ffe8ef;border:1px solid #f4b8cb;border-radius:5px;padding:1px 5px;margin-right:6px;vertical-align:1px}</style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
 :root{--muted:#5b6976}
@@ -216,7 +216,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 
 <main class="wrap">
 
-<section class="mod" id="l1">
+<div class="warnbox"><b>真题风格改造：</b>本册每课至少 1 道、章末复习与冲刺各 8 道最直白的题，已改成“情境化／先算一步／相邻概念干扰／反向设问”的问法，带「真题」标记。建议先遮住选项，自己写出答案，再点开解析核对。</div>
+  <section class="mod" id="l1">
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#0e6b8a,#2c93b0)">1</div>
     <div><h2>第 1 课　Word 基本操作与排版</h2><span class="tag">专项 10 题 · 视图 / 选定 / 格式 / 页面</span></div>
@@ -225,10 +226,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="sbar"><span class="sbar-t">0/10</span><div class="track"><i></i></div></div>
 
   <div class="sub">小节一　视图与文档操作</div>
-  <div class="qi" data-q="l1-1" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">1</span><div class="qh">保存文档与"另存为"的快捷键分别是（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>Ctrl+S、F12</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>Ctrl+S、Ctrl+O</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>F12、Ctrl+S</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>Ctrl+P、F12</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>A。</b>Ctrl+S 保存（覆盖原文件），<b>F12 另存为</b>（可改路径、文件名、格式）；Ctrl+O 打开、Ctrl+P 打印。Word 默认扩展名 <b>.docx</b>。</div></div>
+  <div class="qi" data-q="l1-1" data-type="single" data-ans="B">
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span>编辑文档时，既要保留原稿，又要把修改后的版本另存为新文件，应按（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>Ctrl+S</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>F12</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>Ctrl+O</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>Ctrl+P</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>Ctrl+S 覆盖原文件；F12 打开“另存为”，可改路径、文件名和格式。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="l1-2" data-type="judge" data-ans="对">
@@ -303,9 +304,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 
   <div class="sub">小节一　表格操作</div>
   <div class="qi" data-q="l2-1" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">1</span><div class="qh">在 Word 表格中，对光标所在列上方的数字求和，应使用的公式是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span>Word 表格中，光标在最后一行，要求上方 5 个数字之和，应使用的公式是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>=SUM(LEFT)</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>=SUM(ABOVE)</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>=SUM(RIGHT)</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>=AVERAGE(ABOVE)</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b>Word 表格公式用<b>方位参数</b>：ABOVE 上方、LEFT 左侧、RIGHT 右侧、BELOW 下方。</div></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>ABOVE 指上方单元格，LEFT 指左侧，RIGHT 指右侧；求和用 SUM。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="l2-2" data-type="judge" data-ans="错">
@@ -393,9 +394,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="qfoot"><button type="button" class="mini act-reveal">查看参考答案</button></div>
 </div>
   <div class="qi" data-q="l3-2" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">2</span><div class="qh">要在单元格中显示学号 001（保留前导 0），正确做法是（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>直接输入 001</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>先输入英文单引号 ' 再输入 001</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>输入"001"</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>先设成数值格式</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b>加 <b>'</b> 强制转成<b>文本</b>；也可先把单元格格式设为"文本"。直接输入 001 会变成 1。</div></div>
+  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="qstyle">真题</span>在 Excel 中输入学号 001，回车后只显示 1。要保留前导 0，最简便的做法是（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>直接输入 001</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>先输入英文单引号 ' 再输入 001</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>输入"001"</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>把单元格设为数值格式</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>单引号强制把内容当文本；也可先把单元格格式设为“文本”。直接输入 001 会变成数值 1。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="l3-3" data-type="single" data-ans="B">
@@ -471,9 +472,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 
   <div class="sub">小节一　运算符与连接</div>
   <div class="qi" data-q="l4-1" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">1</span><div class="qh">公式 <b>=123&amp;345</b> 的结果是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span>A1 单元格为 123，B1 为 345。C1 输入 =A1&B1，结果是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>468</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>123345</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>123 345</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>出错</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b><b>&amp; 是文本连接符</b>，把两个值"接"成字符串（2025 填空 50）；若结果要参与计算，需先用 VALUE 转换。</div></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>& 是文本连接符，把两个值接成字符串；若要相加应用 +。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="l4-2" data-type="single" data-ans="A">
@@ -508,10 +509,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="ansbox"><div class="ans"><b>C。</b>YEAR 的参数须是<b>合法日期序列值</b>，20500502 超出可表示范围 → <b>#NUM!</b>（2026 单选 11）。<b>正确写法如 =YEAR("2050-05-02")。</b></div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="l4-7" data-type="single" data-ans="A,D">
-  <div class="qhead"><span class="qn">7</span><div class="qh">要从"2027-05-18"中取出"05"，应使用（　）</div><span class="st">未做</span></div>
+  <div class="qi" data-q="l4-7" data-type="single" data-ans="A">
+  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="qstyle">真题</span>某单元格 A1 中为文本“2027-05-18”。要按文本截取其中的月份“05”，应使用（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>=MID(A1,5,2)</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>=LEFT(A1,2)</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>=RIGHT(A1,2)</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>=MONTH(A1)</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>A 或 D 均可。</b>按文本截取用 <b>MID(文本, 起始位置, 长度)</b>；按日期取月份用 <b>MONTH</b>。单选题若只有一个正确项，注意题干是"文本"还是"日期"。</div></div>
+  <div class="ansbox"><div class="ans"><b>A。</b>文本截取用 MID(文本,起始位置,长度)；MONTH 只对日期型数据有效。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 
@@ -554,9 +555,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 
   <div class="sub">小节一　图表</div>
   <div class="qi" data-q="l5-1" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">1</span><div class="qh">要表现"各季度销售额占总量的比例"，最合适的图表是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span>要表现各季度销售额占全年销售总额的比例，最合适的图表是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>柱形图</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>折线图</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>饼图</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>散点图</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>C。</b>饼图表示<b>部分与整体的比例</b>；柱形比大小、折线看趋势、散点看相关。</div></div>
+  <div class="ansbox"><div class="ans"><b>C。</b>饼图表示部分与整体的比例；柱形比大小、折线看趋势、散点看相关。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="l5-2" data-type="judge" data-ans="对">
@@ -632,9 +633,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 
   <div class="sub">小节一　视图</div>
   <div class="qi" data-q="l6-1" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">1</span><div class="qh">启动 PowerPoint 后默认进入的视图是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span>新建演示文稿后，要同时看到左侧缩略图、中间编辑区和下方备注，应处于（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>普通视图</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>幻灯片浏览视图</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>备注页视图</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>幻灯片放映</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>A。</b>普通视图＝"左边缩略图 + 中间编辑区 + 下方备注"；<b>浏览视图</b>用于整体调整顺序（2025 填空 52 考"普通视图"）。</div></div>
+  <div class="ansbox"><div class="ans"><b>A。</b>普通视图由缩略图、编辑区和备注区组成；浏览视图用于整体调整顺序。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="l6-2" data-type="single" data-ans="B">
@@ -713,27 +714,27 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="hr"></div>
   <div class="sbar"><span class="sbar-t">0/8</span><div class="track"><i></i></div></div>
 
-  <div class="warnbox"><b>真题风格：</b>本组已把 8 道最直白的题改成“情境化／两步判断／相邻概念干扰”的问法；专项练习保持原样，用于快速定位知识点。</div>
+  <div class="warnbox"><b>真题风格：</b>本组已把 8 道最直白的题改成“情境化／两步判断／相邻概念干扰”的问法；专项练习中也已加入真题风格题。</div>
   <div class="qi" data-q="rev-1" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">1</span><div class="qh">编辑合同条款时，需要把其中一句同时设置为加粗和倾斜。下列做法正确的是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span>编辑合同条款时，需要把其中一句同时设置为加粗和倾斜。下列做法正确的是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>只能二选一</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>可以同时设置</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>必须先加粗再倾斜</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>只能通过样式设置</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>字符格式可以叠加，加粗与倾斜互不排斥，也不必绕道样式。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-2" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">2</span><div class="qh">论文自动生成的目录只收录了部分标题，最可能的原因是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="qstyle">真题</span>论文自动生成的目录只收录了部分标题，最可能的原因是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>正文字体不统一</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>未对各级标题应用内置标题样式</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>未插入页码</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>页边距不一致</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>Word 靠内置标题样式识别层级；手工加粗的标题不会被目录收录。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-3" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">3</span><div class="qh">B2:B10 是部门、C2:C10 是销售额。要统计“销售部”的销售额合计，应使用（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">3</span><div class="qh"><span class="qstyle">真题</span>B2:B10 是部门、C2:C10 是销售额。要统计“销售部”的销售额合计，应使用（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>=SUM(B2:C10)</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>=SUMIF(B2:B10,"销售部",C2:C10)</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>=COUNTIF(B2:B10,"销售部")</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>=AVERAGEIF(B2:B10,"销售部",C2:C10)</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>SUMIF(条件区域,条件,求和区域)；COUNTIF 只计数，AVERAGEIF 求平均。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-4" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">4</span><div class="qh">A1=80、B1=90，C1 输入 =IF(A1&gt;B1,"优",IF(A1=B1,"中","良"))，结果为（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">4</span><div class="qh"><span class="qstyle">真题</span>A1=80、B1=90，C1 输入 =IF(A1&gt;B1,"优",IF(A1=B1,"中","良"))，结果为（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>优</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>良</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>中</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>TRUE</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>先判 A1&gt;B1 为假，再判 A1=B1 为假，落到最后的“良”。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
@@ -775,10 +776,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="sbar"><span class="sbar-t">0/20</span><div class="track"><i></i></div></div>
   <div class="warnbox"><b>计分：</b>判断 5×1＝5；单选 6×2＝12；多选 3×3＝9（少选多选错选均不得分）；填空 4×3＝12；简答 1×5＝5；综合 1×10＝10。</div>
 
-  <div class="warnbox"><b>真题风格：</b>本组已把 8 道最直白的题改成“情境化／两步判断／相邻概念干扰”的问法；专项练习保持原样，用于快速定位知识点。</div>
+  <div class="warnbox"><b>真题风格：</b>本组已把 8 道最直白的题改成“情境化／两步判断／相邻概念干扰”的问法；专项练习中也已加入真题风格题。</div>
   <div class="sub">一、判断题（5 题，每题 1 分）</div>
   <div class="qi" data-q="test-1" data-type="judge" data-ans="对">
-  <div class="qhead"><span class="qn">1</span><div class="qh">在 Word 左侧选定区三击，与按 Ctrl+A 的效果相同，都能选中整篇文档。</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span>在 Word 左侧选定区三击，与按 Ctrl+A 的效果相同，都能选中整篇文档。</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>对。</b>两种操作都能选中全文；区别是三击依赖鼠标位置，Ctrl+A 不依赖。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
@@ -796,7 +797,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-4" data-type="judge" data-ans="错">
-  <div class="qhead"><span class="qn">4</span><div class="qh">对数据清单执行筛选后，不符合条件的记录会被永久删除。</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">4</span><div class="qh"><span class="qstyle">真题</span>对数据清单执行筛选后，不符合条件的记录会被永久删除。</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>错。</b>筛选只把不符合条件的行暂时隐藏，并未删除；要删除需另行操作。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
@@ -834,13 +835,13 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-10" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">10</span><div class="qh">公司模板要求每页右上角都出现校徽，且以后只改一次就能全部同步。应修改（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">10</span><div class="qh"><span class="qstyle">真题</span>公司模板要求每页右上角都出现校徽，且以后只改一次就能全部同步。应修改（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>幻灯片母版</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>讲义母版</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>备注母版</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>主题颜色</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>A。</b>母版中的通用元素会应用到基于该版式的所有页面，改一处即可同步。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-11" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">11</span><div class="qh">在 A1 直接输入 1/2，单元格会显示为“1月2日”。要把它保存为分数 1/2，正确输入是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">11</span><div class="qh"><span class="qstyle">真题</span>在 A1 直接输入 1/2，单元格会显示为“1月2日”。要把它保存为分数 1/2，正确输入是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>1/2</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>0 空格 1/2</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>'1/2</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>=1÷2</span><em></em></button></div>
   <div class="ansbox"><div class="ans"><b>B。</b>先输 0 和空格，再输 1/2，Excel 才按分数处理；加单引号会变成文本。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>

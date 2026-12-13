@@ -115,7 +115,7 @@ footer b{color:var(--ink2)}
 .ejudge{font-size:11.8px;color:#5a6975}
 .ejudge.ok{color:#1f6b4a;font-weight:700}
 .ejudge.bad{color:#a32a1c;font-weight:700}
-</style>
+.qstyle{display:inline-block;font-size:11px;font-weight:700;color:#b4476b;background:#ffe8ef;border:1px solid #f4b8cb;border-radius:5px;padding:1px 5px;margin-right:6px;vertical-align:1px}</style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
 :root{--muted:#5b6976}
@@ -210,7 +210,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 
 <main class="wrap">
 
-<section class="mod" id="l1">
+<div class="warnbox"><b>真题风格改造：</b>本册每课至少 1 道、章末复习与冲刺各 8 道最直白的题，已改成“情境化／先算一步／相邻概念干扰／反向设问”的问法，带「真题」标记。建议先遮住选项，自己写出答案，再点开解析核对。</div>
+  <section class="mod" id="l1">
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#0e6b8a,#2c93b0)">1</div>
     <div><h2>第 1 课　云计算与大数据</h2><span class="tag">专项 8 题 · 三层服务 / 5V / 处理流程</span></div>
@@ -220,9 +221,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 
   <div class="sub">小节一　云计算</div>
   <div class="qi" data-q="l1-1" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">1</span><div class="qh">云计算的本质是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span>某公司把机房迁到云上，按用户数和用量付费，资源可随时扩容。这体现云计算的核心是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>把数据存在本地硬盘</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>通过网络按需提供可弹性伸缩的计算资源</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>只提供存储空间</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>一种新的操作系统</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b>核心是<b>资源池化 + 按需分配 + 弹性伸缩</b>，用户按使用量付费。</div></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>云计算的核心是资源池化、按需分配、弹性伸缩、按量付费。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="l1-2" data-type="single" data-ans="C">
@@ -281,9 +282,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 
   <div class="sub">小节一　物联网</div>
   <div class="qi" data-q="l2-1" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">7</span><div class="qh">物联网体系结构自下而上分为（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="qstyle">真题</span>智慧大棚中，温湿度传感器、无线网络、云端分析分别对应物联网的（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>感知层、网络层、应用层</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>物理层、链路层、应用层</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>采集层、传输层、展示层</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>设备层、云层、终端层</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>A。</b>2025 填空 48 考"感知层"；<b>感知层负责采集（传感器/RFID/摄像头），网络层负责传输，应用层负责业务处理</b>。</div></div>
+  <div class="ansbox"><div class="ans"><b>A。</b>传感器采集属感知层，无线网络传输属网络层，云端分析属应用层。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="l2-2" data-type="single" data-ans="D">
@@ -341,21 +342,21 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="sbar"><span class="sbar-t">0/8</span><div class="track"><i></i></div></div>
 
   <div class="qi" data-q="rev-1" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">1</span><div class="qh">云计算区别于传统 IT 的关键技术是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span>某云平台把多台物理服务器组成资源池，按需划分出多台虚拟机给不同用户。实现这一点的关键技术是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>虚拟化</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>打印技术</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>编译技术</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>双绞线</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>A。</b>虚拟化把物理资源池化，才能弹性分配。</div></div>
+  <div class="ansbox"><div class="ans"><b>A。</b>虚拟化把物理资源池化，才能弹性分配、按需隔离。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-2" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">2</span><div class="qh">在线使用网页版 Office 编辑文档，属于（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="qstyle">真题</span>某学校直接用浏览器打开网页版 Office 编辑文档，不安装软件，也不维护服务器。这种服务模式是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>IaaS</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>PaaS</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>SaaS</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>私有云</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>C。</b>直接给成品软件。</div></div>
+  <div class="ansbox"><div class="ans"><b>C。</b>SaaS 直接提供可使用的软件；IaaS 提供服务器/存储，PaaS 提供开发运行平台。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="rev-3" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">3</span><div class="qh">大数据 5V 中，Value 指的是（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>数据量大</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>价值密度低</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>处理速度快</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>类型多样</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b>注意是<b>"价值密度低"</b>，不是"价值高"。</div></div>
+  <div class="qi" data-q="rev-3" data-type="single" data-ans="D">
+  <div class="qhead"><span class="qn">3</span><div class="qh"><span class="qstyle">真题</span>某平台每天收集海量交易记录，但真正有价值的异常交易很少。这体现大数据 5V 中的（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>Volume</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>Velocity</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>Variety</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>Value</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>D。</b>Value 指价值密度低，不是价值高；海量数据中有价值的部分占比小。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-4" data-type="single" data-ans="A">
@@ -371,9 +372,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-6" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">6</span><div class="qh">人工智能发展的三个阶段依次是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">6</span><div class="qh"><span class="qstyle">真题</span>人工智能从“会算”到“会看会听”再到“会理解推理”，这一发展顺序是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>计算智能、感知智能、认知智能</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>感知智能、计算智能、认知智能</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>认知智能、感知智能、计算智能</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>计算智能、认知智能、感知智能</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>A。</b>会算 → 会看会听 → 会理解会推理。</div></div>
+  <div class="ansbox"><div class="ans"><b>A。</b>计算智能→感知智能→认知智能，能力由低到高。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-7" data-type="judge" data-ans="对">
@@ -434,15 +435,15 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 
   <div class="sub">二、单项选择题（6 题，每题 2 分）</div>
   <div class="qi" data-q="test-6" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">6</span><div class="qh">提供服务器、存储等基础资源的是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">6</span><div class="qh"><span class="qstyle">真题</span>某公司向云服务商租用虚拟机、云硬盘和带宽，自行安装操作系统和应用。这种服务模式是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>IaaS</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>PaaS</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>SaaS</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>社区云</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>A。</b>Infrastructure as a Service。</div></div>
+  <div class="ansbox"><div class="ans"><b>A。</b>IaaS 提供基础设施（服务器、存储、网络），用户自行配置操作系统和应用。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-7" data-type="single" data-ans="D">
-  <div class="qhead"><span class="qn">7</span><div class="qh">下列不属于大数据特征的是（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>体量大</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>速度快</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>类型多</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>准确性（Validity）</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>D。</b>2025 单选 8。</div></div>
+  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="qstyle">真题</span>某教材列出大数据的 Volume、Velocity、Variety、Value、Veracity。下列不属于这 5V 的是（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>体量大</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>速度快</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>类型多</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>有效性（Validity）</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>D。</b>第五个 V 是 Veracity（真实性），不是 Validity（有效性）；这是相邻概念干扰。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-8" data-type="single" data-ans="A">
@@ -452,15 +453,15 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-9" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">9</span><div class="qh">从带标签数据学习，属于（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">9</span><div class="qh"><span class="qstyle">真题</span>某团队用大量已标注“好评/差评”的评论训练模型，再用它判断新评论。这属于（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>监督学习</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>无监督学习</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>强化学习</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>深度学习</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>A。</b></div></div>
+  <div class="ansbox"><div class="ans"><b>A。</b>有标签数据训练属监督学习；无标签聚类属无监督学习。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-10" data-type="single" data-ans="A">
-  <div class="qhead"><span class="qn">10</span><div class="qh">HDFS 的作用是（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>分布式存储</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>分布式计算</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>数据可视化</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>数据采集</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>A。</b>计算归 MapReduce。</div></div>
+  <div class="qhead"><span class="qn">10</span><div class="qh"><span class="qstyle">真题</span>Hadoop 中负责把大文件分块存储到多台机器上的是（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>HDFS</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>MapReduce</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>Spark</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>Hive</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>A。</b>HDFS 负责分布式存储，MapReduce 负责分布式计算。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-11" data-type="single" data-ans="A">

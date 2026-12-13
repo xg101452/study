@@ -117,7 +117,7 @@ footer b{color:var(--ink2)}
 .ejudge{font-size:11.8px;color:#5a6975}
 .ejudge.ok{color:#1f6b4a;font-weight:700}
 .ejudge.bad{color:#a32a1c;font-weight:700}
-</style>
+.qstyle{display:inline-block;font-size:11px;font-weight:700;color:#b4476b;background:#ffe8ef;border:1px solid #f4b8cb;border-radius:5px;padding:1px 5px;margin-right:6px;vertical-align:1px}</style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
 :root{--muted:#5b6976}
@@ -214,7 +214,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 <main class="wrap">
 
 <!-- ============ 第 1 课 ============ -->
-<section class="mod" id="l1">
+<div class="warnbox"><b>真题风格改造：</b>本册每课至少 1 道、章末复习与冲刺各 8 道最直白的题，已改成“情境化／先算一步／相邻概念干扰／反向设问”的问法，带「真题」标记。建议先遮住选项，自己写出答案，再点开解析核对。</div>
+  <section class="mod" id="l1">
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#0e6b8a,#2c93b0)">1</div>
     <div>
@@ -227,9 +228,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 
   <div class="sub">小节一　概念与诞生（ENIAC · 冯·诺依曼）</div>
   <div class="qi" data-q="l1-1" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">1</span><div class="qh">世界上第一台电子数字计算机 ENIAC 诞生于（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>1943 年</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>1946 年</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>1949 年</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>1951 年</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b>1946 年 2 月 14 日在美国宾夕法尼亚大学诞生，使用<b>电子管</b>，采用<b>十进制</b>，程序靠开关和插线设定。</div></div>
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span>某纪念馆同时展出 ENIAC 和 EDVAC。讲解员说：其中一台首次把程序存放在存储器中，按地址自动执行。这台是（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>ENIAC</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>EDVAC</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>UNIVAC</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>EDSAC</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>EDVAC 首先采用存储程序；ENIAC 的程序靠开关和插线设定，且使用十进制。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="l1-2" data-type="judge" data-ans="错">
@@ -342,10 +343,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="ansbox"><div class="ans"><b>2、16。</b>基数＝该数制使用的<b>数字个数</b>；位权＝基数的 i 次幂，如二进制第 3 位权为 2³＝8。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看参考答案</button></div>
 </div>
-  <div class="qi" data-q="l2-2" data-type="judge" data-ans="对">
-  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="tp">判断</span>在位数相同的情况下，基数越大，能表示的数值范围越大。</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="对"><b>√</b><span>正确</span><em></em></button><button type="button" class="op" data-k="错"><b>×</b><span>错误</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>正确。</b>n 位 r 进制可表示 r<sup>n</sup> 个不同数值，基数大则范围大。<b>所以十六进制比二进制"信息密度"高</b>。</div></div>
+  <div class="qi" data-q="l2-2" data-type="single" data-ans="B">
+  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="qstyle">真题</span>在位数相同的条件下，分别用二进制和十六进制表示整数。下列说法正确的是（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>二进制范围更大</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>十六进制范围更大</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>二者范围相同</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>无法比较</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>n 位 r 进制可表示 rⁿ 个不同数值，基数越大范围越大。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
 
@@ -443,10 +444,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="sbar"><span class="sbar-t">0/13</span><div class="track"><i></i></div></div>
 
   <div class="sub">小节一　信息单位</div>
-  <div class="qi" data-q="l3-1" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">1</span><div class="qh">1 GB 等于（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>2¹⁰ B</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>2²⁰ B</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>2³⁰ B</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>2⁴⁰ B</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>C。</b>1B→1KB＝2¹⁰B→1MB＝2²⁰B→1GB＝2³⁰B→1TB＝2⁴⁰B→1PB＝2⁵⁰B（2026 单选 1 就考这串）。</div></div>
+  <div class="qi" data-q="l3-1" data-type="single" data-ans="B">
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span>某视频文件大小为 1 GB。若按 1 GB＝2³⁰ B、1 MB＝2²⁰ B 换算，它等于（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>512 MB</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>1024 MB</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>2048 MB</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>1000 MB</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>2³⁰÷2²⁰＝2¹⁰＝1024 MB。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="l3-2" data-type="fill" data-key="8">
@@ -559,15 +560,15 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="sbar"><span class="sbar-t">0/8</span><div class="track"><i></i></div></div>
 
   <div class="qi" data-q="rev-1" data-type="single" data-ans="D">
-  <div class="qhead"><span class="qn">1</span><div class="qh">世界上第一台商用计算机是（　）</div><span class="st">未做</span></div>
+  <div class="qhead"><span class="qn">1</span><div class="qh"><span class="qstyle">真题</span>某博物馆展出一台 1951 年交付使用的计算机。讲解员说：它采用存储程序，并第一次面向商业用户销售。该计算机是（　）</div><span class="st">未做</span></div>
   <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>ENIAC</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>EDSAC</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>EDVAC</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>UNIVAC</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>D。</b>UNIVAC，1951 年。<b>三个"第一"要分清：ENIAC 第一台电子计算机、EDSAC 第一台实际运行的存储程序机、UNIVAC 第一台商用机。</b></div></div>
+  <div class="ansbox"><div class="ans"><b>D。</b>UNIVAC 是 1951 年第一台商用计算机；ENIAC 是 1946 年第一台电子计算机，EDSAC 是第一台实际运行的存储程序机，EDVAC 是存储程序方案。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-2" data-type="single" data-ans="B">
-  <div class="qhead"><span class="qn">2</span><div class="qh">1 MB 等于（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>1000 KB</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>1024 KB</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>1024 B</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>1024 GB</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>B。</b>相邻单位均为 1024（2¹⁰）倍，<b>不是 1000</b>。</div></div>
+  <div class="qhead"><span class="qn">2</span><div class="qh"><span class="qstyle">真题</span>某图像文件大小为 2 MB。若按 1 MB＝1024 KB 换算，该文件约等于（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>2000 KB</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>2048 KB</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>1024 KB</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>2097152 KB</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>2×1024＝2048 KB。D 是把 2 MB 又按“1 MB＝1024×1024 KB”算错的结果，注意单位只换一次。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-3" data-type="fill" data-key="3021">
@@ -577,10 +578,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="ansbox"><div class="ans"><b>3021。</b>区码 16→10H，位码 01→01H，各加 20H：10H+20H＝30H，01H+20H＝21H，即 <b>3021H</b>。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看参考答案</button></div>
 </div>
-  <div class="qi" data-q="rev-4" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">4</span><div class="qh">二进制数 (1101010)₂ 转换为十进制是（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>100</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>104</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>106</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>108</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>C。</b>64+32+8+2＝<b>106</b>（2026 单选 2 原题）。</div></div>
+  <div class="qi" data-q="rev-4" data-type="single" data-ans="B">
+  <div class="qhead"><span class="qn">4</span><div class="qh"><span class="qstyle">真题</span>某 7 位二进制数 1101010，若在其最低位后补一个 0，得到的十进制值是（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>106</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>212</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>105</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>120</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>1101010₂＝106；末尾补 0 相当于左移一位、乘 2，得 212。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-5" data-type="judge" data-ans="对">
@@ -590,9 +591,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-6" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">6</span><div class="qh">CAT 表示（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>计算机辅助设计</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>计算机辅助制造</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>计算机辅助测试</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>计算机辅助教学</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>C。</b>CAD 设计、CAM 制造、<b>CAT 测试</b>、CAI 教学、CIMS 集成制造。</div></div>
+  <div class="qhead"><span class="qn">6</span><div class="qh"><span class="qstyle">真题</span>某工厂让计算机自动检测产品外观尺寸，判断是否合格。这种应用属于（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>CAD</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>CAM</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>CAT</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>CAI</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>C。</b>CAT 是计算机辅助测试；CAD 设计、CAM 制造、CAI 教学。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="rev-7" data-type="essay" data-ans="">
@@ -658,27 +659,27 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
 
   <div class="sub">二、单项选择题（6 题，每题 2 分）</div>
   <div class="qi" data-q="test-6" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">6</span><div class="qh">(1101)₂ 的十进制值是（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>11</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>12</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>13</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>14</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>C。</b>8+4+1＝13。</div></div>
+  <div class="qhead"><span class="qn">6</span><div class="qh"><span class="qstyle">真题</span>某寄存器内存放二进制数 1101，若在最低位后补一个 0，其十进制值变为（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>13</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>20</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>26</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>30</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>C。</b>1101₂＝13；补 0 后为 11010₂＝26，相当于 13×2。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-7" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">7</span><div class="qh">十六进制数 2A 的十进制值是（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>32</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>40</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>42</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>52</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>C。</b>2×16+10＝42。</div></div>
+  <div class="qhead"><span class="qn">7</span><div class="qh"><span class="qstyle">真题</span>某像素的红色分量用十六进制表示为 2A，绿色分量为 1F。红色分量比绿色分量大（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>9</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>10</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>11</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>12</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>C。</b>2A₁₆＝42，1F₁₆＝31，42－31＝11。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
-  <div class="qi" data-q="test-8" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">8</span><div class="qh">1 GB 等于（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>2²⁰ B</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>2²⁰ KB</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>2³⁰ B</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>2³⁰ KB</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>C。</b>1GB＝2³⁰ B＝2²⁰ KB＝1024 MB。</div></div>
+  <div class="qi" data-q="test-8" data-type="single" data-ans="B">
+  <div class="qhead"><span class="qn">8</span><div class="qh"><span class="qstyle">真题</span>某 U 盘容量为 1 GB，若每个扇区 512 B，按 1 GB＝2³⁰ B 计算，约含多少个扇区（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>1048576</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>2097152</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>2097150</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>1000000</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>B。</b>2³⁰÷512＝2³⁰÷2⁹＝2²¹＝2 097 152。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-9" data-type="single" data-ans="C">
-  <div class="qhead"><span class="qn">9</span><div class="qh">8 位补码能表示的整数范围是（　）</div><span class="st">未做</span></div>
-  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>0~255</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>−127~127</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>−128~127</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>−128~128</span><em></em></button></div>
-  <div class="ansbox"><div class="ans"><b>C。</b>见专项练习第 3 课第 4 题。</div></div>
+  <div class="qhead"><span class="qn">9</span><div class="qh"><span class="qstyle">真题</span>某 8 位补码整数为 10000000，若把它当作 8 位无符号整数解释，其十进制值是（　）</div><span class="st">未做</span></div>
+  <div class="opts"><button type="button" class="op" data-k="A"><b>A</b><span>0</span><em></em></button><button type="button" class="op" data-k="B"><b>B</b><span>127</span><em></em></button><button type="button" class="op" data-k="C"><b>C</b><span>128</span><em></em></button><button type="button" class="op" data-k="D"><b>D</b><span>255</span><em></em></button></div>
+  <div class="ansbox"><div class="ans"><b>C。</b>补码 10000000 表示 −128；按无符号解释则是 128。同一串 0/1 因解释规则不同而不同。</div></div>
   <div class="qfoot"><button type="button" class="mini act-reveal">查看解析</button><button type="button" class="mini act-mark">标记完成</button></div>
 </div>
   <div class="qi" data-q="test-10" data-type="single" data-ans="B">
