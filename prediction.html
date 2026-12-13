@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>计算机基础押题预测</title>
+<style>
+:root{
+  --ink:#15212c; --ink2:#3b4b59; --muted:#75828e;
+  --paper:#fffaf8; --card:#fff; --line:#efe3df;
+  --red:#b23a2e; --redbg:#fbeeec;
+  --blue:#0e6b8a; --bluebg:#e9f2f6;
+  --gold:#9a6b1f; --goldbg:#fbf1e2;
+  --green:#2f6b4f; --greenbg:#eaf3ee;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.78 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:920px;margin:0 auto;padding:28px 20px 60px}
+header{padding:26px 26px 22px;background:linear-gradient(135deg,#fff 0%,#fff4f1 55%,#f6ece7 100%);border:1px solid var(--line);border-radius:18px}
+.kicker{font-size:13px;letter-spacing:.16em;color:var(--red);font-weight:700}
+h1{margin:8px 0 6px;font-size:29px;line-height:1.32}
+.sub{color:var(--ink2);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{font-size:13px;padding:5px 10px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink2)}
+.chip.hot{background:var(--redbg);border-color:#efd2cc;color:var(--red);font-weight:600}
+h2{margin:40px 0 12px;font-size:21px;padding-left:11px;border-left:5px solid var(--red)}
+h3{margin:26px 0 10px;font-size:17px;color:var(--blue)}
+p{margin:8px 0}
+.lead{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:18px}
+.lead b{color:var(--red)}
+table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff;font-size:14px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#fbf1ee;font-weight:600}
+td.c{text-align:center;white-space:nowrap}
+.q{background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 15px;margin:10px 0}
+.qh{display:flex;align-items:center;gap:8px;margin-bottom:4px;flex-wrap:wrap}
+.no{font:700 13px/1 ui-monospace,Consolas,monospace;color:#fff;background:var(--red);border-radius:6px;padding:4px 7px}
+.ty{font-size:12px;color:var(--blue);background:var(--bluebg);border-radius:5px;padding:2px 7px}
+.ty.j{color:var(--gold);background:var(--goldbg)}
+.ty.f{color:#6d4b8a;background:#f1ecf7}
+.opts{color:var(--ink2);margin:6px 0 4px}
+details{margin-top:6px}
+summary{cursor:pointer;color:var(--red);font-size:13px;font-weight:600;list-style:none}
+.essay-ans summary{display:none}
+summary::-webkit-details-marker{display:none}
+summary:before{content:"▸ "}
+details[open] summary:before{content:"▾ "}
+.ans{margin-top:8px;padding:10px 12px;background:#fffaf8;border-left:3px solid #e4b9b2;border-radius:0 8px 8px 0;font-size:14px}
+.ans .k{color:var(--red);font-weight:700}
+.why{color:var(--muted);font-size:13px;margin-top:6px}
+.style{background:var(--greenbg);border:1px solid #d6e6db;border-radius:8px;padding:8px 10px;font-size:13px;color:var(--green);margin-top:6px}
+.note{background:var(--bluebg);border:1px solid #d5e6ec;border-radius:12px;padding:12px 15px;font-size:14px;margin:14px 0}
+.warn{background:var(--goldbg);border:1px solid #ecdcc0;border-radius:12px;padding:12px 15px;font-size:14px;margin:14px 0}
+ul,ol{margin:8px 0;padding-left:20px}
+li{margin:4px 0}
+code{font-family:inherit;color:var(--blue);background:none;padding:0}
+footer{margin-top:44px;padding-top:16px;border-top:1px dashed #e2d3ce;color:var(--muted);font-size:13px}
+@media print{
+  body{background:#fff}
+  .wrap{max-width:none;padding:0}
+  header{background:#fff}
+  details{display:block}
+  details[open] summary{display:none}
+  .q{break-inside:avoid}
+  h2{break-after:avoid}
+}
+
+.st{font-size:12px;border-radius:5px;padding:2px 7px;background:#f3f4f5;color:#7a848d;margin-left:auto}
+.st.right{background:#eaf3ee;color:#2f6b4f}
+.st.wrong{background:#fbeeec;color:#b23a2e}
+.st.done{background:#e9f2f6;color:#0e6b8a}
+.pstat{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:12px 0 14px;font-size:13px;color:var(--ink2)}
+.pstat button{margin-left:auto;font-family:inherit;font-size:12px;border:1px solid var(--line);background:#fff;border-radius:7px;padding:3px 9px;cursor:pointer;color:var(--ink2)}
+.ops{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:9px 0 4px}
+.op{display:flex;align-items:flex-start;gap:8px;width:100%;font-family:inherit;font-size:15px;line-height:1.6;text-align:left;background:#fff;border:1px solid var(--line);border-radius:9px;padding:8px 10px;cursor:pointer;color:var(--ink)}
+.op:hover{border-color:#a8cfdd;background:#f8fcfd}
+.op .ok{flex:0 0 auto;font-weight:700;color:var(--blue)}
+.op .ot{flex:1;min-width:0}
+.op em{flex:0 0 auto;font-style:normal;font-size:11px;color:var(--muted)}
+.op.sel{border-color:#0e6b8a;background:#e9f2f6}
+.op.correct{border-color:#9cc7ae;background:#eaf3ee;color:#245741}
+.op.wrong{border-color:#e3b0a9;background:#fbeeec;color:#8f2f25}
+.op.lock{cursor:default}
+.fillwrap{display:inline-flex;align-items:center;gap:7px;flex-wrap:wrap;margin:3px 0}
+.fillwrap input{width:16em;max-width:100%;font:inherit;font-size:14px;border:1px solid var(--line);border-radius:7px;padding:4px 8px;background:#fff}
+.fillwrap input.right{border-color:#9cc7ae;background:#eaf3ee}
+.fillwrap input.wrong{border-color:#e3b0a9;background:#fbeeec}
+.mini{font-family:inherit;font-size:12px;border:1px solid var(--line);background:#fff;border-radius:6px;padding:3px 9px;cursor:pointer;color:var(--ink2)}
+.qfoot{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:9px}
+.tip{font-size:12px;color:var(--red);display:none}
+.essay{display:block;width:100%;box-sizing:border-box;min-height:76px;margin-top:9px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;font:inherit;font-size:14px;line-height:1.7;resize:vertical}
+@media(max-width:620px){.ops{grid-template-columns:1fr}.pstat{font-size:12px}.op{font-size:14px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>计算机基础押题预测</h1>
+</header>
+
+<h2>客观题</h2>
+
+<div id="pstat" class="pstat"><span id="pdone">已完成 0</span><span id="pright">正确 0</span><span id="prate">正确率 —</span><button type="button" id="preset">重置</button></div>
+
+
+<h3>第一章 计算机基础</h3>
+
+<div class="q"><div class="qh"><span class="no">01</span><span class="ty">单选</span></div>
+<p>设在某进制下 4×7＝34，则十进制数 45 用该进制表示为（　　）。</p><p class="opts">A. 45　B. 53　C. 55　D. 101</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> C</p><p>4×7＝28，而“34”表示 3b＋4，所以 3b＋4＝28，解得 b＝8。45＝5×8＋5，即 55₈。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">02</span><span class="ty">单选</span></div>
+<p>某 8 位寄存器中存放一个负数的补码 11000101，若按有符号整数解释，其十进制值是（　　）。</p><p class="opts">A. －59　B. －58　C. 59　D. 69</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> A</p><p>符号位为 1，按位取反得 00111010，末位加 1 得 00111011＝59，所以真值为－59。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">03</span><span class="ty">单选</span></div>
+<p>一张 1024×768 像素、24 位真彩色的位图，未压缩时大小约为（　　）。</p><p class="opts">A. 0.75 MB　B. 1.5 MB　C. 2.25 MB　D. 9 MB</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> C</p><p>1024×768×24÷8＝2,359,296 B；除以 1024² 得 2.25 MB。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">04</span><span class="ty j">判断</span></div>
+<p>某计算机字长为 64 位，因此它的地址总线也一定是 64 根。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> 错误</p><p>字长指 CPU 一次处理的二进制位数；地址总线宽度决定可寻址空间，两者不是一回事。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">05</span><span class="ty">多选</span></div>
+<p>下列编码方案中，兼容并包含 GB2312 汉字编码的有（　　）。</p><p class="opts">A. GBK　B. GB18030　C. UTF-8　D. ASCII</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> AB</p><p>GBK、GB18030 都向下兼容 GB2312；UTF-8 能表示汉字，但不是 GB2312 的兼容扩展；ASCII 不含汉字。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">06</span><span class="ty f">填空</span></div>
+<p>某 U 盘标称容量 128 GB，按 1 GB＝2³⁰ B 计算，约等于________MB。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> 131072</p><p>128×1024＝131072 MB。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">07</span><span class="ty">单选</span></div>
+<p>设在某进制下 5×6＝36，则十进制数 100 用该进制表示为（　　）。</p><p class="opts">A. 100　B. 144　C. 140　D. 110</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>3b＋6＝30，解得 b＝8。100＝1×64＋4×8＋4，即 144₈。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">08</span><span class="ty j">判断</span></div>
+<p>某同学用 8 位有符号整数保存 0～150 的考试分数，这种方案可行。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> 错误</p><p>8 位有符号整数范围为－128～127，最大只能表示 127，150 会溢出。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">09</span><span class="ty">单选</span></div>
+<p>用 16×16 点阵表示一个汉字，每个字节 8 位，则 1000 个这样的汉字约占（　　）。</p><p class="opts">A. 31.25 KB　B. 32 KB　C. 62.5 KB　D. 320 KB</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> A</p><p>每个汉字 16×16÷8＝32 B；1000 个为 32000 B，除以 1024 得 31.25 KB。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">10</span><span class="ty">单选</span></div>
+<p>一段双声道立体声，采样频率 44.1 kHz、量化位数 16 位、时长 10 秒，未压缩数据量约为（　　）。</p><p class="opts">A. 1.68 MB　B. 0.84 MB　C. 3.36 MB　D. 16.8 MB</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> A</p><p>44100×16×2×10÷8＝1,764,000 B，约 1.68 MB。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">11</span><span class="ty j">判断</span></div>
+<p>计算机可以直接执行用高级语言编写的源程序。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> 错误</p><p>高级语言源程序必须先经编译或解释，转换成机器指令后才能执行。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">12</span><span class="ty">多选</span></div>
+<p>下列关于总线的说法，正确的有（　　）。</p><p class="opts">A. 数据总线宽度决定一次能并行传送的位数　B. 地址总线宽度决定可寻址的内存空间　C. 控制总线用于传送控制信号和状态信号　D. 总线只能连接 CPU 和内存</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> ABC</p><p>数据总线传数据，地址总线传地址，控制总线传控制/状态信号；总线还连接外设等部件，D 错。</p></div></details></div>
+
+<h3>第二章 软硬件基础</h3>
+
+<div class="q"><div class="qh"><span class="no">13</span><span class="ty">单选</span></div>
+<p>某电脑配置为“i5 处理器、16 GB DDR4、512 GB NVMe 固态硬盘、RTX 显卡”。关机断电后，其中数据会丢失的是（　　）。</p><p class="opts">A. 512 GB 固态硬盘　B. 16 GB DDR4　C. 显卡显存　D. 主板 BIOS 芯片</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>DDR4 是内存（RAM），断电即丢失；SSD、BIOS 芯片断电后仍保存数据。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">14</span><span class="ty">单选</span></div>
+<p>某 CPU 的外频为 200 MHz，倍频为 16，则其主频为（　　）。</p><p class="opts">A. 216 MHz　B. 1.6 GHz　C. 3.2 GHz　D. 32 GHz</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> C</p><p>200 MHz×16＝3200 MHz＝3.2 GHz。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">15</span><span class="ty">多选</span></div>
+<p>下列接口中，可以直接连接显示器输出图像的有（　　）。</p><p class="opts">A. SATA　B. HDMI　C. VGA　D. M.2</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> BC</p><p>HDMI、VGA 是显示接口；SATA、M.2 主要连接存储设备。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">16</span><span class="ty j">判断</span></div>
+<p>CPU 既可以直接访问内存中的数据，也可以直接访问硬盘中的数据。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> 错误</p><p>CPU 只能直接访问内存（及 Cache）；外存数据必须先调入内存才能被处理。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">17</span><span class="ty">多选</span></div>
+<p>下列属于操作系统基本功能的有（　　）。</p><p class="opts">A. 处理机管理　B. 存储管理　C. 设备管理　D. 编译源程序</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> ABC</p><p>操作系统五大功能是处理机、存储、设备、文件、接口管理；编译源程序由编译程序完成。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">18</span><span class="ty">单选</span></div>
+<p>CPU 访问数据时先检查 Cache，其主要目的是（　　）。</p><p class="opts">A. 扩大主存容量　B. 缓解 CPU 与主存之间的速度差　C. 永久保存操作系统　D. 替代硬盘</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>Cache 是高速小容量缓冲存储器，利用程序局部性减少 CPU 等待主存的时间。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">19</span><span class="ty">单选</span></div>
+<p>某计算机地址总线为 32 位，按字节编址，其最大可寻址内存空间为（　　）。</p><p class="opts">A. 4 GB　B. 8 GB　C. 2 GB　D. 64 GB</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> A</p><p>2³² 个地址，每个地址 1 B，即 4 GB。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">20</span><span class="ty">多选</span></div>
+<p>下列属于系统软件的有（　　）。</p><p class="opts">A. Windows 10　B. MySQL　C. WPS Office　D. 驱动程序</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> ABD</p><p>操作系统、数据库管理系统、驱动程序属于系统软件；WPS Office 是应用软件。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">21</span><span class="ty j">判断</span></div>
+<p>同一进程中的多个线程共享该进程的地址空间和资源。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> 正确</p><p>线程是进程内的执行单元，共享进程的代码段、数据段和打开的文件等资源。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">22</span><span class="ty">单选</span></div>
+<p>当物理内存不足时，操作系统把外存的一部分空间当作内存的扩充来使用，这种技术是（　　）。</p><p class="opts">A. 增加物理内存条　B. 虚拟存储　C. Cache 缓存　D. BIOS 固化</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>虚拟存储用外存模拟内存，按页/段在内存与外存之间调度，逻辑上扩大地址空间。</p></div></details></div>
+
+<h3>第三章 办公自动化</h3>
+
+<div class="q"><div class="qh"><span class="no">23</span><span class="ty">单选</span></div>
+<p>在 Word 文档左侧的选定区双击，会选中（　　）。</p><p class="opts">A. 一个词　B. 一行　C. 一段　D. 整篇文档</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> C</p><p>选定区单击选一行、双击选一段、三击选全文。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">24</span><span class="ty">单选</span></div>
+<p>论文排版时把行距设为 1.2 倍，打开“段落”对话框，“行距”列表框中显示的是（　　）。</p><p class="opts">A. 单倍　B. 1.5 倍　C. 2 倍　D. 多倍</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> D</p><p>预设行距只有单倍、1.5 倍、2 倍等；1.2 倍归入“多倍行距”，需在设置值中填 1.2。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">25</span><span class="ty f">填空</span></div>
+<p>教务处要给 200 名新生分别生成姓名、专业不同的录取通知书，最合适的 Word 功能是________。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> 邮件合并</p><p>主文档固定，数据源提供姓名、专业等变量，批量生成个性化文档。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">26</span><span class="ty j">判断</span></div>
+<p>在 Word 正文中按 Enter 键，可以在当前位置插入一个分页符。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> 错误</p><p>Enter 产生段落标记；Ctrl＋Enter 才是插入分页符。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">27</span><span class="ty">单选</span></div>
+<p>某工作表 D8 单元格公式为 <code>=A7+B$4</code>。若删除第 3 行，则原 D8 内容移到 D7，其公式变为（　　）。</p><p class="opts">A. =A6+B$4　B. =A6+B$3　C. =A7+B$3　D. =A8+B$4</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>删第 3 行后整体上移一行：A7→A6，B4→B3（绝对行号也随单元格移动而更新），所以是 =A6+B$3。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">28</span><span class="ty">单选</span></div>
+<p>C1 单元格公式为 <code>=A$1*SUM($B1:$B3)</code>，将其复制到 D3，公式变为（　　）。</p><p class="opts">A. =A$1*SUM($B2:$B4)　B. =B$1*SUM($B3:$B5)　C. =A$3*SUM($C1:$C3)　D. =B$3*SUM($C3:$C5)</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>列＋1、行＋2：A$1→B$1；$B1→$B3；$B3→$B5。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">29</span><span class="ty">单选</span></div>
+<p>区域 A1:C3 共 9 个单元格且全部为 1，在 A4 输入 <code>=SUM(A1:B3,B1:C3)</code>，结果为（　　）。</p><p class="opts">A. 6　B. 9　C. 10　D. 12</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> D</p><p>两个区域各 6 个单元格，B1:B3 被重复计算一次，6＋6＝12。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">30</span><span class="ty">单选</span></div>
+<p>A1 输入 100，B1 输入 95，选中 A1:B1 后拖动填充柄到 E1，则 E1 的值为（　　）。</p><p class="opts">A. 80　B. 85　C. 90　D. 95</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> A</p><p>步长－5：C1＝90、D1＝85、E1＝80。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">31</span><span class="ty">单选</span></div>
+<p>在 A1 输入 <code>=YEAR(20500502)</code>，A1 最可能显示（　　）。</p><p class="opts">A. 2050　B. #NUM!　C. #VALUE!　D. 20500502</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>该数被当作日期序列号，远超 Excel 上限 9999-12-31，YEAR 返回 #NUM!。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">32</span><span class="ty j">判断</span></div>
+<p>在 Excel 中做分类汇总前，必须先按分类字段排序。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> 正确</p><p>否则同一类别的记录会被拆成多段，汇总结果失真。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">33</span><span class="ty">单选</span></div>
+<p>新建一张幻灯片后，出现“单击此处添加标题”的虚线框。若不输入任何内容直接放映，该提示文字（　　）。</p><p class="opts">A. 正常显示　B. 显示为灰色　C. 不显示　D. 变成文本框边框</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> C</p><p>占位符的提示文字只起引导作用；一旦输入内容，占位符就变成真正的文本框。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">34</span><span class="ty">单选</span></div>
+<p>公司要求每页右上角都出现校徽，且以后只改一次就能全部同步。应把校徽插入到（　　）。</p><p class="opts">A. 第 1 页　B. 幻灯片母版　C. 幻灯片背景　D. 页眉页脚</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>母版里的通用元素会应用到基于该版式的所有页面，改一处即可同步。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">35</span><span class="ty">单选</span></div>
+<p>希望第 3 页翻到第 4 页时出现“推入”的过渡效果，应设置（　　）。</p><p class="opts">A. 进入动画　B. 退出动画　C. 切换效果　D. 动作路径</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> C</p><p>页与页之间的过渡叫切换；动画选项卡管对象，切换选项卡管页面。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">36</span><span class="ty">单选</span></div>
+<p>要求“点击图片 A 才播放图片 B 的飞入动画”，应使用（　　）。</p><p class="opts">A. 动画刷　B. 触发器　C. 排练计时　D. 自定义放映</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>触发器可以指定“单击某个对象”来启动另一个对象的动画。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">37</span><span class="ty">单选</span></div>
+<p>讲师在投影上放映，自己电脑能看到备注、观众只看到全屏幻灯片，应选（　　）。</p><p class="opts">A. 演讲者放映　B. 观众自行浏览　C. 在展台浏览　D. 阅读视图</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> A</p><p>演讲者放映支持演讲者视图（备注＋下一张提示）；观众自行浏览是窗口播放；在展台浏览是全屏循环。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">38</span><span class="ty">单选</span></div>
+<p>要把演示文稿送到一台没有安装 PowerPoint 的 Windows 电脑上播放，最稳妥的做法是（　　）。</p><p class="opts">A. 直接复制 .pptx　B. 打包成 CD　C. 另存为 PDF　D. 导出为图片</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>“打包成 CD”会把播放所需组件一起打包，对方无需安装 PowerPoint；苹果系统不适用。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">39</span><span class="ty">单选</span></div>
+<p>打印讲义时，下列“每页幻灯片张数”不可能出现的是（　　）。</p><p class="opts">A. 2　B. 4　C. 6　D. 8</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> D</p><p>讲义支持 1、2、3、4、6、9 张／页，最多 9 张，没有 8 张。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">40</span><span class="ty j">判断</span></div>
+<p>PowerPoint 中，对象动画和幻灯片切换效果都在“动画”选项卡中设置。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> 错误</p><p>对象动画在“动画”选项卡，页面切换在“切换”选项卡。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">41</span><span class="ty">多选</span></div>
+<p>下列关于幻灯片母版的说法，正确的有（　　）。</p><p class="opts">A. 可快速制作多张版式相同的幻灯片　B. 分为幻灯片母版、讲义母版、备注母版　C. 一个演示文稿只能有一套母版　D. 修改母版会更新使用该版式的幻灯片</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> ABD</p><p>一个演示文稿可以使用多套母版，C 错。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">42</span><span class="ty">单选</span></div>
+<p>要把文档中所有一级标题统一改成黑体三号，最省事且能同步更新的是（　　）。</p><p class="opts">A. 逐个选中标题改字体　B. 修改“标题 1”样式　C. 用格式刷逐个刷　D. 用查找替换改字体</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>标题应用了“标题 1”样式，修改样式定义，所有应用该样式的标题会同步变化。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">43</span><span class="ty">单选</span></div>
+<p>论文封面不显示页码，正文从第 1 页开始编号，最规范的做法是（　　）。</p><p class="opts">A. 设置“首页不同”　B. 设置“奇偶页不同”　C. 在封面后插入分节符，正文节页码起始设为 1　D. 手动删除封面页码</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> C</p><p>封面与正文分节，正文节单独设置起始页码为 1，封面所在节不编页码。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">44</span><span class="ty">单选</span></div>
+<p>Word 表格跨页后，第二页看不到表头。应设置（　　）。</p><p class="opts">A. 拆分表格　B. 重复标题行　C. 自动调整表格　D. 冻结窗格</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>选中标题行后设置“重复标题行”，表格跨页时会在新页自动重复表头。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">45</span><span class="ty">单选</span></div>
+<p>把图片放在文字下方作为水印，应选择的环绕方式是（　　）。</p><p class="opts">A. 嵌入型　B. 四周型　C. 衬于文字下方　D. 浮于文字上方</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> C</p><p>“衬于文字下方”让图片位于文字层下面，适合做水印或底图。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">46</span><span class="ty">单选</span></div>
+<p>自动生成目录前，应保证各级标题应用了（　　）。</p><p class="opts">A. 加粗格式　B. 标题样式或大纲级别　C. 不同字体　D. 项目符号</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>Word 依据标题样式/大纲级别提取目录项，手工加粗不会进入目录。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">47</span><span class="ty">单选</span></div>
+<p>文档前两页纵向、从第 3 页开始横向，应在第 2 页末尾插入（　　）。</p><p class="opts">A. 分页符　B. 分节符　C. 换行符　D. 段落标记</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>纸张方向属于节属性，必须用分节符把前后分成不同的节。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">48</span><span class="ty">单选</span></div>
+<p>B2 单元格公式为 <code>=IF(B2&gt;=90,"优秀",IF(B2&gt;=60,"及格","不及格"))</code>，若 B2 为 75，则显示（　　）。</p><p class="opts">A. 优秀　B. 及格　C. 不及格　D. #VALUE!</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>75 不满足 ≥90，进入第二层 IF；满足 ≥60，返回“及格”。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">49</span><span class="ty">单选</span></div>
+<p>A1:A10 依次为“计算机1班、会计1班、计算机2班、电商1班、计算机3班、会计2班、物流1班、计算机4班、电商2班、会计3班”，<code>=COUNTIF(A1:A10,"*计算机*")</code> 的结果是（　　）。</p><p class="opts">A. 3　B. 4　C. 5　D. 10</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>通配符 * 代表任意多个字符，统计包含“计算机”的单元格，共 4 个。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">50</span><span class="ty">单选</span></div>
+<p>C2 单元格公式为 <code>=A2*$B$1</code>，复制到 D3 后公式变为（　　）。</p><p class="opts">A. =B3*$B$1　B. =A3*$B$1　C. =B2*$B$1　D. =B3*B1</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> A</p><p>列加 1、行加 1：A2→B3；$B$1 是绝对引用，保持不变。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">51</span><span class="ty">单选</span></div>
+<p>要直观比较 5 个班级的平均分高低，最合适的图表类型是（　　）。</p><p class="opts">A. 饼图　B. 折线图　C. 柱形图　D. 散点图</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> C</p><p>柱形图适合比较不同类别的数值大小；饼图看占比，折线图看趋势。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">52</span><span class="ty">单选</span></div>
+<p>要求总评低于 60 的整行自动标红，且分数修改后颜色自动更新，应使用（　　）。</p><p class="opts">A. 手动填充红色　B. 条件格式　C. 自动筛选　D. 数据有效性</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>条件格式按单元格值自动改变格式，数据变化后规则仍生效。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">53</span><span class="ty">单选</span></div>
+<p>只显示“男生”记录，且不改变原数据的排列顺序，应使用（　　）。</p><p class="opts">A. 排序　B. 筛选　C. 分类汇总　D. 冻结窗格</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>筛选只隐藏不符合条件的行，不重排原数据；排序会改变顺序。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">54</span><span class="ty">单选</span></div>
+<p>在“标题和内容”版式中，虚线框主要决定（　　）。</p><p class="opts">A. 幻灯片配色　B. 正文字体　C. 占位符的种类和位置　D. 动画效果</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> C</p><p>版式规定标题、正文、图片等占位符的类型和位置；配色由主题决定。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">55</span><span class="ty">单选</span></div>
+<p>要让三个圆依次自动出现，每个间隔 1 秒，动画的“开始”应设为（　　）。</p><p class="opts">A. 单击时　B. 与上一动画同时　C. 上一动画之后　D. 手动触发</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> C</p><p>“上一动画之后”会在前一个动画结束后自动开始，再配合延迟 1 秒控制间隔。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">56</span><span class="ty">单选</span></div>
+<p>点击“下一页”按钮跳到第 5 张幻灯片，最直接的做法是（　　）。</p><p class="opts">A. 给按钮加进入动画　B. 设置幻灯片切换　C. 插入动作按钮并链接到第 5 张　D. 设置排练计时</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> C</p><p>动作按钮可绑定“超链接到幻灯片”，实现页间跳转。</p></div></details></div>
+
+<h3>第四章 网络与信息安全</h3>
+
+<div class="q"><div class="qh"><span class="no">57</span><span class="ty">单选</span></div>
+<p>浏览器访问以 https 开头的网站时，负责传输网页内容的协议是（　　）。</p><p class="opts">A. FTP　B. SMTP　C. HTTP　D. TCP</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> C</p><p>HTTPS＝HTTP＋TLS/SSL，应用层仍是 HTTP；FTP 传文件，SMTP 发邮件，TCP 属传输层。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">58</span><span class="ty f">填空</span></div>
+<p>某局域网网段为 192.168.1.0/24，该网段可分配给主机的 IP 地址共有________个。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> 254</p><p>2⁸－2＝254，去掉全 0 的网络地址和全 1 的广播地址。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">59</span><span class="ty f">填空</span></div>
+<p>IPv6 地址 EF03:0:0:0:0:0:0:1010 可简写为________。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> EF03::1010</p><p>连续的全 0 段用双冒号压缩，且只能压缩一次。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">60</span><span class="ty j">判断</span></div>
+<p>交换机根据 IP 地址转发数据帧，因此工作在网络层。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> 错误</p><p>普通交换机根据 MAC 地址转发，工作在数据链路层；根据 IP 选路的是路由器。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">61</span><span class="ty">多选</span></div>
+<p>下列关于数字签名的说法，正确的有（　　）。</p><p class="opts">A. 是发送方手写签名的图片　B. 可认证发送方身份　C. 发送方无法否认曾发送　D. 接收方不能伪造</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> BCD</p><p>数字签名保障身份认证、完整性和不可否认性，不是手写签名图像。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">62</span><span class="ty j">判断</span></div>
+<p>在浏览器输入域名能打开网站，首先要由 DNS 把域名解析成 IP 地址。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> 正确</p><p>DNS 负责域名到 IP 地址的解析，浏览器拿到 IP 后才能建立连接。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">63</span><span class="ty j">判断</span></div>
+<p>防火墙只能查杀病毒，不能控制网络访问。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> 错误</p><p>防火墙主要按规则控制进出网络的流量；查杀病毒主要由杀毒软件完成。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">64</span><span class="ty">单选</span></div>
+<p>发送方和接收方使用同一把密钥进行加密和解密，这种加密方式属于（　　）。</p><p class="opts">A. 对称加密　B. 非对称加密　C. 数字签名　D. 哈希算法</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> A</p><p>对称加密只有一把密钥，加解密都用它；非对称加密使用公钥和私钥。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">65</span><span class="ty">单选</span></div>
+<p>某子网掩码为 255.255.255.128，该子网可分配给主机使用的 IP 地址数为（　　）。</p><p class="opts">A. 126　B. 128　C. 254　D. 62</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> A</p><p>掩码最后一段 128 表示借 1 位作子网号，主机位 7 位，2⁷－2＝126。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">66</span><span class="ty j">判断</span></div>
+<p>计算机病毒是一段具有传染性、可自我复制的程序代码。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> 正确</p><p>病毒依附于程序或文件，具有传染性、潜伏性、破坏性等特征。</p></div></details></div>
+
+<h3>第五章 算法与程序设计</h3>
+
+<div class="q"><div class="qh"><span class="no">67</span><span class="ty j">判断</span></div>
+<p>算法的时间复杂度与计算机的运行速度有关，机器越快，时间复杂度越低。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> 错误</p><p>时间复杂度描述执行次数随问题规模增长的趋势，与机器速度无关；机器速度影响的是实际耗时。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">68</span><span class="ty">多选</span></div>
+<p>下列属于算法设计策略的有（　　）。</p><p class="opts">A. 回溯法　B. 贪心法　C. 动态规划法　D. 分治法</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> ABCD</p><p>回溯、贪心、动态规划、分治都是常见策略；递归更偏实现方式，也常被并列。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">69</span><span class="ty">单选</span></div>
+<p>对有序表（1，3，5，7，9，11，13）用二分查找找 11，需要比较（　　）次。</p><p class="opts">A. 1　B. 2　C. 3　D. 4</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>第 1 次取中间 7，11＞7；第 2 次在右半段取中间 11，命中。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">70</span><span class="ty">多选</span></div>
+<p>下列属于算法基本特征的有（　　）。</p><p class="opts">A. 有穷性　B. 确定性　C. 可行性　D. 必须用流程图描述</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> ABC</p><p>算法应具有有穷性、确定性、可行性、输入和输出；描述方式不限，流程图只是其中一种。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">71</span><span class="ty">单选</span></div>
+<p>流程图中菱形框通常表示（　　）。</p><p class="opts">A. 处理　B. 输入/输出　C. 判断　D. 开始/结束</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> C</p><p>菱形表示条件判断，矩形表示处理，平行四边形表示输入输出，圆角矩形表示起止。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">72</span><span class="ty">多选</span></div>
+<p>结构化程序设计的三种基本结构是（　　）。</p><p class="opts">A. 顺序结构　B. 选择结构　C. 循环结构　D. 递归结构</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> ABC</p><p>顺序、选择、循环是三种基本控制结构；递归是一种算法/函数调用方式。</p></div></details></div>
+
+<h3>第六章 数据库</h3>
+
+<div class="q"><div class="qh"><span class="no">73</span><span class="ty">单选</span></div>
+<p>在关系数据库中，从“学生”表中只取出“姓名、专业”两列，属于（　　）运算。</p><p class="opts">A. 选择　B. 投影　C. 连接　D. 分组</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>投影是按列选取；选择是按行筛选；连接是把两张表按关联字段拼起来。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">74</span><span class="ty">单选</span></div>
+<p>SQL 语句中，GROUP BY 子句的作用是（　　）。</p><p class="opts">A. 按条件筛选行　B. 对结果排序　C. 按指定列分组　D. 限制返回行数</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> C</p><p>GROUP BY 按列分组，常与 COUNT、SUM、AVG 等聚合函数配合；筛选行用 WHERE，排序用 ORDER BY。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">75</span><span class="ty">单选</span></div>
+<p>学生表中“学号”能唯一标识每一个学生，则“学号”是该表的（　　）。</p><p class="opts">A. 外键　B. 主键　C. 索引　D. 视图</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>主键的值必须唯一且非空，能唯一标识一条记录；外键用于关联另一张表。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">76</span><span class="ty">单选</span></div>
+<p>查询所有姓“张”的学生，WHERE 子句应写成（　　）。</p><p class="opts">A. 姓名＝"张"　B. 姓名 LIKE "张%"　C. 姓名 LIKE "%张"　D. 姓名 LIKE "张_"</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>“张%”表示以“张”开头、后面任意多个字符；“%张”表示以张结尾。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">77</span><span class="ty j">判断</span></div>
+<p>视图是从一个或多个表导出的虚表，数据库中通常只保存视图定义，不保存其数据。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> 正确</p><p>视图是逻辑表，数据仍来自基表；对视图的查询会转换为对基表的查询。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">78</span><span class="ty">单选</span></div>
+<p>班级与学生之间，一个班级有多名学生，一名学生只属于一个班级，这种联系类型是（　　）。</p><p class="opts">A. 1∶1　B. 1∶N　C. M∶N　D. N∶1</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>一个班级对应多名学生，学生只对应一个班级，即一对多（1∶N）。</p></div></details></div>
+
+<h3>第七章 新技术</h3>
+
+<div class="q"><div class="qh"><span class="no">79</span><span class="ty">单选</span></div>
+<p>智能温室里，温湿度传感器把环境数据传给网关。该传感器属于物联网体系结构中的（　　）。</p><p class="opts">A. 感知层　B. 网络层　C. 应用层　D. 传输层</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> A</p><p>传感器负责采集物理世界的数据，属感知层；网关传输属网络层，平台处理属应用层。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">80</span><span class="ty">多选</span></div>
+<p>下列属于云计算特点的有（　　）。</p><p class="opts">A. 资源池化　B. 虚拟化　C. 动态可伸缩　D. 按需使用</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> ABCD</p><p>云计算以集群、虚拟化为基础，具备资源池化、弹性伸缩、按需服务等特点。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">81</span><span class="ty">单选</span></div>
+<p>云服务商提供虚拟机、存储和网络等基础资源，用户自行安装操作系统和应用软件，这种服务模式是（　　）。</p><p class="opts">A. IaaS　B. PaaS　C. SaaS　D. DaaS</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> A</p><p>IaaS 提供基础设施；PaaS 提供开发运行平台；SaaS 直接提供软件服务。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">82</span><span class="ty">多选</span></div>
+<p>大数据的主要特征包括（　　）。</p><p class="opts">A. 数据量大　B. 类型多样　C. 处理速度快　D. 价值密度低</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> ABCD</p><p>大数据的 4V 通常指 Volume、Variety、Velocity、Value（价值密度低）。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">83</span><span class="ty j">判断</span></div>
+<p>区块链通过分布式账本和共识机制，在无需中心机构的情况下实现多方信任。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> 正确</p><p>区块链将数据分布式存储，并用共识机制保证各节点账本一致，实现去中心化信任。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">84</span><span class="ty">单选</span></div>
+<p>要让机器学习模型准确识别猫，最关键的训练素材是（　　）。</p><p class="opts">A. 一段写得很长的程序　B. 大量标注了“猫/非猫”的图片　C. 一台更大的显示器　D. 一张高清猫图</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> B</p><p>监督学习需要大量带标签的样本，模型从样本中学习特征；数据质量和数量决定效果。</p></div></details></div>
+
+<h2>主观题</h2>
+
+<div class="q"><div class="qh"><span class="no">S1</span><span class="ty f">简答·5 分</span></div>
+<p>将十进制数 205.75 转换为二进制数，写出整数与小数两部分的转换过程。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">参考答案</span> 11001101.11</p><p>整数：205 连续除 2 取余，逆序得 11001101；小数：0.75×2＝1.5 取 1，0.5×2＝1 取 1，顺序得 .11。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">S2</span><span class="ty f">简答·5 分</span></div>
+<p>简述操作系统的五大功能，并各用一句话说明。</p>
+<details><summary>看答案</summary><div class="ans"><p>① 处理机管理：CPU 分配、调度与控制；② 存储管理：内存分配、地址映射、保护与扩充；③ 设备管理：管理外设、提供驱动；④ 文件管理：文件与目录的组织、存储、检索、保护；⑤ 接口管理：提供命令行、图形界面等用户接口。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">S3</span><span class="ty f">简答·5 分</span></div>
+<p>写出 PowerPoint 动画的四种类型，并各举一个例子。</p>
+<details><summary>看答案</summary><div class="ans"><p>进入（淡入、飞入）、退出（飞出、淡出）、强调（放大、变色）、动作路径（直线、弧形、自定义路径）。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">S4</span><span class="ty f">综合·10 分</span></div>
+<p>成绩表 A～E 列为学号、姓名、平时、期末、总评，数据在第 2～41 行。要求：<br>（1）E2 计算“平时×30%＋期末×70%”并填充到 E41；<br>（2）统计总评≥90 的人数；<br>（3）F 列按总评降序排名；<br>（4）筛选总评＜60 的记录；<br>（5）按“专业”分类汇总总评平均值。</p>
+<details><summary>看答案</summary><div class="ans"><p>（1）<code>=C2*0.3+D2*0.7</code>，双击填充柄到 E41。</p><p>（2）<code>=COUNTIF(E2:E41,"&gt;=90")</code>。</p><p>（3）<code>=RANK.EQ(E2,$E$2:$E$41)</code>，向下填充。</p><p>（4）选中标题行→数据→筛选→数字筛选→小于→60。</p><p>（5）先按“专业”排序→数据→分类汇总→分类字段“专业”、汇总方式“平均值”、汇总项“总评”。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">S5</span><span class="ty f">综合·10 分</span></div>
+<p>主机 IP 为 192.68.3.18，子网掩码 255.255.255.0。求：（1）网络号；（2）主机号；（3）广播地址；（4）可容纳主机数；（5）TCP/IP 四层名称及各写一个协议。</p>
+<details><summary>看答案</summary><div class="ans"><p>（1）192.68.3.0；（2）0.0.0.18；（3）192.68.3.255；（4）254 台；（5）应用层（HTTP）、传输层（TCP／UDP）、网络层（IP）、网络接口层（以太网）。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">S6</span><span class="ty f">综合·10 分</span></div>
+<p>学生（学号，姓名，专业）、课程（课程号，课程名，学分）、选修（学号，课程号，成绩）。<br>（1）指出三个实体的主键；（2）说明“选修”联系的类型；（3）查询选修“数据库”且成绩≥90 的学生姓名；（4）统计每门课程的选课人数。</p>
+<details><summary>看答案</summary><div class="ans"><p>（1）学生：学号；课程：课程号；选修：学号＋课程号。</p><p>（2）学生与课程是多对多，通过“选修”联系表实现。</p><p>（3）<code>SELECT 姓名 FROM 学生,选修,课程 WHERE 学生.学号=选修.学号 AND 选修.课程号=课程.课程号 AND 课程名='数据库' AND 成绩&gt;=90;</code></p><p>（4）<code>SELECT 课程号,COUNT(*) FROM 选修 GROUP BY 课程号;</code></p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">S7</span><span class="ty f">简答·5 分</span></div>
+<p>将十进制数 168.625 转换为二进制数，并写出对应的十六进制结果。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> 10101000.101（二进制）；A8.A（十六进制）</p><p>整数 168＝128＋32＋8，得 10101000；小数 0.625＝0.5＋0.125，得 .101。二进制按四位一组：1010 1000 . 1010，即 A8.A。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">S8</span><span class="ty f">简答·5 分</span></div>
+<p>简述用 Word 排版一篇长论文的主要步骤（从样式、分节、页码、目录四个方面作答）。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> ① 用“标题 1/2/3”等样式标记各级标题；② 封面、目录、正文之间插入分节符；③ 正文节单独设置页码起始为 1，封面不显示页码；④ 引用→目录→自动目录，正文修改后更新域。</p><p>按“先结构、再分节、再页码、最后目录”的顺序作答，每点 1 分，答全得 5 分。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">S9</span><span class="ty f">综合·10 分</span></div>
+<p>成绩表含学号、姓名、专业、总评，数据在第 2～41 行。要求：（1）根据学号从“成绩表”中取出总评；（2）统计总评≥90 的人数；（3）按专业统计总评平均值；（4）把总评＜60 的整行标红。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> （1）<code>=VLOOKUP(A2,成绩表!$A$2:$D$41,4,FALSE)</code>；（2）<code>=COUNTIF(D2:D41,"&gt;=90")</code>；（3）先按“专业”排序，再用“数据→分类汇总”，分类字段选“专业”，汇总方式选“平均值”，汇总项选“总评”；（4）选中数据区域→开始→条件格式→突出显示单元格规则→小于 60，设置红色填充。</p><p>第（1）问考 VLOOKUP 的精确匹配；第（3）问必须先排序再分类汇总，顺序不能反。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">S10</span><span class="ty f">综合·10 分</span></div>
+<p>某单位分配到网段 192.168.10.0/26。求：（1）子网掩码；（2）可划分几个子网；（3）每个子网可用主机数；（4）写出四个子网的网络地址和广播地址。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> （1）255.255.255.192；（2）4 个；（3）62 台；（4）192.168.10.0（广播 192.168.10.63）、192.168.10.64（广播 192.168.10.127）、192.168.10.128（广播 192.168.10.191）、192.168.10.192（广播 192.168.10.255）。</p><p>/26 表示主机位 6 位，2⁶－2＝62 台；子网块大小 64，依次加 64。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">S11</span><span class="ty f">综合·10 分</span></div>
+<p>学生（学号，姓名）、课程（课程号，课程名）、选修（学号，课程号，成绩）。要求：（1）查询每门课程的平均分，只显示平均分≥80 的课程；（2）查询选修了“数据库”课程的学生姓名。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> （1）<code>SELECT 课程号,AVG(成绩) AS 平均分 FROM 选修 GROUP BY 课程号 HAVING AVG(成绩)&gt;=80;</code>（2）<code>SELECT 姓名 FROM 学生,选修,课程 WHERE 学生.学号=选修.学号 AND 选修.课程号=课程.课程号 AND 课程名='数据库';</code></p><p>GROUP BY 按课程分组，HAVING 过滤分组后的平均值；多表查询先写连接条件，再写筛选条件。</p></div></details></div>
+
+<div class="q"><div class="qh"><span class="no">S12</span><span class="ty f">简答·5 分</span></div>
+<p>用伪代码或流程图描述：求 1～100 之间所有偶数的和，并写出结果。</p>
+<details><summary>看答案</summary><div class="ans"><p><span class="k">答案</span> sum←0；for i←1 to 100：若 i mod 2＝0，则 sum←sum＋i；输出 sum。结果为 2550。</p><p>2＋4＋…＋100＝2×(1＋2＋…＋50)＝2×1275＝2550。</p></div></details></div>
+
+</div>
+
+<script>
+(function(){
+  var KEY='tyz2027:prediction';
+  var data={};
+  try{ data=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){ data={}; }
+  function save(){ try{ localStorage.setItem(KEY,JSON.stringify(data)); }catch(e){} }
+  var QS=[].slice.call(document.querySelectorAll('.q'));
+  var OBJ=QS.filter(function(q){ return !/^S/.test(q.querySelector('.no').textContent); });
+  function qid(q){ return q.querySelector('.no').textContent; }
+  function typ(q){
+    var t=q.querySelector('.ty').textContent;
+    if(t.indexOf('判断')>=0) return 'judge';
+    if(t.indexOf('多选')>=0) return 'multi';
+    if(t.indexOf('填空')>=0) return 'fill';
+    if(t.indexOf('简答')>=0 || t.indexOf('综合')>=0) return 'essay';
+    return 'single';
+  }
+  function answer(q){
+    var k=q.querySelector('.ans .k'); if(!k) return '';
+    var full=k.parentNode.textContent||'';
+    return full.replace(k.textContent,'').replace(/^[：:]/,'').trim();
+  }
+  function st(q){ return data[qid(q)]||''; }
+  function badge(q){
+    var b=q.querySelector('.st'); if(!b) return;
+    var s=st(q); b.className='st';
+    if(s==='right'){ b.className='st right'; b.textContent='✓ 正确'; }
+    else if(s==='wrong'){ b.className='st wrong'; b.textContent='✗ 做错'; }
+    else if(s==='done'){ b.className='st done'; b.textContent='✓ 已完成'; }
+    else { b.textContent='未做'; }
+  }
+  function setst(q,v){ if(v){ data[qid(q)]=v; } else { delete data[qid(q)]; } save(); badge(q); update(); }
+  function openAns(q,on){
+    var d=q.querySelector('details'); if(!d) return;
+    if(on===undefined) on=!d.open; d.open=on;
+  }
+  function update(){
+    var done=0,right=0,wrong=0;
+    for(var i=0;i<OBJ.length;i++){
+      var s=st(OBJ[i]);
+      if(s==='right'){ done++; right++; }
+      else if(s==='wrong'){ done++; wrong++; }
+    }
+    var a=document.getElementById('pdone'), b=document.getElementById('pright'), c=document.getElementById('prate');
+    if(a) a.textContent='已完成 '+done+'/'+OBJ.length;
+    if(b) b.textContent='正确 '+right;
+    if(c) c.textContent='正确率 '+(right+wrong?Math.round(right*100/(right+wrong))+'%':'—');
+  }
+  function lock(q){ q.setAttribute('data-locked','1'); q.querySelectorAll('.op').forEach(function(o){ o.classList.add('lock'); }); }
+  function mark(q,ok,chosen){
+    var ans=answer(q), ops=q.querySelectorAll('.op');
+    lock(q);
+    var sub=q.querySelector('.act-submit'); if(sub) sub.style.display='none';
+    for(var i=0;i<ops.length;i++){
+      var o=ops[i], k=o.getAttribute('data-k'), em=o.querySelector('em');
+      if(ans.indexOf(k)>=0){ o.classList.add('correct'); if(em) em.textContent='正确'; }
+      else if(chosen && chosen.indexOf(k)>=0){ o.classList.add('wrong'); if(em) em.textContent='错'; }
+      else if(em){ em.textContent=''; }
+      o.classList.remove('sel');
+    }
+    setst(q,ok?'right':'wrong'); openAns(q,true);
+  }
+  function norm(s){
+    s=(s||'').replace(/[\s\u3000]/g,'');
+    s=s.replace(/[，。、；：""''（）()《》〈〉【】…·\-—?!！?]/g,'');
+    s=s.replace(/[Ａ-Ｚａ-ｚ０-９]/g,function(c){ return String.fromCharCode(c.charCodeAt(0)-65248); });
+    return s.toLowerCase();
+  }
+  function fillOk(key,v){
+    var a=norm(key), u=norm(v);
+    if(!u) return false;
+    if(a===u) return true;
+    return a.length>=2 && u.indexOf(a)>=0;
+  }
+  function retry(q){
+    q.removeAttribute('data-locked');
+    q.querySelectorAll('.op').forEach(function(o){
+      o.classList.remove('correct','wrong','sel','lock');
+      var em=o.querySelector('em'); if(em) em.textContent='';
+    });
+    var f=q.querySelector('.fill');
+    if(f){ f.disabled=false; f.value=''; f.classList.remove('right','wrong'); }
+    var ta=q.querySelector('.essay'); if(ta) ta.value='';
+    var sub=q.querySelector('.act-submit'); if(sub) sub.style.display='';
+    var tip=q.querySelector('.tip'); if(tip) tip.style.display='none';
+    setst(q,''); openAns(q,false);
+  }
+  function makeOptions(q,t){
+    var opts=q.querySelector('.opts'); if(!opts) return;
+    var raw=opts.textContent.trim(), found=[], m;
+    var re=/([A-D])\.\s*([\s\S]*?)(?=\s+[A-D]\.\s+|$)/g;
+    while((m=re.exec(raw))){ found.push([m[1],m[2].trim()]); }
+    if(found.length<2){
+      found=[];
+      var parts=raw.split(/(?=\b[A-D]\.\s)/);
+      parts.forEach(function(s){
+        var mm=s.match(/([A-D])\.\s*(.*)/); if(mm) found.push([mm[1],mm[2].trim()]);
+      });
+    }
+    var wrap=document.createElement('div'); wrap.className='ops';
+    found.forEach(function(item){
+      var btn=document.createElement('button'); btn.type='button'; btn.className='op'; btn.setAttribute('data-k',item[0]);
+      var k=document.createElement('span'); k.className='ok'; k.textContent=item[0];
+      var txt=document.createElement('span'); txt.className='ot'; txt.textContent=item[1];
+      var em=document.createElement('em');
+      btn.appendChild(k); btn.appendChild(txt); btn.appendChild(em);
+      btn.addEventListener('click',function(){
+        if(q.getAttribute('data-locked')) return;
+        if(t==='multi'){
+          btn.classList.toggle('sel');
+          var tip=q.querySelector('.tip'); if(tip) tip.style.display='none';
+        } else {
+          mark(q,btn.getAttribute('data-k')===answer(q),btn.getAttribute('data-k'));
+        }
+      });
+      wrap.appendChild(btn);
+    });
+    opts.parentNode.replaceChild(wrap,opts);
+  }
+  function makeJudge(q){
+    var wrap=document.createElement('div'); wrap.className='ops';
+    ['正确','错误'].forEach(function(k){
+      var btn=document.createElement('button'); btn.type='button'; btn.className='op'; btn.setAttribute('data-k',k);
+      var txt=document.createElement('span'); txt.className='ot'; txt.textContent=k;
+      var em=document.createElement('em');
+      btn.appendChild(txt); btn.appendChild(em);
+      btn.addEventListener('click',function(){
+        if(q.getAttribute('data-locked')) return;
+        mark(q,k===answer(q),k);
+      });
+      wrap.appendChild(btn);
+    });
+    var stem=q.querySelector('p');
+    stem.parentNode.insertBefore(wrap,stem.nextSibling);
+  }
+  function makeFill(q){
+    var stem=q.querySelector('p');
+    if(stem && /_{3,}/.test(stem.innerHTML)){
+      stem.innerHTML=stem.innerHTML.replace(/_{3,}/,'<span class="fillwrap"><input class="fill" type="text" autocomplete="off" spellcheck="false" placeholder="输入答案"><button type="button" class="mini act-check">核对</button></span>');
+    }
+    var inp=q.querySelector('.fill'), btn=q.querySelector('.act-check');
+    function check(){
+      if(q.getAttribute('data-locked')) return;
+      var v=(inp.value||'').trim(); if(!v){ inp.focus(); return; }
+      var ok=fillOk(answer(q),v);
+      inp.disabled=true; inp.classList.add(ok?'right':'wrong');
+      setst(q,ok?'right':'wrong'); openAns(q,true);
+      q.setAttribute('data-locked','1');
+    }
+    if(btn) btn.addEventListener('click',check);
+    if(inp) inp.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); check(); } });
+  }
+  function makeEssay(q){
+    var stem=q.querySelector('p');
+    var ta=document.createElement('textarea'); ta.className='essay'; ta.placeholder='在这里作答，写完对照参考答案';
+    var dd=q.querySelector('details'); if(dd) dd.classList.add('essay-ans');
+    if(stem) stem.parentNode.insertBefore(ta,stem.nextSibling);
+    var foot=q.querySelector('.qfoot');
+    var btn=document.createElement('button'); btn.type='button'; btn.className='mini act-essay'; btn.textContent='对照参考答案';
+    btn.addEventListener('click',function(){ if(ta.value.trim()) setst(q,'done'); openAns(q,true); });
+    if(foot) foot.insertBefore(btn,foot.firstChild);
+  }
+  function addFoot(q,t){
+    var foot=document.createElement('div'); foot.className='qfoot';
+    var tip=null;
+    if(t==='single'||t==='multi'||t==='judge'){
+      tip=document.createElement('span'); tip.className='tip'; tip.textContent='请先选择答案';
+    }
+    var retryBtn=document.createElement('button'); retryBtn.type='button'; retryBtn.className='mini act-retry'; retryBtn.textContent='再做一次';
+    retryBtn.addEventListener('click',function(){ retry(q); });
+    if(t==='multi'){
+      var sub=document.createElement('button'); sub.type='button'; sub.className='mini act-submit'; sub.textContent='提交多选';
+      sub.addEventListener('click',function(){
+        if(q.getAttribute('data-locked')) return;
+        var chosen=[];
+        q.querySelectorAll('.op.sel').forEach(function(o){ chosen.push(o.getAttribute('data-k')); });
+        if(!chosen.length){ tip.style.display='inline'; return; }
+        var ans=answer(q).split('').sort().join(''), got=chosen.slice().sort().join('');
+        mark(q,got===ans,chosen);
+      });
+      foot.appendChild(sub);
+    }
+    if(tip) foot.appendChild(tip);
+    foot.appendChild(retryBtn);
+    q.appendChild(foot);
+  }
+  QS.forEach(function(q){
+    var t=typ(q);
+    var qh=q.querySelector('.qh');
+    var b=document.createElement('span'); b.className='st'; b.textContent='未做'; qh.appendChild(b);
+    if(t==='single'||t==='multi') makeOptions(q,t);
+    else if(t==='judge') makeJudge(q);
+    else if(t==='fill') makeFill(q);
+    addFoot(q,t);
+    if(t==='essay') makeEssay(q);
+    badge(q);
+  });
+  var preset=document.getElementById('preset');
+  if(preset) preset.addEventListener('click',function(){
+    if(!confirm('重置本页作答记录？')) return;
+    data={}; save(); QS.forEach(retry); update();
+  });
+  update();
+})();
+</script>
+</body>
+</html>
+
