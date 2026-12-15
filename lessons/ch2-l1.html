@@ -45,7 +45,7 @@ h1 .light{color:var(--muted);font-weight:500;font-size:.62em;display:block;margi
   border:1px solid var(--line);border-radius:20px;padding:4px 12px;white-space:nowrap;transition:.18s}
 .toc a:hover{color:var(--c1);border-color:#a8cfdd;background:var(--c1bg)}
 .mod{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:23px 25px 21px;
-  margin:23px 0;box-shadow:0 2px 14px rgba(20,32,43,.045);scroll-margin-top:62px}
+  margin:23px 0;box-shadow:0 2px 14px rgba(20,32,43,.045);scroll-margin-top:126px}
 .mod-h{display:flex;align-items:flex-start;gap:12px;margin-bottom:4px}
 .mod-no{flex:0 0 auto;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
   color:#fff;font-weight:700;font-size:15px;font-family:"Noto Serif CJK SC","Noto Serif SC","Source Han Serif SC","Songti SC","SimSun",serif}
@@ -185,7 +185,7 @@ body.slim section.mod[data-tier="low"]{display:none}
 @media(max-width:760px){.leadq{font-size:15.5px}.leadbody{font-size:14px}}
 </style>
 </head>
-<body class="slim">
+<body>
 
 <header class="hero">
   <div class="wrap">
@@ -221,7 +221,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <a href="#s7">必背 12 条</a>
     <a href="#s8">自测 15 题</a>
   
-    <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">显示全部</button>
+    <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
 </nav>
 
@@ -240,7 +240,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <span class="lb1">承上：第一章把“数据”讲完了，这一章看“机器”。</span>
     <span class="lb2">启下：知道有哪些部件后，下一课逐个看硬件：CPU、内存、外存、输入输出。</span>
   </div>
-  <div class="leadhow">怎么读本课：① 读懂上面这段 → ② 默认已开启“只看必考”，觉得不够再点“显示全部” → ③ 做文末自测，全对就进下一课。</div>
+  <div class="leadhow">怎么读本课：① 读懂上面这段 → ② 默认展示全部内容，嫌长可点右上角“只看必考”收起 → ③ 做文末自测，全对就进下一课。</div>
 </section>
 
 
@@ -261,9 +261,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td class="c"><span class="f f2">★★</span></td>
       <td>硬件/软件的两分 · 系统软件与应用软件的分界 · 指令的组成（操作码 + 地址码）· 指令执行三步（取指→分析→执行）</td>
       <td>能分清、能排序</td></tr>
-    <tr><td class="c"><span class="f f1">★</span></td>
-      <td>主板（母板）的作用 · BIOS 的定位 · 总线分三个层次（内部/系统/外部）</td>
-      <td>知道是什么、装在哪</td></tr>
+    <tr><td class="c"><span class="f f2">★★</span></td>
+      <td>主板（母板）是<b>连接枢纽</b> · BIOS 固化在 <b>ROM</b>、早于操作系统 · 芯片组北桥/南桥 · 总线分三个层次（内部/系统/外部）</td>
+      <td>能判断"BIOS 不是操作系统"、能认主板三大件</td></tr>
     <tr><td class="c"><span class="f f0">✂</span></td>
       <td class="cut">各种芯片组的型号 · PCIe 代数与带宽具体数值 · 主板供电相数 · 具体主板接口针脚数</td>
       <td class="cut">考纲无、真题无，纯硬件参数不考</td></tr>
@@ -419,12 +419,12 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="warnbox"><b>层次名称有两套说法，别被绕住：</b><b>片内总线</b>（＝内部总线，CPU 芯片内部）· <b>系统总线</b>（主机内部，即数据/地址/控制三条）· <b>通信总线</b>（＝外部总线，主机与外设之间，如 USB）。题目写"片内总线"就是在说内部总线。</div>
   </section>
 
-<section data-tier="low" class="mod" id="s5">
+<section class="mod" id="s5">
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#1f6b4a,#35996d)">⑤</div>
     <div>
       <h2>主板与 BIOS</h2>
-      <span class="tag"><span class="f f1">★</span>只需要知道"是什么、装在哪"</span>
+      <span class="tag"><span class="f f2">★★</span>2025 判断 23 考过：主板是枢纽，BIOS 在 ROM</span>
     </div>
   </div>
   <div class="hr"></div>

@@ -45,7 +45,7 @@ h1 .light{color:var(--muted);font-weight:500;font-size:.62em;display:block;margi
   border:1px solid var(--line);border-radius:20px;padding:4px 12px;white-space:nowrap;transition:.18s}
 .toc a:hover{color:var(--c1);border-color:#a8cfdd;background:var(--c1bg)}
 .mod{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:23px 25px 21px;
-  margin:23px 0;box-shadow:0 2px 14px rgba(20,32,43,.045);scroll-margin-top:62px}
+  margin:23px 0;box-shadow:0 2px 14px rgba(20,32,43,.045);scroll-margin-top:126px}
 .mod-h{display:flex;align-items:flex-start;gap:12px;margin-bottom:4px}
 .mod-no{flex:0 0 auto;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
   color:#fff;font-weight:700;font-size:15px;font-family:"Noto Serif CJK SC","Noto Serif SC","Source Han Serif SC","Songti SC","SimSun",serif}
@@ -184,7 +184,7 @@ body.slim section.mod[data-tier="low"]{display:none}
 @media(max-width:760px){.leadq{font-size:15.5px}.leadbody{font-size:14px}}
 </style>
 </head>
-<body class="slim">
+<body>
 
 <header class="hero">
   <div class="wrap">
@@ -221,7 +221,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <a href="#s8">必背 17 条</a>
     <a href="#s9">自测 17 题</a>
   
-    <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">显示全部</button>
+    <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
 </nav>
 
@@ -240,7 +240,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <span class="lb1">承上：前面是“经典计算机”，这一章是“新玩法”。</span>
     <span class="lb2">启下：七章完。接下来用真题整卷检验。</span>
   </div>
-  <div class="leadhow">怎么读本课：① 读懂上面这段 → ② 默认已开启“只看必考”，觉得不够再点“显示全部” → ③ 做文末自测，全对就进下一课。</div>
+  <div class="leadhow">怎么读本课：① 读懂上面这段 → ② 默认展示全部内容，嫌长可点右上角“只看必考”收起 → ③ 做文末自测，全对就进下一课。</div>
 </section>
 
 
