@@ -218,8 +218,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <a href="#s5">⑤ 网络设备</a>
     <a href="#s6">⑥ 介质与带宽</a>
     <a href="#s7">易错清单</a>
-    <a href="#s8">必背 18 条</a>
-    <a href="#s9">自测 18 题</a>
+    <a href="#s8">必背 23 条</a>
+    <a href="#s9">自测 25 题</a>
   
     <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
@@ -289,8 +289,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><th style="width:130px">功能</th><th>说明</th><th style="width:26%">地位</th></tr>
     <tr><td><b>资源共享</b></td><td>共享<b>硬件</b>（打印机、存储）、<b>软件</b>、<b>数据</b>（数据库、文件）</td><td><b>最主要、最本质的功能</b></td></tr>
     <tr><td>数据通信</td><td>电子邮件、即时消息、文件传输</td><td>最基本的功能</td></tr>
-    <tr><td>分布式处理</td><td>把大任务拆给多台机器协同完成</td><td>提高效率</td></tr>
-    <tr><td>提高可靠性</td><td>一台故障可由另一台替代</td><td>容错</td></tr>
+    <tr><td><b>负荷均衡分布处理</b></td><td>把大型任务拆分后分配给网络内多台空闲计算机协同处理，避免单台超负荷</td><td>提高效率</td></tr>
+    <tr><td><b>提高系统可靠性与可用性</b></td><td>网络内多台设备互为备份，一台故障可由另一台接替</td><td>容错、业务不中断</td></tr>
   </table>
 
   <div class="warnbox"><b>题干出现"计算机网络最主要的功能"→ 答<b>资源共享</b>，不要答"数据通信"。</b>数据通信是"最基本"的，资源共享是"最主要/最本质"的——<b>"最基本"和"最主要"在四川卷里是两个不同的答案</b>。</div>
@@ -305,12 +305,12 @@ body.slim section.mod[data-tier="low"]{display:none}
   <table style="margin-top:12px">
     <tr><th style="width:130px">子网</th><th>由什么组成</th><th style="width:34%">负责什么</th></tr>
     <tr><td><b>通信子网</b></td><td><b>通信设备</b>（路由器、交换机）+ <b>通信线路</b>（网线、光纤）</td><td>数据的<b>转发与传输</b>（管道）</td></tr>
-    <tr><td><b>资源子网</b></td><td><b>主机、终端</b>设备</td><td>向用户提供<b>资源与服务</b>（内容）</td></tr>
+    <tr><td><b>资源子网</b></td><td><b>主机、终端控制器、终端</b>（个人电脑、手机、网络打印机）</td><td>负责数据处理，向用户提供<b>资源与服务</b>（内容）</td></tr>
   </table>
 
   <div class="mem"><b>逻辑功能上只分两个子网（2026 统考填空题原话）：</b><br>
   问"计算机网络从逻辑功能上分为 ______ 和资源子网"→ 填 <b>通信子网</b>。<br>
-  <b>归属别搞反：</b>路由器、交换机、网线属<b>通信子网</b>；主机、手机、终端属<b>资源子网</b>。</div>
+  <b>归属别搞反：</b>路由器、交换机、网线属<b>通信子网</b>；主机、手机、终端属<b>资源子网</b>。<br>通信子网负责计算机之间的<b>连接与数据传输</b>（典型设备：路由器）；资源子网负责<b>数据处理、提供网络服务</b>（典型设备：主机）。</div>
   </section>
 
 <section class="mod" id="s2">
@@ -337,8 +337,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td></td><td><b>城域网 MAN</b></td><td>一个城市范围（几公里～几十公里）</td></tr>
     <tr><td></td><td><b>广域网 WAN</b></td><td>跨城市、跨国家；<b>Internet 是最大的广域网</b></td></tr>
     <tr><td>按拓扑结构</td><td>星型、总线型、环型、树型、网状</td><td>见下一节</td></tr>
-    <tr><td>按传输介质</td><td>有线网、无线网</td><td>双绞线/光纤 vs Wi-Fi/蜂窝</td></tr>
-    <tr><td>按使用范围</td><td><b>公用网</b>、<b>专用网</b></td><td>电信运营商 vs 企业内部（如校园内网）</td></tr>
+    <tr><td>按通信介质</td><td><b>有线网</b>、<b>无线网</b></td><td>有线：双绞线、同轴电缆、光纤；无线：无线电波、红外线、微波、激光，<b>卫星数据通信网也属无线网</b></td></tr>
+    <tr><td>按使用性质</td><td><b>公用网</b>、<b>专用网</b></td><td>公用网面向公众开放（移动/联通/电信）；专用网仅供单位内部使用，与外部公网不互通（政务网、军事网等）</td></tr>
   </table>
 
   <div class="mem"><b>范围三兄弟的口诀：</b><b>LAN 一个院、MAN 一个城、WAN 一个国家</b>。速度是反过来：<b>LAN 最快，WAN 最慢</b>。<br>
@@ -392,6 +392,8 @@ body.slim section.mod[data-tier="low"]{display:none}
   <b>答法：</b>5 分题列 5 条，<b>每条"名称 + 一句结构 + 一句优缺点"</b>，正好 5 分。</span></div>
 
   <div class="mem"><b>三个"最"要记牢：</b>可靠性<b>最高</b>＝<b>网状</b>；结构<b>最简单</b>＝<b>星型</b>；成本<b>最低/最省线</b>＝<b>总线型</b>。</div>
+
+  <div class="tip"><b>拓扑判定补充（随堂检测常考）：</b>① 基本拓扑只有星型、总线型、环型、树型、网状五种，<b>没有"主从型"</b>；② <b>总线型</b>：数据可被总线上所有节点接收，增删设备方便；③ <b>环型</b>：节点只与相邻两个节点连接，传输路径固定、耗时稳定，增删设备复杂；④ <b>树型</b>：星型的延伸，<b>根节点故障则全网瘫痪</b>；⑤ <b>网状</b>：节点两两连接，<b>单个节点故障不影响全网</b>，成本高，主要用于广域网。</div>
 </section>
 
 <section class="mod" id="s4">
@@ -415,6 +417,17 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td class="c">1</td><td><b>物理层</b></td><td>比特流的传输、接口与介质，<b>集线器/中继器</b></td></tr>
   </table>
 
+  <table style="margin-top:12px">
+    <tr><th style="width:150px">TCP/IP 四层</th><th style="width:170px">对应 OSI</th><th>这一层的主要协议</th></tr>
+    <tr><td><b>应用层</b></td><td>应用层 + 表示层 + 会话层</td><td>FTP、Telnet、SMTP、HTTP、DNS 等</td></tr>
+    <tr><td><b>传输层</b></td><td>传输层</td><td><b>TCP</b>（传输控制协议）、<b>UDP</b>（用户数据报协议）</td></tr>
+    <tr><td><b>网络层（网际层）</b></td><td>网络层</td><td><b>IP</b>（网际协议）、<b>ICMP</b>（网际控制报文协议）、<b>IGMP</b>（网际组管理协议）</td></tr>
+    <tr><td><b>网络接口层</b></td><td>物理层 + 数据链路层</td><td>接收物理帧、传输数据报（本身不规定具体协议）</td></tr>
+  </table>
+
+  <div class="mem"><b>TCP/IP 的地位与分层：</b>是 Internet 的<b>国际标准（工业标准）</b>，计算机只要能接入 Internet 就必须遵循；整个协议族包含 <b>100 多个协议</b>，以其中的 TCP 和 IP 命名。<br>
+  <b>OSI 各层关键词：</b>物理层传<b>比特流</b>；数据链路层<b>检错重发</b>；网络层<b>路由选择</b>；传输层<b>报文传输</b>；会话层<b>协调进程交互</b>；表示层<b>加密压缩</b>；应用层<b>语义匹配</b>。</div>
+
   <div class="qz"><span class="lb">真题</span><b>2024 · 判断</b>　TCP/IP 协议族就是 TCP 和 IP 两个协议。<br>
   <span class="no">→ <b>错</b>。<b>TCP/IP 是一个"协议族/协议栈"</b>，除 TCP 与 IP 外还包含 <b>UDP、HTTP、FTP、SMTP、DNS、ARP、ICMP</b> 等大量协议。<b>"族"字本身就说明它是一群协议。</b></span></div>
 
@@ -426,7 +439,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><th style="width:120px">协议三要素</th><th>含义</th></tr>
     <tr><td><b>语义</b></td><td>规定<b>说什么</b>：对协议元素的解释（报文含义）</td></tr>
     <tr><td><b>语法</b></td><td>规定<b>怎么说</b>：信息传输的<b>格式</b>与编码规范</td></tr>
-    <tr><td><b>时序</b></td><td>规定<b>何时说</b>：事件的执行<b>顺序</b>与速度匹配</td></tr>
+    <tr><td><b>时序（规则）</b></td><td>规定<b>何时说</b>：事件的执行<b>顺序</b>与速度匹配（课程口径称"规则"）</td></tr>
   </table>
 
   <div class="tip"><b>什么叫网络协议：</b>通信双方<b>共同遵守的规则</b>——相当于两个国家的人交流前先约定说同一种语言。<b>没有协议，只是"连着的机器"，不是网络。</b></div>
@@ -444,12 +457,14 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <table>
     <tr><th style="width:130px">设备</th><th style="width:130px">工作层次</th><th>作用</th></tr>
-    <tr><td><b>网卡（NIC）</b></td><td>物理层 + 链路层</td><td>让计算机接入网络；每块网卡有唯一的 <b>MAC 地址</b>（物理地址）</td></tr>
-    <tr><td>中继器 / 集线器 Hub</td><td><b>物理层</b></td><td>放大、整形信号；<b>共享带宽</b>，所有端口同处一个冲突域</td></tr>
-    <tr><td><b>交换机 Switch</b></td><td><b>数据链路层</b></td><td>按 <b>MAC 地址</b>转发帧；每个端口<b>独享带宽</b>，减少冲突</td></tr>
+    <tr><td><b>网卡（NIC）</b></td><td>物理层 + 链路层</td><td>别称<b>网络适配器、网络接口卡</b>，是计算机接入网络的桥梁；内置唯一的 <b>MAC 地址</b>（物理地址）：<b>12 位十六进制数</b>，每 2 位一组用短杠分隔</td></tr>
+    <tr><td>中继器 Repeater</td><td><b>物理层</b></td><td>放大衰减的信号、延长距离；<b>不能无限串联</b>，只用于相同类型的网络</td></tr>
+    <tr><td>集线器 Hub</td><td><b>物理层</b></td><td>多端口的中继器：<b>信号放大和中转</b>，用于早期局域网；<b>共享带宽</b>，所有端口同处一个冲突域</td></tr>
+    <tr><td><b>网桥 Bridge</b></td><td><b>数据链路层</b></td><td>连接<b>两个相互独立的网段</b>，按 MAC 地址转发</td></tr>
+    <tr><td><b>交换机 Switch</b></td><td><b>数据链路层</b></td><td>按 <b>MAC 地址</b>转发帧，每个端口<b>独享带宽</b>，已逐步取代网桥和集线器；可完成<b>物理编址、错误校验、帧序列控制、数据流控制</b></td></tr>
     <tr><td><b>路由器 Router</b></td><td><b>网络层</b></td><td>按 <b>IP 地址</b>选择路径、<b>连接不同的网络</b>（局域网↔互联网）</td></tr>
     <tr><td>调制解调器 Modem</td><td>物理层</td><td><b>数字信号 ↔ 模拟信号</b>转换（电话线上网、光纤猫）</td></tr>
-    <tr><td>网关 Gateway</td><td>高层</td><td><b>协议转换</b>，连接不同体系结构的网络</td></tr>
+    <tr><td>网关 Gateway</td><td>高层</td><td><b>协议转换</b>，连接两个<b>协议不同</b>的网络；做题时通常把所连<b>路由器的 IP 地址</b>作为默认网关；一台计算机可配置多个网关，只指定一个<b>默认网关</b></td></tr>
     <tr><td>无线 AP</td><td>链路层</td><td>提供 Wi-Fi 接入点</td></tr>
     <tr><td>防火墙</td><td>网络层/应用层</td><td>按规则过滤进出流量（下一课细讲）</td></tr>
   </table>
@@ -465,7 +480,9 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="mem"><b>三个细节常被拿来当干扰项：</b><br>
   ① <b>集线器＝多端口的中继器</b>，两者都在<b>物理层</b>，只搬比特流、<b>不认地址</b>；<br>
   ② 中继器只用于<b>相同类型的网络</b>，功能是<b>放大整形、延长距离</b>，不改协议、不改网络性质；<br>
-  ③ 网卡（网络适配器）是计算机接入网络的<b>接口设备</b>，有全球唯一的 <b>48 位 MAC 地址</b>，用 <b>ipconfig /all</b> 可查看。</div>
+  ③ 网卡（网络适配器）是计算机接入网络的<b>接口设备</b>，有全球唯一的 <b>48 位（12 位十六进制）MAC 地址</b>，用 <b>ipconfig /all</b> 可查看。</div>
+
+  <div class="mem"><b>网关与默认网关：</b>计算机自己找不到出口时，会把数据交给<b>默认网关</b>转发；同一局域网内主机的默认网关，就是所连<b>路由器对应接口的 IP 地址</b>。</div>
   </section>
 
 <section class="mod" id="s6">
@@ -480,10 +497,10 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <table>
     <tr><th style="width:120px">介质</th><th>特点</th></tr>
-    <tr><td><b>双绞线</b></td><td>最常用（网线），<b>有效距离约 100 米</b>；分屏蔽/非屏蔽；超五类、六类支持千兆</td></tr>
-    <tr><td>同轴电缆</td><td>早期有线电视/总线网络使用，现已少用</td></tr>
-    <tr><td><b>光纤</b></td><td><b>带宽最高、抗电磁干扰、传输距离远</b>；分单模（远距离）与多模（短距离）</td></tr>
-    <tr><td>无线</td><td>Wi-Fi、蓝牙、蜂窝（4G/5G）；灵活但受干扰、安全性较弱</td></tr>
+    <tr><td><b>双绞线</b></td><td>最常用（网线），<b>有效距离约 100 米</b>；分屏蔽/非屏蔽；超五类、六类支持千兆；<b>多用于局域网组网</b></td></tr>
+    <tr><td>同轴电缆</td><td>早期总线型网络使用，<b>多用于有线电视网</b></td></tr>
+    <tr><td><b>光纤</b></td><td><b>优点：</b>重量轻、体积小、传输速率快、带宽高、损耗小、无串音干扰、保密性好、抗电磁干扰能力强；<b>缺点：</b>只能单向传输、成本高、连接技术复杂；分单模（远距离）与多模（短距离）</td></tr>
+    <tr><td>无线</td><td>无线电频率通信、红外通信、微波通信、激光通信；Wi-Fi、蓝牙、蜂窝（4G/5G）；灵活但受干扰、安全性较弱</td></tr>
   </table>
 
   <div class="mem"><b>带宽与下载速度的换算（每年都可能考）：</b><br>
@@ -502,7 +519,9 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <div class="mem"><b>两个例子记住换算：</b><br>
   100 Mbps 宽带 ≈ 100 ÷ 8 = <b>12.5 MB/s</b>；<b>8 Mbps ≈ 1 MB/s</b>。<br>
-  题干说"速率"是<b>实际速度</b>，说"带宽"是<b>最高速度</b>，说"吞吐量"是单位时间内<b>实际通过</b>的数据量；<b>三者单位都是 bps（或 B/s），注意 b 与 B 的 8 倍关系</b>。</div>
+  题干说"速率"是<b>实际速度</b>，说"带宽"是<b>最高速度</b>，说"吞吐量"是单位时间内<b>实际通过</b>的数据量；<b>三者单位都是 bps（或 B/s），注意 b 与 B 的 8 倍关系</b>。<br>
+  <b>速率单位换算：</b>K、M、G 之间是 <b>1000 倍</b>（1 kbps = 1000 bps、1 Mbps = 1000 kbps、1 Gbps = 1000 Mbps）；<b>B/s（字节/秒）与 bit/s（比特/秒）之间是 8 倍</b>。<br>
+  <b>三者关系：</b>速率是这时刻实际传输快慢，带宽是链路能支持的<b>最高</b>速率，吞吐量是单位时间内<b>实际通过</b>的数据量，三者含义不同。</div>
   </section>
 
 <section class="mod" id="s7">
@@ -538,7 +557,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#8a5a00,#b8860b)">★</div>
     <div>
-      <h2>本课必背 18 条</h2>
+      <h2>本课必背 23 条</h2>
       <span class="tag">进考场前扫一眼</span>
     </div>
   </div>
@@ -563,6 +582,11 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td class="c">16</td><td>协议三要素＝<b>语义、语法、时序</b></td></tr>
     <tr><td class="c">17</td><td><b>速率</b>＝实际速度、<b>带宽</b>＝最高速度，单位都是 <b>bps</b>；<b>8 Mbps ≈ 1 MB/s</b></td></tr>
 <tr><td class="c">18</td><td><b>吞吐量</b>：单位时间内通过某个网络或信道的<b>实际</b>数据量</td></tr>
+<tr><td class="c">19</td><td><b>TCP/IP 各层主要协议</b>：网络层 <b>IP、ICMP、IGMP</b>；传输层 <b>TCP、UDP</b>；应用层 <b>FTP、Telnet、SMTP、HTTP、DNS</b>；网络接口层对应 OSI 的 <b>物理层＋数据链路层</b></td></tr>
+    <tr><td class="c">20</td><td><b>网桥</b>在数据链路层，连接两个相互独立的网段；<b>中继器</b>只放大衰减信号、<b>不能无限串联</b>；<b>集线器</b>＝多端口的中继器</td></tr>
+    <tr><td class="c">21</td><td><b>网关</b>做协议转换；<b>默认网关</b>＝所连路由器的 <b>IP 地址</b>；一台计算机可配多个网关，只指定一个默认网关</td></tr>
+    <tr><td class="c">22</td><td><b>光纤优点</b>：重量轻、体积小、传输快、带宽高、损耗小、无串音干扰、保密性好、抗干扰强；<b>缺点</b>：单向传输、成本高、连接技术复杂</td></tr>
+    <tr><td class="c">23</td><td><b>MAC 地址</b>＝网卡的物理地址，<b>12 位十六进制数</b>（每 2 位一组）；速率单位 K/M/G 之间 <b>1000 倍</b>，B/s 与 bit/s 之间 <b>8 倍</b></td></tr>
 
   </table>
 </section>
@@ -571,7 +595,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#22663a,#3f8a56)">✓</div>
     <div>
-      <h2>自测 18 题</h2>
+      <h2>自测 25 题</h2>
       <span class="tag">点题目看答案</span>
     </div>
   </div>
@@ -613,6 +637,17 @@ body.slim section.mod[data-tier="low"]{display:none}
     <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>四、补充练习（1 题）</b></p>
   <div class="qa">
     <details><summary>18. 计算机网络的性能指标中，单位时间内通过某个网络或信道的实际数据量称为 ______。</summary><div class="ans"><b>答案：吞吐量。</b>解析：<b>速率</b>是数据传输的快慢，<b>带宽</b>是链路允许的最高传输速率（上限），<b>吞吐量</b>是单位时间内实际通过的数据量（往往小于带宽）。</div></details>
+  </div>
+
+  <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>五、补充练习（7 题）</b></p>
+  <div class="qa">
+    <details><summary>19. 在 TCP/IP 体系结构中，网络层除 IP 协议外，还包含 ICMP 和 ______ 等协议。</summary><div class="ans"><b>答案：IGMP。</b>解析：TCP/IP 网络层（网际层）的主要协议有 <b>IP（网际协议）、ICMP（网际控制报文协议）、IGMP（网际组管理协议）</b>。网络层负责 IP 寻址与路由选择；TCP、UDP 属于传输层，HTTP、FTP 属于应用层。</div></details>
+    <details><summary>20. 在 OSI 参考模型中，负责在相邻节点之间传输数据帧并进行差错控制的是（　）<br>A. 物理层　B. 数据链路层　C. 网络层　D. 传输层</summary><div class="ans"><b>答案：B。</b>解析：数据链路层把比特组装成<b>帧</b>，在相邻节点间传输并进行<b>差错控制、流量控制</b>，交换机、网桥、MAC 地址都在这一层；物理层只传比特流，网络层负责路由选择，传输层负责端到端报文传输。</div></details>
+    <details><summary>21. 下列关于网络连接设备的说法，错误的是（　）<br>A. 中继器用于放大衰减的信号　B. 网桥可以连接两个相互独立的网段　C. 集线器兼具信号放大和中转功能　D. 网关只能连接协议完全相同的网络</summary><div class="ans"><b>答案：D。</b>解析：网关（Gateway）做的是<b>协议转换</b>，用于连接两个<b>协议不同</b>的网络，所以 D 错。A、B、C 都正确：中继器工作在物理层，只放大衰减信号且不能无限串联；网桥工作在数据链路层，连接两个独立网段；集线器是多端口的中继器。</div></details>
+    <details><summary>22. 一台计算机可以配置多个网关，但通常只指定一个 ______ 网关；做题时通常把所连接路由器的 ______ 作为该网关的地址。</summary><div class="ans"><b>答案：默认；IP 地址。</b>解析：计算机自己找不到通信出口时，会把数据交给<b>默认网关</b>转发；默认网关通常是同一局域网内<b>路由器接口的 IP 地址</b>。一台计算机可配置多个网关以连接不同网络，但只指定一个默认网关。</div></details>
+    <details><summary>23. 下列关于光纤的说法，正确的是（　）<br>A. 只能双向传输，成本低　B. 抗电磁干扰能力强，但传输损耗大　C. 重量轻、体积小、带宽高、保密性好　D. 连接技术简单，适合大量短距离布线</summary><div class="ans"><b>答案：C。</b>解析：光纤的优点：重量轻、体积小、传输速率快、带宽高、损耗小、无串音干扰、保密性好、抗电磁干扰能力强；缺点：<b>只能单向传输</b>、成本高、连接技术复杂。故 C 正确，A、B、D 错。</div></details>
+    <details><summary>24. 下列网络拓扑结构中，不存在的是（　）<br>A. 星型　B. 总线型　C. 主从型　D. 网状</summary><div class="ans"><b>答案：C。</b>解析：计算机网络的基本拓扑结构只有<b>星型、总线型、环型、树型、网状</b>五种，"主从型"不是网络拓扑结构。总线型共享一条总线，增删设备方便；星型靠中心节点；网状可靠性最高。</div></details>
+    <details><summary>25. 速率为 100 Mbps 的宽带，其理论最高下载速度约为（　）<br>A. 100 MB/s　B. 12.5 MB/s　C. 800 MB/s　D. 1.25 MB/s</summary><div class="ans"><b>答案：B。</b>解析：带宽单位 Mbps 是<b>比特/秒</b>，下载速度常用 MB/s 是<b>字节/秒</b>，<b>1 B = 8 bit</b>，所以 100 ÷ 8 = <b>12.5 MB/s</b>。另外速率单位 K、M、G 之间是 <b>1000 倍</b>，不是 1024 倍。</div></details>
   </div>
 
 <div class="btnrow">

@@ -218,8 +218,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <a href="#s5">⑤ 主要服务</a>
     <a href="#s6">⑥ 信息检索</a>
     <a href="#s7">易错清单</a>
-    <a href="#s8">必背 19 条</a>
-    <a href="#s9">自测 20 题</a>
+    <a href="#s8">必背 26 条</a>
+    <a href="#s9">自测 27 题</a>
   
     <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
@@ -295,6 +295,16 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="mem"><b>ISP 与 Internet 的三个阶段（填空题原话）：</b><br>
   <b>ISP＝Internet Service Provider，互联网服务提供商</b>——电信、移动、联通就是 ISP，我们通过 ISP 才能接入 Internet。<br>
   三阶段：① <b>ARPANET</b>（阿帕网，1969，因特网前身）→ ② <b>三级结构的骨干网</b>（主干网—地区网—校园/企业网）→ ③ <b>多层次 ISP 结构</b>（今天：骨干 ISP → 地区 ISP → 用户）。</div>
+
+  <table style="margin-top:12px">
+    <tr><th style="width:250px">我国四大主干网络</th><th style="width:110px">英文简称</th><th>说明</th></tr>
+    <tr><td><b>公用计算机互联网</b></td><td><b>ChinaNet</b></td><td>面向公众提供网络服务</td></tr>
+    <tr><td><b>中国教育和科研计算机网</b></td><td><b>CERNET</b></td><td>教育和科研信息</td></tr>
+    <tr><td><b>中国科技信息网</b></td><td><b>CSTNET</b></td><td>发布科技类信息</td></tr>
+    <tr><td><b>国家公用经济信息通信网络（中国金桥网）</b></td><td><b>ChinaGBN</b></td><td>经济信息通信</td></tr>
+  </table>
+
+  <div class="mem"><b>四大主干网考法：</b>把<b>中文名称与英文简称一一对应</b>——ChinaNet＝公用计算机互联网；CERNET＝中国教育和科研计算机网；CSTNET＝中国科技信息网；ChinaGBN＝国家公用经济信息通信网络（中国金桥网）。</div>
   </section>
 
 <section class="mod" id="s2">
@@ -315,11 +325,14 @@ body.slim section.mod[data-tier="low"]{display:none}
 每一段 8 位 → 2⁸ = 256 种取值（0～255）
 IPv6 = 128 位，写成 8 组十六进制，如 2001:0db8::1</div>
 
+  <div class="okbox"><b>IPv4 合法性判定三步：</b>① 必须是 <b>4 段</b>；② 每段数值都在 <b>0～255</b> 之间；③ 段间用<b>点号</b>分隔（逗号、冒号都不合法）。<br>
+  <b>IPv6（冒分十六进制）：</b>总长 <b>128 位</b>，分 <b>8 段</b>，每段 16 位写成 <b>4 位十六进制</b>；每段前导 0 可以省略（至少留 1 位）；连续全 0 的段可用 <b>::</b> 压缩，<b>同一地址中 :: 只能出现一次</b>；地址总数是 IPv4 的 <b>2<sup>96</sup></b> 倍；优势＝地址空间更大、传输速度更快、安全可信、可管理性强。</div>
+
   <table>
     <tr><th style="width:80px">类别</th><th style="width:150px">首字节范围</th><th style="width:130px">默认掩码</th><th>用途</th></tr>
-    <tr><td><b>A 类</b></td><td><b>1 ～ 126</b></td><td>255.0.0.0（/8）</td><td>超大型网络，可容纳极多主机</td></tr>
-    <tr><td><b>B 类</b></td><td><b>128 ～ 191</b></td><td>255.255.0.0（/16）</td><td>中型网络</td></tr>
-    <tr><td><b>C 类</b></td><td><b>192 ～ 223</b></td><td>255.255.255.0（/24）</td><td>小型网络（校园、企业最常见）</td></tr>
+    <tr><td><b>A 类</b></td><td><b>1 ～ 126</b></td><td>255.0.0.0（/8）</td><td>网络号 <b>8 位</b>、主机号 <b>24 位</b>（可用主机数 2<sup>24</sup>−2），超大型网络</td></tr>
+    <tr><td><b>B 类</b></td><td><b>128 ～ 191</b></td><td>255.255.0.0（/16）</td><td>网络号 <b>16 位</b>、主机号 <b>16 位</b>（2<sup>16</sup>−2＝65534），中型网络</td></tr>
+    <tr><td><b>C 类</b></td><td><b>192 ～ 223</b></td><td>255.255.255.0（/24）</td><td>网络号 <b>24 位</b>、主机号 <b>8 位</b>（2<sup>8</sup>−2＝254），小型网络（校园、企业最常见）</td></tr>
     <tr><td>D 类</td><td>224 ～ 239</td><td>—</td><td><b>组播（多播）</b>地址，不分配给主机</td></tr>
     <tr><td>E 类</td><td>240 ～ 255</td><td>—</td><td>保留实验用</td></tr>
   </table>
@@ -331,7 +344,8 @@ IPv6 = 128 位，写成 8 组十六进制，如 2001:0db8::1</div>
     <tr><th style="width:150px">特殊地址</th><th>含义</th></tr>
     <tr><td><b>127.0.0.1</b></td><td><b>本机回环地址</b>（localhost），用于本机测试</td></tr>
     <tr><td>255.255.255.255</td><td><b>广播地址</b>（发往本网所有主机）</td></tr>
-    <tr><td><b>私有地址</b></td><td><b>10.x.x.x、172.16～172.31.x.x、192.168.x.x</b>——只在局域网内部使用，不能直接在公网路由</td></tr>
+    <tr><td><b>私有地址</b>（专用 IP）</td><td><b>10.x.x.x、172.16～172.31.x.x、192.168.x.x</b>——仅内部网络使用、不同内网可以重复使用，<b>不能直接与公网主机通信</b></td></tr>
+    <tr><td><b>主机号全 0 / 全 1</b></td><td><b>特殊地址，不能分配给主机</b>：主机号全 0＝网络地址，主机号全 1＝广播地址；A 类看后三段、B 类看后两段、C 类看最后一段是否全 0 或全 255</td></tr>
     <tr><td>0.0.0.0</td><td>表示"本网络/任意地址"</td></tr>
   </table>
 
@@ -343,6 +357,18 @@ IPv6 = 128 位，写成 8 组十六进制，如 2001:0db8::1</div>
   例：<b>192.168.1.10 / 255.255.255.0</b> → 网络号 <b>192.168.1.0</b>；<b>192.168.1.200</b> → 也是 <b>192.168.1.0</b>，两者<b>同网</b>；而 <b>192.168.2.10</b> → <b>192.168.2.0</b>，<b>不同网</b>。</div>
 
   <div class="tip"><b>顺带记网络数（按分类地址口径）：</b>可分配网络数 ＝ 2<sup>网络位数−2</sup>——A 类 <b>2<sup>7</sup>−2＝126</b>（首字节去掉 0 和 127）、B 类 <b>2<sup>14</sup>−2</b>、C 类 <b>2<sup>21</sup>−2</b>。别和"可用主机数 2<sup>主机位</sup>−2"混：<b>网络数减 2 是去掉 0 和 127（A 类）</b>。</div>
+
+  <table style="margin-top:12px">
+    <tr><th style="width:150px">IP 地址的获取方式</th><th>要点</th></tr>
+    <tr><td><b>自动获取</b>（主流）</td><td><b>DHCP</b>＝<b>动态主机配置协议</b>（Dynamic Host Configuration Protocol），<b>客户机/服务器</b>模式：入网时向服务器申请 IP，离线后地址被回收、可再次分配；是目前应用最广泛的动态 IP 分配方法</td></tr>
+    <tr><td><b>手动配置</b></td><td>除 IP 地址外，还要同时填写 <b>子网掩码、网关、DNS 服务器</b> 三项</td></tr>
+    <tr><td>早期拨号上网</td><td>通过电话拨号接入，需入网认证后才可使用网络（了解）</td></tr>
+  </table>
+
+  <div class="mem"><b>子网号怎么算（掩码最后一段不是 255 时）：</b>把该段换成二进制——如 224＝<b>11100000</b>，前导连续有 <b>3 个 1</b>；再取 IP 最后一段的<b>前 3 位</b>二进制转成十进制，就是子网号；网络号＝IP 与掩码按位与的结果。<br>
+  <b>例：</b>192.168.127.209（C 类）配掩码 255.255.255.224 → 209＝11010001，取前 3 位 110＝6（子网位），网络号为 <b>192.168.127.192</b>。</div>
+
+  <div class="tip"><b>DNS 服务器故障的典型表现：</b>计算机能正常联网，用 <b>IP 地址</b>能打开网站（能登 QQ），但输入<b>域名</b>打不开——说明问题出在"域名→IP"的解析环节，即 <b>DNS 服务器故障</b>。</div>
   </section>
 
 <section class="mod" id="s3">
@@ -395,6 +421,13 @@ www . scedu . gov . cn
  │      └────────────── 二级域（scedu 单位名）
  └───────────────────── 主机名（www 表示网站服务器）</div>
 
+  <div class="okbox"><b>域名是什么：</b>IP 地址是数字、不好记忆，域名就是 <b>IP 地址的字符型表示形式</b>，是面向用户的字符型主机命名机制。<br>
+  <b>对应关系（课程口径）：</b><b>一个 IP 地址可以对应多个域名，一个域名只能唯一对应一个 IP 地址</b>；"域名与 IP 一一对应"的说法在任何情况下都错。</div>
+
+  <div class="tip"><b>域名命名规则：</b>域名总长度不超过 <b>255</b> 个字符；每一层不超过 <b>63</b> 个字符；只能由<b>字母、数字、连字符</b>组成（不能含汉字）；每层以<b>字母</b>开头、以<b>字母或数字</b>结尾；<b>不区分英文字母大小写</b>。</div>
+
+  <div class="tip"><b>中国域名规定：</b><b>cn</b> 是我国顶级域名；其下共 40 个二级域名＝<b>6 个类别域名</b>（ac、com、edu、gov、net、org，其中 <b>ac 特指科研机构</b>）＋<b>34 个行政区域名</b>（用两位字母表示省市，如 bj 北京、sh 上海、tj 天津）。</div>
+
   <table>
     <tr><th style="width:110px">顶级域</th><th>含义</th><th style="width:110px">顶级域</th><th>含义</th></tr>
     <tr><td><b>.com</b></td><td>商业机构</td><td><b>.edu</b></td><td>教育机构</td></tr>
@@ -407,10 +440,10 @@ www . scedu . gov . cn
   <span class="no">→ <b>正确</b>。<b>域名只是 IP 的"别名"</b>，DNS 把它翻译成 IP；直接输入 IP 同样能打开网站（只是记忆不便、且一个 IP 上可能挂多个网站时会有差异）。<br>
   <b>记住"域名→IP"的方向：</b>DNS 做的是<b>域名解析</b>，即"<b>把域名翻译成 IP</b>"，不是反过来。</span></div>
 
-  <div class="okbox"><b>三个"不一定"（判断题素材）：</b>①一个域名<b>可以</b>对应多个 IP（大型网站多台服务器）；②一个 IP <b>可以</b>对应多个域名（虚拟主机）；③域名与 IP <b>不是一一对应</b>。<b>凡是说"域名与 IP 一一对应"的，一律错。</b></div>
+  <div class="okbox"><b>对应关系（判断题素材）：</b>① <b>一个 IP 地址可以对应多个域名</b>（一台服务器上可放多个网站）；② <b>一个域名只能唯一对应一个 IP 地址</b>（课程口径）；③ 所以域名与 IP <b>不是一一对应</b>。<b>凡是说"域名与 IP 一一对应"的，一律错。</b></div>
 
   <div class="tip"><b>域名服务器（DNS 服务器）：</b>运行域名服务程序的主机，负责把<b>域名解析成 IP 地址</b>。我国互联网络的域名体系最高级为 <b>cn</b>（.com.cn、.edu.cn、.gov.cn 都归它管）。</div>
-  <div class="tip"><b>HTML 与 URL：</b><b>HTML</b>（超文本标记语言）是制作 <b>WWW 网页</b>的标记语言，网页文件扩展名为 <b>.htm / .html</b>；<b>URL（统一资源定位器）</b>的格式＝<b>通信协议://主机名/路径/文件名</b>。</div>
+  <div class="tip"><b>HTML 与 URL：</b><b>HTML</b>（超文本标记语言）是制作 <b>WWW 网页</b>的标记语言，网页文件扩展名为 <b>.htm / .html</b>（一个网页是一个文件，多个相关网页组成 <b>Web 站点/网站</b>）；<b>URL（统一资源定位器）</b>的格式＝<b>资源类型://主机名:端口号/文件路径/文件名</b>，主机名可用域名或 IP 地址。<br><b>默认端口：</b>WWW（HTTP）是 <b>80</b>，HTTPS 是 <b>443</b>；资源类型（协议）常见 HTTP、HTTPS、FTP；URL 书写时各段用正斜杠"/"分隔。</div>
 </section>
 
 <section class="mod" id="s5">
@@ -426,9 +459,9 @@ www . scedu . gov . cn
   <table>
     <tr><th style="width:120px">服务</th><th style="width:150px">协议</th><th>说明与考点</th></tr>
     <tr><td><b>WWW 万维网</b></td><td><b>HTTP / HTTPS</b></td><td>基于<b>超文本</b>的信息浏览；<b>B/S 结构</b>（浏览器—服务器）；HTTPS 是加密版，默认端口 443</td></tr>
-    <tr><td><b>电子邮件</b></td><td>发：<b>SMTP</b><br>收：<b>POP3 / IMAP</b></td><td>地址格式<b>用户名@域名</b>；可带附件；<b>"发信用 SMTP、收信用 POP3"必须分清</b></td></tr>
-    <tr><td><b>文件传输</b></td><td><b>FTP</b></td><td>在<b>不同主机之间上传/下载文件</b>；可设匿名登录</td></tr>
-    <tr><td>远程登录</td><td>Telnet / <b>SSH</b></td><td>登录到远程主机并像本地一样操作；SSH 加密更安全</td></tr>
+    <tr><td><b>电子邮件</b></td><td>发：<b>SMTP</b><br>收：<b>POP3 / IMAP</b></td><td>地址格式<b>邮箱名@邮箱所在主机域名</b>；可带附件；<b>"发信用 SMTP、收信用 POP3"必须分清</b>；邮件先存到收件人邮件服务器，收件人设备无需开机，之后可用浏览器（Web 邮箱）或 Outlook、Foxmail 等客户端收取</td></tr>
+    <tr><td><b>文件传输</b></td><td><b>FTP</b></td><td>在<b>不同主机之间上传/下载文件</b>（上传＝本地→服务器，下载＝服务器→本地）；<b>客户机/服务器</b>模式；登录方式：<b>授权账号密码</b>或<b>匿名访问</b>（匿名访问也要用统一的公共账号，密码可填任意有效电子邮箱或本机 IP 地址）</td></tr>
+    <tr><td>远程登录</td><td>Telnet / <b>SSH</b></td><td>登录到远程主机并像本地一样操作；<b>Telnet 是命令行模式、无图形界面</b>；SSH 加密更安全</td></tr>
     <tr><td><b>域名解析</b></td><td><b>DNS</b></td><td>域名 ↔ IP 的翻译服务</td></tr>
     <tr><td>网络诊断</td><td><b>ping</b> / ipconfig</td><td><b>ping 测试两台主机是否连通、往返时延</b>；ipconfig 查看本机 IP 配置</td></tr>
   </table>
@@ -443,6 +476,8 @@ www . scedu . gov . cn
 
   <div class="tip"><b>B/S 与 C/S 的区别（可能出选择）：</b><b>B/S</b>＝浏览器/服务器（不用装客户端，如网银、教务系统）；<b>C/S</b>＝客户端/服务器（要装软件，如 QQ、微信桌面版）。<b>WWW 属于 B/S（有的讲解按 C/S 讲也对：B/S 就是 C/S 里“客户端换成浏览器”的那一类，两条口径不冲突）。</b></div>
 
+  <div class="tip"><b>WWW 万维网补充：</b>基于<b>超文本</b>、由<b>浏览器</b>访问网页；单个页面叫<b>网页</b>（文件扩展名 .htm / .html），多个相关网页的集合组成 <b>Web 站点（网站）</b>；万维网是面向信息浏览、交互式检索的全球分布式信息系统；访问网页遵循 <b>HTTP</b>，有安全要求的网站用 <b>HTTPS</b>。</div>
+
   <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid var(--c4)">电子邮件系统的使用方法（考纲“掌握”）</h3>
 <table style="margin-top:12px">
   <tr><th style="width:130px">电子邮件系统（考纲“掌握”）</th><th>使用方法</th></tr>
@@ -453,9 +488,9 @@ www . scedu . gov . cn
 
   <table style="margin-top:12px">
     <tr><th style="width:150px">应用</th><th>一句话定位</th></tr>
-    <tr><td><b>VPN 虚拟专用网络</b></td><td>在公网上用<b>加密隧道</b>建"专用通道"，远程安全接入内网（考点：<b>VPN＝加密</b>）</td></tr>
-    <tr><td><b>远程桌面</b></td><td>远程操作另一台电脑的桌面</td></tr>
-    <tr><td><b>即时通信</b></td><td>QQ / 微信，文字、语音、视频实时聊天</td></tr>
+    <tr><td><b>VPN 虚拟专用网络</b></td><td>远程访问技术：在公共互联网上架设<b>专用加密网络</b>，用<b>加密隧道</b>连接内网与公网，外出时也能安全访问单位/学校内网（考点：<b>VPN＝加密</b>）</td></tr>
+    <tr><td><b>远程桌面</b></td><td>远程操作另一台电脑的桌面，是 <b>Telnet 的图形化升级版</b>，本地看到的画面与远端桌面一致；开启步骤：右键"计算机"→ 属性 → <b>远程设置</b> → 勾选"<b>允许远程协助连接这台计算机</b>"；再在"附件"中打开"<b>远程桌面连接</b>"，输入目标地址连接</td></tr>
+    <tr><td><b>即时通信</b></td><td>IM（Instant Messaging）：QQ / 微信，文字、语音、视频实时聊天</td></tr>
     <tr><td><b>博客 / 微博</b></td><td>个人或机构发布信息、短内容分享</td></tr>
     <tr><td><b>电子商务</b></td><td>网上买卖（淘宝、京东），属 Internet 应用而非"协议"</td></tr>
   </table>
@@ -485,7 +520,15 @@ www . scedu . gov . cn
   </div>
   <div class="hr"></div>
 
-  <table>
+  <div class="tip"><b>信息浏览基础：</b>在浏览器地址栏输入 <b>URL</b>（或域名 / IP 地址）回车即可访问；常用页面可<b>加入收藏夹</b>，下次直接点收藏访问；在网页空白处右键"<b>另存为</b>"，可保存为 <b>.htm、.html、.mht（单个网页文件 .mhtml）</b> 等类型。</div>
+
+  <table style="margin-top:12px">
+    <tr><th style="width:150px">信息检索的分类</th><th>含义</th></tr>
+    <tr><td><b>广义信息检索</b></td><td>既包括信息的<b>存储</b>（把信息汇总组织成资源集合），也包括信息的<b>查询</b></td></tr>
+    <tr><td><b>狭义信息检索</b></td><td>只指<b>信息查询</b>：输入检索条件，从海量资源中筛选并返回匹配结果</td></tr>
+  </table>
+
+  <table style="margin-top:12px">
     <tr><th style="width:150px">检索方式</th><th>作用</th><th style="width:30%">例子</th></tr>
     <tr><td>空格 / AND</td><td>同时包含多个关键词（<b>缩小</b>范围）</td><td>四川 专升本 计算机</td></tr>
     <tr><td>OR</td><td>包含任一个（<b>扩大</b>范围）</td><td>专升本 OR 专插本</td></tr>
@@ -497,9 +540,16 @@ www . scedu . gov . cn
 
   <div class="okbox"><b>搜索引擎两类：</b><b>全文搜索引擎</b>（按关键词抓取网页全文，如百度、Google）与<b>目录/分类搜索引擎</b>（人工分类目录）。<b>另有元搜索、垂直搜索（学术、图片、视频）。</b></div>
 
+  <table style="margin-top:12px">
+    <tr><th style="width:110px">搜索引擎</th><th>课程要求掌握的特点</th></tr>
+    <tr><td><b>百度</b></td><td>简单检索（直接输入关键词）；图片检索（点相机图标，<b>以图搜图</b>）；结果预测（输入未完成时联想推荐）；<b>高级搜索</b>（限定关键词包含/排除、时间范围、文档格式、关键词位置、站内搜索）</td></tr>
+    <tr><td><b>360</b></td><td><b>全文搜索引擎</b>；接入<b>垂直资源</b>（高德地图、第三方视频等合作伙伴）；开放<b>应用盒子</b>（输入关键词直接展示合作方服务页面）；<b>免费认证官网</b>、无竞价排名（官网优先展示）</td></tr>
+    <tr><td><b>搜狗</b></td><td><b>全球首个第三代互动式中文搜索引擎</b>，致力于中文互联网信息的深度挖掘</td></tr>
+  </table>
+
   <div class="mem"><b>检索三原则：</b><b>先精确后宽泛</b>（先用引号与 site 缩小）；<b>换词比换页快</b>（同义词、学名、英文名）；<b>看来源辨真伪</b>（优先官网、权威机构、正式出版物）。</div>
 
-<div class="tip"><b>信息检索的基本流程（五步）：</b>①明确检索需求 → ②提炼<b>关键词</b>（必要时用引号精确匹配、减号排除、site 限定站点）→ ③选择工具（搜索引擎/学术库/官网）→ ④检索并<b>筛选可信来源</b> → ⑤整理、引用、核对时效。<b>问“流程”就按这五步答，别只写“上网搜一下”。</b></div>
+<div class="tip"><b>信息检索的基本流程（六步）：</b>①<b>明确检索课题</b>（确定要查找什么）→ ②<b>选定检索工具</b>（搜索引擎、学术库、官网等）→ ③<b>生成检索式</b>（提炼关键词并组合，可用引号精确、减号排除、site 限定站点）→ ④<b>匹配获取结果</b>（系统把检索式与数据库标引相匹配）→ ⑤<b>调整检索策略</b>（结果不符就改关键词再查，循环直至命中）→ ⑥<b>结果留存</b>（显示、打印、下载、邮件发送或导入参考文献管理软件）。</div>
 
 </section>
 
@@ -536,7 +586,7 @@ www . scedu . gov . cn
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#8a5a00,#b8860b)">★</div>
     <div>
-      <h2>本课必背 19 条</h2>
+      <h2>本课必背 26 条</h2>
       <span class="tag">进考场前扫一眼</span>
     </div>
   </div>
@@ -562,6 +612,13 @@ www . scedu . gov . cn
     <tr><td class="c">17</td><td>接入五种＝<b>ADSL、有线电视、光纤、无线、共享</b>；有线电视<b>社区共享、人越多越慢</b></td></tr>
 <tr><td class="c">18</td><td><b>域名服务器（DNS 服务器）</b>把域名解析成 IP；我国域名体系最高级为 <b>cn</b></td></tr>
     <tr><td class="c">19</td><td><b>HTML</b>＝超文本标记语言（做网页）；<b>URL 格式：通信协议://主机名/路径/文件名</b></td></tr>
+<tr><td class="c">20</td><td><b>我国四大主干网</b>：<b>ChinaNet</b> 公用计算机互联网、<b>CERNET</b> 中国教育和科研计算机网、<b>CSTNET</b> 中国科技信息网、<b>ChinaGBN</b> 国家公用经济信息通信网络（中国金桥网）</td></tr>
+    <tr><td class="c">21</td><td><b>IPv4 合法性</b>：4 段、每段 0～255、点号分隔；<b>IPv6</b>＝128 位、8 段冒分十六进制，地址数是 IPv4 的 <b>2<sup>96</sup></b> 倍，<b>:: 只能出现一次</b></td></tr>
+    <tr><td class="c">22</td><td><b>分类地址结构</b>：A 类网络号 8 位 / 主机号 24 位；B 类 16 / 16；C 类 24 / 8；可用主机数＝<b>2<sup>主机位</sup>−2</b></td></tr>
+    <tr><td class="c">23</td><td><b>手动配置 IP</b> 还要填 <b>子网掩码、网关、DNS 服务器</b>；<b>DHCP</b>＝动态主机配置协议（C/S 模式，自动分配、离线回收）</td></tr>
+    <tr><td class="c">24</td><td><b>域名规则</b>：总长 ≤255、每层 ≤63，字母/数字/连字符组成，不区分大小写；cn 下设 <b>6 个类别域名</b>（<b>ac 科研</b>）＋<b>34 个行政区域名</b>；一个 IP 可对应多个域名，一个域名只对应一个 IP</td></tr>
+    <tr><td class="c">25</td><td><b>WWW 默认端口 80</b>（HTTPS 443）；URL＝<b>资源类型://主机名:端口号/文件路径/文件名</b>；FTP 匿名访问密码可填<b>任意有效邮箱或本机 IP</b></td></tr>
+    <tr><td class="c">26</td><td><b>远程桌面</b>＝Telnet 的图形化升级；信息检索广义含<b>存储</b>、狭义仅<b>查询</b>；360＝全文搜索＋垂直资源＋应用盒子＋免费认证官网；搜狗＝全球首个<b>第三代互动式中文搜索引擎</b></td></tr>
 
   </table>
 </section>
@@ -570,7 +627,7 @@ www . scedu . gov . cn
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#22663a,#3f8a56)">✓</div>
     <div>
-      <h2>自测 20 题</h2>
+      <h2>自测 27 题</h2>
       <span class="tag">点题目看答案</span>
     </div>
   </div>
@@ -610,6 +667,17 @@ www . scedu . gov . cn
     <details><summary>18. 在 Internet 中，负责把域名转换成 IP 地址的是（　）<br>A. 交换机　B. 域名服务器（DNS 服务器）　C. 路由器　D. 集线器</summary><div class="ans"><b>答案：B。</b>解析：<b>域名服务器</b>运行域名服务程序，把域名解析为对应的 IP 地址；交换机、集线器负责局域网内转发，路由器负责选路。</div></details>
     <details><summary>19. URL（统一资源定位器）的一般格式是：通信协议://______/路径/文件名。</summary><div class="ans"><b>答案：主机名。</b>解析：如 https://www.scedu.gov.cn/news/2026.html —— 协议（https）:// 主机名（www.scedu.gov.cn）/ 路径 / 文件名。</div></details>
     <details><summary>20. HTML 是用来制作网页的超文本标记语言。</summary><div class="ans"><b>答案：正确。</b>解析：HTML（超文本标记语言）专门用于 WWW 超文本文件，网页文件的扩展名是 .htm 或 .html。</div></details>
+  </div>
+
+  <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>五、补充练习（7 题）</b></p>
+  <div class="qa">
+    <details><summary>21. 下列不属于我国四大主干网络的是（　）<br>A. ChinaNet　B. CERNET　C. CSTNET　D. NSFNET</summary><div class="ans"><b>答案：D。</b>解析：我国四大主干网络是 <b>ChinaNet</b>（公用计算机互联网）、<b>CERNET</b>（中国教育和科研计算机网）、<b>CSTNET</b>（中国科技信息网）、<b>ChinaGBN</b>（国家公用经济信息通信网络，中国金桥网）。NSFNET 是美国国家科学基金会的网络，不属于我国。</div></details>
+    <details><summary>22. IPv6 地址的地址空间是 IPv4 的（　）倍<br>A. 2<sup>32</sup>　B. 2<sup>64</sup>　C. 2<sup>96</sup>　D. 2<sup>128</sup></summary><div class="ans"><b>答案：C。</b>解析：IPv4 是 32 位，IPv6 是 128 位，地址数量之比为 2<sup>128</sup> ÷ 2<sup>32</sup>＝<b>2<sup>96</sup></b>。IPv6 写成 8 段、每段 4 位十六进制数（冒分十六进制）。</div></details>
+    <details><summary>23. IPv6 地址中可以使用多个"::"来压缩不同的连续 0 段。</summary><div class="ans"><b>答案：错误。</b>解析：IPv6 中连续全 0 的段可以用一次"::"压缩，但<b>同一地址中 :: 只能出现一次</b>；出现两个就不知道每处各省略了多少个 0，无法还原原地址。另外每段前导 0 可省略，至少保留 1 位。</div></details>
+    <details><summary>24. 一台主机能正常联网，也能用 IP 地址打开网站，但输入域名却打不开，最可能的原因是（　）<br>A. 路由器故障　B. DNS 服务器故障　C. 网卡损坏　D. 交换机故障</summary><div class="ans"><b>答案：B。</b>解析：能用 IP 访问说明网络链路和路由都正常；域名打不开说明"域名 → IP"的解析环节出了问题，即 <b>DNS 服务器故障</b>。</div></details>
+    <details><summary>25. 手动配置 IP 地址时，除 IP 地址外，还必须设置 ______、______ 和 DNS 服务器。</summary><div class="ans"><b>答案：子网掩码、网关。</b>解析：手动配置 IP 需同时填写四项：<b>IP 地址、子网掩码、网关、DNS 服务器</b>；子网掩码用于区分网络号和主机号，网关用于访问其他网络，DNS 用于域名解析。而现在更常用的是 DHCP 自动获取。</div></details>
+    <details><summary>26. 关于 FTP 的匿名访问，下列说法正确的是（　）<br>A. 完全不需要任何账号　B. 使用统一的公共匿名账号，密码可填任意有效电子邮箱或本机 IP 地址　C. 匿名用户只能上传不能下载　D. 匿名访问必须安装专用客户端</summary><div class="ans"><b>答案：B。</b>解析：FTP 匿名访问不是"无账号"，而是使用<b>统一的公共匿名账号</b>，密码可以填<b>任意有效的电子邮箱地址或本机 IP 地址</b>；一般用于匿名下载公共文件。FTP 还可使用授权账号密码登录，用浏览器或专用客户端均可。</div></details>
+    <details><summary>27. 全球首个第三代互动式中文搜索引擎是（　）<br>A. 百度　B. 360　C. 搜狗　D. 谷歌</summary><div class="ans"><b>答案：C。</b>解析：<b>搜狗</b>是全球首个第三代互动式中文搜索引擎。360 是全文搜索引擎，接入了高德地图等垂直资源，并开放应用盒子、免费认证官网；百度支持简单检索、以图搜图、结果预测和高级搜索。</div></details>
   </div>
 
 <div class="btnrow">
