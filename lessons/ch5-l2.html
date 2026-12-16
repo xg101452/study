@@ -218,8 +218,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <a href="#s5">⑤ 顺序与二分查找</a>
     <a href="#s6">⑥ 冒泡排序</a>
     <a href="#s7">⑦ 读图三步法</a>
-    <a href="#s8">必背 15 条</a>
-    <a href="#s9">自测 17 题</a>
+    <a href="#s8">必背 18 条</a>
+    <a href="#s9">自测 21 题</a>
   
     <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
@@ -457,6 +457,18 @@ body.slim section.mod[data-tier="low"]{display:none}
   ① 最多 <b>n−1 趟</b>；② 第 i 趟比较 <b>n−i 次</b>（每趟把当前最大"冒"到末尾，末尾已定位的不再比）；③ 总比较次数最多 <b>n(n−1)/2</b> 次。<br>
   <b>提前结束：</b>设一个<b>标志变量</b>，某趟<b>一次交换都没发生</b>就说明已有序，立即结束（最好情况只需 1 趟、n−1 次比较）。<br>
   <b>数组角标：</b>C 语言习惯从 <b>0</b> 开始（a[0]～a[n−1]），教材示例常用 <b>1</b> 开始（a[1]～a[n]）；<b>按题目给的角标走，别自己改</b>。</div>
+  
+<h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid var(--c4)">选择排序：每轮选最值放到区间首</h3>
+  <div class="human"><span class="lb">做法（人话版）</span>
+  把序列分成"已排好的前段"和"未排好的后段"：每一轮从后段中<b>选出最小（或最大）的元素</b>，与后段的<b>第一个元素交换位置</b>。这样每轮从前往后确定一个元素的位置。
+  </div>
+  <table style="margin-top:10px">
+    <tr><th style="width:230px">选择排序要点</th><th>说明</th></tr>
+    <tr><td><b>轮数</b></td><td>n 个元素一共进行 <b>n−1 轮</b>；即使未排序区间看起来已经有序，计算机仍按轮次完成全部比较，<b>不会提前结束</b></td></tr>
+    <tr><td><b>每一轮</b></td><td>先假定未排序区间首元素为最小值，遍历其余元素记录最小值下标，最后把最小值与区间首元素<b>交换一次</b></td></tr>
+    <tr><td><b>与冒泡的区别</b></td><td>冒泡：相邻元素两两比较、反复交换，每轮把最值"推"到末尾；选择：每轮只<b>交换一次</b>，直接把最值放到区间首/尾，交换次数少</td></tr>
+    <tr><td><b>例子</b></td><td>[15, 9, 10, 4, 1] 升序排序，选择排序 4 轮后同样得到 [1, 4, 9, 10, 15]；冒泡排序 4 轮后也是 [1, 4, 9, 10, 15]</td></tr>
+  </table>
   </section>
 
 <section class="mod" id="s7">
@@ -489,13 +501,18 @@ s ← 0 ;  i ← 1
   ① <b>s←s+i</b> → <b>累加求和</b>；② <b>p←p*i</b> → <b>累乘求阶乘</b>；③ <b>比较并交换 + 双层循环</b> → <b>排序（冒泡）</b>；④ <b>有序序列中取中间比较、缩小区间</b> → <b>二分查找</b>。</div>
 
   <div class="tip"><b>答题格式提醒：</b>综合应用题按<b>步骤给分</b>。写"功能"时不要只写"求和"，要写<b>"求 1 到 n 的平方和"</b>；写"结果"时把<b>算式和数值都写上</b>，例如"1²+2²+…+5²＝55"。</div>
-</section>
+
+<div class="tip"><b>流程图常考案例——角谷猜想：</b>输入自然数 N，若 N 为<b>偶数</b>执行 <b>N＝N÷2</b>；若 N 为<b>奇数</b>执行 <b>N＝3N＋1</b>；重复直到 <b>N＝1</b>。判断偶数常用条件 <b>N % 2 == 0</b>（% 为取余运算符）。</div>
+
+  <div class="tip"><b>流程图另外两类题的解法：</b>① <b>判断功能</b>——先看输出写的是什么（如"输出 1/0"多与条件判定有关），再看输入和中间判定语句；仍看不出就代入具体数值走一遍反推。② <b>补全空缺</b>——<b>菱形</b>空填判定条件、<b>矩形</b>空填赋值语句；结合已定义变量与最终结果反向推导。③ <b>绘制流程图</b>——开始→变量初始化→输入→循环/选择→输出→结束；菱形必须画"是/否"两条分支，循环要有循环变量更新与终止条件。<br>
+  <b>做题结论：</b>循环流程图三部分＝循环变量初始化＋循环体＋循环终止条件；<b>循环结构中必然包含选择结构</b>（条件判定）；<b>任何算法都必须包含顺序结构</b>。</div>
+  </section>
 
 <section class="mod" id="s8">
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#8a5a00,#b8860b)">★</div>
     <div>
-      <h2>本课必背 15 条</h2>
+      <h2>本课必背 18 条</h2>
       <span class="tag">进考场前扫一眼</span>
     </div>
   </div>
@@ -517,6 +534,9 @@ s ← 0 ;  i ← 1
       <tr><td class="c">13</td><td>顺序查找不要求有序，平均 <b>(n+1)/2</b> 次、最多 <b>n</b> 次；二分要求<b>有序</b>，最多 <b>⌊log₂n⌋+1</b> 次</td></tr>
     <tr><td class="c">14</td><td>二分三句：<b>M=INT((L+R)/2)</b>；左半区 <b>R=M−1</b>、右半区 <b>L=M+1</b>；<b>L&gt;R</b> 即失败</td></tr>
     <tr><td class="c">15</td><td>冒泡：最多 <b>n−1</b> 趟、第 i 趟比 <b>n−i</b> 次、总比 <b>n(n−1)/2</b>；某趟无交换即已有序，可提前结束</td></tr>
+<tr><td class="c">16</td><td><b>选择排序</b>：每轮从未排序区间选出最小（或最大）元素，与区间首元素交换；无论是否已有序都要进行 <b>n−1 轮</b>，不能提前结束</td></tr>
+    <tr><td class="c">17</td><td><b>冒泡 vs 选择</b>：冒泡相邻比较反复交换、每轮把最值推到末尾；选择每轮只交换一次、把最值放到区间首（尾），交换次数少</td></tr>
+    <tr><td class="c">18</td><td><b>角谷猜想</b>：N 为偶数 → N＝N÷2；N 为奇数 → N＝3N＋1；直到 N＝1；判断偶数用 <b>N % 2 == 0</b>（% 取余）</td></tr>
 
   </table>
 </section>
@@ -525,7 +545,7 @@ s ← 0 ;  i ← 1
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#22663a,#3f8a56)">✓</div>
     <div>
-      <h2>自测 17 题</h2>
+      <h2>自测 21 题</h2>
       <span class="tag">点题目看答案</span>
     </div>
   </div>
@@ -560,7 +580,15 @@ s ← 0 ;  i ← 1
         <details><summary>17. 二分查找中，若目标值大于中间元素，应把左边界 L 更新为 ______。</summary><div class="ans"><b>答案：M+1。</b>解析：中点 M 已经比较过且目标在右半区，新区间为 [M+1, R]，所以左边界 <b>L＝M+1</b>；反之若目标小于中间元素则 R＝M−1。</div></details>
 </div>
 
-  <div class="btnrow">
+    <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>四、补充练习（4 题）</b></p>
+  <div class="qa">
+    <details><summary>18. 对数组 [15, 9, 10, 4, 1] 进行升序选择排序，第一轮交换之后序列变为（　）<br>A. [1, 9, 10, 4, 15]　B. [9, 10, 4, 1, 15]　C. [9, 15, 10, 4, 1]　D. [1, 4, 9, 10, 15]</summary><div class="ans"><b>答案：A。</b>解析：选择排序第一轮从全部元素中选出最小值 <b>1</b>，与第一个元素 15 交换位置，得到 [1, 9, 10, 4, 15]；其余元素位置不变。B 是冒泡排序第一轮的结果（最大值 15 被推到末尾）。</div></details>
+    <details><summary>19. 选择排序和冒泡排序一样，如果某一轮没有发生交换就可以提前结束排序。</summary><div class="ans"><b>答案：错误。</b>解析：冒泡排序在某一趟没有交换时可判定已有序并提前结束；<b>选择排序即使未排序区间看起来已经有序，也会完成全部 n−1 轮</b>比较与处理，不能提前结束。</div></details>
+    <details><summary>20. 角谷猜想中，若输入的自然数 N 为奇数，下一步应执行的运算是（　）<br>A. N＝N÷2　B. N＝3N＋1　C. N＝N＋1　D. N＝N×2</summary><div class="ans"><b>答案：B。</b>解析：角谷猜想的规则：若 N 为偶数则 N＝N÷2；若 N 为奇数则 N＝3N＋1；不断重复，直到 N＝1 为止。判断偶数可用 N % 2 == 0。</div></details>
+    <details><summary>21. 简述选择排序的基本思想，并说明它与冒泡排序的主要区别。</summary><div class="ans"><b>参考答案：</b>① <b>基本思想</b>：每一轮从当前未排序区间中选出最小（或最大）的元素，与未排序区间的第一个元素交换位置，固定一个元素的位置；经过 n−1 轮后整个序列有序。② <b>与冒泡的区别</b>：冒泡排序通过相邻元素两两比较、反复交换，把最值逐步移动到区间末尾；选择排序每轮只交换一次，直接选出最值放到区间首（尾），交换次数更少；冒泡在某趟无交换时可提前结束，选择排序不会提前结束。</div></details>
+  </div>
+
+<div class="btnrow">
     <button class="btn" onclick="document.querySelectorAll('details').forEach(d=>d.open=true)">展开全部答案</button>
     <button class="btn" onclick="document.querySelectorAll('details').forEach(d=>d.open=false)">收起全部答案</button>
   </div>

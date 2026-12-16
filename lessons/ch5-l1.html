@@ -219,8 +219,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <a href="#s6">⑥ 六个程序概念</a>
     <a href="#s6b">⑥+ 算法设计策略</a>
     <a href="#s7">易错清单</a>
-    <a href="#s8">必背 18 条</a>
-    <a href="#s9">自测 20 题</a>
+    <a href="#s8">必背 22 条</a>
+    <a href="#s9">自测 25 题</a>
   
     <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
@@ -333,6 +333,18 @@ body.slim section.mod[data-tier="low"]{display:none}
   </table>
 
   <div class="mem"><b>特征一句话串起来：</b>是人的思维（不是计算机的）→ 是思想（不是人造物）→ <b>概念化（不是程序化）</b> → 根本的（不是刻板技能）→ 面向所有人、所有地方。</div>
+  
+<table style="margin-top:12px">
+    <tr><th style="width:150px">课程口径补充</th><th>要点</th></tr>
+    <tr><td><b>计算</b></td><td>依据一定法则对有关<b>符号串进行变换</b>的过程；可用"计算可行性"判断问题能否交给计算机完成</td></tr>
+    <tr><td><b>提出者</b></td><td>计算思维由美国华裔教授<b>周以真</b>提出：运用计算机科学基础概念进行问题求解、系统设计、人类行为理解的系列思维活动</td></tr>
+    <tr><td><b>本质（高频）</b></td><td><b>抽象</b>和<b>自动化</b>——抽象＝去掉无关信息、提取核心要素并数字化/符号化表示（如把公路抽象为线段、树抽象为点）；自动化＝把抽象出的规律转化为可分步执行的流程，交给计算机完成</td></tr>
+    <tr><td><b>四类思维方式</b></td><td><b>逻辑思维、算法思维、网络思维、系统思维</b>（了解）</td></tr>
+    <tr><td><b>求解问题两步</b></td><td>① <b>问题抽象</b>（数学建模、形式化符号约束）→ ② <b>自动化实现</b>（设计算法→流程图→编写程序代码）</td></tr>
+  </table>
+
+  <div class="tip"><b>计算思维的七种基本方法（多选/简答了解）：</b>①<b>约简（转化）</b>：把陌生问题化为熟悉问题；②<b>递归</b>；③<b>并行</b>；④<b>多维分析</b>；⑤<b>抽象与分解</b>：大任务拆小再组合；⑥<b>建模优化</b>：选合适方式建模并筛选最优解；⑦<b>冗余容错</b>：用冗余、容错、纠错让系统从最坏状态自行恢复；⑧<b>启发式推理</b>：信息不确定时凭经验规划、学习、调度；⑨<b>资源折中</b>：在时间、空间、处理能力、存储之间权衡。<br>
+  <b>案例·猴子吃桃：</b>第 10 天剩 1 个，倒推前一天＝(后一天＋1)×2，再转化为流程图和程序执行，正是"问题抽象→自动化"的完整过程。</div>
   </section>
 
 <section class="mod" id="s2">
@@ -457,6 +469,8 @@ body.slim section.mod[data-tier="low"]{display:none}
   <b>解释程序</b>边翻译边执行，<b>不产生独立的目标程序</b>，所以"编译能产生目标程序、解释不能"是常考判断。<br>
   <b>语言处理程序</b>（汇编程序、编译程序、解释程序）都属于<b>系统软件</b>；汇编程序只翻译汇编语言，<b>不同语言的翻译程序不通用</b>。<br>
   <b>可移植性：</b>机器语言最差 → 汇编语言差 → 高级语言最好。</div>
+  
+<div class="mem"><b>语言小史补一句：</b><b>Fortran</b> 是 1954 年诞生的<b>第一个高级语言</b>（面向过程，适合数值计算）；面向过程还有 BASIC、C；面向对象有 VB、C++、Java、Python。执行速度：机器语言最快 → 汇编语言次之 → 高级语言最慢。</div>
   </section>
 
 <section class="mod" id="s6">
@@ -513,6 +527,19 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <div class="warn"><b>最容易混的两组：</b>① <b>分治 vs 动态规划</b>——子问题独立＝分治，子问题关联且结果留存＝动态规划；② <b>迭代 vs 递归</b>——循环推新值＝迭代，函数自调用＝递归。<br>
   <b>猴子吃桃</b>：每天吃掉前一天的一半再多吃一个，第 10 天剩 1 个 → 用<b>反向递推</b>（前一天＝(今天+1)×2），属官方参考书原题案例。</div>
+  
+<div class="tip"><b>结构化程序设计（简答常考）：</b>遵循<b>自顶向下、逐步细化、模块化</b>的原则；每个模块采用<b>单入口、单出口</b>的控制结构，<b>尽量避免 goto 语句</b>；三种基础控制结构为顺序、选择、循环（循环中必然包含用于条件判定的选择结构）。</div>
+
+  <table style="margin-top:12px">
+    <tr><th style="width:110px">面向对象概念</th><th>要点</th></tr>
+    <tr><td><b>对象</b></td><td>系统的基本单位，由<b>对象名、属性、行为方法</b>三方面描述（对应现实中的具体实体）</td></tr>
+    <tr><td><b>类</b></td><td>对具有<b>相同属性、相同行为</b>的一类对象的统一抽象描述；类生成的具体实体是该类的<b>实例（对象）</b></td></tr>
+    <tr><td><b>抽象</b></td><td>只提取与目标相关的本质特征，忽略无关信息</td></tr>
+    <tr><td><b>封装</b></td><td>把数据和对数据的操作整合成一个独立单元，对外<b>隐藏内部细节</b>，只暴露必要接口</td></tr>
+    <tr><td><b>继承</b></td><td>派生类可<b>复用基类的属性与方法</b>，同时可扩展自己独有的特性</td></tr>
+    <tr><td><b>多态</b></td><td>同一类的不同对象收到<b>相同消息</b>时，做出<b>不同的响应</b></td></tr>
+    <tr><td><b>消息与事件</b></td><td>消息是对象间传递信息的载体；事件是能触发对象执行对应功能的动作（程序由事件驱动）</td></tr>
+  </table>
   </section>
 
 <section class="mod" id="s6b">
@@ -579,7 +606,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#8a5a00,#b8860b)">★</div>
     <div>
-      <h2>本课必背 18 条</h2>
+      <h2>本课必背 22 条</h2>
       <span class="tag">进考场前扫一眼</span>
     </div>
   </div>
@@ -604,6 +631,10 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td class="c">16</td><td>流程图：起止<b>圆角矩形</b>、输入输出<b>平行四边形</b>、处理<b>矩形</b>、判断<b>菱形</b>（1 入 2 出，Y/N 成对）</td></tr>
     <tr><td class="c">17</td><td>设计策略＝<b>枚举、迭代（递推）、递归、分治、动态规划、贪心、回溯</b>；子问题独立＝分治，结果留存＝动态规划</td></tr>
 <tr><td class="c">18</td><td><b>计算思维的特征：</b><b>概念化（不是程序化）</b>、<b>根本的（不是刻板的技能）</b>、是思想（不是人造物）、是人的思维方式、面向所有人所有地方</td></tr>
+<tr><td class="c">19</td><td>计算思维由<b>周以真</b>提出，本质是<b>抽象和自动化</b>；四类思维方式＝逻辑思维、算法思维、网络思维、系统思维；求解两步＝问题抽象 → 自动化实现</td></tr>
+    <tr><td class="c">20</td><td><b>计算思维的七/九种基本方法</b>：约简（转化）、递归、并行、多维分析、抽象与分解、建模优化、冗余容错、启发式推理、资源折中</td></tr>
+    <tr><td class="c">21</td><td><b>Fortran</b>（1954）是第一个高级语言；<b>结构化程序设计</b>：自顶向下、逐步细化、模块化，单入口单出口、避免 goto</td></tr>
+    <tr><td class="c">22</td><td><b>面向对象</b>：对象＝对象名＋属性＋方法；类＝同类对象的抽象；封装＝隐藏细节留接口；继承＝复用基类并扩展；多态＝相同消息不同响应</td></tr>
 
   </table>
 </section>
@@ -612,7 +643,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#22663a,#3f8a56)">✓</div>
     <div>
-      <h2>自测 20 题</h2>
+      <h2>自测 25 题</h2>
       <span class="tag">点题目看答案</span>
     </div>
   </div>
@@ -652,6 +683,15 @@ body.slim section.mod[data-tier="low"]{display:none}
     <details><summary>18. 下列关于计算思维特征的说法，正确的是（　）<br>A. 计算思维就是程序化　B. 计算思维是概念化，不是程序化　C. 计算思维是刻板的技能　D. 计算思维只属于计算机专业的人</summary><div class="ans"><b>答案：B。</b>解析：计算思维是<b>概念化</b>而不是程序化——它教的是用概念和方法解决问题，不是按程序一步步操作。C 错在“刻板”，应是“根本的”。D 错：计算思维面向所有人、所有地方。</div></details>
     <details><summary>19. 计算思维是计算机的思维方式，只能由计算机执行。</summary><div class="ans"><b>答案：错误。</b>解析：计算思维是<b>人的思维方式</b>，是人类求解问题的一条途径；求解过程可以<b>由人执行，也可以由计算机执行</b>。</div></details>
     <details><summary>20. 计算思维是 ______，不是程序化；是根本的，不是 ______ 的技能。</summary><div class="ans"><b>答案：概念化；刻板。</b>解析：这是计算思维特征里最常考的两句，判断题常把“概念化”换成“程序化”、把“根本的”换成“刻板的”来设错。</div></details>
+  </div>
+
+  <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>五、补充练习（5 题）</b></p>
+  <div class="qa">
+    <details><summary>21. 计算思维由 ______ 教授提出，其本质是 ______ 和 ______。</summary><div class="ans"><b>答案：周以真；抽象；自动化。</b>解析：周以真提出计算思维是运用计算机科学基础概念进行问题求解、系统设计、人类行为理解的系列思维活动；其<b>本质是抽象和自动化</b>——抽象是提取核心要素并符号化，自动化是把规律转化为可执行的流程交给计算机。</div></details>
+    <details><summary>22. 计算思维是计算机的思维方式，只能由计算机执行。</summary><div class="ans"><b>答案：错误。</b>解析：计算思维是<b>人的思维方式</b>，不是计算机的思维方式；求解过程既可由人执行，也可由计算机执行。判断题常见陷阱就是把它说成"计算机的思维"。</div></details>
+    <details><summary>23. 下列不属于计算思维基本方法的是（　）<br>A. 约简转化　B. 冗余容错　C. 启发式推理　D. 编译程序</summary><div class="ans"><b>答案：D。</b>解析：约简（转化）、递归、并行、多维分析、抽象与分解、建模优化、冗余容错、启发式推理、资源折中都属于计算思维的基本方法；编译程序是<b>语言处理程序</b>，不是思维方法。</div></details>
+    <details><summary>24. 1954 年诞生的第一个高级程序设计语言是（　）<br>A. BASIC　B. Fortran　C. C　D. Pascal</summary><div class="ans"><b>答案：B。</b>解析：<b>Fortran</b> 是 1954 年诞生的世界上第一个高级语言，面向过程、适合数值计算。BASIC 是面向初学者的会话式语言，C 是系统描述语言。</div></details>
+    <details><summary>25. 简述面向对象程序设计中封装、继承和多态的含义。</summary><div class="ans"><b>参考答案：</b>① <b>封装</b>：把对象的数据和对数据的操作整合为一个独立单元，对外隐藏内部细节，仅通过必要接口与外部交互；② <b>继承</b>：派生类可以复用基类已定义的属性与方法，同时扩展自身独有的特性；③ <b>多态</b>：同一类的不同对象在接收相同消息时，会根据自身特性做出不同的响应。</div></details>
   </div>
 
 <div class="btnrow">

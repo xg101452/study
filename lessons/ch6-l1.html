@@ -218,8 +218,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <a href="#s5">⑤ 三种运算</a>
     <a href="#s6">⑥ SQL 与常用 DBMS</a>
     <a href="#s7">易错清单</a>
-    <a href="#s8">必背 16 条</a>
-    <a href="#s9">自测 19 题</a>
+    <a href="#s8">必背 24 条</a>
+    <a href="#s9">自测 26 题</a>
   
     <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
@@ -321,7 +321,9 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="okbox"><b>DBMS 的四大功能（简答可写）：</b>①<b>数据定义</b>（建表、建库）；②<b>数据操纵</b>（查询、插入、修改、删除）；③<b>数据库运行管理</b>（并发控制、安全性、完整性）；④<b>数据库的建立与维护</b>（备份、恢复、重组）。</div>
 
   <div class="warnbox"><b>三个词别混：</b><b>DB 是"仓库"</b>（数据本身）；<b>DBMS 是"管理员"</b>（软件）；<b>DBS 是"整套系统"</b>（仓库＋管理员＋应用＋人）。<b>题目问"数据库系统由什么组成"，答的不是"数据+程序"，而是四项。</b></div>
-</section>
+
+<div class="tip"><b>课程补充：</b>① <b>数据处理</b>：对数据的收集、存储、加工、传播等一系列活动的总和。② <b>DBMS 是数据库系统的核心</b>，它位于用户与操作系统之间的系统软件层，负责定义、操纵、管理、维护数据库。③ <b>云数据库</b>：部署在云端的数据库，数据存储在网络云端、不占用本地硬件空间，管理便捷、稳定可靠、性价比高（了解）。</div>
+  </section>
 
 <section class="mod" id="s3">
   <div class="mod-h">
@@ -367,6 +369,10 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <div class="mem"><b>完整性约束（数据模型三要素之一）分三类：</b><br>
   ① <b>实体完整性</b>：<b>主键不能为空、不能重复</b>；② <b>参照完整性</b>：<b>外键</b>的取值必须能在被参照表的主键中找到（或为空）；③ <b>用户定义完整性</b>：业务规则，如"性别只能是男/女""年龄 0～150"。</div>
+  
+<div class="tip"><b>层次 / 网状模型的判定条件：</b>① <b>层次模型</b>必须<b>同时满足</b>：有且仅有一个无父节点的根节点；其余每个节点有且仅有一个父节点（呈倒立的树）。② <b>网状模型</b>满足以下<b>任意一条</b>即可：允许有一个以上无父节点的节点；允许一个节点有多于一个父节点。<br>
+  <b>关系模型必须满足的四条规则：</b>同一列数据类型相同；行、列的顺序可以任意调换；每个单元格是不可再分的最小数据项（原子性）；任意两行不能完全相同。<br>
+  <b>说明：</b>关系一定是二维表，但<b>普通二维表不一定符合关系的要求</b>（比如存在完全相同的两行就不行）。</div>
   </section>
 
 <section class="mod" id="s4">
@@ -393,7 +399,15 @@ body.slim section.mod[data-tier="low"]{display:none}
   <span class="no">→ <b>错误</b>。<b>主键可以由多个字段共同组成，称为"复合主键"</b>（如"学号+课程号"共同作为选课表的主键）。<b>只要这组字段合起来能唯一标识一行，就可以作主键。</b></span></div>
 
   <div class="mem"><b>一句话对照记：</b><b>关系＝表、元组＝行、属性＝列、主键＝身份证号、外键＝指向别人的身份证号。</b></div>
-</section>
+
+<table style="margin-top:12px">
+    <tr><th style="width:120px">关系术语补充</th><th>含义</th></tr>
+    <tr><td><b>域</b></td><td>一个属性的<b>取值范围</b>（如"性别"的域只允许 男、女）</td></tr>
+    <tr><td><b>分量</b></td><td>元组中的<b>一个属性值</b>，即表中的一个单元格的内容</td></tr>
+    <tr><td><b>关系模式</b></td><td>对关系的结构描述，写作 <b>关系名(属性名1, 属性名2, …)</b>，标注表名与全部字段名</td></tr>
+    <tr><td><b>关键字（码）</b></td><td>能<b>唯一标识</b>一个元组的属性或属性组；一个关系中可以有多个关键字，从中选定的为主键</td></tr>
+  </table>
+  </section>
 
 <section class="mod" id="s5">
   <div class="mod-h">
@@ -430,6 +444,9 @@ body.slim section.mod[data-tier="low"]{display:none}
   </table>
 
   <div class="tip"><b>一句话分清：</b><b>选择</b>管<b>行</b>（挑记录）、<b>投影</b>管<b>列</b>（挑字段）、<b>连接</b>管<b>拼表</b>（按公共属性合并）。"只改元组个数、不改属性个数"的运算＝<b>交</b>（并、差也改行不改列）。</div>
+  
+<div class="tip"><b>运算前提与连接细分：</b>① 并、交、差运算要求两个关系的<b>关系模式完全相同</b>（列结构一致）；② <b>等值连接</b>：按指定的两列取值相等进行拼接，结果<b>不删除</b>重复同名列，列数＝两表列数之和；③ <b>自然连接</b>：是特殊的等值连接，自动按<b>同名属性</b>等值匹配，并<b>去掉重复的同名列</b>；④ 关系：<b>自然连接一定是等值连接，等值连接不一定是自然连接</b>。<br>
+  <b>判定技巧：</b>单表运算——行变少是选择、列变少是投影；两表运算——行数＝两表行数乘积是笛卡尔积，去掉重复同名列的是自然连接。</div>
   </section>
 
 <section class="mod" id="s6">
@@ -487,6 +504,15 @@ SELECT 姓名 FROM 学生 WHERE 成绩 > 90;</div>
 
   <div class="mem"><b>SQL＝结构化查询语言</b>，四类核心语句（增删改查）：<b>SELECT</b> 查询、<b>INSERT</b> 插入、<b>UPDATE</b> 更新、<b>DELETE</b> 删除。<br>
   <b>DBA</b>＝数据库管理员，负责建库、授权、备份与性能维护；<b>DBS</b>＝数据库系统（数据库＋DBMS＋应用程序＋人）。</div>
+  
+<div class="tip"><b>Access 2010 基础（考纲"了解"）：</b>数据库文件默认扩展名 <b>.ACCDB</b>；六大对象——<b>表</b>（最基础，所有对象都依托表）、<b>查询</b>、<b>窗体</b>、<b>报表</b>、<b>宏</b>、<b>模块</b>。<br>
+  <b>常用字段属性：</b>字段大小、格式、<b>输入掩码</b>、标题、默认值、<b>有效性规则</b>与有效性文本、必须（是否允许空值）、索引（无/有重复/无重复）。主键字段必须<b>不重复且不为空</b>，自动编号字段可作主键。<br>
+  <b>表间关系：</b>数据库工具→关系→添加表→把主表关联字段拖到从表对应字段→勾选<b>实施参照完整性</b>；例如学生表与成绩表通过学号建立<b>一对多</b>关系。</div>
+
+  <div class="tip"><b>Access 查询与 SQL：</b>① 查询分为<b>选择查询</b>（单表/多表）和<b>操作查询</b>（更新查询、生成表查询、追加查询、删除查询）；② SQL 大小写不敏感，约定关键词大写；③ DDL：<b>CREATE TABLE</b> 建表、<b>ALTER TABLE</b> 改表（ADD/ALTER/DROP）、<b>DROP TABLE</b> 删表、CREATE INDEX / DROP INDEX；④ DML：<b>INSERT</b> 插入、<b>DELETE FROM 表 WHERE 条件</b> 删除、<b>UPDATE 表 SET 字段=新值 WHERE 条件</b> 更新；省略 WHERE 会作用于全表；⑤ 查询：SELECT … FROM … WHERE … GROUP BY … HAVING … ORDER BY …（默认升序 ASC，降序 DESC）；<b>WHERE 对应选择运算</b>，<b>HAVING 只能跟在 GROUP BY 之后</b>对分组结果筛选。</div>
+
+  <div class="tip"><b>Access 表达式与函数：</b>算术运算符＋、－、＊、／、乘方、整除、<b>MOD（取余）</b>；关系运算符＝、＜、＞、<b>BETWEEN…AND</b>、<b>LIKE</b>（通配符 * 任意多个字符、? 单个字符）；逻辑运算符 NOT、AND、OR；字符串连接用 <b>&</b>。常用函数：DATE（当前日期）、YEAR、AVG、COUNT、SUM、MAX、MIN、<b>FIRST、LAST</b>。日期型常量在 Access 中要用 <b>#…#</b> 包裹。<br>
+  <b>数据库设计五步：</b>需求分析 → <b>概念设计</b>（产出 E-R 图）→ 逻辑设计（转为关系模型等）→ 物理设计 → 验证迭代。</div>
   </section>
 
 <section class="mod" id="s7">
@@ -519,7 +545,7 @@ SELECT 姓名 FROM 学生 WHERE 成绩 > 90;</div>
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#8a5a00,#b8860b)">★</div>
     <div>
-      <h2>本课必背 16 条</h2>
+      <h2>本课必背 24 条</h2>
       <span class="tag">进考场前扫一眼</span>
     </div>
   </div>
@@ -542,6 +568,14 @@ SELECT 姓名 FROM 学生 WHERE 成绩 > 90;</div>
     <tr><td class="c">14</td><td>完整性三类＝<b>实体完整性（主键非空不重）、参照完整性（外键有效）、用户定义完整性</b></td></tr>
     <tr><td class="c">15</td><td><b>笛卡尔积</b>＝列相加（M+N 列）、行相乘（i×j 行）；<b>自然连接</b>按公共属性等值再删重复列</td></tr>
 <tr><td class="c">16</td><td><b>NoSQL（非关系型数据库）</b>：不用二维表；代表有 <b>Redis、MongoDB、HBase、Neo4j</b>；是关系型数据库的补充</td></tr>
+<tr><td class="c">17</td><td>数据库系统阶段仍存在<b>少量冗余</b>（不是完全无冗余）；<b>DBMS 是数据库系统的核心</b>；数据处理＝收集、存储、加工、传播等活动的总和</td></tr>
+    <tr><td class="c">18</td><td><b>层次模型</b>：有且仅有一个根节点、其余节点有且仅有一个父节点（两个条件同时满足）；<b>网状模型</b>：多个无父节点或一个节点多个父节点（满足任一）</td></tr>
+    <tr><td class="c">19</td><td><b>关系模型四条规则</b>：同列数据类型相同；行列顺序可任意调换；单元格不可再分；任意两行不能完全相同（关系一定是二维表，二维表不一定是关系）</td></tr>
+    <tr><td class="c">20</td><td><b>域</b>＝属性取值范围；<b>分量</b>＝元组中的一个属性值；<b>关系模式</b>＝关系名(属性名1,…)；<b>关键字（码）</b>＝唯一标识元组的属性或属性组，一个关系可有多个关键字</td></tr>
+    <tr><td class="c">21</td><td>并、交、差要求两关系<b>模式完全相同</b>；<b>自然连接</b>是特殊的等值连接（去掉重复同名列）；自然连接一定是等值连接，等值连接不一定是自然连接</td></tr>
+    <tr><td class="c">22</td><td><b>Access 2010</b> 默认扩展名 <b>.ACCDB</b>；表是最基础对象（查询、窗体、报表、宏、模块都依托表）；字段属性含字段大小、格式、输入掩码、默认值、有效性规则/文本、必须、索引</td></tr>
+    <tr><td class="c">23</td><td><b>Access 查询</b>：选择查询＋操作查询（更新、生成表、追加、删除）；SQL：<b>GROUP BY</b> 分组、<b>HAVING</b> 分组后筛选（只能跟在 GROUP BY 后）、ORDER BY 默认升序（DESC 降序）</td></tr>
+    <tr><td class="c">24</td><td><b>Access 表达式</b>：MOD 取余、<b>&amp;</b> 连接字符串；函数 DATE、YEAR、AVG、COUNT、SUM、MAX、MIN、FIRST、LAST；<b>数据库设计五步</b>：需求分析→概念设计（E-R 图）→逻辑设计→物理设计→验证迭代</td></tr>
 
   </table>
 </section>
@@ -550,7 +584,7 @@ SELECT 姓名 FROM 学生 WHERE 成绩 > 90;</div>
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#22663a,#3f8a56)">✓</div>
     <div>
-      <h2>自测 19 题</h2>
+      <h2>自测 26 题</h2>
       <span class="tag">点题目看答案</span>
     </div>
   </div>
@@ -589,6 +623,17 @@ SELECT 姓名 FROM 学生 WHERE 成绩 > 90;</div>
   <div class="qa">
     <details><summary>18. 下列数据库中，属于非关系型数据库（NoSQL）的是（　）<br>A. MySQL　B. Oracle　C. MongoDB　D. SQL Server</summary><div class="ans"><b>答案：C。</b>解析：MongoDB 是文档型（非关系型）数据库；MySQL、Oracle、SQL Server 都是关系型数据库，用二维表存数据。</div></details>
     <details><summary>19. 非关系型数据库的英文缩写是 ______。</summary><div class="ans"><b>答案：NoSQL。</b>解析：NoSQL（Not Only SQL）指键值、文档、列族、图等非关系型数据库，代表有 Redis、MongoDB、HBase、Neo4j。</div></details>
+  </div>
+
+  <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>五、补充练习（7 题）</b></p>
+  <div class="qa">
+    <details><summary>20. Access 2010 数据库文件的默认扩展名是（　）<br>A. .MDB　B. .ACCDB　C. .XLSX　D. .DBF</summary><div class="ans"><b>答案：B。</b>解析：Access 2010 生成的数据库文件默认扩展名为 <b>.ACCDB</b>；早期 Access 2003 为 .MDB。.XLSX 是 Excel 工作簿，.DBF 是较早的数据库表文件。</div></details>
+    <details><summary>21. 在 Access 2010 的数据库对象中，所有其他对象都必须依托它才能创建的最基础对象是（　）<br>A. 表　B. 查询　C. 窗体　D. 报表</summary><div class="ans"><b>答案：A。</b>解析：<b>表</b>是数据库最基础的核心对象，数据都存放在表中；查询、窗体、报表等都要依托表来创建，没有表就不存在其他对象。</div></details>
+    <details><summary>22. 自然连接一定是等值连接，但等值连接不一定是自然连接。</summary><div class="ans"><b>答案：正确。</b>解析：自然连接是特殊的等值连接——它要求按<b>同名属性</b>取值相等进行连接，并去掉重复的同名列；等值连接可以按任意两列等值拼接，不要求列名相同，也不删除重复列，所以不一定是自然连接。</div></details>
+    <details><summary>23. SQL 查询中，用于对 GROUP BY 分组后的结果进行筛选的子句是（　）<br>A. WHERE　B. GROUP BY　C. HAVING　D. ORDER BY</summary><div class="ans"><b>答案：C。</b>解析：<b>WHERE</b> 在分组前筛选行；<b>GROUP BY</b> 按字段分组；<b>HAVING</b> 只能跟在 GROUP BY 之后，对分组后的结果筛选；<b>ORDER BY</b> 排序（默认升序，DESC 降序）。</div></details>
+    <details><summary>24. 数据库设计一般分为需求分析、______、逻辑设计、物理设计和验证迭代五个阶段。</summary><div class="ans"><b>答案：概念设计。</b>解析：数据库设计五步：需求分析 → <b>概念设计</b>（抽象实体、属性与联系，产出 E-R 图）→ 逻辑设计（转换为关系模型等）→ 物理设计（存储方式与存取规则）→ 验证迭代。</div></details>
+    <details><summary>25. 在 Access 表达式中，用于连接两个字符串的运算符是（　）<br>A. ＋　B. &amp;　C. ＊　D. MOD</summary><div class="ans"><b>答案：B。</b>解析：Access 中用 <b>&amp;</b> 连接字符串；MOD 是取余运算；＋、－、＊、／属于算术运算符。</div></details>
+    <details><summary>26. 下列属于 Access 2010 数据库对象的有（　）<br>A. 表　B. 查询　C. 窗体　D. 报表</summary><div class="ans"><b>答案：ABCD。</b>解析：Access 2010 的六大对象是<b>表、查询、窗体、报表、宏、模块</b>，四个选项都属于其中；表是最基础的对象，其他对象都依托表创建。</div></details>
   </div>
 
 <div class="btnrow">
