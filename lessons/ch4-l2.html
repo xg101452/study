@@ -218,8 +218,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <a href="#s5">⑤ 主要服务</a>
     <a href="#s6">⑥ 信息检索</a>
     <a href="#s7">易错清单</a>
-    <a href="#s8">必背 17 条</a>
-    <a href="#s9">自测 17 题</a>
+    <a href="#s8">必背 19 条</a>
+    <a href="#s9">自测 20 题</a>
   
     <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
@@ -408,6 +408,9 @@ www . scedu . gov . cn
   <b>记住"域名→IP"的方向：</b>DNS 做的是<b>域名解析</b>，即"<b>把域名翻译成 IP</b>"，不是反过来。</span></div>
 
   <div class="okbox"><b>三个"不一定"（判断题素材）：</b>①一个域名<b>可以</b>对应多个 IP（大型网站多台服务器）；②一个 IP <b>可以</b>对应多个域名（虚拟主机）；③域名与 IP <b>不是一一对应</b>。<b>凡是说"域名与 IP 一一对应"的，一律错。</b></div>
+
+  <div class="tip"><b>域名服务器（DNS 服务器）：</b>运行域名服务程序的主机，负责把<b>域名解析成 IP 地址</b>。我国互联网络的域名体系最高级为 <b>cn</b>（.com.cn、.edu.cn、.gov.cn 都归它管）。</div>
+  <div class="tip"><b>HTML 与 URL：</b><b>HTML</b>（超文本标记语言）是制作 <b>WWW 网页</b>的标记语言，网页文件扩展名为 <b>.htm / .html</b>；<b>URL（统一资源定位器）</b>的格式＝<b>通信协议://主机名/路径/文件名</b>。</div>
 </section>
 
 <section class="mod" id="s5">
@@ -533,7 +536,7 @@ www . scedu . gov . cn
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#8a5a00,#b8860b)">★</div>
     <div>
-      <h2>本课必背 17 条</h2>
+      <h2>本课必背 19 条</h2>
       <span class="tag">进考场前扫一眼</span>
     </div>
   </div>
@@ -557,6 +560,8 @@ www . scedu . gov . cn
       <tr><td class="c">15</td><td><b>ISP</b>＝互联网服务提供商；三阶段＝<b>ARPANET → 三级结构骨干网 → 多层次 ISP</b></td></tr>
     <tr><td class="c">16</td><td>同子网判断：两 IP <b>各与掩码按位与</b>，网络号相同即同网；255 照抄、0 清 0</td></tr>
     <tr><td class="c">17</td><td>接入五种＝<b>ADSL、有线电视、光纤、无线、共享</b>；有线电视<b>社区共享、人越多越慢</b></td></tr>
+<tr><td class="c">18</td><td><b>域名服务器（DNS 服务器）</b>把域名解析成 IP；我国域名体系最高级为 <b>cn</b></td></tr>
+    <tr><td class="c">19</td><td><b>HTML</b>＝超文本标记语言（做网页）；<b>URL 格式：通信协议://主机名/路径/文件名</b></td></tr>
 
   </table>
 </section>
@@ -565,7 +570,7 @@ www . scedu . gov . cn
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#22663a,#3f8a56)">✓</div>
     <div>
-      <h2>自测 17 题</h2>
+      <h2>自测 20 题</h2>
       <span class="tag">点题目看答案</span>
     </div>
   </div>
@@ -600,7 +605,14 @@ www . scedu . gov . cn
         <details><summary>17. Internet 的发展经历三个阶段：从 ARPANET 到三级结构的骨干网，再到多层次 ______ 结构。</summary><div class="ans"><b>答案：ISP（互联网服务提供商）。</b>解析：Internet 发展三阶段：ARPANET → 三级结构的 NSFNET 骨干网 → 多层次 <b>ISP</b> 结构（主干 ISP、地区 ISP、本地 ISP）。</div></details>
 </div>
 
-  <div class="btnrow">
+    <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>四、补充练习（3 题）</b></p>
+  <div class="qa">
+    <details><summary>18. 在 Internet 中，负责把域名转换成 IP 地址的是（　）<br>A. 交换机　B. 域名服务器（DNS 服务器）　C. 路由器　D. 集线器</summary><div class="ans"><b>答案：B。</b>解析：<b>域名服务器</b>运行域名服务程序，把域名解析为对应的 IP 地址；交换机、集线器负责局域网内转发，路由器负责选路。</div></details>
+    <details><summary>19. URL（统一资源定位器）的一般格式是：通信协议://______/路径/文件名。</summary><div class="ans"><b>答案：主机名。</b>解析：如 https://www.scedu.gov.cn/news/2026.html —— 协议（https）:// 主机名（www.scedu.gov.cn）/ 路径 / 文件名。</div></details>
+    <details><summary>20. HTML 是用来制作网页的超文本标记语言。</summary><div class="ans"><b>答案：正确。</b>解析：HTML（超文本标记语言）专门用于 WWW 超文本文件，网页文件的扩展名是 .htm 或 .html。</div></details>
+  </div>
+
+<div class="btnrow">
     <button class="btn" onclick="document.querySelectorAll('details').forEach(d=>d.open=true)">展开全部答案</button>
     <button class="btn" onclick="document.querySelectorAll('details').forEach(d=>d.open=false)">收起全部答案</button>
   </div>

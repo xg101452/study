@@ -218,8 +218,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <a href="#s5">⑤ 网络设备</a>
     <a href="#s6">⑥ 介质与带宽</a>
     <a href="#s7">易错清单</a>
-    <a href="#s8">必背 17 条</a>
-    <a href="#s9">自测 17 题</a>
+    <a href="#s8">必背 18 条</a>
+    <a href="#s9">自测 18 题</a>
   
     <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
@@ -497,11 +497,12 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><th style="width:120px">指标</th><th>含义</th><th style="width:26%">单位</th></tr>
     <tr><td><b>速率</b>（比特率）</td><td>数据<b>实际</b>传输的快慢</td><td>bps、Mbps（位/秒）</td></tr>
     <tr><td><b>带宽</b></td><td>链路<b>允许的最高</b>传输速率（上限）</td><td>与速率相同（位/秒）</td></tr>
+    <tr><td><b>吞吐量</b></td><td>单位时间内通过某个网络（或信道）的<b>实际</b>数据量</td><td>bps、B/s 等</td></tr>
   </table>
 
   <div class="mem"><b>两个例子记住换算：</b><br>
   100 Mbps 宽带 ≈ 100 ÷ 8 = <b>12.5 MB/s</b>；<b>8 Mbps ≈ 1 MB/s</b>。<br>
-  题干说"速率"是<b>实际速度</b>，说"带宽"是<b>最高速度</b>；<b>两者单位都是 bps，不是 B/s</b>。</div>
+  题干说"速率"是<b>实际速度</b>，说"带宽"是<b>最高速度</b>，说"吞吐量"是单位时间内<b>实际通过</b>的数据量；<b>三者单位都是 bps（或 B/s），注意 b 与 B 的 8 倍关系</b>。</div>
   </section>
 
 <section class="mod" id="s7">
@@ -537,7 +538,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#8a5a00,#b8860b)">★</div>
     <div>
-      <h2>本课必背 17 条</h2>
+      <h2>本课必背 18 条</h2>
       <span class="tag">进考场前扫一眼</span>
     </div>
   </div>
@@ -561,6 +562,7 @@ body.slim section.mod[data-tier="low"]{display:none}
       <tr><td class="c">15</td><td>逻辑组成＝<b>通信子网</b>（设备＋线路）＋<b>资源子网</b>（主机＋终端）</td></tr>
     <tr><td class="c">16</td><td>协议三要素＝<b>语义、语法、时序</b></td></tr>
     <tr><td class="c">17</td><td><b>速率</b>＝实际速度、<b>带宽</b>＝最高速度，单位都是 <b>bps</b>；<b>8 Mbps ≈ 1 MB/s</b></td></tr>
+<tr><td class="c">18</td><td><b>吞吐量</b>：单位时间内通过某个网络或信道的<b>实际</b>数据量</td></tr>
 
   </table>
 </section>
@@ -569,7 +571,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#22663a,#3f8a56)">✓</div>
     <div>
-      <h2>自测 17 题</h2>
+      <h2>自测 18 题</h2>
       <span class="tag">点题目看答案</span>
     </div>
   </div>
@@ -608,7 +610,12 @@ body.slim section.mod[data-tier="low"]{display:none}
     <details><summary>17. 计算机网络从逻辑功能上分为通信子网和 ______。</summary><div class="ans"><b>资源子网。</b>通信子网管转发传输，资源子网管提供资源与服务（2026 统考填空同源）。</div></details>
   </div>
 
-  <div class="btnrow">
+    <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>四、补充练习（1 题）</b></p>
+  <div class="qa">
+    <details><summary>18. 计算机网络的性能指标中，单位时间内通过某个网络或信道的实际数据量称为 ______。</summary><div class="ans"><b>答案：吞吐量。</b>解析：<b>速率</b>是数据传输的快慢，<b>带宽</b>是链路允许的最高传输速率（上限），<b>吞吐量</b>是单位时间内实际通过的数据量（往往小于带宽）。</div></details>
+  </div>
+
+<div class="btnrow">
     <button class="btn" onclick="document.querySelectorAll('details').forEach(d=>d.open=true)">展开全部答案</button>
     <button class="btn" onclick="document.querySelectorAll('details').forEach(d=>d.open=false)">收起全部答案</button>
   </div>

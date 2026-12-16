@@ -190,7 +190,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="wrap">
     <span class="kicker">2027 四川统招专升本 · 计算机基础 · 第三章第 4 课</span>
     <h1>Excel 公式与函数
-      <span class="light">运算符与优先级 ｜ 考纲 18 个函数 ｜ 参数顺序 ｜ VLOOKUP 四参数 ｜ 六种错误值</span>
+      <span class="light">运算符与优先级 ｜ 考纲 18 个函数 ｜ 参数顺序 ｜ VLOOKUP 四参数 ｜ 八种错误值</span>
     </h1>
     <p class="lead">这一课是全卷<b>最能稳定拿分</b>的一块：考纲把函数名字都列出来了，一共 18 个，一个不多一个不少。四川卷的 Excel 题几乎都在这 18 个里打转，考的不是"见过没见过"，而是<b>参数顺序对不对、边界条件想没想到</b>。</p>
 
@@ -218,8 +218,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <a href="#s5">⑤ 错误值对照</a>
     <a href="#s6">2026 真题</a>
     <a href="#s7">易错清单</a>
-    <a href="#s8">必背 15 条</a>
-    <a href="#s9">自测 29 题</a>
+    <a href="#s8">必背 16 条</a>
+    <a href="#s9">自测 31 题</a>
   
     <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
@@ -259,7 +259,7 @@ body.slim section.mod[data-tier="low"]{display:none}
       <td><b>SUM（含重叠区域算两次）</b>· <b>AVERAGE</b>· <b>COUNT / COUNTIF</b>· <b>SUMIF</b>· <b>IF</b>· <b>VLOOKUP 四参数</b>· <b>MID/LEFT/RIGHT</b>· <b>YEAR 超范围 → #NUM!</b>· 比较运算返回 TRUE/FALSE</td>
       <td>既要记参数顺序，也要会算结果</td></tr>
     <tr><td class="c"><span class="f f2">★★</span></td>
-      <td>运算符（算术、比较、文本 <b>&amp;</b>、引用）· 六种错误值含义 · RANK 的第三参数 · MOD 判奇偶</td>
+      <td>运算符（算术、比较、文本 <b>&amp;</b>、引用）· 八种错误值含义 · RANK 的第三参数 · MOD 判奇偶</td>
       <td>能对应、能解释</td></tr>
     <tr><td class="c"><span class="f f1">★</span></td>
       <td>MAX/MIN/ABS · IF 嵌套 · 函数嵌套时先算内层</td>
@@ -477,7 +477,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#1f6b4a,#35996d)">⑤</div>
     <div>
-      <h2>六种错误值：看报错就知道错在哪</h2>
+      <h2>八种错误值：看报错就知道错在哪</h2>
       <span class="tag"><span class="f f3">★★★</span>2026 单选第 11、12 题都在这张表附近</span>
     </div>
   </div>
@@ -491,6 +491,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>#NAME?</b></td><td><b>函数名拼错</b>或名称未定义</td><td>写成 <code>=SUMM(A1:A3)</code>；文本没加引号</td></tr>
     <tr><td><b>#N/A</b></td><td><b>找不到</b>匹配的值</td><td>VLOOKUP 精确匹配时查不到</td></tr>
     <tr><td><b>#NUM!</b></td><td>数值<b>无效或超出范围</b></td><td><code>=YEAR(20500502)</code>；开负数平方根</td></tr>
+    <tr><td><b>#####</b></td><td><b>列宽不够</b>放不下，或日期/时间公式的结果为<b>负值</b></td><td>数字太长显示成一串 <code>#</code>；两个日期相减为负数</td></tr>
+    <tr><td><b>#NULL!</b></td><td>两个<b>不相交的区域</b>使用了交叉引用（空格运算符）</td><td><code>=SUM(A1:A3 C1:C3)</code>，两区域无交集</td></tr>
   </table>
 
   <div class="qz"><span class="lb">真题</span><b>2025 · 单选 13（2 分）</b>　Excel 中出现 <code>#VALUE!</code> 错误，最可能的原因是（　）<br>
@@ -569,7 +571,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#8a5a00,#b8860b)">★</div>
     <div>
-      <h2>本课必背 15 条</h2>
+      <h2>本课必背 16 条</h2>
       <span class="tag">进考场前扫一眼</span>
     </div>
   </div>
@@ -591,6 +593,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td class="c">13</td><td>YEAR/MONTH/DAY 的参数必须是<b>合法日期</b>；超范围 → <b>#NUM!</b></td></tr>
     <tr><td class="c">14</td><td>MOD(被除数, 除数) 取余数；<b>MOD(n,2)=0</b> 为偶数</td></tr>
     <tr><td class="c">15</td><td>六种错误：<b>#DIV/0!（除零）、#VALUE!（类型错）、#REF!（引用已删）、#NAME?（函数名错）、#N/A（找不到）、#NUM!（数值超范围）</b></td></tr>
+<tr><td class="c">16</td><td><code>#####</code>＝<b>列宽不够</b>（或日期时间公式结果为负值）；<code>#NULL!</code>＝两个<b>不相交区域</b>交叉引用</td></tr>
   </table>
 </section>
 
@@ -598,7 +601,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#22663a,#3f8a56)">✓</div>
     <div>
-      <h2>自测 29 题</h2>
+      <h2>自测 31 题</h2>
       <span class="tag">点题目看答案</span>
     </div>
   </div>
@@ -666,7 +669,13 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
 
 
-  <div class="btnrow">
+    <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>补充练习（2 题）</b></p>
+  <div class="qa">
+    <details><summary>30. 在 Excel 中，某单元格显示出一串“#####”，最可能的原因是 ______。</summary><div class="ans"><b>答案：列宽不够。</b>解析：单元格里数字位数太多、列宽放不下时显示 #####，把列拉宽即可；另外日期/时间公式算出<b>负值</b>时也会显示 #####。</div></details>
+    <details><summary>31. 在 Excel 中，公式 <code>=SUM(A1:A3 C1:C3)</code> 返回 <code>#NULL!</code>，原因是（　）<br>A. 除数为零　B. 交叉引用的两个区域没有交集　C. 函数名拼错　D. 数值超出范围</summary><div class="ans"><b>答案：B。</b>解析：A1:A3 与 C1:C3 两个区域<b>不相交</b>，用空格做交叉引用找不到共同单元格，返回 <b>#NULL!</b>。A 对应 #DIV/0!，C 对应 #NAME?，D 对应 #NUM!。</div></details>
+  </div>
+
+<div class="btnrow">
     <button class="btn" onclick="document.querySelectorAll('details').forEach(d=>d.open=true)">展开全部答案</button>
     <button class="btn" onclick="document.querySelectorAll('details').forEach(d=>d.open=false)">收起全部答案</button>
   </div>

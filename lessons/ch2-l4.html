@@ -219,8 +219,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <a href="#s5">⑤ 文件管理</a>
     <a href="#s6">2026 真题</a>
     <a href="#s7">易错清单</a>
-    <a href="#s8">必背 17 条</a>
-    <a href="#s9">自测 18 题</a>
+    <a href="#s8">必背 19 条</a>
+    <a href="#s9">自测 20 题</a>
   
     <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
@@ -399,6 +399,15 @@ body.slim section.mod[data-tier="low"]{display:none}
   <span class="no">→ <b>错</b>。右键回收站 → 属性，可以按驱动器分别设置容量上限，超过上限时会提示或自动清除最旧的文件。</span></div>
 
   <div class="tip"><b>四个"管理器"别混：</b><b>任务管理器</b>（看进程、CPU / 内存占用、结束卡死程序，<b>Ctrl+Shift+Esc</b>）· <b>资源管理器</b>（管文件，<b>Win+E</b>）· <b>设备管理器</b>（管硬件与驱动）· <b>控制面板</b>（系统设置总入口，相当于手机的"设置"）。<br><b>磁盘三件事：</b><b>磁盘清理</b>＝删掉无用文件、<b>释放空间</b>；<b>碎片整理</b>＝把零散文件排整齐、<b>提升速度但不释放空间</b>；<b>磁盘查错</b>＝检查并修复磁盘错误。<b>格式化</b>＝划分磁道与扇区；<b>快速格式化</b>只能用于<b>已格式化过</b>的盘，且不做坏道检测。</div>
+
+  <table style="margin-top:12px">
+    <tr><th style="width:120px">对话框的类型</th><th>特点</th><th style="width:27%">典型例子</th></tr>
+    <tr><td><b>模式对话框</b></td><td>对话框打开后<b>主窗口被禁止操作</b>，必须先关闭（或确认）它才能回到主窗口</td><td>“另存为”“打开”“打印”</td></tr>
+    <tr><td><b>非模式对话框</b></td><td>对话框显示的同时，<b>仍可操作主窗口</b></td><td>“查找和替换”</td></tr>
+  </table>
+
+  <div class="tip"><b>记事本（Notepad）：</b>Windows 自带的<b>纯文本编辑器</b>，只能编辑文字、<b>不能设置格式</b>；默认扩展名是 <b>.txt</b>；体积小、启动快，常用来编辑源程序、配置文件或创建简单网页。<br>
+  <b>对比：写字板</b>能设置字体、段落等格式（可存为 .rtf）。<b>“记事本只能处理纯文本、没有格式”是常考判断题。</b></div>
   </section>
 
 <section class="mod" id="s5">
@@ -491,7 +500,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#8a5a00,#b8860b)">★</div>
     <div>
-      <h2>本课必背 17 条</h2>
+      <h2>本课必背 19 条</h2>
       <span class="tag">进考场前扫一眼</span>
     </div>
   </div>
@@ -515,6 +524,8 @@ body.slim section.mod[data-tier="low"]{display:none}
       <tr><td class="c">15</td><td>桌面＝<b>启动后显示的整个屏幕</b>；图标三类：<b>系统图标 · 快捷方式（.lnk，左下角小箭头）· 用户文件</b></td></tr>
     <tr><td class="c">16</td><td>对话框与窗口唯一共同点是<b>移动与关闭</b>；对话框<b>无菜单栏、尺寸固定</b>；<b>黑三角＝子菜单</b>，灰色＝不可用，"…"＝弹对话框</td></tr>
     <tr><td class="c">17</td><td>任务 / 资源 / 设备 / 控制面板四个管理器分工；<b>磁盘清理释放空间、碎片整理只提速</b>；文件 / 字节 / 扇区三种基本单位</td></tr>
+<tr><td class="c">18</td><td><b>模式对话框</b>：打开时主窗口不能操作，关闭后才能回到主窗口；<b>非模式对话框</b>：显示时仍可操作主窗口（如“查找和替换”）</td></tr>
+    <tr><td class="c">19</td><td><b>记事本</b>：Windows 自带的<b>纯文本</b>编辑器，默认扩展名 <b>.txt</b>，只能编辑文字、不能设置格式</td></tr>
 
   </table>
 </section>
@@ -523,7 +534,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#22663a,#3f8a56)">✓</div>
     <div>
-      <h2>自测 18 题</h2>
+      <h2>自测 20 题</h2>
       <span class="tag">点题目看答案</span>
     </div>
   </div>
@@ -561,7 +572,13 @@ body.slim section.mod[data-tier="low"]{display:none}
   <details><summary>18. 在 Windows 中，磁盘读写操作的最小单位是 ______。</summary><div class="ans"><b>扇区。</b>信息存储的基本单位是字节，操作系统管理信息的单位是文件，三者按场景区分。</div></details>
   </div>
 
-  <div class="btnrow">
+    <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>四、补充练习（2 题）</b></p>
+  <div class="qa">
+    <details><summary>19. 在 Windows 中，打开后必须关闭才能操作主窗口的对话框称为（　）<br>A. 非模式对话框　B. 模式对话框　C. 快捷菜单　D. 工具栏</summary><div class="ans"><b>答案：B。</b>解析：<b>模式对话框</b>打开时主窗口被禁止操作，必须先处理（关闭或确认）对话框；<b>非模式对话框</b>显示时仍能操作主窗口，如“查找和替换”。</div></details>
+    <details><summary>20. Windows 自带的纯文本编辑器是 ______，其默认扩展名是 ______。</summary><div class="ans"><b>答案：记事本；.txt。</b>解析：记事本只能编辑文字、不能设格式，保存为纯文本 .txt；能设置字体段落格式的是写字板（.rtf）。</div></details>
+  </div>
+
+<div class="btnrow">
     <button class="btn" onclick="document.querySelectorAll('details').forEach(d=>d.open=true)">展开全部答案</button>
     <button class="btn" onclick="document.querySelectorAll('details').forEach(d=>d.open=false)">收起全部答案</button>
   </div></section>

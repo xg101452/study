@@ -219,8 +219,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <a href="#s6">⑥ 六个程序概念</a>
     <a href="#s6b">⑥+ 算法设计策略</a>
     <a href="#s7">易错清单</a>
-    <a href="#s8">必背 17 条</a>
-    <a href="#s9">自测 17 题</a>
+    <a href="#s8">必背 18 条</a>
+    <a href="#s9">自测 20 题</a>
   
     <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
@@ -322,6 +322,17 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <div class="mem"><b>计算思维的定义与本质：</b>利用计算机科学的基本概念<b>求解问题、设计系统、理解人类行为</b>；本质是<b>抽象与自动化</b>。<br>
   <b>三大科学思维：理论思维、实验思维、计算思维</b>（现代科学的三大支柱，选择、填空常考）。</div>
+
+  <table style="margin-top:12px">
+    <tr><th style="width:190px">计算思维的特征（多选 / 简答）</th><th>要点</th></tr>
+    <tr><td>① 是<b>人的思维方式</b></td><td>人类求解问题的一条途径，<b>不是计算机的思维方式</b>；过程可以<b>由人执行，也可以由计算机执行</b></td></tr>
+    <tr><td>② 是<b>思想</b>，不是人造物</td><td>是求解问题过程中包含的思想（概念、方法），<b>不是人造的实物</b></td></tr>
+    <tr><td>③ <b>是概念化，不是程序化</b></td><td>不是教人按程序一步步操作，而是用概念和方法去解决问题</td></tr>
+    <tr><td>④ <b>是根本的，不是刻板的技能</b></td><td>是解决问题的根本能力，<b>不是死板的、机械的操作技能</b></td></tr>
+    <tr><td>⑤ <b>面向所有人、所有地方</b></td><td>不是计算机专业的人才需要</td></tr>
+  </table>
+
+  <div class="mem"><b>特征一句话串起来：</b>是人的思维（不是计算机的）→ 是思想（不是人造物）→ <b>概念化（不是程序化）</b> → 根本的（不是刻板技能）→ 面向所有人、所有地方。</div>
   </section>
 
 <section class="mod" id="s2">
@@ -568,7 +579,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#8a5a00,#b8860b)">★</div>
     <div>
-      <h2>本课必背 17 条</h2>
+      <h2>本课必背 18 条</h2>
       <span class="tag">进考场前扫一眼</span>
     </div>
   </div>
@@ -592,6 +603,7 @@ body.slim section.mod[data-tier="low"]{display:none}
       <tr><td class="c">15</td><td>计算思维四方法＝<b>分层、模式识别、流程建设、抽象化</b>；三大科学思维＝理论、实验、计算</td></tr>
     <tr><td class="c">16</td><td>流程图：起止<b>圆角矩形</b>、输入输出<b>平行四边形</b>、处理<b>矩形</b>、判断<b>菱形</b>（1 入 2 出，Y/N 成对）</td></tr>
     <tr><td class="c">17</td><td>设计策略＝<b>枚举、迭代（递推）、递归、分治、动态规划、贪心、回溯</b>；子问题独立＝分治，结果留存＝动态规划</td></tr>
+<tr><td class="c">18</td><td><b>计算思维的特征：</b><b>概念化（不是程序化）</b>、<b>根本的（不是刻板的技能）</b>、是思想（不是人造物）、是人的思维方式、面向所有人所有地方</td></tr>
 
   </table>
 </section>
@@ -600,7 +612,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#22663a,#3f8a56)">✓</div>
     <div>
-      <h2>自测 17 题</h2>
+      <h2>自测 20 题</h2>
       <span class="tag">点题目看答案</span>
     </div>
   </div>
@@ -635,7 +647,14 @@ body.slim section.mod[data-tier="low"]{display:none}
         <details><summary>17. 流程图中判断框应有 ______ 个出口（Y 与 N 各一个）。</summary><div class="ans"><b>答案：2。</b>解析：判断框是菱形，一个入口、<b>两个出口</b>（Y 与 N 各一个），这是条件分支的标志；处理框矩形为 1 个入出口。</div></details>
 </div>
 
-  <div class="btnrow">
+    <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>四、补充练习（3 题）</b></p>
+  <div class="qa">
+    <details><summary>18. 下列关于计算思维特征的说法，正确的是（　）<br>A. 计算思维就是程序化　B. 计算思维是概念化，不是程序化　C. 计算思维是刻板的技能　D. 计算思维只属于计算机专业的人</summary><div class="ans"><b>答案：B。</b>解析：计算思维是<b>概念化</b>而不是程序化——它教的是用概念和方法解决问题，不是按程序一步步操作。C 错在“刻板”，应是“根本的”。D 错：计算思维面向所有人、所有地方。</div></details>
+    <details><summary>19. 计算思维是计算机的思维方式，只能由计算机执行。</summary><div class="ans"><b>答案：错误。</b>解析：计算思维是<b>人的思维方式</b>，是人类求解问题的一条途径；求解过程可以<b>由人执行，也可以由计算机执行</b>。</div></details>
+    <details><summary>20. 计算思维是 ______，不是程序化；是根本的，不是 ______ 的技能。</summary><div class="ans"><b>答案：概念化；刻板。</b>解析：这是计算思维特征里最常考的两句，判断题常把“概念化”换成“程序化”、把“根本的”换成“刻板的”来设错。</div></details>
+  </div>
+
+<div class="btnrow">
     <button class="btn" onclick="document.querySelectorAll('details').forEach(d=>d.open=true)">展开全部答案</button>
     <button class="btn" onclick="document.querySelectorAll('details').forEach(d=>d.open=false)">收起全部答案</button>
   </div>

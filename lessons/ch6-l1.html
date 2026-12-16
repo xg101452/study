@@ -218,8 +218,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <a href="#s5">⑤ 三种运算</a>
     <a href="#s6">⑥ SQL 与常用 DBMS</a>
     <a href="#s7">易错清单</a>
-    <a href="#s8">必背 15 条</a>
-    <a href="#s9">自测 17 题</a>
+    <a href="#s8">必背 16 条</a>
+    <a href="#s9">自测 19 题</a>
   
     <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
@@ -482,6 +482,9 @@ SELECT 姓名 FROM 学生 WHERE 成绩 > 90;</div>
     <tr><td><b>DB2</b></td><td>IBM 大型商用，企业核心业务</td></tr>
   </table>
 
+  <div class="tip" style="margin-top:12px"><b>非关系型数据库（NoSQL）：</b>不用二维表组织数据，而采用<b>键值、文档、列族、图</b>等模型，适合<b>海量、高并发、结构不固定</b>的数据。代表：<b>Redis（键值）、MongoDB（文档）、HBase（列族）、Neo4j（图）</b>。<br>
+  <b>易错：</b>NoSQL 不是“没有 SQL”，也不是要取代关系型数据库——关系型数据库仍是主流，NoSQL 是补充。</div>
+
   <div class="mem"><b>SQL＝结构化查询语言</b>，四类核心语句（增删改查）：<b>SELECT</b> 查询、<b>INSERT</b> 插入、<b>UPDATE</b> 更新、<b>DELETE</b> 删除。<br>
   <b>DBA</b>＝数据库管理员，负责建库、授权、备份与性能维护；<b>DBS</b>＝数据库系统（数据库＋DBMS＋应用程序＋人）。</div>
   </section>
@@ -516,7 +519,7 @@ SELECT 姓名 FROM 学生 WHERE 成绩 > 90;</div>
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#8a5a00,#b8860b)">★</div>
     <div>
-      <h2>本课必背 15 条</h2>
+      <h2>本课必背 16 条</h2>
       <span class="tag">进考场前扫一眼</span>
     </div>
   </div>
@@ -538,6 +541,7 @@ SELECT 姓名 FROM 学生 WHERE 成绩 > 90;</div>
       <tr><td class="c">13</td><td>数据模型三层＝<b>概念模型（E-R 图）、逻辑模型、物理模型</b>；逻辑模型含层次、网状、<b>关系</b></td></tr>
     <tr><td class="c">14</td><td>完整性三类＝<b>实体完整性（主键非空不重）、参照完整性（外键有效）、用户定义完整性</b></td></tr>
     <tr><td class="c">15</td><td><b>笛卡尔积</b>＝列相加（M+N 列）、行相乘（i×j 行）；<b>自然连接</b>按公共属性等值再删重复列</td></tr>
+<tr><td class="c">16</td><td><b>NoSQL（非关系型数据库）</b>：不用二维表；代表有 <b>Redis、MongoDB、HBase、Neo4j</b>；是关系型数据库的补充</td></tr>
 
   </table>
 </section>
@@ -546,7 +550,7 @@ SELECT 姓名 FROM 学生 WHERE 成绩 > 90;</div>
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#22663a,#3f8a56)">✓</div>
     <div>
-      <h2>自测 17 题</h2>
+      <h2>自测 19 题</h2>
       <span class="tag">点题目看答案</span>
     </div>
   </div>
@@ -581,7 +585,13 @@ SELECT 姓名 FROM 学生 WHERE 成绩 > 90;</div>
         <details><summary>17. 关系运算中，只保留两张表中都有的记录，且属性个数不变的运算是 ______。</summary><div class="ans"><b>答案：交。</b>解析：关系运算中，<b>交</b>（R∩S）只保留两表共有的元组，表的列数（属性个数）不变；并、差也是只对行操作；连接会增加属性列。</div></details>
 </div>
 
-  <div class="btnrow">
+    <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>四、补充练习（2 题）</b></p>
+  <div class="qa">
+    <details><summary>18. 下列数据库中，属于非关系型数据库（NoSQL）的是（　）<br>A. MySQL　B. Oracle　C. MongoDB　D. SQL Server</summary><div class="ans"><b>答案：C。</b>解析：MongoDB 是文档型（非关系型）数据库；MySQL、Oracle、SQL Server 都是关系型数据库，用二维表存数据。</div></details>
+    <details><summary>19. 非关系型数据库的英文缩写是 ______。</summary><div class="ans"><b>答案：NoSQL。</b>解析：NoSQL（Not Only SQL）指键值、文档、列族、图等非关系型数据库，代表有 Redis、MongoDB、HBase、Neo4j。</div></details>
+  </div>
+
+<div class="btnrow">
     <button class="btn" onclick="document.querySelectorAll('details').forEach(d=>d.open=true)">展开全部答案</button>
     <button class="btn" onclick="document.querySelectorAll('details').forEach(d=>d.open=false)">收起全部答案</button>
   </div>
