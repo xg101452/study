@@ -534,21 +534,21 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <p style="font-size:13.5px;color:var(--ink2);margin:0 0 6px"><b>一、判断题（6 题）</b></p>
   <div class="qa">
-    <details><summary>1. 矢量图放大后边缘会出现马赛克。</summary><div class="ans"><b>错误。</b>矢量图由数学公式描述，放大不失真。</div></details>
-    <details><summary>2. JPEG 采用有损压缩，其压缩比高于 BMP。</summary><div class="ans"><b>正确。</b>BMP 基本不压缩。</div></details>
-    <details><summary>3. MIDI 文件是通过对声音采样、量化后得到的。</summary><div class="ans"><b>错误。</b>MIDI 记录的是演奏指令，不是波形采样。</div></details>
-    <details><summary>4. 音频的采样频率越高，音质越好，数据量也越大。</summary><div class="ans"><b>正确。</b></div></details>
-    <details><summary>5. 流媒体必须把整个文件下载完才能播放。</summary><div class="ans"><b>错误。</b>流媒体边下载边播放。</div></details>
+    <details><summary>1. 矢量图放大后边缘会出现马赛克。</summary><div class="ans"><b>答案：错误。</b>解析：矢量图用数学公式（直线、曲线、圆等）描述图形，放大后不会出现马赛克；位图由像素点阵组成，放大会失真、出现锯齿或马赛克。</div></details>
+    <details><summary>2. JPEG 采用有损压缩，其压缩比高于 BMP。</summary><div class="ans"><b>答案：正确。</b>解析：JPEG 采用<b>有损压缩</b>，压缩比高、文件小；BMP 是位图格式，基本不压缩，文件很大。</div></details>
+    <details><summary>3. MIDI 文件是通过对声音采样、量化后得到的。</summary><div class="ans"><b>答案：错误。</b>解析：MIDI 记录的是乐器的演奏指令（音高、音色、时值等），不记录声音波形，所以文件极小；经过采样、量化得到的是 WAV 等波形音频文件。</div></details>
+    <details><summary>4. 音频的采样频率越高，音质越好，数据量也越大。</summary><div class="ans"><b>答案：正确。</b>解析：采样频率越高，每秒取的样本点越多，声音还原越逼真、音质越好，但数据量也成倍增大（数据量＝采样频率×量化位数×声道数×时间/8）。</div></details>
+    <details><summary>5. 流媒体必须把整个文件下载完才能播放。</summary><div class="ans"><b>答案：错误。</b>解析：流媒体技术的特点是“<b>边下载边播放</b>”，不必等整个文件下载完，所以能在网上实时收听、收看。</div></details>
   </div>
 
       <details><summary>6. GIF 采用有损压缩，因此不适合保存线条图形。</summary><div class="ans"><b>错误。</b>GIF 是<b>无损压缩</b>，但最多只有 <b>256 色</b>，色彩层次丰富的照片才不适合用它；动画与简单图形正是它的强项。</div></details>
 
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>二、单项选择题（5 题）</b></p>
   <div class="qa">
-    <details><summary>7. 下列属于矢量图格式的是（　）<br>A. BMP　B. JPG　C. WMF　D. GIF</summary><div class="ans"><b>C。</b>2025 单选第 4 题原题。</div></details>
+    <details><summary>7. 下列属于矢量图格式的是（　）<br>A. BMP　B. JPG　C. WMF　D. GIF</summary><div class="ans"><b>答案：C。</b>解析：<b>WMF</b> 是矢量图格式（Windows 图元文件）；BMP、JPG、GIF 都是位图格式。2025 年单选第 4 题原题。</div></details>
     <details><summary>8. 一幅 160×160、24 位色的图像，未压缩的数据量约为（　）<br>A. 25KB　B. 75KB　C. 150KB　D. 600KB</summary><div class="ans"><b>B。</b>160×160×24÷8 = 76 800 B ≈ 75KB（2025 单选第 20 题）。</div></details>
-    <details><summary>9. 数字音频的数字化过程依次为（　）<br>A. 量化→采样→编码　B. 采样→量化→编码　C. 编码→采样→量化　D. 采样→编码→量化</summary><div class="ans"><b>B。</b>先按时间取点，再把幅度分级，最后转成二进制。</div></details>
-    <details><summary>10. 24 位真彩色能表示的颜色数约为（　）<br>A. 256 种　B. 1024 种　C. 1677 万种　D. 10 亿种</summary><div class="ans"><b>C。</b>2<sup>24</sup> ≈ 1677 万。</div></details>
+    <details><summary>9. 数字音频的数字化过程依次为（　）<br>A. 量化→采样→编码　B. 采样→量化→编码　C. 编码→采样→量化　D. 采样→编码→量化</summary><div class="ans"><b>答案：B。</b>解析：声音数字化三步：先<b>采样</b>（按时间间隔取点）、再<b>量化</b>（把幅度分级取整）、最后<b>编码</b>（转成二进制）。</div></details>
+    <details><summary>10. 24 位真彩色能表示的颜色数约为（　）<br>A. 256 种　B. 1024 种　C. 1677 万种　D. 10 亿种</summary><div class="ans"><b>答案：C。</b>解析：24 位真彩色即每个像素用 24 位表示，颜色数＝2²⁴＝16 777 216 种，约 1677 万种。</div></details>
   </div>
 
       <details><summary>11. 商品上的条形码属于（　）<br>A. 感觉媒体　B. 表示媒体　C. 表现媒体　D. 存储媒体</summary><div class="ans"><b>B。</b>条形码是把商品信息编制成的<b>编码</b>，属表示媒体；显示器、打印机是表现媒体，U 盘、硬盘是存储媒体。</div></details>

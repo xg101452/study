@@ -573,31 +573,31 @@ www . scedu . gov . cn
 
   <p style="font-size:13.5px;color:var(--ink2);margin:0 0 6px"><b>一、判断题（6 题）</b></p>
   <div class="qa">
-    <details><summary>1. Internet 的前身是 ARPANET。</summary><div class="ans"><b>正确。</b>1969 年建立，最初 4 个节点。</div></details>
+    <details><summary>1. Internet 的前身是 ARPANET。</summary><div class="ans"><b>答案：正确。</b>解析：1969 年美国 ARPANET（阿帕网）建立，最初只有 4 个节点，是 Internet 的前身；后来在 TCP/IP 协议的基础上发展为今天的 Internet。</div></details>
     <details><summary>2. IPv4 地址由 64 位二进制数组成。</summary><div class="ans"><b>错误。</b>IPv4 是 <b>32 位</b>，IPv6 才是 128 位。</div></details>
-    <details><summary>3. 一个 C 类网络最多可容纳 254 台主机。</summary><div class="ans"><b>正确。</b>2⁸−2＝254（2026 单选 17）。</div></details>
-    <details><summary>4. DNS 的作用是把 IP 地址转换为域名。</summary><div class="ans"><b>错误。</b>是<b>域名→IP</b>。</div></details>
-    <details><summary>5. 访问网站既可用域名，也可直接用 IP 地址。</summary><div class="ans"><b>正确。</b>2025 判断第 26 题。</div></details>
+    <details><summary>3. 一个 C 类网络最多可容纳 254 台主机。</summary><div class="ans"><b>答案：正确。</b>解析：C 类地址主机号占 8 位，共 2⁸＝256 个组合，其中全 0 是网络地址、全 1 是广播地址，不能分配给主机，可用主机数＝256−2＝<b>254</b>。</div></details>
+    <details><summary>4. DNS 的作用是把 IP 地址转换为域名。</summary><div class="ans"><b>答案：错误。</b>解析：DNS（域名系统）把<b>域名解析成 IP 地址</b>（方便人记忆的名称→计算机用的地址）；反向的把 IP 转成域名叫反向解析，不是常规用途。</div></details>
+    <details><summary>5. 访问网站既可用域名，也可直接用 IP 地址。</summary><div class="ans"><b>答案：正确。</b>解析：域名只是为了方便人记忆，网络实际按 IP 地址寻址，所以浏览器直接输入 IP（如 110.242.68.66）也能打开网站。2025 年判断第 26 题原题。</div></details>
         <details><summary>6. 判断两个 IP 是否在同一子网，只需比较第一段数字是否相同。</summary><div class="ans"><b>错。</b>要把两个 IP <b>分别与子网掩码按位与</b>得到网络号，<b>网络号相同</b>才是同一子网。</div></details>
 </div>
 
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>二、单项选择题（6 题）</b></p>
   <div class="qa">
-    <details><summary>7. 一个 C 类 IP 地址段最多可容纳的主机数是（　）<br>A. 256　B. 255　C. 254　D. 128</summary><div class="ans"><b>C。</b>2026 单选第 17 题原题。</div></details>
-    <details><summary>8. 测试与目标主机是否连通的命令是（　）<br>A. ftp　B. ping　C. telnet　D. http</summary><div class="ans"><b>B。</b>2025 单选第 14 题原题。</div></details>
+    <details><summary>7. 一个 C 类 IP 地址段最多可容纳的主机数是（　）<br>A. 256　B. 255　C. 254　D. 128</summary><div class="ans"><b>答案：C。</b>解析：C 类网络掩码 255.255.255.0，主机位 8 位：2⁸＝256 个地址，全 0 网络地址、全 1 广播地址不可用，所以最多 256−2＝<b>254</b> 台主机。2026 年单选第 17 题原题。</div></details>
+    <details><summary>8. 测试与目标主机是否连通的命令是（　）<br>A. ftp　B. ping　C. telnet　D. http</summary><div class="ans"><b>答案：B。</b>解析：<b>ping</b> 命令发送 ICMP 回送请求、测试两台主机是否连通；ftp 用于文件传输，telnet 用于远程登录，http 是网页协议。2025 年单选第 14 题原题。</div></details>
     <details><summary>9. 下列 IP 地址中属于 B 类的是（　）<br>A. 10.1.2.3　B. 172.16.5.4　C. 192.168.1.1　D. 224.0.0.1</summary><div class="ans"><b>B。</b>A 是 A 类，C 是 C 类，D 是 D 类组播。</div></details>
-    <details><summary>10. 发送电子邮件使用的协议是（　）<br>A. POP3　B. SMTP　C. FTP　D. HTTP</summary><div class="ans"><b>B。</b>"S" 即 Send。</div></details>
-    <details><summary>11. 下列顶级域名中表示教育机构的是（　）<br>A. .com　B. .gov　C. .edu　D. .org</summary><div class="ans"><b>C。</b></div></details>
+    <details><summary>10. 发送电子邮件使用的协议是（　）<br>A. POP3　B. SMTP　C. FTP　D. HTTP</summary><div class="ans"><b>答案：B。</b>解析：<b>SMTP</b>（简单邮件传输协议）负责“发送”邮件；POP3/IMAP 负责“接收”邮件。记法：SMTP 中的 S 即 Send。</div></details>
+    <details><summary>11. 下列顶级域名中表示教育机构的是（　）<br>A. .com　B. .gov　C. .edu　D. .org</summary><div class="ans"><b>答案：C。</b>解析：常见顶级域名：.com 商业机构、.gov 政府部门、.edu 教育机构、.org 非营利组织、.net 网络服务机构、.cn 中国。</div></details>
         <details><summary>12. 下列接入方式中，带宽由社区共享、用户越多速度越慢的是（　）<br>A. ADSL　B. 有线电视接入　C. 光纤接入　D. 无线接入</summary><div class="ans"><b>B。</b>有线电视接入用同轴电缆，一个片区共享带宽，人越多分到的越少。</div></details>
 </div>
 
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>三、填空题（5 题）</b></p>
   <div class="qa">
-    <details><summary>13. IPv4 地址长度为 ______ 位。</summary><div class="ans"><b>32</b>。</div></details>
-    <details><summary>14. 一个 B 类网络最多可容纳 ______ 台主机。</summary><div class="ans"><b>65 534</b>（2¹⁶−2）。</div></details>
-    <details><summary>15. 域名解析服务使用的协议是 ______。</summary><div class="ans"><b>DNS</b>。</div></details>
-    <details><summary>16. 本机回环地址是 ______。</summary><div class="ans"><b>127.0.0.1</b>。</div></details>
-        <details><summary>17. Internet 的发展经历三个阶段：从 ARPANET 到三级结构的骨干网，再到多层次 ______ 结构。</summary><div class="ans"><b>ISP</b>（互联网服务提供商）。</div></details>
+    <details><summary>13. IPv4 地址长度为 ______ 位。</summary><div class="ans"><b>答案：32。</b>解析：IPv4 地址共 32 位二进制，写成 4 段十进制（点分十进制），每段 8 位、取值范围 0～255；IPv6 地址为 128 位。</div></details>
+    <details><summary>14. 一个 B 类网络最多可容纳 ______ 台主机。</summary><div class="ans"><b>答案：65 534。</b>解析：B 类网络掩码 255.255.0.0，主机号占 16 位：2¹⁶−2＝65536−2＝<b>65 534</b> 台（减去全 0 网络地址和全 1 广播地址）。</div></details>
+    <details><summary>15. 域名解析服务使用的协议是 ______。</summary><div class="ans"><b>答案：DNS。</b>解析：域名解析协议是 <b>DNS</b>（Domain Name System），作用是把域名转换为对应的 IP 地址。</div></details>
+    <details><summary>16. 本机回环地址是 ______。</summary><div class="ans"><b>答案：127.0.0.1。</b>解析：127.0.0.1 是本机回环地址（localhost），发送到该地址的数据不经过网络，直接回到本机，常用于测试本机网络协议是否正常。</div></details>
+        <details><summary>17. Internet 的发展经历三个阶段：从 ARPANET 到三级结构的骨干网，再到多层次 ______ 结构。</summary><div class="ans"><b>答案：ISP（互联网服务提供商）。</b>解析：Internet 发展三阶段：ARPANET → 三级结构的 NSFNET 骨干网 → 多层次 <b>ISP</b> 结构（主干 ISP、地区 ISP、本地 ISP）。</div></details>
 </div>
 
   <div class="btnrow">

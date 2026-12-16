@@ -567,26 +567,26 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <p style="font-size:13.5px;color:var(--ink2);margin:0 0 6px"><b>一、判断题（5 题）</b></p>
   <div class="qa">
-    <details><summary>1. 饼图可以同时表示两个数据系列。</summary><div class="ans"><b>错误。</b>饼图只能表示一个数据系列。</div></details>
-    <details><summary>2. 修改工作表中的数据后，由该区域生成的图表会自动更新。</summary><div class="ans"><b>正确。</b>图表与数据源是链接关系。</div></details>
-    <details><summary>3. 筛选会把不符合条件的记录从工作表中删除。</summary><div class="ans"><b>错误。</b>只是隐藏，取消筛选即可恢复。</div></details>
-    <details><summary>4. 分类汇总前必须先按分类字段排序。</summary><div class="ans"><b>正确。</b>否则同类记录不连续。</div></details>
-    <details><summary>5. 冻结窗格后，被冻结区域的数据无法修改。</summary><div class="ans"><b>错误。</b>冻结只是滚动时固定显示。</div></details>
+    <details><summary>1. 饼图可以同时表示两个数据系列。</summary><div class="ans"><b>答案：错误。</b>解析：饼图只能表示<b>一个</b>数据系列（显示各部分占整体的比例）；多个系列可用圆环图、柱形图或条形图。</div></details>
+    <details><summary>2. 修改工作表中的数据后，由该区域生成的图表会自动更新。</summary><div class="ans"><b>答案：正确。</b>解析：图表与数据源是链接关系，修改工作表中的数据后，由该区域生成的图表会<b>自动更新</b>。</div></details>
+    <details><summary>3. 筛选会把不符合条件的记录从工作表中删除。</summary><div class="ans"><b>答案：错误。</b>解析：筛选只是把不符合条件的行<b>隐藏</b>起来，数据仍然存在；取消筛选即可重新显示，并不会删除记录。</div></details>
+    <details><summary>4. 分类汇总前必须先按分类字段排序。</summary><div class="ans"><b>答案：正确。</b>解析：分类汇总要求同一类的记录必须连在一起，所以汇总前必须先对<b>分类字段排序</b>，否则同一类会被拆成好几段分别汇总。</div></details>
+    <details><summary>5. 冻结窗格后，被冻结区域的数据无法修改。</summary><div class="ans"><b>答案：错误。</b>解析：冻结窗格只是把行或列“固定”在窗口上，滚动时不移动、方便对照看表头，单元格数据照常可以修改。</div></details>
   </div>
 
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>二、单项选择题（5 题）</b></p>
   <div class="qa">
-    <details><summary>6. 要反映某产品近五年的销量变化趋势，最合适的图表是（　）<br>A. 饼图　B. 柱形图　C. 折线图　D. 散点图</summary><div class="ans"><b>C。</b>趋势用折线图。</div></details>
-    <details><summary>7. 要显示各科成绩占总分的比例，最合适的图表是（　）<br>A. 饼图　B. 折线图　C. 雷达图　D. 面积图</summary><div class="ans"><b>A。</b></div></details>
-    <details><summary>8. 要按"班级"分组统计各科总分并给出总计，应使用（　）<br>A. 排序　B. 筛选　C. 分类汇总　D. 条件格式</summary><div class="ans"><b>C。</b>先按班级排序，再分类汇总。</div></details>
+    <details><summary>6. 要反映某产品近五年的销量变化趋势，最合适的图表是（　）<br>A. 饼图　B. 柱形图　C. 折线图　D. 散点图</summary><div class="ans"><b>答案：C。</b>解析：折线图最适合表现随时间变化的<b>趋势</b>（如近五年销量走势）；饼图看占比，柱形图比大小，散点图看相关关系。</div></details>
+    <details><summary>7. 要显示各科成绩占总分的比例，最合适的图表是（　）<br>A. 饼图　B. 折线图　C. 雷达图　D. 面积图</summary><div class="ans"><b>答案：A。</b>解析：显示各部分占整体的比例，最合适的是<b>饼图</b>；它只适合一个数据系列，且类别不能太多。</div></details>
+    <details><summary>8. 要按"班级"分组统计各科总分并给出总计，应使用（　）<br>A. 排序　B. 筛选　C. 分类汇总　D. 条件格式</summary><div class="ans"><b>答案：C。</b>解析：按“班级”分组并给出各组小计和总计，用<b>分类汇总</b>：先按班级排序，再用数据→分类汇总，分类字段选“班级”，汇总方式选“求和”。</div></details>
     <details><summary>9. 只显示"1 班"且"总分 600 以上"的学生，最合适的做法是（　）<br>A. 排序　B. 高级筛选　C. 分类汇总　D. 冻结窗格</summary><div class="ans"><b>B。</b>两个条件需"与"关系，用高级筛选（同一行写两个条件）。</div></details>
-    <details><summary>10. 长表格打印时希望每页都出现表头，应设置（　）<br>A. 打印区域　B. 顶端标题行　C. 冻结窗格　D. 页边距</summary><div class="ans"><b>B。</b></div></details>
+    <details><summary>10. 长表格打印时希望每页都出现表头，应设置（　）<br>A. 打印区域　B. 顶端标题行　C. 冻结窗格　D. 页边距</summary><div class="ans"><b>答案：B。</b>解析：在“页面布局 → 打印标题”中设置<b>顶端标题行</b>（如 $1:$1），长表格打印时每页都会重复显示表头；左侧重复用“左端标题列”。</div></details>
   </div>
 
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>三、填空与简答（4 题）</b></p>
   <div class="qa">
-    <details><summary>11. 分类汇总前必须先对分类字段进行 ______。</summary><div class="ans"><b>排序</b>。</div></details>
-    <details><summary>12. 在高级筛选中，条件写在同一行表示 ______ 关系。</summary><div class="ans"><b>与</b>（同时满足）。</div></details>
+    <details><summary>11. 分类汇总前必须先对分类字段进行 ______。</summary><div class="ans"><b>答案：排序。</b>解析：分类汇总前必须先按分类字段<b>排序</b>，保证同一类别的记录连续排列。</div></details>
+    <details><summary>12. 在高级筛选中，条件写在同一行表示 ______ 关系。</summary><div class="ans"><b>答案：与（同时满足）。</b>解析：高级筛选中，写在同一行的多个条件之间是“与”关系（同时满足），写在不同行则是“或”关系（满足其一即可）。</div></details>
     <details><summary>13. 简述分类汇总的操作步骤。</summary><div class="ans"><b>参考答案：</b>①选中数据区内任一单元格；②按<b>分类字段</b>（如班级）<b>排序</b>，使同类记录集中；③打开"数据→分类汇总"，设置<b>分类字段、汇总方式、选定汇总项</b>；④确定后生成分组小计与总计，可通过分级显示折叠查看。</div></details>
     <details><summary>14. 简述 Excel 中排序与筛选的区别。</summary><div class="ans"><b>参考答案：</b>①<b>排序</b>按指定关键字重新<b>排列所有记录的位置</b>，记录数量不变；②<b>筛选</b>只<b>显示满足条件的记录</b>，其余记录被隐藏但并未删除，取消筛选后恢复；③排序可设多个关键字与自定义序列，筛选分自动筛选与高级筛选。</div></details>
   </div>
@@ -594,27 +594,27 @@ body.slim section.mod[data-tier="low"]{display:none}
   <p style="font-size:13.5px;color:var(--ink2);margin:18px 0 6px"><b>补充题（按课程逐集精讲与四川考向新增 14 题）</b></p>
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>一、判断题（4 题）</b></p>
   <div class="qa">
-    <details><summary>15. 分类汇总时可以同时选择两个分类字段。</summary><div class="ans"><b>错误。</b>分类字段<b>只能选 1 个</b>。</div></details>
-    <details><summary>16. 分类汇总的汇总方式一次只能选一种，但汇总项可以多选。</summary><div class="ans"><b>正确。</b>“分类字段单、汇总方式单、汇总项多”是必背口诀。</div></details>
+    <details><summary>15. 分类汇总时可以同时选择两个分类字段。</summary><div class="ans"><b>答案：错误。</b>解析：分类汇总的“分类字段”一次只能选<b>一个</b>；要按多个字段分层汇总，需反复做多次分类汇总（且要取消“替换当前分类汇总”）。</div></details>
+    <details><summary>16. 分类汇总的汇总方式一次只能选一种，但汇总项可以多选。</summary><div class="ans"><b>答案：正确。</b>解析：分类汇总的“分类字段”单选、“汇总方式”单选（求和/平均/计数等）、“选定汇总项”可多选。口诀：分类字段单、汇总方式单、汇总项多。</div></details>
     <details><summary>17. 保护工作簿后，工作表中的单元格内容也不能修改。</summary><div class="ans"><b>错误。</b>保护工作簿只锁<b>结构</b>（增删/移动/重命名工作表），<b>不限制单元格内容</b>；锁内容要用保护工作表。</div></details>
-    <details><summary>18. 圆环图和饼图一样，只能表示一个数据系列。</summary><div class="ans"><b>错误。</b>饼图只能一个系列，<b>圆环图可以多个</b>。</div></details>
+    <details><summary>18. 圆环图和饼图一样，只能表示一个数据系列。</summary><div class="ans"><b>答案：错误。</b>解析：饼图只能表示一个数据系列，而<b>圆环图可以表示多个数据系列</b>（每环一个系列），这是两者的重要区别。</div></details>
   </div>
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>二、单项选择题（4 题）</b></p>
   <div class="qa">
-    <details><summary>19. Excel 2010 自定义排序最多支持的关键字个数是（　）<br>A. 3　B. 16　C. 64　D. 无限制</summary><div class="ans"><b>C。</b>Word 表格排序才是最多 3 个关键字，别混。</div></details>
-    <details><summary>20. 分类汇总后只想显示“各分类汇总＋总计”，应切换到（　）<br>A. 视图 1　B. 视图 2　C. 视图 3　D. 大纲视图</summary><div class="ans"><b>B。</b>1 只总计，2 汇总＋总计，3 全部明细。</div></details>
-    <details><summary>21. 高级筛选中写在<b>同一行</b>的多个条件表示（　）<br>A. 或　B. 与　C. 非　D. 异或</summary><div class="ans"><b>B。</b>同行＝与（同时满足），不同行＝或（满足其一）。</div></details>
-    <details><summary>22. 要拖动、插入、删除分页符，应切换到（　）<br>A. 普通视图　B. 分页预览　C. 全屏显示　D. 阅读视图</summary><div class="ans"><b>B。</b>视图 → 分页预览。</div></details>
+    <details><summary>19. Excel 2010 自定义排序最多支持的关键字个数是（　）<br>A. 3　B. 16　C. 64　D. 无限制</summary><div class="ans"><b>答案：C。</b>解析：Excel 自定义排序最多可设 <b>64</b> 个关键字；Word 表格排序才是最多 3 个关键字，别混。</div></details>
+    <details><summary>20. 分类汇总后只想显示“各分类汇总＋总计”，应切换到（　）<br>A. 视图 1　B. 视图 2　C. 视图 3　D. 大纲视图</summary><div class="ans"><b>答案：B。</b>解析：分类汇总后的分级显示按钮：1＝只显示总计，2＝显示各分类汇总＋总计，3＝显示全部明细。</div></details>
+    <details><summary>21. 高级筛选中写在<b>同一行</b>的多个条件表示（　）<br>A. 或　B. 与　C. 非　D. 异或</summary><div class="ans"><b>答案：B。</b>解析：高级筛选条件区中，同一行写多个条件表示“<b>与</b>”（必须同时满足）；不同行表示“或”（满足其中一行即可）。</div></details>
+    <details><summary>22. 要拖动、插入、删除分页符，应切换到（　）<br>A. 普通视图　B. 分页预览　C. 全屏显示　D. 阅读视图</summary><div class="ans"><b>答案：B。</b>解析：分页符只能在<b>分页预览</b>视图（视图→分页预览）中拖动、插入、删除；普通视图只能插入分页符，不能拖动。</div></details>
   </div>
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>三、多项选择题（2 题）</b></p>
   <div class="qa">
-    <details><summary>23. 合格的数据清单应满足（　）<br>A. 首行是列标题　B. 同列数据类型一致　C. 尽量避免空行空列　D. 必须包含合并单元格</summary><div class="ans"><b>ABC。</b>D 错，合并单元格会破坏排序与筛选。</div></details>
-    <details><summary>24. Excel 的打印区域可以选择（　）<br>A. 整个工作簿　B. 活动工作表　C. 选定区域　D. 只能打印整张表</summary><div class="ans"><b>ABC。</b></div></details>
+    <details><summary>23. 合格的数据清单应满足（　）<br>A. 首行是列标题　B. 同列数据类型一致　C. 尽量避免空行空列　D. 必须包含合并单元格</summary><div class="ans"><b>答案：ABC。</b>解析：规范数据清单：首行是列标题、同一列数据类型一致、尽量避免空行空列；<b>不能有合并单元格</b>，否则排序、筛选都会出错，所以 D 错。</div></details>
+    <details><summary>24. Excel 的打印区域可以选择（　）<br>A. 整个工作簿　B. 活动工作表　C. 选定区域　D. 只能打印整张表</summary><div class="ans"><b>答案：ABC。</b>解析：打印区域可打印整个工作簿、活动工作表或选定区域，不只限于整张表，所以 D 错。</div></details>
   </div>
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>四、填空题（2 题）</b></p>
   <div class="qa">
-    <details><summary>25. 分类汇总之前必须先按 ______ 字段排序。</summary><div class="ans"><b>分类</b>（分类字段＝排序字段，否则同一类会被拆成多段）。</div></details>
-    <details><summary>26. 让长表格每一页都重复表头，应在页面设置中指定 ______。</summary><div class="ans"><b>顶端标题行</b>（左侧列重复则设“左端标题列”）。</div></details>
+    <details><summary>25. 分类汇总之前必须先按 ______ 字段排序。</summary><div class="ans"><b>答案：分类。</b>解析：分类汇总前必须先按<b>分类字段</b>排序，因为“排序字段＝分类字段”，否则同一类记录不连续，汇总结果会被拆开。</div></details>
+    <details><summary>26. 让长表格每一页都重复表头，应在页面设置中指定 ______。</summary><div class="ans"><b>答案：顶端标题行。</b>解析：长表格每页重复表头，在“页面布局 → 打印标题 → 顶端标题行”中指定表头所在行；重复左列则设“左端标题列”。</div></details>
   </div>
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>五、简答题（1 题）</b></p>
   <div class="qa">

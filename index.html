@@ -6,7 +6,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://vassdtgvjjowlldnncad.supabase.co https://mantledb.sh; frame-src 'self' data: blob:; form-action 'self'" />
 <title>小野寺 · 计算机基础手帐｜2027 四川专升本</title>
-<meta name="description" content="2027 四川统招专升本计算机基础：21 课讲义、7 册专项练习与冲刺测试、2025 / 2026 真题整卷、即时判分与进度记录。" />
+<meta name="description" content="2027 四川统招专升本计算机基础：21 课讲义、7 册专项练习与冲刺测试、2024 / 2025 / 2026 真题整卷、即时判分与进度记录。" />
 <link rel="preload" as="image" href="assets/art-floral.webp" fetchpriority="high">
 <link rel="preload" as="image" href="assets/art-blue.webp">
 <link rel="preload" as="image" href="assets/art-love.webp">
@@ -1304,7 +1304,7 @@ function buildHome(){
     h += '<p>上次学到「' + esc(lastTitle) + '」。不从头翻，先接上；今天的任务已经排在上面。</p>';
   } else {
     h += '<h1>把计算机基础<br><em>写成一页手帐</em></h1>';
-    h += '<p>2027 四川统招专升本 ｜ 依据省教育厅《考试要求》2024 版 ｜ ' + (ext ? '第一章 3 节讲义 + 第一章练习，先从这里开始。' : '21 课讲义 · 7 册练习 462 题 · 1 套冲刺卷 · 2025 / 2026 真题整卷。') + '</p>';
+    h += '<p>2027 四川统招专升本 ｜ 依据省教育厅《考试要求》2024 版 ｜ ' + (ext ? '第一章 3 节讲义 + 第一章练习，先从这里开始。' : '21 课讲义 · 7 册练习 462 题 · 1 套冲刺卷 · 2024 / 2025 / 2026 真题整卷。') + '</p>';
   }
   h += '<div class="hero-meta"><span>樱花粉 · 蓝铅笔</span><span>' + (ext ? '第一章体验' : '7 章全量') + '</span><span>手写笔记风</span></div>';
   h += '<div class="hero-actions"><a href="#/' + (isReturning ? last : 'ch1-l1') + '">' + (isReturning ? '继续上次学习' : '从第一课开始') + '</a><a class="ghost" href="javascript:void(0)" onclick="openAccount()">' + (ext ? '登录解锁全部' : '账号中心') + '</a></div>';
@@ -1355,10 +1355,10 @@ function buildHome(){
   h += '</div>';
   h += '<div class="grid" style="margin-top:13px">';
   if(ext){
-    h += '<div class="card" style="border-left:4px solid #8a5a00"><h3>内部账号专属<span class="w">6 章</span></h3><p class="p">第二章到第七章的讲义、7 册练习 462 题、冲刺卷、2025 / 2026 真题整卷和学习地图，登录内部账号后全部开放。</p><div class="bookrow"><a href="javascript:void(0)" onclick="openAccount()">登录内部账号 →</a><span class="muted">未登录 / 普通账号仅开放第一章</span></div></div>';
+    h += '<div class="card" style="border-left:4px solid #8a5a00"><h3>内部账号专属<span class="w">6 章</span></h3><p class="p">第二章到第七章的讲义、7 册练习 462 题、冲刺卷、2024 / 2025 / 2026 真题整卷和学习地图，登录内部账号后全部开放。</p><div class="bookrow"><a href="javascript:void(0)" onclick="openAccount()">登录内部账号 →</a><span class="muted">未登录 / 普通账号仅开放第一章</span></div></div>';
   } else {
     h += '<div class="card" style="border-left:4px solid #b23a2e"><h3>冲刺模拟卷（一）<span class="w">150 分</span></h3><p class="p">按四川专升本常见结构命题：判断、单选、多选、填空、简答、综合应用，60 题，120 分钟，交卷自动评分。</p><div class="bookrow"><a href="#/sprint">开始模考 →</a><span class="muted">闭卷 · 自动解析</span></div></div>';
-    h += '<div class="card"><h3>历年真题整卷<span class="w">2 套</span></h3><p class="p">2025、2026 两套 60 题 / 150 分整卷，逐题作答、交卷自动判分，答案与解析逐题查看。</p><div class="bookrow"><a href="#/exam">打开真题整卷 →</a><span class="muted">可作答 · 自动判分</span></div></div>';
+    h += '<div class="card"><h3>历年真题整卷<span class="w">3 套</span></h3><p class="p">2024、2025、2026 三套 60 题 / 150 分整卷，逐题作答、交卷自动判分，答案与解析逐题查看。</p><div class="bookrow"><a href="#/exam">打开真题整卷 →</a><span class="muted">可作答 · 自动判分</span></div></div>';
     h += '<div class="card"><h3>学习地图<span class="w">21 课</span></h3><p class="p">七章分值权重、三轮复习路线、每课优先级，先看这张图再排计划。</p><div class="bookrow"><a href="#/map">打开学习地图 →</a></div></div>';
   }
   h += '</div>';

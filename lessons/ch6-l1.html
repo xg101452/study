@@ -554,31 +554,31 @@ SELECT 姓名 FROM 学生 WHERE 成绩 > 90;</div>
 
   <p style="font-size:13.5px;color:var(--ink2);margin:0 0 6px"><b>一、判断题（6 题）</b></p>
   <div class="qa">
-    <details><summary>1. 数据模型由数据结构、数据操作和完整性约束三部分组成。</summary><div class="ans"><b>正确。</b>2025 判断 29。</div></details>
-    <details><summary>2. 主键只能由一个字段组成。</summary><div class="ans"><b>错误。</b>可以是复合主键（2024 判断）。</div></details>
-    <details><summary>3. 关系模型用二维表表示实体及其联系。</summary><div class="ans"><b>正确。</b></div></details>
-    <details><summary>4. 数据库管理系统就是数据库。</summary><div class="ans"><b>错误。</b>DBMS 是软件，DB 是数据集合。</div></details>
-    <details><summary>5. 投影运算是按条件从表中选出满足条件的行。</summary><div class="ans"><b>错误。</b>这是<b>选择</b>；投影是选列。</div></details>
+    <details><summary>1. 数据模型由数据结构、数据操作和完整性约束三部分组成。</summary><div class="ans"><b>答案：正确。</b>解析：数据模型的三要素是<b>数据结构、数据操作、完整性约束</b>。常见的数据模型有层次模型、网状模型、关系模型等。2025 年判断第 29 题原题。</div></details>
+    <details><summary>2. 主键只能由一个字段组成。</summary><div class="ans"><b>答案：错误。</b>解析：主键可以由多个字段组合而成（称为<b>复合主键/组合主键</b>），只要这组字段的值能唯一标识每一行即可。2024 年判断第 24 题原题。</div></details>
+    <details><summary>3. 关系模型用二维表表示实体及其联系。</summary><div class="ans"><b>答案：正确。</b>解析：关系模型用<b>二维表</b>表示实体及实体间的联系：一张表就是一个关系，行是元组，列是属性；这是目前最广泛使用的数据模型。</div></details>
+    <details><summary>4. 数据库管理系统就是数据库。</summary><div class="ans"><b>答案：错误。</b>解析：数据库（DB）是按一定结构组织、存储在计算机中的<b>数据集合</b>；数据库管理系统（DBMS）是管理这些数据的<b>软件</b>（如 MySQL、Access），两者不能混为一谈。</div></details>
+    <details><summary>5. 投影运算是按条件从表中选出满足条件的行。</summary><div class="ans"><b>答案：错误。</b>解析：从表中按<b>条件选行</b>的运算是<b>选择</b>；<b>投影</b>是选<b>列</b>（取出指定的属性）。口诀：选择选行，投影选列。</div></details>
         <details><summary>6. E-R 图属于物理模型。</summary><div class="ans"><b>错。</b>E-R 图是<b>概念模型</b>；物理模型描述数据在存储介质上的存放方式。</div></details>
 </div>
 
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>二、单项选择题（6 题）</b></p>
   <div class="qa">
-    <details><summary>7. 下列不属于数据库管理系统的是（　）<br>A. MySQL　B. SQL Server　C. Chrome　D. Access</summary><div class="ans"><b>C。</b>2025 单选 5 原题。</div></details>
-    <details><summary>8. 用二维表表示实体及其联系的数据模型是（　）<br>A. 层次模型　B. 网状模型　C. 关系模型　D. 概念模型</summary><div class="ans"><b>C。</b>2025 单选 6 原题。</div></details>
-    <details><summary>9. SQL 中用于建立数据库对象的语句是（　）<br>A. SELECT　B. CREATE　C. INSERT　D. DROP</summary><div class="ans"><b>B。</b>2025 单选 7。</div></details>
-    <details><summary>10. 从学生表中只取出"学号、姓名"两列，这种运算是（　）<br>A. 选择　B. 投影　C. 连接　D. 排序</summary><div class="ans"><b>B。</b>取列＝投影。</div></details>
-    <details><summary>11. 能唯一标识表中每一行的是（　）<br>A. 外键　B. 主键　C. 索引　D. 视图</summary><div class="ans"><b>B。</b></div></details>
-        <details><summary>12. 关系 R 有 3 列 4 行，关系 S 有 2 列 3 行，R 与 S 的笛卡尔积有（　）<br>A. 5 列 7 行　B. 5 列 12 行　C. 6 列 12 行　D. 2 列 12 行</summary><div class="ans"><b>B。</b>列相加 3+2=5，行相乘 4×3=12。</div></details>
+    <details><summary>7. 下列不属于数据库管理系统的是（　）<br>A. MySQL　B. SQL Server　C. Chrome　D. Access</summary><div class="ans"><b>答案：C。</b>解析：MySQL、SQL Server、Access、Oracle 都是数据库管理系统；<b>Chrome</b> 是网页浏览器，属于应用软件。2025 年单选第 5 题原题。</div></details>
+    <details><summary>8. 用二维表表示实体及其联系的数据模型是（　）<br>A. 层次模型　B. 网状模型　C. 关系模型　D. 概念模型</summary><div class="ans"><b>答案：C。</b>解析：层次模型用树形结构，网状模型用图结构；用<b>二维表</b>表示实体及联系的是<b>关系模型</b>。2025 年单选第 6 题原题。</div></details>
+    <details><summary>9. SQL 中用于建立数据库对象的语句是（　）<br>A. SELECT　B. CREATE　C. INSERT　D. DROP</summary><div class="ans"><b>答案：B。</b>解析：SQL 语句：CREATE 建立（建库、建表），SELECT 查询，INSERT 插入，UPDATE 修改，DROP 删除。2025 年单选第 7 题原题。</div></details>
+    <details><summary>10. 从学生表中只取出"学号、姓名"两列，这种运算是（　）<br>A. 选择　B. 投影　C. 连接　D. 排序</summary><div class="ans"><b>答案：B。</b>解析：只取“学号、姓名”两列＝从列的方向筛选，是<b>投影</b>；只取某一条件的行才叫选择。2025 年单选第 8 题同考点。</div></details>
+    <details><summary>11. 能唯一标识表中每一行的是（　）<br>A. 外键　B. 主键　C. 索引　D. 视图</summary><div class="ans"><b>答案：B。</b>解析：<b>主键</b>（主码）的值能唯一标识表中的每一行（元组），不能重复、也不能为空；外键用于建立表与表之间的联系。</div></details>
+        <details><summary>12. 关系 R 有 3 列 4 行，关系 S 有 2 列 3 行，R 与 S 的笛卡尔积有（　）<br>A. 5 列 7 行　B. 5 列 12 行　C. 6 列 12 行　D. 2 列 12 行</summary><div class="ans"><b>答案：B。</b>解析：笛卡尔积：<b>列数相加＝3+2＝5 列，行数相乘＝4×3＝12 行</b>。R×S 的每一行与 S 的每一行都两两组合，形成一个新元组。</div></details>
 </div>
 
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>三、填空与简答（5 题）</b></p>
   <div class="qa">
-    <details><summary>13. 数据库系统由数据库、______、应用程序和人员组成。</summary><div class="ans"><b>数据库管理系统（DBMS）</b>。</div></details>
-    <details><summary>14. 关系模型中，表中的一行称为 ______，一列称为 ______。</summary><div class="ans"><b>元组、属性</b>。</div></details>
+    <details><summary>13. 数据库系统由数据库、______、应用程序和人员组成。</summary><div class="ans"><b>答案：数据库管理系统（DBMS）。</b>解析：数据库系统（DBS）＝数据库 + <b>数据库管理系统</b> + 应用程序 + 人员（DBA、用户等），其中 DBMS 是软件核心。</div></details>
+    <details><summary>14. 关系模型中，表中的一行称为 ______，一列称为 ______。</summary><div class="ans"><b>答案：元组、属性。</b>解析：在关系模型（二维表）中：一行称为一个<b>元组</b>（记录），一列称为一个<b>属性</b>（字段），属性的取值范围叫域。</div></details>
     <details><summary>15. 简述数据库系统的特点。</summary><div class="ans"><b>参考答案：</b>①<b>数据结构化</b>，数据之间有联系；②<b>数据共享性高、冗余度低</b>，可被多用户多应用共享；③<b>数据独立性高</b>，数据的逻辑结构与物理存储改变时应用程序不必修改；④<b>由 DBMS 统一管理和控制</b>，提供安全性、完整性、并发控制与恢复功能。</div></details>
     <details><summary>16. 简述选择、投影、连接三种关系运算的区别。</summary><div class="ans"><b>参考答案：</b>①<b>选择</b>：按给定条件<b>筛选满足条件的行（元组）</b>，是"挑记录"；②<b>投影</b>：从表中<b>选取指定的列（属性）</b>，去掉不需要的列，是"挑字段"；③<b>连接</b>：把<b>两张表按公共属性（连接条件）横向拼接</b>成一张新表，是"拼表"。</div></details>
-        <details><summary>17. 关系运算中，只保留两张表中都有的记录，且属性个数不变的运算是 ______。</summary><div class="ans"><b>交</b>（并、差同样只改行不改列）。</div></details>
+        <details><summary>17. 关系运算中，只保留两张表中都有的记录，且属性个数不变的运算是 ______。</summary><div class="ans"><b>答案：交。</b>解析：关系运算中，<b>交</b>（R∩S）只保留两表共有的元组，表的列数（属性个数）不变；并、差也是只对行操作；连接会增加属性列。</div></details>
 </div>
 
   <div class="btnrow">

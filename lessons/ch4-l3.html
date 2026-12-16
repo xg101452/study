@@ -576,31 +576,31 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <p style="font-size:13.5px;color:var(--ink2);margin:0 0 6px"><b>一、判断题（6 题）</b></p>
   <div class="qa">
-    <details><summary>1. 计算机病毒最本质的特征是破坏性。</summary><div class="ans"><b>错误。</b>最本质的是<b>传染性</b>。</div></details>
+    <details><summary>1. 计算机病毒最本质的特征是破坏性。</summary><div class="ans"><b>答案：错误。</b>解析：病毒最本质的特征是<b>传染性</b>（能自我复制并传播），破坏性、潜伏性、隐蔽性、可触发性都是其他特征。</div></details>
     <details><summary>2. 计算机感染病毒后，只能通过重装操作系统才能清除。</summary><div class="ans"><b>错误。</b>可用杀毒软件、手工清除、备份恢复（2026 判断 27）。</div></details>
-    <details><summary>3. 防火墙既可以是硬件设备，也可以是软件程序。</summary><div class="ans"><b>正确。</b>2024 判断原题。</div></details>
-    <details><summary>4. 防火墙可以有效查杀计算机病毒。</summary><div class="ans"><b>错误。</b>防火墙只过滤流量，不查杀病毒。</div></details>
-    <details><summary>5. 数字签名用发送者的私钥签名，接收者用其公钥验证。</summary><div class="ans"><b>正确。</b></div></details>
+    <details><summary>3. 防火墙既可以是硬件设备，也可以是软件程序。</summary><div class="ans"><b>答案：正确。</b>解析：防火墙可以是安装在网关服务器上的<b>软件</b>，也可以是专用的<b>硬件</b>设备，或软硬件结合，用于在内外网之间过滤数据流。2024 年判断题原题。</div></details>
+    <details><summary>4. 防火墙可以有效查杀计算机病毒。</summary><div class="ans"><b>答案：错误。</b>解析：防火墙的作用是在内外网之间检查、过滤进出流量，拦截非法访问；它不能查杀病毒。查杀病毒要靠杀毒软件。</div></details>
+    <details><summary>5. 数字签名用发送者的私钥签名，接收者用其公钥验证。</summary><div class="ans"><b>答案：正确。</b>解析：数字签名用发送者的<b>私钥</b>加密摘要生成签名，接收者用发送者的<b>公钥</b>解密验证。公钥人人可拿，私钥只有本人持有，所以能证明身份、防抵赖。</div></details>
         <details><summary>6. 防火墙既能过滤流量，也能检测并清除本机病毒。</summary><div class="ans"><b>错。</b>防火墙只管"谁能进出"，<b>不查文件里有没有毒</b>，杀毒要靠杀毒软件。</div></details>
 </div>
 
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>二、单项选择题（6 题）</b></p>
   <div class="qa">
-    <details><summary>7. 信息安全的基本要素不包括（　）<br>A. 保密性　B. 完整性　C. 可用性　D. 美观性</summary><div class="ans"><b>D。</b>三要素是 CIA。</div></details>
-    <details><summary>8. 伪装成正常程序、为攻击者提供远程控制通道的恶意程序是（　）<br>A. 蠕虫　B. 木马　C. 宏病毒　D. 引导区病毒</summary><div class="ans"><b>B。</b>2024 判断题的同源考点。</div></details>
-    <details><summary>9. 下列属于对"完整性"破坏的是（　）<br>A. 密码被窃取　B. 成绩被篡改　C. 网站无法访问　D. 硬盘损坏</summary><div class="ans"><b>B。</b>A 破坏保密性，C/D 破坏可用性。</div></details>
-    <details><summary>10. 关于防火墙，下列说法正确的是（　）<br>A. 能查杀所有病毒　B. 能防止内部人员滥用权限　C. 可在内外网之间过滤流量　D. 只能是硬件设备</summary><div class="ans"><b>C。</b></div></details>
-    <details><summary>11. 利用甲网站泄露的账号密码去尝试登录乙网站，这种行为称为（　）<br>A. 钓鱼　B. 撞库　C. 蠕虫传播　D. 端口扫描</summary><div class="ans"><b>B。</b></div></details>
-        <details><summary>12. 下列不属于信息安全基本特征的是（　）<br>A. 保密性　B. 完整性　C. 可用性　D. 传染性</summary><div class="ans"><b>D。</b>传染性是<b>计算机病毒</b>的特征，不是信息安全的特征。</div></details>
+    <details><summary>7. 信息安全的基本要素不包括（　）<br>A. 保密性　B. 完整性　C. 可用性　D. 美观性</summary><div class="ans"><b>答案：D。</b>解析：信息安全三要素（CIA）是<b>保密性、完整性、可用性</b>；“美观性”不是信息安全要素。</div></details>
+    <details><summary>8. 伪装成正常程序、为攻击者提供远程控制通道的恶意程序是（　）<br>A. 蠕虫　B. 木马　C. 宏病毒　D. 引导区病毒</summary><div class="ans"><b>答案：B。</b>解析：<b>木马</b>伪装成正常程序，安装后为攻击者提供远程控制通道（偷账号、偷文件）；蠕虫是自我复制、自动传播、消耗网络资源。</div></details>
+    <details><summary>9. 下列属于对"完整性"破坏的是（　）<br>A. 密码被窃取　B. 成绩被篡改　C. 网站无法访问　D. 硬盘损坏</summary><div class="ans"><b>答案：B。</b>解析：完整性是“数据没被非法篡改”，成绩被改对应完整性；A 密码被窃取破坏保密性；C 网站打不开、D 硬盘损坏破坏可用性。</div></details>
+    <details><summary>10. 关于防火墙，下列说法正确的是（　）<br>A. 能查杀所有病毒　B. 能防止内部人员滥用权限　C. 可在内外网之间过滤流量　D. 只能是硬件设备</summary><div class="ans"><b>答案：C。</b>解析：防火墙位于内部网与外部网之间，按规则过滤进出的数据流量。A 错（不杀毒）；B 错（对内部滥用权限无能为力）；D 错（软件防火墙也常见）。</div></details>
+    <details><summary>11. 利用甲网站泄露的账号密码去尝试登录乙网站，这种行为称为（　）<br>A. 钓鱼　B. 撞库　C. 蠕虫传播　D. 端口扫描</summary><div class="ans"><b>答案：B。</b>解析：<b>撞库</b>是把 A 网站泄露的账号密码，拿到 B 网站批量尝试登录，利用人们到处用同一密码的习惯。钓鱼是伪造页面骗密码，两者别混。</div></details>
+        <details><summary>12. 下列不属于信息安全基本特征的是（　）<br>A. 保密性　B. 完整性　C. 可用性　D. 传染性</summary><div class="ans"><b>答案：D。</b>解析：信息安全基本特征：保密性、完整性、可用性（以及可控性、不可否认性）。<b>传染性</b>是计算机病毒的特征，不是信息安全的特征。</div></details>
 </div>
 
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>三、填空与简答（5 题）</b></p>
   <div class="qa">
-    <details><summary>13. 信息安全的三个基本要素是保密性、完整性和 ______。</summary><div class="ans"><b>可用性</b>。</div></details>
-    <details><summary>14. 计算机病毒最本质的特征是 ______。</summary><div class="ans"><b>传染性</b>。</div></details>
+    <details><summary>13. 信息安全的三个基本要素是保密性、完整性和 ______。</summary><div class="ans"><b>答案：可用性。</b>解析：CIA 三要素：保密性（不泄露）、完整性（不被篡改）、<b>可用性</b>（需要时能合法使用）。</div></details>
+    <details><summary>14. 计算机病毒最本质的特征是 ______。</summary><div class="ans"><b>答案：传染性。</b>解析：计算机病毒最本质的特征是传染性（自我复制、感染别的程序或文件），这是它区别于普通恶意程序的根本点。</div></details>
     <details><summary>15. 简述计算机病毒的特征。</summary><div class="ans"><b>参考答案：</b>①<b>传染性</b>，能自我复制并传播，是最本质的特征；②<b>潜伏性</b>，侵入后不立即发作；③<b>破坏性</b>，破坏数据或影响系统运行；④<b>隐蔽性</b>，藏于正常程序中不易察觉；⑤<b>可触发性</b>，满足特定条件才发作；⑥<b>衍生性</b>，可变形产生新变种。</div></details>
     <details><summary>16. 简述防火墙的作用与局限。</summary><div class="ans"><b>参考答案：</b>①<b>作用</b>：设置在内部网络与外部网络之间，按预设规则<b>监控和过滤进出流量</b>，阻断未授权访问、允许合法通信，并可记录日志；形式上有硬件防火墙与软件防火墙。②<b>局限</b>：<b>不能查杀病毒</b>；<b>不能防止内部人员合法权限的滥用</b>；<b>不能防范绕过防火墙的途径</b>（如 U 盘拷贝、内网直连），因此需与杀毒软件、访问控制、备份等措施配合使用。</div></details>
-        <details><summary>17. 信息伦理的底线包括无害、公正、平等和 ______。</summary><div class="ans"><b>互利</b>；自律包括自尊、自主、慎独、诚信。</div></details>
+        <details><summary>17. 信息伦理的底线包括无害、公正、平等和 ______。</summary><div class="ans"><b>答案：互利。</b>解析：信息伦理底线包括无害、公正、平等、<b>互利</b>；自律包括自尊、自主、慎独、诚信。</div></details>
 </div>
 
   <div class="btnrow">

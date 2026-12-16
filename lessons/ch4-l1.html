@@ -577,11 +577,11 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <p style="font-size:13.5px;color:var(--ink2);margin:0 0 6px"><b>一、判断题（6 题）</b></p>
   <div class="qa">
-    <details><summary>1. 计算机网络最主要的功能是数据通信。</summary><div class="ans"><b>错误。</b>最主要的是<b>资源共享</b>。</div></details>
-    <details><summary>2. Internet 是当今世界上最大的广域网。</summary><div class="ans"><b>正确。</b></div></details>
-    <details><summary>3. 星型拓扑的可靠性最高，因为结构简单。</summary><div class="ans"><b>错误。</b>可靠性最高的是<b>网状</b>；星型中心节点故障会全网瘫痪。</div></details>
+    <details><summary>1. 计算机网络最主要的功能是数据通信。</summary><div class="ans"><b>答案：错误。</b>解析：计算机网络最主要的功能是<b>资源共享</b>（硬件、软件、数据资源），数据通信是基础功能但不是“最主要”的功能。这是高频判断题。</div></details>
+    <details><summary>2. Internet 是当今世界上最大的广域网。</summary><div class="ans"><b>答案：正确。</b>解析：Internet 是全球最大的、开放的、由众多网络互联而成的<b>广域网</b>（TCP/IP 协议族）。</div></details>
+    <details><summary>3. 星型拓扑的可靠性最高，因为结构简单。</summary><div class="ans"><b>答案：错误。</b>解析：<b>网状</b>拓扑每个节点都有多条链路相连，一条断了还有其他路径，可靠性最高；星型结构简单、易于管理，但中心节点一旦故障全网瘫痪，可靠性并不高。</div></details>
     <details><summary>4. TCP/IP 协议族只包含 TCP 和 IP 两个协议。</summary><div class="ans"><b>错误。</b>还含 UDP、HTTP、FTP、DNS 等（2024 判断）。</div></details>
-    <details><summary>5. 交换机和路由器都根据 IP 地址转发数据。</summary><div class="ans"><b>错误。</b>交换机按 <b>MAC</b>，路由器按 <b>IP</b>。</div></details>
+    <details><summary>5. 交换机和路由器都根据 IP 地址转发数据。</summary><div class="ans"><b>答案：错误。</b>解析：<b>交换机</b>工作在数据链路层，按 <b>MAC 地址</b>（物理地址）转发数据帧；<b>路由器</b>工作在网络层，按 <b>IP 地址</b>选路转发。</div></details>
   <details><summary>6. 通信子网由主机和终端设备组成，负责向用户提供资源与服务。</summary><div class="ans"><b>错。</b>通信子网由<b>通信设备</b>（路由器、交换机）与<b>通信线路</b>组成，负责数据转发；<b>主机与终端属资源子网</b>。</div></details>
   </div>
 
@@ -589,11 +589,11 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>二、单项选择题（6 题）</b></p>
   <div class="qa">
-    <details><summary>7. 实现不同网络互联并根据 IP 地址选择路径的设备是（　）<br>A. 集线器　B. 交换机　C. 路由器　D. 中继器</summary><div class="ans"><b>C。</b>2025 单选第 15 题原题。</div></details>
-    <details><summary>8. 下列网络中覆盖范围最大的是（　）<br>A. 局域网　B. 城域网　C. 广域网　D. 校园网</summary><div class="ans"><b>C。</b></div></details>
-    <details><summary>9. OSI 参考模型共分为（　）层<br>A. 四　B. 五　C. 六　D. 七</summary><div class="ans"><b>D。</b>TCP/IP 才是四层。</div></details>
-    <details><summary>10. 100 Mbps 的宽带，理论最高下载速度约为（　）<br>A. 100 MB/s　B. 50 MB/s　C. 12.5 MB/s　D. 1 MB/s</summary><div class="ans"><b>C。</b>100 ÷ 8 = 12.5。</div></details>
-    <details><summary>11. 下列设备中工作在物理层的是（　）<br>A. 交换机　B. 路由器　C. 集线器　D. 网关</summary><div class="ans"><b>C。</b></div></details>
+    <details><summary>7. 实现不同网络互联并根据 IP 地址选择路径的设备是（　）<br>A. 集线器　B. 交换机　C. 路由器　D. 中继器</summary><div class="ans"><b>答案：C。</b>解析：集线器、中继器在物理层放大信号，交换机在链路层按 MAC 转发；只有<b>路由器</b>能连接不同类型的网络并按 IP 地址选择转发路径。2025 年单选第 15 题原题。</div></details>
+    <details><summary>8. 下列网络中覆盖范围最大的是（　）<br>A. 局域网　B. 城域网　C. 广域网　D. 校园网</summary><div class="ans"><b>答案：C。</b>解析：按覆盖范围从大到小：广域网（WAN，跨城市/国家）＞城域网（MAN，一座城市）＞局域网（LAN，一个单位/校园）。校园网属于局域网。</div></details>
+    <details><summary>9. OSI 参考模型共分为（　）层<br>A. 四　B. 五　C. 六　D. 七</summary><div class="ans"><b>答案：D。</b>解析：OSI 参考模型分七层：物理层、数据链路层、网络层、传输层、会话层、表示层、应用层；TCP/IP 模型才是四层。</div></details>
+    <details><summary>10. 100 Mbps 的宽带，理论最高下载速度约为（　）<br>A. 100 MB/s　B. 50 MB/s　C. 12.5 MB/s　D. 1 MB/s</summary><div class="ans"><b>答案：C。</b>解析：带宽单位 Mbps 是“兆比特每秒”，下载软件显示的 MB/s 是“兆字节每秒”，1B＝8b。100÷8＝12.5 MB/s，所以选 C。</div></details>
+    <details><summary>11. 下列设备中工作在物理层的是（　）<br>A. 交换机　B. 路由器　C. 集线器　D. 网关</summary><div class="ans"><b>答案：C。</b>解析：<b>集线器</b>（Hub）只是把电信号放大后广播给所有端口，工作在物理层；交换机在数据链路层，路由器在网络层，网关是高层协议转换设备。</div></details>
   <details><summary>12. 下列属于资源子网组成的是（　）<br>A. 路由器　B. 交换机　C. 主机与终端　D. 光纤</summary><div class="ans"><b>C。</b>资源子网由主机、终端等提供资源与服务的设备组成；A、B、D 都属通信子网。</div></details>
   </div>
 
@@ -601,8 +601,8 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>三、填空题与简答（5 题）</b></p>
   <div class="qa">
-    <details><summary>13. 计算机网络按覆盖范围可分为局域网、城域网和 ______。</summary><div class="ans"><b>广域网（WAN）</b>。</div></details>
-    <details><summary>14. 交换机根据 ______ 地址转发数据帧。</summary><div class="ans"><b>MAC</b>（物理地址）。</div></details>
+    <details><summary>13. 计算机网络按覆盖范围可分为局域网、城域网和 ______。</summary><div class="ans"><b>答案：广域网（WAN）。</b>解析：按覆盖范围分为局域网（LAN）、城域网（MAN）、广域网（WAN）；广域网覆盖范围最大，Internet 就是最大的广域网。</div></details>
+    <details><summary>14. 交换机根据 ______ 地址转发数据帧。</summary><div class="ans"><b>答案：MAC（物理地址）。</b>解析：交换机（数据链路层）根据数据帧中的目的 MAC 地址决定从哪个端口转发；路由器才按 IP 地址转发。</div></details>
     <details><summary>15. 简述计算机网络的五种拓扑结构及其特点。</summary><div class="ans"><b>参考答案：</b>①<b>星型</b>：所有节点连接中心节点，结构简单易扩展，但中心故障则全网瘫痪；②<b>总线型</b>：共享一条总线，布线省、成本低，但易冲突；③<b>环型</b>：节点首尾相连成环，传输顺序确定，但单点故障影响大；④<b>树型</b>：分级的星型结构，层次清晰便于管理；⑤<b>网状</b>：多路径互连，可靠性最高，但结构复杂成本高。</div></details>
     <details><summary>16. 简述 OSI 七层模型的层次名称（自下而上）。</summary><div class="ans"><b>参考答案：</b>物理层、数据链路层、网络层、传输层、会话层、表示层、应用层。</div></details>
     <details><summary>17. 计算机网络从逻辑功能上分为通信子网和 ______。</summary><div class="ans"><b>资源子网。</b>通信子网管转发传输，资源子网管提供资源与服务（2026 统考填空同源）。</div></details>

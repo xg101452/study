@@ -594,14 +594,14 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="qa">
     <details><summary>1. 十六进制数中的字母 A 表示十进制数 10。</summary><div class="ans"><b>正确。</b>A=10、B=11、C=12、D=13、E=14、F=15。</div></details>
     <details><summary>2. 二进制数 1011 对应的十进制数是 13。</summary><div class="ans"><b>错误。</b>1×8+0×4+1×2+1×1 = <b>11</b>。13 对应的是 1101。</div></details>
-    <details><summary>3. 十进制小数转换为二进制小数时，采用"乘基取整"法，结果按正序排列。</summary><div class="ans"><b>正确。</b>整数部分才是"除基取余、倒序"。</div></details>
+    <details><summary>3. 十进制小数转换为二进制小数时，采用"乘基取整"法，结果按正序排列。</summary><div class="ans"><b>答案：正确。</b>解析：整数部分用“除基取余、逆序排列”；小数部分用“乘基取整、正序排列”——先得到的整数是最高位，所以正序写。题干说的正是小数部分。</div></details>
     <details><summary>4. 八进制数 (354)<sub>8</sub> 比十六进制数 (EA)<sub>16</sub> 小。</summary><div class="ans"><b>错误。</b>(354)<sub>8</sub>=236，(EA)<sub>16</sub>=234，所以 354 反而更大。这两个数就是 2025 年真题里的那一组。</div></details>
     <details><summary>5. 罗马数字属于非进位计数制。</summary><div class="ans"><b>正确。</b>罗马数字的符号值<b>不随位置改变</b>（Ⅳ 永远是 4），所以是非进位计数制；二、八、十、十六进制都是进位计数制。</div></details>
   </div>
 
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>二、单项选择题（5 题）</b></p>
   <div class="qa">
-    <details><summary>6. (1101)<sub>2</sub> 对应的十进制数是（　）<br>A. 11　B. 13　C. 15　D. 26</summary><div class="ans"><b>B。</b>8+4+0+1 = 13。</div></details>
+    <details><summary>6. (1101)<sub>2</sub> 对应的十进制数是（　）<br>A. 11　B. 13　C. 15　D. 26</summary><div class="ans"><b>答案：B。</b>解析：按位权展开：1×2³+1×2²+0×2¹+1×2⁰＝8+4+0+1＝13。</div></details>
     <details><summary>7. 十进制数 100 转换为二进制数是（　）<br>A. 1100100　B. 1000100　C. 1101000　D. 1110100</summary><div class="ans"><b>A。</b>100 = 64+32+4 = 2<sup>6</sup>+2<sup>5</sup>+2<sup>2</sup> → 1100100。</div></details>
     <details><summary>8. 八进制数 (37)<sub>8</sub> 对应的十进制数是（　）<br>A. 30　B. 31　C. 37　D. 56</summary><div class="ans"><b>B。</b>3×8+7 = 31。注意不是"直接相加"，七进制权重是 8 不是 10。</div></details>
     <details><summary>9. 十进制小数 0.375 转换为二进制小数是（　）<br>A. 0.011　B. 0.101　C. 0.110　D. 0.111</summary><div class="ans"><b>A。</b>0.375×2=0.75 取 <b>0</b>；0.75×2=1.5 取 <b>1</b>；0.5×2=1.0 取 <b>1</b> → 0.011。</div></details>
@@ -610,7 +610,7 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>三、填空题（4 题）</b></p>
   <div class="qa">
-    <details><summary>11. (11100110)<sub>2</sub> = ______（十进制）。</summary><div class="ans"><b>230。</b>128+64+32+4+2。</div></details>
+    <details><summary>11. (11100110)<sub>2</sub> = ______（十进制）。</summary><div class="ans"><b>答案：230。</b>解析：按位权展开：128+64+32+0+0+4+2+0＝230。（11100110)₂ 共 8 位，各位权值依次是 128、64、32、16、8、4、2、1。</div></details>
     <details><summary>12. (10110111)<sub>2</sub> = ______（十六进制）。</summary><div class="ans"><b>B7。</b>4 位一组从右往左：1011 | 0111 → 1011=11=B，0111=7。</div></details>
     <details><summary>13. (354)<sub>8</sub> = ______（十六进制）。</summary><div class="ans"><b>EC。</b>先拆二进制 011 101 100 → 011101100 → 4 位分组 0110|1100 → 6，C。</div></details>
     <details><summary>14. n 位二进制一共可以表示 ______ 种不同的组合。</summary><div class="ans"><b>2<sup>n</sup>。</b>每一位 0/1 两种取值，按乘法原理连乘得 2<sup>n</sup>；16 位即 2<sup>16</sup>=65536 个（0~65535）。</div></details>

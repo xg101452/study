@@ -1,0 +1,1497 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2024 四川专升本 · 计算机基础真题（可做版）</title>
+<style>
+:root{
+  --ink:#15212c; --ink2:#3b4b59; --muted:#6b7a88;
+  --paper:#fffaf8; --card:#fff; --line:#efe5e1;
+  --c1:#0e6b8a; --c1bg:#e9f2f6; --c2:#9a6b1f; --c2bg:#fae7e2;
+  --c3:#2b4a8b; --c3bg:#eaedf7; --c4:#b23a2e; --c4bg:#fbeeec;
+  --c5:#1f6b4a; --c5bg:#e8f2ed; --gold:#8a5a00; --goldbg:#fbf3dd;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans CJK SC","Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;font-size:15px;line-height:1.82;-webkit-font-smoothing:antialiased}
+a{color:var(--c1);text-decoration:none}
+button{font-family:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.hero{background:radial-gradient(900px 320px at 8% -20%,rgba(178,58,46,.10),transparent 62%),radial-gradient(760px 280px at 92% -20%,rgba(14,107,138,.10),transparent 62%),#fff;border-bottom:1px solid var(--line);padding:34px 0 26px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:1.4px;color:var(--c4);font-weight:700;margin-bottom:8px}
+.kicker:before{content:"";width:18px;height:2px;background:var(--c4)}
+h1{margin:0 0 8px;font-size:32px;line-height:1.3;letter-spacing:.02em}
+.hero p{margin:0;color:var(--ink2);font-size:14px;max-width:840px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.meta span{display:inline-flex;align-items:center;gap:5px;background:var(--c1bg);color:#0b5a75;border:1px solid #cfe2ea;border-radius:6px;padding:4px 10px;font-size:12.5px;font-weight:700}
+.meta span:nth-child(2){background:var(--c2bg);color:#7a5215;border-color:#ead9b8}
+.meta span:nth-child(3){background:var(--c4bg);color:#963026;border-color:#efd0ca}
+.examtop{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);box-shadow:0 5px 18px rgba(21,33,44,.05)}
+.examtop .inner{max-width:1040px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.examtop .left{display:flex;align-items:center;gap:14px;font-size:13px;color:var(--ink2);flex-wrap:wrap}
+.timer{font-variant-numeric:tabular-nums;font-weight:800;font-size:18px;color:var(--ink);letter-spacing:.04em}
+.timer.low{color:var(--c4)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--c5);display:inline-block;box-shadow:0 0 0 3px rgba(31,107,74,.12)}
+.progress{color:var(--muted)}
+.btn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:7px;padding:8px 14px;font-size:13.5px;font-weight:700;cursor:pointer;transition:.15s}
+.btn:hover{border-color:#b9c6cf;transform:translateY(-1px)}
+.btn.primary{background:var(--c1);border-color:var(--c1);color:#fff;padding:11px 22px;font-size:15px}
+.btn.primary:hover{background:#0b5a75}
+.btn.danger{background:var(--c4);border-color:var(--c4);color:#fff}
+.btn.ghost{background:transparent}
+.btn.small{padding:6px 11px;font-size:12.5px}
+.intro{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px 28px;margin:26px 0;box-shadow:0 8px 30px rgba(21,33,44,.04)}
+.intro h2{margin:0 0 12px;font-size:22px}
+.rules{margin:0;padding-left:20px;color:var(--ink2)}
+.rules li{margin:7px 0}
+.rules b{color:var(--ink)}
+.small-note{background:var(--goldbg);border-left:4px solid #d8b25d;padding:10px 13px;color:#6d541c;font-size:13.5px;border-radius:0 6px 6px 0;margin:14px 0 18px}
+.printline{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:16px}
+.printline .muted{font-size:12.5px;color:var(--muted)}
+.paper{padding-bottom:60px}
+.mod{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:18px 0;overflow:hidden;box-shadow:0 4px 18px rgba(21,33,44,.035)}
+.mod-h{padding:16px 20px;border-bottom:1px solid var(--line);display:flex;align-items:flex-end;justify-content:space-between;gap:14px;background:linear-gradient(180deg,#fff,#fef8f6)}
+.mod-h h2{margin:0;font-size:20px;line-height:1.4}
+.mod-h .pts{font-size:12.5px;color:var(--muted);white-space:nowrap}
+.sec-note{margin:0;padding:10px 20px;background:#fdf6f4;border-bottom:1px solid #f2e5e1;color:var(--muted);font-size:12.5px}
+.qi{padding:20px;border-bottom:1px solid #f2e5e1;position:relative}
+.qi:last-child{border-bottom:0}
+.qi.right{border-left:4px solid var(--c5);background:#fcfefd}
+.qi.partial{border-left:4px solid var(--c2);background:#fff9f6}
+.qi.wrong{border-left:4px solid var(--c4);background:#fffbfa}
+.qhead{display:flex;align-items:flex-start;gap:10px}
+.qn{flex:0 0 auto;min-width:28px;height:28px;border-radius:50%;background:var(--c1bg);color:var(--c1);font-size:12.5px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;margin-top:3px}
+.qh{flex:1;font-size:15.5px;line-height:1.9;color:var(--ink)}
+.qh code{background:#f5eae7;border:1px solid #e7e0d2;border-radius:4px;padding:1px 5px;font-family:ui-monospace,Consolas,"Courier New",monospace;font-size:.92em}
+.st{flex:0 0 auto;font-size:11.5px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 9px;margin-top:4px;white-space:nowrap;background:#fcf5f3}
+.st.done{background:var(--c1bg);border-color:#cfe2ea;color:#0b5a75;font-weight:700}
+.st.right{background:var(--c5bg);border-color:#cbe3d7;color:var(--c5);font-weight:700}
+.st.wrong{background:var(--c4bg);border-color:#efd0ca;color:var(--c4);font-weight:700}
+.st.partial{background:var(--c2bg);border-color:#ead9b8;color:#7a5215;font-weight:700}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;margin:13px 0 0 38px}
+.opts.judge{grid-template-columns:repeat(2,minmax(0,1fr));max-width:420px}
+.op{display:flex;align-items:flex-start;gap:8px;width:100%;text-align:left;border:1px solid #e9dad6;background:#fff9f7;border-radius:7px;padding:8px 11px;color:var(--ink2);font-size:14px;line-height:1.6;cursor:pointer;transition:.12s}
+.op:hover{border-color:#c8d6de;background:#fbfdff}
+.op em{font-style:normal;flex:0 0 auto;width:20px;height:20px;border-radius:50%;border:1px solid #d1beb9;background:#fff;color:var(--muted);display:inline-flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;margin-top:2px}
+.op.sel{border-color:var(--c1);background:var(--c1bg)}
+.op.sel em{background:var(--c1);border-color:var(--c1);color:#fff}
+.op.correct{border-color:#8dc3a8;background:var(--c5bg)}
+.op.correct em{background:var(--c5);border-color:var(--c5);color:#fff}
+.op.wrong{border-color:#dfa79e;background:var(--c4bg)}
+.op.wrong em{background:var(--c4);border-color:var(--c4);color:#fff}
+.op.lock{cursor:default}
+.fillrow{display:flex;align-items:center;gap:9px;margin:13px 0 0 38px;flex-wrap:wrap}
+.filllabel{font-size:13px;color:var(--muted)}
+.fill{width:min(420px,76vw);border:1px solid #dac7c2;background:#fff;border-radius:6px;padding:8px 11px;font-family:inherit;font-size:15px;color:var(--ink);outline:none}
+.fill:focus{border-color:var(--c1);box-shadow:0 0 0 3px rgba(14,107,138,.10)}
+.fill.right{border-color:#8dc3a8;background:#f7fcf9}
+.fill.wrong{border-color:#dfa79e;background:#fffafa}
+.essay{display:block;width:calc(100% - 38px);margin:13px 0 0 38px;border:1px solid #dac7c2;background:#fff;border-radius:8px;padding:10px 12px;font-family:inherit;font-size:14.5px;line-height:1.8;color:var(--ink);resize:vertical;outline:none}
+.essay:focus{border-color:var(--c1);box-shadow:0 0 0 3px rgba(14,107,138,.10)}
+.essay.right{border-color:#8dc3a8;background:#f7fcf9}
+.essay.partial{border-color:#d8b25d;background:#fff9f6}
+.essay.wrong{border-color:#dfa79e;background:#fffafa}
+.hint{font-size:12px;color:var(--muted);margin:5px 0 0 38px}
+.qfoot{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:10px 0 0 38px}
+.mini{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:6px;padding:4px 9px;font-size:12px;cursor:pointer}
+.mini:hover{border-color:#b9c6cf;background:#fbfdff}
+.ansbox{display:none;margin:13px 0 0 38px;border-radius:7px;background:#fdf6f4;border:1px solid #eeddd8;padding:10px 13px;color:var(--ink2);font-size:13.5px;line-height:1.8}
+.ansbox.show{display:block}
+.ansbox b{color:var(--ink)}
+.ansbox .key{color:var(--c1);font-weight:800}
+.ansbox .ok{color:var(--c5);font-weight:700}
+.ansbox .bad{color:var(--c4);font-weight:700}
+.ejudge{display:none;font-size:12.5px;border-radius:5px;padding:3px 8px;margin-left:2px}
+.ejudge.ok{display:inline-block;background:var(--c5bg);color:var(--c5)}
+.ejudge.bad{display:inline-block;background:var(--c4bg);color:var(--c4)}
+.result{background:linear-gradient(180deg,#fff,#fdf6f4);border:1px solid var(--line);border-radius:14px;padding:24px;margin:24px 0;box-shadow:0 12px 40px rgba(21,33,44,.07)}
+.scorehero{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.scorenum{font-variant-numeric:tabular-nums;line-height:1;color:var(--c1);font-weight:900}
+.scorenum b{font-size:52px;letter-spacing:-.03em}
+.scorenum span{font-size:17px;color:var(--muted);font-weight:700}
+.scorehero h2{margin:0 0 4px;font-size:22px}
+.scorehero p{margin:0;color:var(--muted);font-size:13.5px}
+.bars{margin:17px 0 4px;display:grid;gap:8px}
+.barrow{display:grid;grid-template-columns:78px 1fr 62px;gap:10px;align-items:center;font-size:12.5px;color:var(--ink2)}
+.bartrack{height:9px;background:#f0e1dd;border-radius:999px;overflow:hidden}
+.bartrack i{display:block;height:100%;background:linear-gradient(90deg,#0e6b8a,#3f9db8);border-radius:999px}
+.barrow b{text-align:right;font-variant-numeric:tabular-nums}
+.result-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:17px}
+.filterbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:18px 0 0;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.hide{display:none!important}
+.tip{font-size:12px;color:var(--muted);margin:5px 0 0 38px}
+@media(max-width:720px){
+  .wrap{padding:0 14px}
+  h1{font-size:25px}
+  .hero{padding:24px 0 20px}
+  .intro{padding:20px}
+  .qi{padding:16px}
+  .opts{grid-template-columns:1fr;margin-left:0}
+  .fillrow,.essay,.qfoot,.ansbox,.hint,.tip{margin-left:0}
+  .essay{width:100%}
+  .qh{font-size:14.5px}
+  .mod-h{align-items:flex-start;flex-direction:column;gap:4px}
+  .examtop .inner{padding:8px 14px}
+  .scorenum b{font-size:40px}
+}
+@media print{
+  .examtop,.result-actions,.qfoot,.filterbar{display:none!important}
+  .intro{display:none!important}
+  body{background:#fff}
+  .mod,.intro,.result{box-shadow:none}
+  .ansbox{display:block!important}
+}
+
+.backlink{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;font-size:12.5px;color:var(--muted)}
+.backlink a{color:var(--c1);font-weight:700;text-decoration:none}
+.backlink a:hover{text-decoration:underline}
+@media(max-width:720px){.backlink{flex-direction:column;align-items:flex-start;gap:4px}}
+</style>
+<style id="design-refresh-20261123-lessons">
+/* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
+:root{--muted:#5b6976}
+body{font-size:16px;line-height:1.8;color:#332a35}
+.wrap{max-width:1000px;padding:0 22px}
+.hero{padding:38px 0 27px}
+.lead{font-size:15.5px;line-height:1.8}
+.syl-box p{font-size:14.5px;line-height:1.75}
+.q{font-size:14.2px;line-height:1.8}
+.toc{padding:10px 0}
+.toc a{font-size:13.2px;min-height:36px;display:inline-flex;align-items:center;padding:6px 13px}
+.mod{padding:24px 26px 22px}
+.mod-h h2{font-size:20px}
+.mod-h .tag{font-size:12.8px}
+table{font-size:14px}
+th,td{padding:8px 11px;line-height:1.7}
+.tbl-note{font-size:13.4px}
+.n{font-size:15px;line-height:1.78}
+.n.sm{font-size:14px}
+.n.l1{font-size:15.4px}
+.n.l1 .sub{font-size:13px}
+.tip,.warnbox,.okbox,.mem,.human,.qz{font-size:14.3px;line-height:1.8}
+.qz .lb{font-size:11.3px}
+.legend{font-size:13.4px}
+summary{font-size:14.5px}
+details .ans{font-size:14px;line-height:1.8}
+.btn{font-size:13.5px;min-height:38px;padding:8px 15px}
+footer{font-size:13.5px}
+.f{font-size:11.5px}
+.f0,.cut{color:#5f6e7a}
+a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible{outline:3px solid #8a5a00;outline-offset:3px;border-radius:6px}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+@media(max-width:760px){
+  body{font-size:15.5px}
+  .wrap{padding:0 16px}
+  .hero{padding:28px 0 22px}
+  .mod{padding:19px 16px;border-radius:14px}
+  .mod-h h2{font-size:18.5px}
+  table{font-size:13.2px}
+  th,td{padding:6px 8px}
+  .toc a{font-size:12.8px;min-height:34px;padding:5px 10px}
+  .n{font-size:14.5px}
+  .n.sm{font-size:13.6px}
+  .n.l1{font-size:14.8px}
+  .tip,.warnbox,.okbox,.mem,.human,.qz{font-size:13.6px}
+  .btn{font-size:13px;min-height:36px}
+}
+</style></head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="backlink"><a href="exam.html">← 返回真题整卷</a><span>2024 / 2025 / 2026 四川专升本 · 计算机基础</span></div>
+    <div class="kicker">2024 四川统招专升本 · 计算机基础</div>
+    <h1>真题完整可做版</h1>
+    <p>按 2024 年公开回忆题面整理：判断 15、单选 20、多选 10、填空 10、简答 3、综合应用 2，共 60 题、150 分。原卷顺序为“判断题→单选题→多选题→填空题→简答题→综合应用题”，整卷可在页面内直接作答。</p>
+    <div class="meta"><span>满分 150 分</span><span>120 分钟</span><span>闭卷</span><span>60 题</span></div>
+  </div>
+</header>
+
+<div class="examtop" id="examTop" hidden>
+  <div class="inner">
+    <div class="left"><span class="dot"></span><span class="timer" id="timer">120:00</span><span class="progress" id="progress">已答 0 / 60</span><span class="progress" id="saveTip">自动保存中</span></div>
+    <div class="right"><button type="button" class="btn danger small" id="submitBtn">交卷</button></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="intro" id="intro">
+    <h2>开始前请确认</h2>
+    <ul class="rules">
+      <li><b>考试时间：</b>120 分钟。点击“开始考试”后计时开始，时间到会自动交卷。</li>
+      <li><b>试卷结构：</b>判断题 15 题（每题 1 分）＋单项选择题 20 题（每题 2 分）＋多项选择题 10 题（每题 3 分）＋填空题 10 题（每题 3 分）＋简答题 3 题（每题 5 分）＋综合应用题 2 题（每题 10 分），合计 150 分。</li>
+      <li><b>判分方式：</b>选择、判断、填空自动判分；多选少选、错选均不得分；填空按要点核对，同义表达可接受，<b>错别字不算对</b>；简答和综合应用按要点命中情况合理给分。</li>
+      <li><b>作答方式：</b>答案自动保存在当前浏览器；中途刷新可以继续，但计时不会暂停。</li>
+      <li><b>特别提醒：</b>交卷后才能查看答案与解析；每道题在作答期间都可以点“重做本题”清空重写。</li>
+    </ul>
+    <div class="small-note">2024 年题面为公开回忆版；本卷按完整题面逐题整理，答案与解析已逐题重做并核对。<br>同系列：<a href="real-2025.html">2025 年真题（可做版）</a> · <a href="real-2026.html">2026 年考后复原卷（150 分完整版）</a></div>
+    <div class="printline">
+      <button type="button" class="btn primary" id="startBtn">开始考试</button>
+      <span class="muted">建议先准备纸笔，主观题分点作答。</span>
+    </div>
+  </section>
+
+  <div class="paper" id="paper" hidden>
+    <section class="mod" id="s1" data-sec="judge">
+      <div class="mod-h"><h2>一、判断题</h2><span class="pts">15 小题 · 每题 1 分 · 共 15 分</span></div>
+      <p class="sec-note">判断下列各题正误，正确的选“正确”，错误的选“错误”。</p>
+      <div class="qi" data-qid="real-2024-1" data-sec="judge" data-type="judge" data-per="1" data-ans="错">
+        <div class="qhead"><span class="qn">1</span><div class="qh">ASCII 码中的“0”字符，在计算机中没有使用。</div><span class="st">未答</span></div>
+        <div class="opts judge"><button type="button" class="op" data-k="对"><em>A</em><span>正确</span></button><button type="button" class="op" data-k="错"><em>B</em><span>错误</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">错误</span>。字符“0”的 ASCII 码是 48（30H），是计算机中常用的字符；“0”是字符，不是数值 0，两者不能混为一谈。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-2" data-sec="judge" data-type="judge" data-per="1" data-ans="对">
+        <div class="qhead"><span class="qn">2</span><div class="qh">UTF-8 是一种可变长度的 Unicode 字符编码。</div><span class="st">未答</span></div>
+        <div class="opts judge"><button type="button" class="op" data-k="对"><em>A</em><span>正确</span></button><button type="button" class="op" data-k="错"><em>B</em><span>错误</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">正确</span>。UTF-8 是 Unicode 的一种变长编码：ASCII 字符占 1 个字节，常用汉字占 3 个字节，最多 4 个字节。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-3" data-sec="judge" data-type="judge" data-per="1" data-ans="对">
+        <div class="qhead"><span class="qn">3</span><div class="qh">总线带宽是指总线能够同时传输的二进制位数。</div><span class="st">未答</span></div>
+        <div class="opts judge"><button type="button" class="op" data-k="对"><em>A</em><span>正确</span></button><button type="button" class="op" data-k="错"><em>B</em><span>错误</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">正确</span>。总线带宽（总线宽度）指总线一次能同时传送的二进制位数；总线传输速率则是每秒传送的字节数（B/s）。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-4" data-sec="judge" data-type="judge" data-per="1" data-ans="对">
+        <div class="qhead"><span class="qn">4</span><div class="qh">多线程机制能够减少 CPU 的闲置时间，提高 CPU 的运行效率。</div><span class="st">未答</span></div>
+        <div class="opts judge"><button type="button" class="op" data-k="对"><em>A</em><span>正确</span></button><button type="button" class="op" data-k="错"><em>B</em><span>错误</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">正确</span>。多线程让多个线程并发执行，某个线程等待 I/O 时 CPU 可切换到其他线程，减少空等，提高 CPU 利用率。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-5" data-sec="judge" data-type="judge" data-per="1" data-ans="错">
+        <div class="qhead"><span class="qn">5</span><div class="qh">在 Windows 7 中卸载应用程序，只需要删除该应用程序所在的文件夹。</div><span class="st">未答</span></div>
+        <div class="opts judge"><button type="button" class="op" data-k="对"><em>A</em><span>正确</span></button><button type="button" class="op" data-k="错"><em>B</em><span>错误</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">错误</span>。直接删文件夹会残留注册表项、快捷方式等；应通过“控制面板→程序和功能”或程序自带的卸载程序来卸载。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-6" data-sec="judge" data-type="judge" data-per="1" data-ans="错">
+        <div class="qhead"><span class="qn">6</span><div class="qh">JPEG 和 BMP 的图像压缩比高，适用于网页。</div><span class="st">未答</span></div>
+        <div class="opts judge"><button type="button" class="op" data-k="对"><em>A</em><span>正确</span></button><button type="button" class="op" data-k="错"><em>B</em><span>错误</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">错误</span>。JPEG 采用有损压缩、压缩比高，适合网页；BMP 基本不压缩、文件体积大，不适合网页使用。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-7" data-sec="judge" data-type="judge" data-per="1" data-ans="错">
+        <div class="qhead"><span class="qn">7</span><div class="qh">TCP/IP 协议族由传输控制协议和网际协议组成。</div><span class="st">未答</span></div>
+        <div class="opts judge"><button type="button" class="op" data-k="对"><em>A</em><span>正确</span></button><button type="button" class="op" data-k="错"><em>B</em><span>错误</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">错误</span>。TCP/IP 是一个协议族，包含 TCP、IP、UDP、HTTP、FTP、DNS 等上百个协议，TCP 和 IP 只是其中最主要的两个。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-8" data-sec="judge" data-type="judge" data-per="1" data-ans="对">
+        <div class="qhead"><span class="qn">8</span><div class="qh">防火墙可以通过软件实现也可以通过软硬件结合实现。</div><span class="st">未答</span></div>
+        <div class="opts judge"><button type="button" class="op" data-k="对"><em>A</em><span>正确</span></button><button type="button" class="op" data-k="错"><em>B</em><span>错误</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">正确</span>。防火墙既有软件防火墙（装在主机或网关上的程序），也有硬件防火墙，还有软硬件结合的防火墙。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-9" data-sec="judge" data-type="judge" data-per="1" data-ans="对">
+        <div class="qhead"><span class="qn">9</span><div class="qh">木马是一种带有恶意性质的远程控制程序。</div><span class="st">未答</span></div>
+        <div class="opts judge"><button type="button" class="op" data-k="对"><em>A</em><span>正确</span></button><button type="button" class="op" data-k="错"><em>B</em><span>错误</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">正确</span>。木马由服务器程序和客户端程序组成，被植入后可让攻击者通过客户端远程控制受害主机。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-10" data-sec="judge" data-type="judge" data-per="1" data-ans="对">
+        <div class="qhead"><span class="qn">10</span><div class="qh">如何合乎伦理道德地使用计算机技术属于计算机伦理学的研究范畴。</div><span class="st">未答</span></div>
+        <div class="opts judge"><button type="button" class="op" data-k="对"><em>A</em><span>正确</span></button><button type="button" class="op" data-k="错"><em>B</em><span>错误</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">正确</span>。计算机伦理学（信息伦理学）研究计算机技术的使用是否符合伦理道德，如隐私保护、信息安全、知识产权等。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-11" data-sec="judge" data-type="judge" data-per="1" data-ans="错">
+        <div class="qhead"><span class="qn">11</span><div class="qh">算法的时间复杂度越高，其执行效率越高。</div><span class="st">未答</span></div>
+        <div class="opts judge"><button type="button" class="op" data-k="对"><em>A</em><span>正确</span></button><button type="button" class="op" data-k="错"><em>B</em><span>错误</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">错误</span>。时间复杂度是算法运行时间随规模增长的量度，越高说明执行越慢、效率越低。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-12" data-sec="judge" data-type="judge" data-per="1" data-ans="错">
+        <div class="qhead"><span class="qn">12</span><div class="qh">采用二分查找法的数据序列必须是递增有序序列。</div><span class="st">未答</span></div>
+        <div class="opts judge"><button type="button" class="op" data-k="对"><em>A</em><span>正确</span></button><button type="button" class="op" data-k="错"><em>B</em><span>错误</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">错误</span>。二分查找只要求数据有序，递增有序或递减有序都可以（比较方向相应调整）。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-13" data-sec="judge" data-type="judge" data-per="1" data-ans="错">
+        <div class="qhead"><span class="qn">13</span><div class="qh">算法可以用流程图或程序设计语言来描述，不能用自然语言来描述。</div><span class="st">未答</span></div>
+        <div class="opts judge"><button type="button" class="op" data-k="对"><em>A</em><span>正确</span></button><button type="button" class="op" data-k="错"><em>B</em><span>错误</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">错误</span>。算法可以用自然语言、流程图、伪代码、程序设计语言等多种方式描述；自然语言只是容易产生歧义。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-14" data-sec="judge" data-type="judge" data-per="1" data-ans="错">
+        <div class="qhead"><span class="qn">14</span><div class="qh">在关系型数据库中表的主关键字不能由多个字段组成。</div><span class="st">未答</span></div>
+        <div class="opts judge"><button type="button" class="op" data-k="对"><em>A</em><span>正确</span></button><button type="button" class="op" data-k="错"><em>B</em><span>错误</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">错误</span>。主关键字（主键）可以由多个字段组合而成，称为复合主键，只要这组字段能唯一标识每一行即可。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-15" data-sec="judge" data-type="judge" data-per="1" data-ans="对">
+        <div class="qhead"><span class="qn">15</span><div class="qh">大数据技术处理的数据，价值密度相对低，需要通过分析才能实现从数据到价值的转变。</div><span class="st">未答</span></div>
+        <div class="opts judge"><button type="button" class="op" data-k="对"><em>A</em><span>正确</span></button><button type="button" class="op" data-k="错"><em>B</em><span>错误</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">正确</span>。大数据的价值密度低（Value），海量数据中有用的信息占比很小，必须通过分析挖掘才能提炼出价值。</div></div>
+      </div>
+
+    </section>
+
+    <section class="mod" id="s2" data-sec="single">
+      <div class="mod-h"><h2>二、单项选择题</h2><span class="pts">20 小题 · 每题 2 分 · 共 40 分</span></div>
+      <p class="sec-note">每题只有一个最符合题意的选项。</p>
+
+      <div class="qi" data-qid="real-2024-16" data-sec="single" data-type="single" data-per="2" data-ans="A">
+        <div class="qhead"><span class="qn">16</span><div class="qh">下列存取速度最快的是（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>Cache</span></button><button type="button" class="op" data-k="B"><em>B</em><span>RAM</span></button><button type="button" class="op" data-k="C"><em>C</em><span>ROM</span></button><button type="button" class="op" data-k="D"><em>D</em><span>SSD</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">A</span>。存取速度从快到慢：寄存器＞Cache（高速缓存）＞内存（RAM、ROM）＞外存（硬盘、SSD、U 盘）。题目四项中 Cache 最快。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-17" data-sec="single" data-type="single" data-per="2" data-ans="A">
+        <div class="qhead"><span class="qn">17</span><div class="qh">在（　　）下面可以查看 Windows 系统版本。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>系统</span></button><button type="button" class="op" data-k="B"><em>B</em><span>设备管理</span></button><button type="button" class="op" data-k="C"><em>C</em><span>用户</span></button><button type="button" class="op" data-k="D"><em>D</em><span>程序和功能</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">A</span>。控制面板→“系统”中可以查看 Windows 版本、处理器型号、内存大小等信息；“设备管理”看硬件，“程序和功能”用来卸载程序。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-18" data-sec="single" data-type="single" data-per="2" data-ans="A">
+        <div class="qhead"><span class="qn">18</span><div class="qh">下列（　　）属于计算机病毒的特点。<br>①可扩展性　②潜伏性　③破坏性　④传染性</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>②③④</span></button><button type="button" class="op" data-k="B"><em>B</em><span>①③④</span></button><button type="button" class="op" data-k="C"><em>C</em><span>①②④</span></button><button type="button" class="op" data-k="D"><em>D</em><span>①②③</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">A</span>。计算机病毒的特点有传染性、潜伏性、破坏性、隐蔽性、可触发性等，<b>没有“可扩展性”</b>，所以选②③④。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-19" data-sec="single" data-type="single" data-per="2" data-ans="B">
+        <div class="qhead"><span class="qn">19</span><div class="qh">采用 16KHz 采样频率、16 位精度存储 1 分钟的双声道语音产生的数据量约为（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>1.83MB</span></button><button type="button" class="op" data-k="B"><em>B</em><span>3.66MB</span></button><button type="button" class="op" data-k="C"><em>C</em><span>3.84MB</span></button><button type="button" class="op" data-k="D"><em>D</em><span>29.30MB</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">B</span>。数据量＝采样频率×量化位数×声道数×时间÷8＝16000×16×2×60÷8＝3 840 000 B；再除以 1024 两次：3 840 000÷1024÷1024≈3.66MB。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-20" data-sec="single" data-type="single" data-per="2" data-ans="D">
+        <div class="qhead"><span class="qn">20</span><div class="qh">下列数字表示中最大是（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>11100010B</span></button><button type="button" class="op" data-k="B"><em>B</em><span>343Q</span></button><button type="button" class="op" data-k="C"><em>C</em><span>228D</span></button><button type="button" class="op" data-k="D"><em>D</em><span>E9H</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">D</span>。统一换成十进制再比：11100010B＝128＋64＋32＋2＝226；343Q＝3×64＋4×8＋3＝227；228D＝228；E9H＝14×16＋9＝233。最大是 E9H。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-21" data-sec="single" data-type="single" data-per="2" data-ans="C">
+        <div class="qhead"><span class="qn">21</span><div class="qh">数据库系统的核心组成部分是（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>用户</span></button><button type="button" class="op" data-k="B"><em>B</em><span>数据库</span></button><button type="button" class="op" data-k="C"><em>C</em><span>数据库管理系统</span></button><button type="button" class="op" data-k="D"><em>D</em><span>数据库应用系统</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">C</span>。数据库系统（DBS）由数据库、数据库管理系统、应用程序和人员组成，其中<b>数据库管理系统（DBMS）</b>是核心，负责管理和操作数据库中的数据。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-22" data-sec="single" data-type="single" data-per="2" data-ans="C">
+        <div class="qhead"><span class="qn">22</span><div class="qh">基础设施即服务是（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>SaaS</span></button><button type="button" class="op" data-k="B"><em>B</em><span>PaaS</span></button><button type="button" class="op" data-k="C"><em>C</em><span>IaaS</span></button><button type="button" class="op" data-k="D"><em>D</em><span>FaaS</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">C</span>。云计算三种服务模式：IaaS（基础设施即服务，租服务器、存储、网络）、PaaS（平台即服务）、SaaS（软件即服务）。基础设施即服务是 <b>IaaS</b>。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-23" data-sec="single" data-type="single" data-per="2" data-ans="A">
+        <div class="qhead"><span class="qn">23</span><div class="qh">在关系数据库中，从一个关系中选出若干指定字段的是（　　）操作。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>投影</span></button><button type="button" class="op" data-k="B"><em>B</em><span>选择</span></button><button type="button" class="op" data-k="C"><em>C</em><span>连接</span></button><button type="button" class="op" data-k="D"><em>D</em><span>筛选</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">A</span>。从表中选出若干<b>字段（列）</b>是投影运算；按条件选出满足条件的<b>行</b>是选择运算；把两个表按条件拼接是连接。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-24" data-sec="single" data-type="single" data-per="2" data-ans="B">
+        <div class="qhead"><span class="qn">24</span><div class="qh">下列属于 B 类 IP 地址的是（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>11.12.13.14</span></button><button type="button" class="op" data-k="B"><em>B</em><span>131.15.16.89</span></button><button type="button" class="op" data-k="C"><em>C</em><span>192.168.0.1</span></button><button type="button" class="op" data-k="D"><em>D</em><span>225.255.222.211</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">B</span>。看第一段：A 类 1～126，B 类 128～191，C 类 192～223，D 类 224～239，E 类 240～255。131 落在 128～191，所以 131.15.16.89 是 B 类地址；192.168.0.1 是 C 类，225 开头是 D 类。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-25" data-sec="single" data-type="single" data-per="2" data-ans="C">
+        <div class="qhead"><span class="qn">25</span><div class="qh">在 Excel 中能够在单元格内自动换行的是（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>Alt+Tab</span></button><button type="button" class="op" data-k="B"><em>B</em><span>Enter</span></button><button type="button" class="op" data-k="C"><em>C</em><span>Alt+Enter</span></button><button type="button" class="op" data-k="D"><em>D</em><span>Shift+Enter</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">C</span>。在单元格编辑状态下按 <b>Alt+Enter</b> 可在单元格内强制换行；只按 Enter 是确认输入并移到下一单元格。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-26" data-sec="single" data-type="single" data-per="2" data-ans="D">
+        <div class="qhead"><span class="qn">26</span><div class="qh">在 Excel 中，设置“保护工作表”的选项卡是（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>开始</span></button><button type="button" class="op" data-k="B"><em>B</em><span>视图</span></button><button type="button" class="op" data-k="C"><em>C</em><span>数据</span></button><button type="button" class="op" data-k="D"><em>D</em><span>审阅</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">D</span>。“保护工作表”“保护工作簿”都在<b>审阅</b>选项卡 → 保护组里；开始选项卡管格式字体，数据选项卡管排序筛选。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-27" data-sec="single" data-type="single" data-per="2" data-ans="C">
+        <div class="qhead"><span class="qn">27</span><div class="qh">下列属于算法的特性的是（　　）。<br>①可行性　②可读性　③有穷性　④确定性</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>①②③</span></button><button type="button" class="op" data-k="B"><em>B</em><span>②③④</span></button><button type="button" class="op" data-k="C"><em>C</em><span>①③④</span></button><button type="button" class="op" data-k="D"><em>D</em><span>①②④</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">C</span>。算法五特性：有穷性、确定性、可行性、输入、输出。“可读性”是程序设计的良好风格要求，不是算法的特征，所以选①③④。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-28" data-sec="single" data-type="single" data-per="2" data-ans="C">
+        <div class="qhead"><span class="qn">28</span><div class="qh">地址总线 32 根，则最大寻址能力有（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>1GB</span></button><button type="button" class="op" data-k="B"><em>B</em><span>2GB</span></button><button type="button" class="op" data-k="C"><em>C</em><span>4GB</span></button><button type="button" class="op" data-k="D"><em>D</em><span>8GB</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">C</span>。地址总线每根传 1 位地址，32 根共 2³² 个地址单元，即 2³² B＝4GB，所以最大寻址能力为 4GB。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-29" data-sec="single" data-type="single" data-per="2" data-ans="C">
+        <div class="qhead"><span class="qn">29</span><div class="qh">有一组数据为 1、50、10、2、20，采用顺序查找算法查找，则第（　　）次结果为 10。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>1</span></button><button type="button" class="op" data-k="B"><em>B</em><span>2</span></button><button type="button" class="op" data-k="C"><em>C</em><span>3</span></button><button type="button" class="op" data-k="D"><em>D</em><span>4</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">C</span>。顺序查找从头逐个比较：第 1 次比 1，第 2 次比 50，第 3 次比 10，命中，所以是第 3 次。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-30" data-sec="single" data-type="single" data-per="2" data-ans="C">
+        <div class="qhead"><span class="qn">30</span><div class="qh">使用冒泡排序对序列 10、20、40、19、6 进行从小到大排序，第二趟的排序结果是（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>6 10 19 20 40</span></button><button type="button" class="op" data-k="B"><em>B</em><span>10 20 19 6 40</span></button><button type="button" class="op" data-k="C"><em>C</em><span>10 19 6 20 40</span></button><button type="button" class="op" data-k="D"><em>D</em><span>10 6 19 20 40</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">C</span>。第一趟：10 与 20、20 与 40 不换，40 与 19 换、40 与 6 换，得 10 20 19 6 40；第二趟：10 与 20 不换，20 与 19 换，20 与 6 换，得 <b>10 19 6 20 40</b>。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-31" data-sec="single" data-type="single" data-per="2" data-ans="D">
+        <div class="qhead"><span class="qn">31</span><div class="qh">Access 数据库中分配存储空间最大的对象是（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>数字</span></button><button type="button" class="op" data-k="B"><em>B</em><span>日期</span></button><button type="button" class="op" data-k="C"><em>C</em><span>货币</span></button><button type="button" class="op" data-k="D"><em>D</em><span>OLE 对象</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">D</span>。Access 字段类型中，<b>OLE 对象</b>可以存放图片、声音、Word 文档等任意长度的二进制数据，占用空间最大；数字、日期、货币都是固定长度的。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-32" data-sec="single" data-type="single" data-per="2" data-ans="A">
+        <div class="qhead"><span class="qn">32</span><div class="qh">下列邮件地址（　　）是正确的。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>sichuan@QQ.com.cn</span></button><button type="button" class="op" data-k="B"><em>B</em><span>sichuan#QQ.com.cn</span></button><button type="button" class="op" data-k="C"><em>C</em><span>sichuan@QQ.com,cn</span></button><button type="button" class="op" data-k="D"><em>D</em><span>sichuanQQ.com.cn</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">A</span>。电子邮件地址格式为“用户名@域名”，必须用 @ 连接，且只有一个 @；# 不是分隔符，域名中不能用逗号分隔，缺 @ 也不对。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-33" data-sec="single" data-type="single" data-per="2" data-ans="A">
+        <div class="qhead"><span class="qn">33</span><div class="qh">在 Word 中，关于红色波浪线的描述正确的是（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>拼写错误</span></button><button type="button" class="op" data-k="B"><em>B</em><span>自动对所输入文字的修饰</span></button><button type="button" class="op" data-k="C"><em>C</em><span>语法错误</span></button><button type="button" class="op" data-k="D"><em>D</em><span>对输入的确认</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">A</span>。Word 中红色波浪线表示可能有<b>拼写错误</b>，绿色波浪线表示可能有语法错误；它是自动标记，不是修饰或确认。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-34" data-sec="single" data-type="single" data-per="2" data-ans="A">
+        <div class="qhead"><span class="qn">34</span><div class="qh">以下不属于程序设计基本结构的是（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>数据结构</span></button><button type="button" class="op" data-k="B"><em>B</em><span>顺序</span></button><button type="button" class="op" data-k="C"><em>C</em><span>选择</span></button><button type="button" class="op" data-k="D"><em>D</em><span>循环</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">A</span>。程序设计的三种基本结构是顺序结构、选择（分支）结构、循环结构；<b>数据结构</b>是数据组织形式，不是控制结构。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-35" data-sec="single" data-type="single" data-per="2" data-ans="A">
+        <div class="qhead"><span class="qn">35</span><div class="qh">在 Windows 中，若当前目录的绝对路径为“E:\example\class”，则相对路径“\test”对应的绝对路径是（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>E:\test</span></button><button type="button" class="op" data-k="B"><em>B</em><span>E:\example\test</span></button><button type="button" class="op" data-k="C"><em>C</em><span>E:\class\test</span></button><button type="button" class="op" data-k="D"><em>D</em><span>E:\example\class\test</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">A</span>。相对路径以“\”开头时表示从<b>当前盘的根目录</b>开始查找，所以 \test 对应 E:\test；若写成 test 不带反斜杠，才是相对当前目录（E:\example\class\test）。</div></div>
+      </div>
+
+    </section>
+
+    <section class="mod" id="s3" data-sec="multi">
+      <div class="mod-h"><h2>三、多项选择题</h2><span class="pts">10 小题 · 每题 3 分 · 共 30 分</span></div>
+      <p class="sec-note">每题至少有两项符合题意；错选、多选或少选均不得分。</p>
+
+      <div class="qi" data-qid="real-2024-36" data-sec="multi" data-type="multi" data-per="3" data-ans="AB">
+        <div class="qhead"><span class="qn">36</span><div class="qh">计算思维的本质是（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>抽象</span></button><button type="button" class="op" data-k="B"><em>B</em><span>自动化</span></button><button type="button" class="op" data-k="C"><em>C</em><span>计算</span></button><button type="button" class="op" data-k="D"><em>D</em><span>程序化</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">AB</span>。计算思维的本质是<b>抽象和自动化</b>：先把问题抽象成计算可处理的形式，再让计算机自动执行求解。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-37" data-sec="multi" data-type="multi" data-per="3" data-ans="ABCD">
+        <div class="qhead"><span class="qn">37</span><div class="qh">微型计算机的接口有（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>RJ-45</span></button><button type="button" class="op" data-k="B"><em>B</em><span>USB</span></button><button type="button" class="op" data-k="C"><em>C</em><span>HDMI</span></button><button type="button" class="op" data-k="D"><em>D</em><span>VGA</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">ABCD</span>。RJ-45 是网线接口，USB 是通用串行总线接口，HDMI 是高清晰度多媒体接口，VGA 是显示器接口，四者都是微机常用接口。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-38" data-sec="multi" data-type="multi" data-per="3" data-ans="ABC">
+        <div class="qhead"><span class="qn">38</span><div class="qh">在 PowerPoint 2010 中的母版视图有（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>幻灯片母版</span></button><button type="button" class="op" data-k="B"><em>B</em><span>讲义母版</span></button><button type="button" class="op" data-k="C"><em>C</em><span>备注母版</span></button><button type="button" class="op" data-k="D"><em>D</em><span>阅读母版</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">ABC</span>。PowerPoint 2010 的母版视图有<b>幻灯片母版、讲义母版、备注母版</b>三种，没有“阅读母版”。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-39" data-sec="multi" data-type="multi" data-per="3" data-ans="ABCD">
+        <div class="qhead"><span class="qn">39</span><div class="qh">信息安全涉及的方面有（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>信息传输</span></button><button type="button" class="op" data-k="B"><em>B</em><span>信息存储</span></button><button type="button" class="op" data-k="C"><em>C</em><span>信息处理</span></button><button type="button" class="op" data-k="D"><em>D</em><span>信息访问</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">ABCD</span>。信息安全保护的是信息在<b>传输、存储、处理、访问</b>各个环节中的保密性、完整性和可用性，四方面都涉及。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-40" data-sec="multi" data-type="multi" data-per="3" data-ans="ABCD">
+        <div class="qhead"><span class="qn">40</span><div class="qh">下列属于人工智能的是（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>无人驾驶</span></button><button type="button" class="op" data-k="B"><em>B</em><span>机器翻译</span></button><button type="button" class="op" data-k="C"><em>C</em><span>人脸识别</span></button><button type="button" class="op" data-k="D"><em>D</em><span>语音识别</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">ABCD</span>。无人驾驶（智能决策）、机器翻译（自然语言处理）、人脸识别、语音识别都是人工智能的典型应用。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-41" data-sec="multi" data-type="multi" data-per="3" data-ans="ABCD">
+        <div class="qhead"><span class="qn">41</span><div class="qh">PowerPoint 可以保存的文件类型有（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>PDF</span></button><button type="button" class="op" data-k="B"><em>B</em><span>WMV</span></button><button type="button" class="op" data-k="C"><em>C</em><span>TXT</span></button><button type="button" class="op" data-k="D"><em>D</em><span>JPG</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">ABCD</span>。PowerPoint 可另存为 PDF、WMV 视频、大纲/文本（TXT）、JPG 等图片、放映格式 .ppsx 等，四种类型都能保存。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-42" data-sec="multi" data-type="multi" data-per="3" data-ans="ABCD">
+        <div class="qhead"><span class="qn">42</span><div class="qh">在 Word 中，通过分节符可以实现（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>在下一偶数页开始新节</span></button><button type="button" class="op" data-k="B"><em>B</em><span>在下一奇数页开始新节</span></button><button type="button" class="op" data-k="C"><em>C</em><span>在本页开始新节</span></button><button type="button" class="op" data-k="D"><em>D</em><span>在下一页开始新节</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">ABCD</span>。Word 的分节符有四种：下一页、连续、偶数页、奇数页。“连续”型分节符就是在<b>本页当前位置</b>开始新节，所以 A、B、C、D 都能实现。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-43" data-sec="multi" data-type="multi" data-per="3" data-ans="ABD">
+        <div class="qhead"><span class="qn">43</span><div class="qh">在生活中常用的流程图的图形有（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>圆角矩形</span></button><button type="button" class="op" data-k="B"><em>B</em><span>矩形</span></button><button type="button" class="op" data-k="C"><em>C</em><span>三角形</span></button><button type="button" class="op" data-k="D"><em>D</em><span>菱形</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">ABD</span>。流程图常用符号：圆角矩形表示开始/结束，矩形表示处理，菱形表示判断，平行四边形表示输入/输出；<b>三角形</b>不是标准流程图符号。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-44" data-sec="multi" data-type="multi" data-per="3" data-ans="BC">
+        <div class="qhead"><span class="qn">44</span><div class="qh">下列属于系统软件的是（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>QQ</span></button><button type="button" class="op" data-k="B"><em>B</em><span>Linux</span></button><button type="button" class="op" data-k="C"><em>C</em><span>Harmony OS</span></button><button type="button" class="op" data-k="D"><em>D</em><span>WPS</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">BC</span>。Linux、Harmony OS（鸿蒙）都是操作系统，属于系统软件；QQ 是即时通信软件、WPS 是办公软件，都是应用软件。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-45" data-sec="multi" data-type="multi" data-per="3" data-ans="ABCD">
+        <div class="qhead"><span class="qn">45</span><div class="qh">PowerPoint 中超链接可以链接的位置有（　　）。</div><span class="st">未答</span></div>
+        <div class="opts"><button type="button" class="op" data-k="A"><em>A</em><span>其他演示文稿的指定幻灯片</span></button><button type="button" class="op" data-k="B"><em>B</em><span>电子邮件地址</span></button><button type="button" class="op" data-k="C"><em>C</em><span>其他类型文件</span></button><button type="button" class="op" data-k="D"><em>D</em><span>网页地址</span></button></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">ABCD</span>。PowerPoint 超链接可以链接到现有文件或网页、本文档中的位置、新建文档、电子邮件地址，也可以指定到其他演示文稿中的某张幻灯片，四种均可。</div></div>
+      </div>
+
+    </section>
+
+    <section class="mod" id="s4" data-sec="fill">
+      <div class="mod-h"><h2>四、填空题</h2><span class="pts">10 小题 · 每题 3 分 · 共 30 分</span></div>
+      <p class="sec-note">只填一个空；填完后按回车或点击框外即可保存答案。</p>
+
+      <div class="qi" data-qid="real-2024-46" data-sec="fill" data-type="fill" data-per="3" data-key="物与物">
+        <div class="qhead"><span class="qn">46</span><div class="qh">物联网使所有人和物在任何时间、任何地点都可以实现人与人、人与物、______ 之间的信息交互。</div><span class="st">未答</span></div>
+        <div class="fillrow"><span class="filllabel">答：</span><input class="fill" type="text" autocomplete="off" placeholder="填写答案"></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">物与物</span>。物联网实现的是人与人间、人与物之间、<b>物与物</b>之间的信息交互，即“人—人、人—物、物—物”三种连接。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-47" data-sec="fill" data-type="fill" data-per="3" data-key="二">
+        <div class="qhead"><span class="qn">47</span><div class="qh">晶体管计算机属于第 ______ 代计算机。</div><span class="st">未答</span></div>
+        <div class="fillrow"><span class="filllabel">答：</span><input class="fill" type="text" autocomplete="off" placeholder="填写答案"></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">二</span>。计算机按物理器件划代：第一代电子管、第二代<b>晶体管</b>、第三代中小规模集成电路、第四代大规模和超大规模集成电路。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-48" data-sec="fill" data-type="fill" data-per="3" data-key="图灵">
+        <div class="qhead"><span class="qn">48</span><div class="qh">被称为“人工智能之父”“计算机科学之父”的科学家是 ______。</div><span class="st">未答</span></div>
+        <div class="fillrow"><span class="filllabel">答：</span><input class="fill" type="text" autocomplete="off" placeholder="填写答案"></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">图灵</span>。英国科学家阿兰·<b>图灵</b>提出了图灵机模型和图灵测试，被称为“计算机科学之父”“人工智能之父”。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-49" data-sec="fill" data-type="fill" data-per="3" data-key="Ctrl+Alt+Delete">
+        <div class="qhead"><span class="qn">49</span><div class="qh">为了结束某个未响应的进程，需要使用的组合键为 ______。</div><span class="st">未答</span></div>
+        <div class="fillrow"><span class="filllabel">答：</span><input class="fill" type="text" autocomplete="off" placeholder="填写答案"></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">Ctrl+Alt+Delete</span>。按 <b>Ctrl+Alt+Delete</b> 打开安全选项界面（或任务管理器），在“进程/任务管理器”中可结束未响应的进程。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-50" data-sec="fill" data-type="fill" data-per="3" data-key="=$A2+B$1+C2">
+        <div class="qhead"><span class="qn">50</span><div class="qh">在 D1 单元格输入公式 =$A1+B$1+C1，将 D1 公式复制到 D2 后，D2 的公式为 ______。</div><span class="st">未答</span></div>
+        <div class="fillrow"><span class="filllabel">答：</span><input class="fill" type="text" autocomplete="off" placeholder="填写答案"></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">=$A2+B$1+C2</span>。D1→D2 行号加 1、列不变：$A1 列锁定、行相对 → $A2；B$1 行锁定、列相对 → B$1；C1 全相对 → C2。所以 D2 为 =$A2+B$1+C2。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-51" data-sec="fill" data-type="fill" data-per="3" data-key="68H">
+        <div class="qhead"><span class="qn">51</span><div class="qh">已知“H”的十六进制数为 48，则“k”的十六进制数为 ______。</div><span class="st">未答</span></div>
+        <div class="fillrow"><span class="filllabel">答：</span><input class="fill" type="text" autocomplete="off" placeholder="填写答案"></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">68H</span>。“H”的十六进制数是 48H，“k”比“H”的 ASCII 码大 32（20H）：48H＋20H＝<b>68H</b>。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-52" data-sec="fill" data-type="fill" data-per="3" data-key="幻灯片放映">
+        <div class="qhead"><span class="qn">52</span><div class="qh">在 PowerPoint 2010 中，“排练计时”在 ______ 选项卡下。</div><span class="st">未答</span></div>
+        <div class="fillrow"><span class="filllabel">答：</span><input class="fill" type="text" autocomplete="off" placeholder="填写答案"></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">幻灯片放映</span>。“排练计时”位于<b>幻灯片放映</b>选项卡 → 设置组，用来记录每张幻灯片的放映时间。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-53" data-sec="fill" data-type="fill" data-per="3" data-key="双">
+        <div class="qhead"><span class="qn">53</span><div class="qh">在 Word 2010 文本选定区中，______击表示选定全段。</div><span class="st">未答</span></div>
+        <div class="fillrow"><span class="filllabel">答：</span><input class="fill" type="text" autocomplete="off" placeholder="填写答案"></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">双</span>。文档左侧选定区：单击选一行，<b>双击</b>选一段（全段），三击选整篇文档。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-54" data-sec="fill" data-type="fill" data-per="3" data-key="传输层">
+        <div class="qhead"><span class="qn">54</span><div class="qh">OSI 中包含了物理层、数据链路层、网络层、______、会话层、表示层和应用层。</div><span class="st">未答</span></div>
+        <div class="fillrow"><span class="filllabel">答：</span><input class="fill" type="text" autocomplete="off" placeholder="填写答案"></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">传输层</span>。OSI 七层自下而上：物理层、数据链路层、网络层、<b>传输层</b>、会话层、表示层、应用层。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-55" data-sec="fill" data-type="fill" data-per="3" data-key="3473H">
+        <div class="qhead"><span class="qn">55</span><div class="qh">某汉字的区位码为区码 20，位码为 83，则其国标码为 ______。</div><span class="st">未答</span></div>
+        <div class="fillrow"><span class="filllabel">答：</span><input class="fill" type="text" autocomplete="off" placeholder="填写答案"></div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>答案：</b><span class="key">3473H</span>。国标码＝区位码（十六进制）＋2020H。区码 20＋32＝52＝34H，位码 83＋32＝115＝73H，合起来国标码为 <b>3473H</b>。</div></div>
+      </div>
+
+    </section>
+
+    <section class="mod" id="s5" data-sec="short">
+      <div class="mod-h"><h2>五、简答题</h2><span class="pts">3 小题 · 每题 5 分 · 共 15 分</span></div>
+      <p class="sec-note">分点作答，写出关键步骤或要点即可。</p>
+
+      <div class="qi" data-qid="real-2024-56" data-sec="short" data-type="essay" data-per="5">
+        <div class="qhead"><span class="qn">56</span><div class="qh">假设计算机字长为 8 位，求十进制数 -47 的原码、反码和补码。</div><span class="st">未答</span></div>
+        <textarea class="essay" rows="7" placeholder="写出原码、反码、补码三个 8 位二进制数。"></textarea>
+        <div class="hint">写出原码、反码、补码三个 8 位二进制数。</div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>参考答案：</b><br>47 的二进制为 0010 1111（7 位）。字长 8 位，最高位为符号位，负数符号位为 1。<br>① <b>原码</b>：符号位 1，数值位 0010 1111 → <span class="key">1010 1111</span><br>② <b>反码</b>：符号位不变，数值位逐位取反 → <span class="key">1101 0000</span><br>③ <b>补码</b>：反码末位加 1 → <span class="key">1101 0001</span><br><b>评分要点：</b>原码 1.5 分、反码 1.5 分、补码 2 分，共 5 分。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-57" data-sec="short" data-type="essay" data-per="5">
+        <div class="qhead"><span class="qn">57</span><div class="qh">冯·诺依曼计算机的特点是什么？</div><span class="st">未答</span></div>
+        <textarea class="essay" rows="7" placeholder="从体系结构、数制、工作原理三方面分点作答。"></textarea>
+        <div class="hint">从体系结构、数制、工作原理三方面分点作答。</div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>参考答案：</b><br>① 计算机由<b>运算器、控制器、存储器、输入设备、输出设备</b>五大部件组成；<br>② 采用<b>二进制</b>表示数据和指令；<br>③ 采用<b>存储程序控制</b>原理：程序和数据一起存入存储器，计算机按地址自动逐条取出指令并执行；<br>④ 指令和数据以同等地位存放在存储器中，可按地址访问；<br>⑤ 指令由操作码和地址码组成，早期冯·诺依曼机以运算器为中心。<br><b>评分要点：</b>答出 5 点得满分，每点 1 分，共 5 分。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-58" data-sec="short" data-type="essay" data-per="5">
+        <div class="qhead"><span class="qn">58</span><div class="qh">在 Word 中使用“查找和替换”功能删除文档中的所有手动换行符。</div><span class="st">未答</span></div>
+        <textarea class="essay" rows="7" placeholder="写出函数代码、查找内容、替换内容和操作命令。"></textarea>
+        <div class="hint">写出函数代码、查找内容、替换内容和操作命令。</div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>参考答案：</b><br>① 在“开始”选项卡→编辑组中单击“<b>替换</b>”（或按 Ctrl+H），打开“查找和替换”对话框；<br>② 在“查找内容”框中输入 <span class="key">^l</span>（小写字母 L，代表手动换行符）；<br>③ “替换为”框<b>留空</b>，什么也不填；<br>④ 单击“<b>全部替换</b>”，即可一次删除文档中所有手动换行符。<br><b>评分要点：</b>打开替换对话框 1 分、查找内容 ^l 2 分、替换内容留空 1 分、全部替换 1 分，共 5 分。</div></div>
+      </div>
+
+    </section>
+
+    <section class="mod" id="s6" data-sec="comp">
+      <div class="mod-h"><h2>六、综合应用题</h2><span class="pts">2 小题 · 每题 10 分 · 共 20 分</span></div>
+      <p class="sec-note">写出公式、步骤或程序，按要点给分。</p>
+
+      <div class="qi" data-qid="real-2024-59" data-sec="comp" data-type="essay" data-per="10">
+        <div class="qhead"><span class="qn">59</span><div class="qh">某学校今年录取了 5000 名新生，现有录取名单（f1.xlsx，含姓名、专业等字段）和录取通知书模板（f2.docx，含“____ 同学：你已被我校 ____ 专业录取”），要求利用 Word 邮件合并方法快速生成可打印的录取通知书，请描述主要的操作步骤。</div><span class="st">未答</span></div>
+        <textarea class="essay" rows="11" placeholder="按“主文档→数据源→插入合并域→预览→完成合并”写出步骤。"></textarea>
+        <div class="hint">按“主文档→数据源→插入合并域→预览→完成合并”写出步骤。</div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>参考答案：</b><br>① 打开录取通知书模板 f2.docx，作为<b>主文档</b>；<br>② 切换到“邮件”选项卡→“开始邮件合并”→选择“<b>信函</b>”；<br>③ “选择收件人”→“<b>使用现有列表</b>”，找到并选择 f1.xlsx 作为<b>数据源</b>，确定工作表；<br>④ 光标定位到“同学”前的空白处，单击“<b>插入合并域</b>”，选择“姓名”域；同样在“专业”前的空白处插入“专业”域；<br>⑤ 单击“<b>预览结果</b>”，逐条检查合并效果；<br>⑥ 单击“<b>完成并合并</b>”→“编辑单个文档”→“全部”，生成包含 5000 份录取通知书的新文档，保存即可。<br><b>评分要点：</b>主文档 2 分、数据源 2 分、插入合并域 2 分、预览 1 分、完成并合并 2 分、保存 1 分，共 10 分。</div></div>
+      </div>
+
+      <div class="qi" data-qid="real-2024-60" data-sec="comp" data-type="essay" data-per="10">
+        <div class="qhead"><span class="qn">60</span><div class="qh">根据“各城市降雨量”表回答：A 列为城市，B～M 列为 1～12 月降雨量，N 列为总降雨量，O 列为次序，P 列为迷你折线图，数据行为第 3～33 行。<br>① 求 N3 到 N33 各城市的总降雨量。<br>② 在 O3 单元格中求各城市的总降雨量次序（降序）。<br>③ 在 P3 到 P33 中插入迷你折线图。</div><span class="st">未答</span></div>
+        <textarea class="essay" rows="11" placeholder="①② 写出完整公式并说明填充；③ 写出插入迷你图的类型和数据区域。"></textarea>
+        <div class="hint">①② 写出完整公式并说明填充；③ 写出插入迷你图的类型和数据区域。</div>
+        <div class="qfoot"></div>
+        <div class="ansbox"><div><b>参考答案：</b><br>① 在 <b>N3</b> 中输入 <span class="key">=SUM(B3:M3)</span>，回车后选中 N3，拖动填充柄向下复制到 N33；<br>② 在 <b>O3</b> 中输入 <span class="key">=RANK(N3,$N$3:$N$33)</span>（第三参数省略或为 0，表示降序），回车后向下填充到 O33；<br>③ 选中 <b>P3:P33</b>，在“插入”选项卡→“迷你图”组中单击“<b>折线图</b>”，在“数据范围”中选择 <span class="key">B3:M3</span>，确定后向下填充，即可为每个城市生成一条迷你折线图。<br><b>评分要点：</b>① 2 分（SUM 公式正确）、② 2 分（RANK 公式与绝对引用区间正确）、③ 3 分（迷你图类型与位置）、数据范围 B3:M3 与填充 3 分，共 10 分。</div></div>
+      </div>
+
+    </section>
+
+
+    <div class="filterbar" id="filterBar" hidden><span id="filterInfo">交卷后可查看逐题得分与解析。</span><button type="button" class="btn small ghost" id="filterWrong">只看错题</button></div>
+  </div>
+
+  <section class="result" id="result" hidden>
+    <div class="scorehero">
+      <div class="scorenum"><b id="scoreNum">0</b><span>/ 150</span></div>
+      <div><h2 id="scoreTitle">等待交卷</h2><p id="scoreSub">交卷后自动计算总分，并给出各板块得分。</p></div>
+    </div>
+    <div class="bars" id="scoreBars"></div>
+    <div class="result-actions">
+      <button type="button" class="btn danger" id="retryAll">重做整卷</button>
+      <button type="button" class="btn small ghost" id="backTop">回到卷首</button>
+    </div>
+  </section>
+</main>
+
+<script>
+(function(){
+  var ALTS_RAW = {
+    "物与物": [
+        "物与物",
+        "物和物",
+        "物-物",
+        "物品与物品"
+    ],
+    "二": [
+        "2",
+        "两",
+        "第二",
+        "二"
+    ],
+    "图灵": [
+        "阿兰图灵",
+        "艾伦图灵",
+        "turing",
+        "阿兰·图灵"
+    ],
+    "Ctrl+Alt+Delete": [
+        "Ctrl+Alt+Del",
+        "ctrl+alt+delete",
+        "ctrl+alt+del",
+        "CtrlAltDelete"
+    ],
+    "=$A2+B$1+C2": [
+        "$A2+B$1+C2",
+        "=$A2+B$1+C2",
+        "=A2+B$1+C2"
+    ],
+    "68H": [
+        "68",
+        "68h",
+        "0x68",
+        "(68)H"
+    ],
+    "幻灯片放映": [
+        "放映",
+        "幻灯片放映"
+    ],
+    "双": [
+        "双击",
+        "双",
+        "2",
+        "两"
+    ],
+    "传输层": [
+        "传输",
+        "传送层"
+    ],
+    "3473H": [
+        "3473",
+        "0x3473",
+        "(3473)H",
+        "3473h"
+    ]
+};
+  var ALTS = {};
+  var scripts = ['₂','₃','⁰','¹','²','³'];
+  var subMap = {'₂':'2','₃':'3','₀':'0','₁':'1','⁰':'0','¹':'1','²':'2','³':'3'};
+  function norm(s){
+    s = String(s == null ? '' : s);
+    s = s.replace(/[\uFF01-\uFF5E]/g, function(ch){ return String.fromCharCode(ch.charCodeAt(0) - 65248); });
+    s = s.replace(/[\u3000\s]/g, '');
+    s = s.replace(/[“”"'‘’]/g, '');
+    s = s.replace(/[，,。；;：:、（）()《》〈〉【】\[\]{}…·\-—–_!！?？]/g, '');
+    s = s.replace(/[₀₁₂₃⁰¹²³]/g, function(ch){ return subMap[ch] || ''; });
+    return s.toLowerCase();
+  }
+  function rawVariants(t){
+    t = String(t == null ? '' : t);
+    var out = [t], m = t.match(/（[^）]*）/g) || [], flat, i;
+    flat = t.replace(/（[^）]*）/g, '');
+    if(flat && flat !== t) out.push(flat);
+    for(i = 0; i < m.length; i++){
+      var inner = m[i].slice(1, -1);
+      if(inner) out.push(inner);
+    }
+    var cleaned = t.replace(/[“”"'‘’]/g, '');
+    if(cleaned !== t) out.push(cleaned);
+    return out;
+  }
+  for(var k in ALTS_RAW){
+    if(!Object.prototype.hasOwnProperty.call(ALTS_RAW, k)) continue;
+    ALTS[norm(k)] = ALTS_RAW[k].map(norm);
+  }
+  function numVal(s){
+    var m = norm(s).match(/^(-?\d+(?:\.\d+)?)(个|张|位|字节|次|年|b|h|kb|mb|gb)?$/);
+    return m ? parseFloat(m[1]) : null;
+  }
+  function hasAlias(v, u, allowContain){
+    var list = ALTS[v] || [];
+    for(var i = 0; i < list.length; i++){
+      var a = list[i];
+      if(!a) continue;
+      if(u === a) return true;
+      if(allowContain && a.length >= 2 && u.indexOf(a) >= 0) return true;
+    }
+    return false;
+  }
+  function matchOne(user, target, allowContain){
+    var u = norm(user), t = norm(target);
+    if(!u || !t) return false;
+    var uv = rawVariants(user).map(norm), tv = rawVariants(target).map(norm), i, j;
+    for(i = 0; i < uv.length; i++){
+      if(uv[i] === t) return true;
+    }
+    var un = numVal(user), tn = numVal(target);
+    if(un !== null && tn !== null) return un === tn;
+    if(t.charAt(0) === '.' && u === t.slice(1)) return true;
+    if(u.charAt(0) === '.' && t === u.slice(1)) return true;
+    if(t.indexOf('表名') >= 0){
+      var pre = t.replace('表名', '');
+      if(u.indexOf(pre) === 0 && u.length > pre.length) return true;
+    }
+    if(ALTS[t]){
+      for(i = 0; i < ALTS[t].length; i++){
+        var a = ALTS[t][i];
+        if(u === a || (allowContain && a.length >= 2 && u.indexOf(a) >= 0)) return true;
+      }
+    }
+    for(i = 0; i < tv.length; i++){
+      var v = tv[i];
+      if(!v) continue;
+      if(u === v) return true;
+      if(allowContain && v.length >= 2 && u.indexOf(v) >= 0) return true;
+      if(hasAlias(v, u, allowContain)) return true;
+    }
+    for(j = 0; j < uv.length; j++){
+      if(tv.indexOf(uv[j]) >= 0) return true;
+    }
+    return false;
+  }
+  function splitTargets(key){
+    return String(key == null ? '' : key).split('、').map(function(s){ return s.trim(); }).filter(Boolean);
+  }
+  function splitUsers(user, n){
+    var raw = String(user == null ? '' : user), strategies = [];
+    strategies.push([raw]);
+    strategies.push(raw.split(/[、,，;；\n]+/).map(function(s){ return s.trim(); }).filter(Boolean));
+    strategies.push(raw.split(/[和与及]/).map(function(s){ return s.trim(); }).filter(Boolean));
+    strategies.push(raw.split(/\s+/).map(function(s){ return s.trim(); }).filter(Boolean));
+    var all = [];
+    for(var i = 0; i < strategies.length; i++){
+      if(strategies[i].length === n) all.push(strategies[i]);
+    }
+    return all.length ? all : [strategies[0]];
+  }
+  function evalAlt(key, user){
+    var targets = splitTargets(key), n = targets.length;
+    var splits = splitUsers(user, n), best = {hits: 0, total: n, parts: []};
+    for(var s = 0; s < splits.length; s++){
+      var parts = splits[s], hits = 0, detail = [];
+      if(parts.length === n){
+        for(var i = 0; i < n; i++){
+          var ok = matchOne(parts[i], targets[i]);
+          if(ok) hits++;
+          detail.push({t: targets[i], u: parts[i], ok: ok});
+        }
+      } else {
+        for(var j = 0; j < n; j++){
+          var ok2 = matchOne(user, targets[j]);
+          if(ok2) hits++;
+          detail.push({t: targets[j], u: user, ok: ok2});
+        }
+      }
+      if(hits > best.hits) best = {hits: hits, total: n, parts: detail};
+    }
+    return best;
+  }
+  function fill(key, user){
+    var groups = String(key == null ? '' : key).split('~'), best = null;
+    for(var i = 0; i < groups.length; i++){
+      var r = evalAlt(groups[i], user);
+      var rate = r.total ? r.hits / r.total : 0;
+      if(!best || rate > best.rate || (rate === best.rate && r.hits > best.hits)) best = {ok: false, hits: r.hits, total: r.total, rate: rate, parts: r.parts};
+    }
+    if(!best) best = {ok: false, hits: 0, total: 1, rate: 0, parts: []};
+    best.ok = best.total > 0 && best.hits === best.total;
+    return best;
+  }
+  function termMatch(user, target){
+    return matchOne(user, target, true);
+  }
+  function termInText(user, target){
+    var u = norm(user), t = norm(target);
+    return !!(u && t && u.indexOf(t) >= 0);
+  }
+  function pointsGrade(points, user){
+    points = points || [];
+    var max = 0, score = 0, hits = 0, details = [];
+    for(var i = 0; i < points.length; i++){
+      var p = points[i] || {};
+      var w = typeof p.w === 'number' ? p.w : 1;
+      max += w;
+      var ok = false, j;
+      if(p.all && p.all.length){
+        ok = true;
+        for(j = 0; j < p.all.length; j++){
+          if(!termInText(user, p.all[j])){ ok = false; break; }
+        }
+      } else {
+        var terms = [];
+        if(p.t) terms.push(p.t);
+        if(p.a) terms = terms.concat(p.a);
+        if(p.any) terms = terms.concat(p.any);
+        for(j = 0; j < terms.length; j++){
+          if(matchOne(user, terms[j], true)){ ok = true; break; }
+        }
+      }
+      if(ok){ hits++; score += w; }
+      details.push({t: p.t || (p.all || []).join('、') || '', a: p.a || [], w: w, ok: ok});
+    }
+    return {score: score, max: max, hits: hits, total: points.length, rate: max ? score / max : 0, details: details};
+  }
+  window.TYZGrade = {norm: norm, fill: fill, term: termMatch, inText: termInText, points: pointsGrade, variants: rawVariants};
+})();
+
+</script>
+<script>
+(function(){
+  var GRADE = window.TYZGrade;
+  var KEY = 'tyz2027:real-2024';
+  var DURATION = 120, MAX = 150, N = 60;
+  var QS = Array.prototype.slice.call(document.querySelectorAll('.qi'));
+  var SEC = {"single": {"name": "单项选择题", "max": 40}, "multi": {"name": "多项选择题", "max": 30}, "fill": {"name": "填空题", "max": 30}, "judge": {"name": "判断题", "max": 15}, "short": {"name": "简答题", "max": 15}, "comp": {"name": "综合应用题", "max": 20}};
+  var ESSAY_POINTS = {
+  "real-2024-56": [
+    {
+      "any": [
+        "10101111",
+        "1010 1111",
+        "10101111"
+      ],
+      "t": "原码 1010 1111",
+      "w": 1.5
+    },
+    {
+      "any": [
+        "11010000",
+        "1101 0000"
+      ],
+      "t": "反码 1101 0000",
+      "w": 1.5
+    },
+    {
+      "any": [
+        "11010001",
+        "1101 0001"
+      ],
+      "t": "补码 1101 0001",
+      "w": 2
+    }
+  ],
+  "real-2024-57": [
+    {
+      "any": [
+        "二进制"
+      ],
+      "t": "采用二进制",
+      "w": 2
+    },
+    {
+      "any": [
+        "存储程序",
+        "存储程序控制"
+      ],
+      "t": "存储程序控制",
+      "w": 2
+    },
+    {
+      "any": [
+        "五大部件",
+        "五个部件",
+        "五大部分",
+        "五大部分组成",
+        "运算器",
+        "五大功能部件"
+      ],
+      "t": "五大部件",
+      "w": 1
+    }
+  ],
+  "real-2024-58": [
+    {
+      "any": [
+        "替换",
+        "Ctrl+H",
+        "ctrl+h"
+      ],
+      "t": "打开查找和替换",
+      "w": 1
+    },
+    {
+      "any": [
+        "^l",
+        "^L",
+        "^11",
+        "手动换行符",
+        "手动换行"
+      ],
+      "t": "查找内容 ^l",
+      "w": 2
+    },
+    {
+      "any": [
+        "留空",
+        "不输入",
+        "为空",
+        "什么都不填",
+        "空着",
+        "清空",
+        "不填",
+        "不输入任何内容"
+      ],
+      "t": "替换为留空",
+      "w": 1
+    },
+    {
+      "any": [
+        "全部替换",
+        "替换全部"
+      ],
+      "t": "全部替换",
+      "w": 1
+    }
+  ],
+  "real-2024-59": [
+    {
+      "any": [
+        "主文档",
+        "通知书模板",
+        "f2.docx",
+        "f2.docx 作为主文档"
+      ],
+      "t": "主文档",
+      "w": 2
+    },
+    {
+      "any": [
+        "数据源",
+        "f1.xlsx",
+        "选择收件人",
+        "使用现有列表"
+      ],
+      "t": "数据源",
+      "w": 2
+    },
+    {
+      "any": [
+        "插入合并域",
+        "合并域",
+        "插入域"
+      ],
+      "t": "插入合并域",
+      "w": 2
+    },
+    {
+      "any": [
+        "预览"
+      ],
+      "t": "预览结果",
+      "w": 1
+    },
+    {
+      "any": [
+        "完成并合并",
+        "合并到新文档",
+        "生成新文档",
+        "编辑单个文档"
+      ],
+      "t": "完成并合并",
+      "w": 2
+    },
+    {
+      "any": [
+        "保存"
+      ],
+      "t": "保存",
+      "w": 1
+    }
+  ],
+  "real-2024-60": [
+    {
+      "any": [
+        "sum(b3:m3)"
+      ],
+      "t": "N3 用 SUM(B3:M3)",
+      "w": 2
+    },
+    {
+      "any": [
+        "rank(n3,$n$3:$n$33)",
+        "rank(n3,n$3:n$33)",
+        "rank(n3,$n$3:$n$33,0)",
+        "rank(n3,n$3:n$33,0)"
+      ],
+      "t": "O3 用 RANK(N3,$N$3:$N$33)",
+      "w": 2
+    },
+    {
+      "any": [
+        "迷你图",
+        "迷你折线图",
+        "sparkline"
+      ],
+      "t": "插入迷你折线图",
+      "w": 3
+    },
+    {
+      "all": [
+        "b3:m3",
+        "折线"
+      ],
+      "t": "数据范围 B3:M3",
+      "w": 1.5
+    },
+    {
+      "any": [
+        "填充柄",
+        "向下填充",
+        "向下复制",
+        "拖动"
+      ],
+      "t": "向下填充",
+      "w": 1.5
+    }
+  ]
+};
+  var state = load();
+  var timerId = 0, alreadyAuto = false;
+
+  function load(){
+    try{
+      var o = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if(!o || !o.answers || !o.endsAt) return null;
+      return o;
+    }catch(e){ return null; }
+  }
+  function save(){
+    if(!state) return;
+    try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){}
+    var tip = document.getElementById('saveTip');
+    if(tip){ tip.textContent = '已自动保存'; }
+  }
+  function newState(){
+    var now = Date.now();
+    return {v:1, startedAt:now, endsAt:now + DURATION*60*1000, answers:{}, submitted:false};
+  }
+  function ansOf(q){ return state && state.answers ? (state.answers[q.getAttribute('data-qid')] || '') : ''; }
+  function isAnswered(q){
+    var a = ansOf(q);
+    return !!(a && String(a).trim());
+  }
+  function setAns(q, val){
+    if(!state || state.submitted) return;
+    var id = q.getAttribute('data-qid');
+    if(val === null || val === undefined || String(val).trim() === '') delete state.answers[id];
+    else state.answers[id] = String(val);
+    save();
+    updateQ(q);
+    updateProgress();
+  }
+  function updateQ(q){
+    if(!q) return;
+    var st = q.querySelector('.st');
+    if(!st) return;
+    if(state && state.submitted && state.result && state.result.q[q.getAttribute('data-qid')]){
+      var r = state.result.q[q.getAttribute('data-qid')];
+      st.className = 'st ' + (r.score >= r.max ? 'right' : (r.score > 0 ? 'partial' : 'wrong'));
+      st.textContent = '得分 ' + fmtScore(r.score) + '/' + fmtScore(r.max);
+      return;
+    }
+    var done = isAnswered(q);
+    st.className = 'st' + (done ? ' done' : '');
+    st.textContent = done ? '已答' : '未答';
+  }
+  function updateProgress(){
+    var n = 0;
+    for(var i=0;i<QS.length;i++){ if(isAnswered(QS[i])) n++; }
+    var el = document.getElementById('progress');
+    if(el) el.textContent = '已答 ' + n + ' / ' + N;
+    var tip = document.getElementById('saveTip');
+    if(tip) tip.textContent = '已自动保存';
+  }
+  function fmtScore(x){
+    if(!isFinite(x)) return '0';
+    return (Math.round(x*10)/10).toString();
+  }
+  function syncOptions(q){
+    var type = q.getAttribute('data-type');
+    var a = ansOf(q);
+    var os = q.querySelectorAll('.op');
+    for(var i=0;i<os.length;i++){
+      var k = os[i].getAttribute('data-k');
+      var sel = type === 'multi' ? a.indexOf(k) >= 0 : a === k;
+      os[i].classList.toggle('sel', sel);
+      os[i].classList.toggle('lock', !!(state && state.submitted));
+      os[i].disabled = !!(state && state.submitted);
+    }
+  }
+  function hydrate(q){
+    var type = q.getAttribute('data-type');
+    var a = ansOf(q);
+    if(type === 'fill'){
+      var inp = q.querySelector('.fill');
+      if(inp){ inp.value = a; inp.disabled = !!(state && state.submitted); }
+    }else if(type === 'essay'){
+      var ta = q.querySelector('.essay');
+      if(ta){ ta.value = a; ta.disabled = !!(state && state.submitted); }
+    }else{
+      syncOptions(q);
+    }
+    updateQ(q);
+  }
+  function toggleMulti(q, k){
+    var a = ansOf(q).split('');
+    var idx = a.indexOf(k);
+    if(idx >= 0) a.splice(idx,1); else a.push(k);
+    a.sort();
+    setAns(q, a.join(''));
+    syncOptions(q);
+  }
+  function wire(){
+    for(var i=0;i<QS.length;i++){
+      (function(q){
+        var type = q.getAttribute('data-type');
+        var os = q.querySelectorAll('.op');
+        for(var j=0;j<os.length;j++){
+          (function(o){
+            o.addEventListener('click', function(){
+              if(!state || state.submitted) return;
+              var k = o.getAttribute('data-k');
+              if(type === 'multi') toggleMulti(q, k);
+              else { setAns(q, k); syncOptions(q); }
+            });
+          })(os[j]);
+        }
+        var inp = q.querySelector('.fill');
+        if(inp){
+          inp.addEventListener('input', function(){ setAns(q, inp.value); });
+          inp.addEventListener('change', function(){ setAns(q, inp.value); });
+        }
+        var ta = q.querySelector('.essay');
+        if(ta){
+          ta.addEventListener('input', function(){ setAns(q, ta.value); });
+          ta.addEventListener('change', function(){ setAns(q, ta.value); });
+        }
+        var rb = document.createElement('button');
+        rb.type = 'button'; rb.className = 'mini redo'; rb.textContent = '重做本题';
+        rb.addEventListener('click', function(){ redoOne(q); });
+        var foot = q.querySelector('.qfoot'); if(foot) foot.appendChild(rb);
+      })(QS[i]);
+    }
+  }
+  function redoOne(q){
+    if(!state || state.submitted) return;
+    var id = q.getAttribute('data-qid');
+    delete state.answers[id];
+    var type = q.getAttribute('data-type');
+    if(type === 'fill'){ var inp=q.querySelector('.fill'); if(inp){ inp.value=''; inp.classList.remove('right','wrong'); } }
+    else if(type === 'essay'){ var ta=q.querySelector('.essay'); if(ta){ ta.value=''; ta.classList.remove('right','wrong','partial'); } }
+    else {
+      var os=q.querySelectorAll('.op');
+      for(var i=0;i<os.length;i++) os[i].classList.remove('sel','correct','wrong','lock');
+    }
+    var ans = q.querySelector('.ansbox'); if(ans) ans.classList.remove('show');
+    save(); updateQ(q); updateProgress();
+  }
+  function startExam(){
+    state = newState();
+    save();
+    var res=document.getElementById('result'); if(res) res.hidden=true;
+    var ft=document.getElementById('filterBar'); if(ft) ft.hidden=true;
+    var tm=document.getElementById('timer'); if(tm){ tm.textContent='120:00'; tm.classList.remove('low'); }
+    var sb=document.getElementById('submitBtn'); if(sb){ sb.textContent='交卷'; sb.disabled=false; }
+    showExam();
+    scrollTo(0,0);
+  }
+  function showExam(){
+    var intro = document.getElementById('intro');
+    var paper = document.getElementById('paper');
+    var top = document.getElementById('examTop');
+    if(intro) intro.hidden = true;
+    if(paper) paper.hidden = false;
+    if(top) top.hidden = false;
+    for(var i=0;i<QS.length;i++) hydrate(QS[i]);
+    updateProgress();
+    var ft=document.getElementById('filterBar');
+    if(state && state.submitted){
+      if(!state.result) state.result = gradeAll();
+      if(ft) ft.hidden=false;
+      var tm=document.getElementById('timer'); if(tm){ tm.textContent='已交卷'; tm.classList.remove('low'); }
+      var sb=document.getElementById('submitBtn'); if(sb){ sb.textContent='已交卷'; sb.disabled=true; }
+      renderResult();
+      renderAnswers();
+    }else{
+      if(ft) ft.hidden=true;
+      startTimer();
+    }
+  }
+  function startTimer(){
+    clearInterval(timerId);
+    tick();
+    timerId = setInterval(tick, 1000);
+  }
+  function tick(){
+    if(!state || state.submitted){ clearInterval(timerId); return; }
+    var left = state.endsAt - Date.now();
+    var el = document.getElementById('timer');
+    if(left <= 0){
+      if(el){ el.textContent = '00:00'; el.classList.add('low'); }
+      if(!alreadyAuto){ alreadyAuto = true; submitExam(true); }
+      return;
+    }
+    var totalSec = Math.floor(left/1000);
+    var m = Math.floor(totalSec/60), s = totalSec % 60;
+    if(el){
+      el.textContent = (m<10?'0':'') + m + ':' + (s<10?'0':'') + s;
+      el.classList.toggle('low', left <= 10*60*1000);
+    }
+  }
+  function gradeQ(q){
+    var type = q.getAttribute('data-type');
+    var per = parseFloat(q.getAttribute('data-per') || '0');
+    var user = ansOf(q);
+    var qid = q.getAttribute('data-qid');
+    if(type === 'judge' || type === 'single'){
+      var ok1 = user === (q.getAttribute('data-ans') || '');
+      return {score: ok1 ? per : 0, max: per, ok: ok1, user: user, hits: ok1?1:0, total:1};
+    }
+    if(type === 'multi'){
+      var target = (q.getAttribute('data-ans') || '').split('').sort().join('');
+      var got = user.split('').sort().join('');
+      var ok2 = got === target;
+      return {score: ok2 ? per : 0, max: per, ok: ok2, user: user, hits: ok2?1:0, total:1};
+    }
+    if(type === 'fill'){
+      var r = GRADE ? GRADE.fill(q.getAttribute('data-key') || '', user) : {hits:0,total:1};
+      var sc = r.total ? per * (r.hits / r.total) : 0;
+      sc = Math.round(sc*10)/10;
+      return {score: sc, max: per, ok: sc === per, user: user, hits: r.hits, total: r.total};
+    }
+    if(type === 'essay'){
+      var p = ESSAY_POINTS[qid] || [];
+      var g = GRADE ? GRADE.points(p, user) : {score:0,max:per,hits:0,total:p.length,details:[]};
+      var sc2 = Math.round((g.max ? g.score/g.max*per : 0)*10)/10;
+      return {score: sc2, max: per, ok: sc2 === per, user: user, hits: g.hits, total: g.total, details: g.details};
+    }
+    return {score:0,max:per,ok:false,user:user,hits:0,total:1};
+  }
+  function gradeAll(){
+    var res = {total:0, max:MAX, q:{}, sec:{}};
+    for(var k in SEC){ res.sec[k] = {score:0,max:SEC[k].max}; }
+    for(var i=0;i<QS.length;i++){
+      var q = QS[i], qid = q.getAttribute('data-qid'), sec = q.getAttribute('data-sec');
+      var r = gradeQ(q);
+      res.q[qid] = r;
+      res.sec[sec].score += r.score;
+      res.total += r.score;
+    }
+    res.total = Math.round(res.total*10)/10;
+    res.rate = res.total / MAX;
+    return res;
+  }
+  function submitExam(auto){
+    if(!state || state.submitted) return;
+    if(!auto && !confirm('交卷后不能再修改答案，确定交卷吗？')) return;
+    state.submitted = true;
+    state.submittedAt = Date.now();
+    state.result = gradeAll();
+    save();
+    clearInterval(timerId);
+    var tm=document.getElementById('timer'); if(tm){ tm.textContent='已交卷'; tm.classList.remove('low'); }
+    var sb=document.getElementById('submitBtn'); if(sb){ sb.textContent='已交卷'; sb.disabled=true; }
+    renderResult();
+    renderAnswers();
+    for(var i=0;i<QS.length;i++){
+      QS[i].querySelectorAll('.op').forEach(function(o){ o.disabled = true; o.classList.add('lock'); });
+      var inp=QS[i].querySelector('.fill'); if(inp) inp.disabled=true;
+      var ta=QS[i].querySelector('.essay'); if(ta) ta.disabled=true;
+      var rb=QS[i].querySelector('.redo'); if(rb) rb.style.display='none';
+    }
+    var top=document.getElementById('examTop'); if(top) top.hidden=false;
+    var ft=document.getElementById('filterBar'); if(ft) ft.hidden=false;
+    var res=document.getElementById('result'); if(res) res.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  function renderResult(){
+    var r = state.result || gradeAll();
+    var box = document.getElementById('result');
+    if(box) box.hidden = false;
+    document.getElementById('scoreNum').textContent = fmtScore(r.total);
+    var pct = Math.round(r.total / MAX * 100);
+    var title = '继续补漏，稳住基础';
+    if(pct >= 85) title = '冲刺状态很稳，保持手感';
+    else if(pct >= 70) title = '基础不错，重点补薄弱板块';
+    else if(pct >= 60) title = '刚过及格线，优先补办公自动化';
+    document.getElementById('scoreTitle').textContent = title;
+    document.getElementById('scoreSub').textContent = '得分率 ' + pct + '% ｜ 已交卷，下面每题都显示了得分、答案和解析。';
+    var bars = '';
+    for(var k in SEC){
+      var s = r.sec[k] || {score:0,max:SEC[k].max};
+      var w = s.max ? Math.min(100, s.score/s.max*100) : 0;
+      bars += '<div class="barrow"><span>'+SEC[k].name+'</span><div class="bartrack"><i style="width:'+w.toFixed(1)+'%"></i></div><b>'+fmtScore(s.score)+' / '+fmtScore(s.max)+'</b></div>';
+    }
+    document.getElementById('scoreBars').innerHTML = bars;
+    var fi = document.getElementById('filterInfo');
+    if(fi) fi.textContent = '总分 ' + fmtScore(r.total) + ' / 150，点击“只看错题”可集中复盘。';
+  }
+  function renderAnswers(){
+    var r = state.result || gradeAll();
+    for(var i=0;i<QS.length;i++){
+      var q = QS[i], qid = q.getAttribute('data-qid'), type = q.getAttribute('data-type');
+      var rr = r.q[qid] || {score:0,max:0,user:''};
+      var ans = q.querySelector('.ansbox'); if(ans) ans.classList.add('show');
+      q.classList.remove('right','partial','wrong');
+      q.classList.add(rr.score >= rr.max ? 'right' : (rr.score > 0 ? 'partial' : 'wrong'));
+      updateQ(q);
+      if(type === 'judge' || type === 'single' || type === 'multi'){
+        var target = (q.getAttribute('data-ans') || '').split('');
+        var got = (rr.user || '').split('');
+        var os = q.querySelectorAll('.op');
+        for(var j=0;j<os.length;j++){
+          var k = os[j].getAttribute('data-k');
+          os[j].classList.remove('correct','wrong','sel');
+          if(target.indexOf(k) >= 0) os[j].classList.add('correct');
+          if(got.indexOf(k) >= 0 && target.indexOf(k) < 0) os[j].classList.add('wrong');
+          if(got.indexOf(k) >= 0) os[j].classList.add('sel');
+        }
+      }else if(type === 'fill'){
+        var inp=q.querySelector('.fill');
+        if(inp){ inp.classList.remove('right','wrong'); inp.classList.add(rr.score >= rr.max ? 'right' : 'wrong'); }
+      }else if(type === 'essay'){
+        var ta=q.querySelector('.essay');
+        if(ta){ ta.classList.remove('right','wrong','partial'); ta.classList.add(rr.score >= rr.max ? 'right' : (rr.score > 0 ? 'partial' : 'wrong')); }
+      }
+    }
+  }
+  function resetExam(){
+    if(!confirm('清空本卷所有作答和成绩，重新开始？')) return;
+    try{ localStorage.removeItem(KEY); }catch(e){}
+    location.reload();
+  }
+  function bind(){
+    var sb = document.getElementById('startBtn'); if(sb) sb.addEventListener('click', startExam);
+    var sub = document.getElementById('submitBtn'); if(sub) sub.addEventListener('click', function(){ submitExam(false); });
+    var retry = document.getElementById('retryAll'); if(retry) retry.addEventListener('click', resetExam);
+    var back = document.getElementById('backTop'); if(back) back.addEventListener('click', function(){ scrollTo({top:0,behavior:'smooth'}); });
+    var fw = document.getElementById('filterWrong');
+    if(fw) fw.addEventListener('click', function(){
+      var on = fw.getAttribute('data-on') === '1';
+      fw.setAttribute('data-on', on ? '0' : '1');
+      fw.textContent = on ? '只看错题' : '显示全部';
+      var r = state.result || {};
+      for(var i=0;i<QS.length;i++){
+        var rr = r.q && r.q[QS[i].getAttribute('data-qid')];
+        var hide = !on && rr && rr.score >= rr.max;
+        QS[i].classList.toggle('hide', hide);
+      }
+    });
+  }
+  function init(){
+    wire(); bind();
+    if(state){
+      showExam();
+      if(state.submitted){
+        if(!state.result) state.result = gradeAll();
+        renderResult(); renderAnswers();
+      }
+    }else{
+      var intro=document.getElementById('intro'); if(intro) intro.hidden=false;
+      var paper=document.getElementById('paper'); if(paper) paper.hidden=true;
+      var top=document.getElementById('examTop'); if(top) top.hidden=true;
+    }
+  }
+  window.__sprintExam = {start:startExam, submit:function(){ submitExam(true); }, reset:resetExam, grade:gradeAll, state:function(){ return state; }};
+  init();
+})();
+</script>
+</body>
+</html>

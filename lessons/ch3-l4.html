@@ -606,29 +606,29 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <p style="font-size:13.5px;color:var(--ink2);margin:0 0 6px"><b>一、判断题（5 题）</b></p>
   <div class="qa">
-    <details><summary>1. 公式 =123&amp;345 的结果是 468。</summary><div class="ans"><b>错误。</b>&amp; 是连接，结果为 <b>123345</b>。</div></details>
-    <details><summary>2. SUM 函数会自动去除重叠区域，避免重复计算。</summary><div class="ans"><b>错误。</b>重叠部分<b>算两次</b>。</div></details>
-    <details><summary>3. VLOOKUP 的查找值必须位于查找区域的第一列。</summary><div class="ans"><b>正确。</b></div></details>
-    <details><summary>4. RANK 函数的第三个参数为 0 时表示升序排名。</summary><div class="ans"><b>错误。</b>0 或省略表示<b>降序</b>（分数越高名次越小）。</div></details>
-    <details><summary>5. COUNT 函数既能统计数字单元格，也能统计文本单元格。</summary><div class="ans"><b>错误。</b>COUNT <b>只统计数字</b>。</div></details>
+    <details><summary>1. 公式 =123&amp;345 的结果是 468。</summary><div class="ans"><b>答案：错误。</b>解析：& 是<b>文本连接符</b>，=123&345 的结果是文本“123345”，不是算术相加 468。</div></details>
+    <details><summary>2. SUM 函数会自动去除重叠区域，避免重复计算。</summary><div class="ans"><b>答案：错误。</b>解析：SUM 不做去重：=SUM(A1:B3,B1:C3) 中重叠的 B1:B3 会被<b>计算两次</b>。这是 2026 年单选第 9 题的设坑点。</div></details>
+    <details><summary>3. VLOOKUP 的查找值必须位于查找区域的第一列。</summary><div class="ans"><b>答案：正确。</b>解析：VLOOKUP 只能在查找区域的<b>第一列</b>中找查找值，然后返回同一行中指定列的内容；查找值不在第一列会返回 #N/A。</div></details>
+    <details><summary>4. RANK 函数的第三个参数为 0 时表示升序排名。</summary><div class="ans"><b>答案：错误。</b>解析：RANK 第三个参数为 0 或省略表示<b>降序</b>（分数越高名次越小：100 分第 1 名）；为 1 才是升序。</div></details>
+    <details><summary>5. COUNT 函数既能统计数字单元格，也能统计文本单元格。</summary><div class="ans"><b>答案：错误。</b>解析：COUNT 只统计<b>数值型</b>单元格的个数，文本、空格、逻辑值不计数；要统计非空单元格要用 COUNTA。</div></details>
   </div>
 
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>二、单项选择题（6 题）</b></p>
   <div class="qa">
-    <details><summary>6. A1:C3 各单元格均为 1，=SUM(A1:B3,B1:C3) 的结果是（　）<br>A. 6　B. 9　C. 12　D. 3</summary><div class="ans"><b>C。</b>2026 单选第 9 题原题。</div></details>
-    <details><summary>7. =YEAR(20500502) 的结果是（　）<br>A. 2050　B. 502　C. 2026　D. #NUM!</summary><div class="ans"><b>D。</b>2026 单选第 11 题原题。</div></details>
-    <details><summary>8. 若 A1=A2，公式 =A1=A2 的结果是（　）<br>A. 0　B. 1　C. TRUE　D. 相等</summary><div class="ans"><b>C。</b>2026 单选第 12 题原题。</div></details>
-    <details><summary>9. 出现 #VALUE! 错误的主要原因是（　）<br>A. 除数为零　B. 数据类型不正确　C. 引用了已删除的单元格　D. 函数名拼写错误</summary><div class="ans"><b>B。</b>2025 单选第 13 题原题。</div></details>
-    <details><summary>10. 在 C2 中统计 D2:D41 中 90 分以上的人数，应使用（　）<br>A. =COUNT(D2:D41,"&gt;=90")　B. =COUNTIF(D2:D41,"&gt;=90")　C. =SUMIF(D2:D41,"&gt;=90")　D. =IF(D2:D41,"&gt;=90")</summary><div class="ans"><b>B。</b>COUNTIF 只有两个参数：区域、条件。</div></details>
+    <details><summary>6. A1:C3 各单元格均为 1，=SUM(A1:B3,B1:C3) 的结果是（　）<br>A. 6　B. 9　C. 12　D. 3</summary><div class="ans"><b>答案：C。</b>解析：A1:B3 是 3 行 2 列共 6 个 1，B1:C3 也是 6 个 1，合计 12；重叠区域 B1:B3 被 SUM 算了两次，结果 12 而不是 9。2026 年单选第 9 题原题。</div></details>
+    <details><summary>7. =YEAR(20500502) 的结果是（　）<br>A. 2050　B. 502　C. 2026　D. #NUM!</summary><div class="ans"><b>答案：D。</b>解析：YEAR 的参数必须是日期序列值（Excel 最大的日期序列值是 2958465，对应 9999 年），20500502 远超范围，返回<b>#NUM!</b>。2026 年单选第 11 题原题。</div></details>
+    <details><summary>8. 若 A1=A2，公式 =A1=A2 的结果是（　）<br>A. 0　B. 1　C. TRUE　D. 相等</summary><div class="ans"><b>答案：C。</b>解析：=A1=A2 是逻辑表达式，A1 与 A2 相等时结果为 TRUE（不显示 1，但在参与运算时 TRUE 当 1）。2026 年单选第 12 题原题。</div></details>
+    <details><summary>9. 出现 #VALUE! 错误的主要原因是（　）<br>A. 除数为零　B. 数据类型不正确　C. 引用了已删除的单元格　D. 函数名拼写错误</summary><div class="ans"><b>答案：B。</b>解析：#VALUE! 表示参与运算的<b>数据类型不对</b>（如对文本做减法）；除数为零是 #DIV/0!，引用被删除的单元格是 #REF!，函数名拼错是 #NAME?。2025 年单选第 13 题原题。</div></details>
+    <details><summary>10. 在 C2 中统计 D2:D41 中 90 分以上的人数，应使用（　）<br>A. =COUNT(D2:D41,"&gt;=90")　B. =COUNTIF(D2:D41,"&gt;=90")　C. =SUMIF(D2:D41,"&gt;=90")　D. =IF(D2:D41,"&gt;=90")</summary><div class="ans"><b>答案：B。</b>解析：COUNTIF(区域, 条件) 是条件计数，专用于“统计满足条件的个数”；COUNT 只会数数字。COUNTIF 只有两个参数。</div></details>
     <details><summary>11. 从文本"20261119"中取出"26"，应使用（　）<br>A. =LEFT("20261119",2)　B. =RIGHT("20261119",2)　C. =MID("20261119",3,2)　D. =MID("20261119",2,3)</summary><div class="ans"><b>C。</b>第 3 位起取 2 个字符。A 取到的是 20，B 取到的是 19。</div></details>
   </div>
 
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>三、填空题（4 题）</b></p>
   <div class="qa">
-    <details><summary>12. 公式 =123&amp;345 的结果是 ______。</summary><div class="ans"><b>123345</b>（2025 填空 50）。</div></details>
-    <details><summary>13. 函数 MOD(7,2) 的结果是 ______。</summary><div class="ans"><b>1</b>。</div></details>
-    <details><summary>14. 要在区域 B2:B10 中按"一班"为条件对 C2:C10 求和，公式为 ______。</summary><div class="ans"><b>=SUMIF(B2:B10,"一班",C2:C10)</b>。</div></details>
-    <details><summary>15. 公式 =IF(AVERAGE(B2:B10)&gt;=60,"及格","不及格") 中，先计算的是 ______ 函数。</summary><div class="ans"><b>AVERAGE</b>（嵌套时先算最内层）。</div></details>
+    <details><summary>12. 公式 =123&amp;345 的结果是 ______。</summary><div class="ans"><b>答案：123345。</b>解析：& 是文本连接符，把 123 和 345 首尾相接成文本串“123345”，不是加法。（2025 年填空第 50 题）</div></details>
+    <details><summary>13. 函数 MOD(7,2) 的结果是 ______。</summary><div class="ans"><b>答案：1。</b>解析：MOD(被除数, 除数) 返回余数。7÷2＝3 余 1，所以 MOD(7,2)=1。</div></details>
+    <details><summary>14. 要在区域 B2:B10 中按"一班"为条件对 C2:C10 求和，公式为 ______。</summary><div class="ans"><b>答案：=SUMIF(B2:B10,"一班",C2:C10)。</b>解析：SUMIF(条件区域, 条件, 求和区域)：B2:B10 是条件区域，“一班”是条件，C2:C10 是实际求和区域。</div></details>
+    <details><summary>15. 公式 =IF(AVERAGE(B2:B10)&gt;=60,"及格","不及格") 中，先计算的是 ______ 函数。</summary><div class="ans"><b>答案：AVERAGE。</b>解析：函数嵌套时先算最内层：先算 AVERAGE(B2:B10) 的平均分，再拿结果与 60 比较，最后由 IF 返回“及格/不及格”。</div></details>
   </div>
 
   <p style="font-size:13.5px;color:var(--ink2);margin:18px 0 6px"><b>补充题（按课程逐集精讲与四川考向新增 14 题）</b></p>
@@ -636,19 +636,19 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="qa">
     <details><summary>16. =SUM(A1:A10) 与 =SUM("3",TRUE,5) 对文本型数字和逻辑值的处理规则相同。</summary><div class="ans"><b>错误。</b>参数是<b>引用</b>时只认数值型，文本型数字与逻辑值被忽略；参数是<b>常量</b>时先转换（文本型数字转数值、TRUE→1、FALSE→0）再计算。</div></details>
     <details><summary>17. 公式开头的等号也是比较运算符。</summary><div class="ans"><b>错误。</b>开头的 = 只是“这是公式”的格式标识，公式中间出现的 = 才是比较运算符。</div></details>
-    <details><summary>18. LEFT 函数的第二个参数省略时会报错。</summary><div class="ans"><b>错误。</b>省略时默认取 <b>1 个</b>字符。RIGHT 同理。</div></details>
+    <details><summary>18. LEFT 函数的第二个参数省略时会报错。</summary><div class="ans"><b>答案：错误。</b>解析：LEFT(text,[num_chars]) 的第二个参数省略时默认为 <b>1</b>，即取最左边 1 个字符；RIGHT 同理，不会报错。</div></details>
     <details><summary>19. A1:B3 与 B3:A1 表示两个不同的区域。</summary><div class="ans"><b>错误。</b>同一个矩形可用两条对角线的任意端点表示，共 <b>4 种等价写法</b>。</div></details>
   </div>
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>二、单项选择题（4 题）</b></p>
   <div class="qa">
-    <details><summary>20. A1:A10 中有 9 个数值和 1 个文本型数字，=AVERAGE(A1:A10) 按几个数求平均（　）<br>A. 10　B. 9　C. 1　D. 报错</summary><div class="ans"><b>B。</b>引用参数<b>只统计数值型</b>单元格，文本型数字被忽略。</div></details>
+    <details><summary>20. A1:A10 中有 9 个数值和 1 个文本型数字，=AVERAGE(A1:A10) 按几个数求平均（　）<br>A. 10　B. 9　C. 1　D. 报错</summary><div class="ans"><b>答案：B。</b>解析：AVERAGE 只统计区域中的<b>数值型</b>单元格，文本型数字（带引号或文本格式）会被忽略不计，所以是 9 个数求平均。</div></details>
     <details><summary>21. =MID("20261119",3,2) 的结果是（　）<br>A. 26　B. 2611　C. 11　D. 19</summary><div class="ans"><b>A。</b>从第 3 位起取 <b>2 个</b>字符（第三参数是“取几个”，不是“取到第几位”）。</div></details>
-    <details><summary>22. VLOOKUP 第三参数的计数起点是（　）<br>A. 工作表的 A 列　B. 查找区域的第一列　C. 查找值所在行　D. 活动单元格</summary><div class="ans"><b>B。</b>不是按工作表全局列号计数。</div></details>
+    <details><summary>22. VLOOKUP 第三参数的计数起点是（　）<br>A. 工作表的 A 列　B. 查找区域的第一列　C. 查找值所在行　D. 活动单元格</summary><div class="ans"><b>答案：B。</b>解析：VLOOKUP 第三参数“col_index_num”是返回列在<b>查找区域内的序号</b>，从查找区域第一列算起为 1，不是从工作表的 A 列起算。</div></details>
     <details><summary>23. =IF(MOD(MID(B2,17,1),2)=0,"女","男") 中最先执行的是（　）<br>A. IF　B. MOD　C. MID　D. 三者同时</summary><div class="ans"><b>C。</b>嵌套函数<b>从最内层往外算</b>：MID → MOD → IF。</div></details>
   </div>
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>三、多项选择题（2 题）</b></p>
   <div class="qa">
-    <details><summary>24. 关于运算符优先级，正确的有（　）<br>A. 括号最先计算　B. 引用运算符高于算术运算符　C. 文本连接高于比较运算符　D. 乘方高于乘除</summary><div class="ans"><b>ABCD。</b>顺序：引用 → 算术 → 文本 → 比较。</div></details>
+    <details><summary>24. 关于运算符优先级，正确的有（　）<br>A. 括号最先计算　B. 引用运算符高于算术运算符　C. 文本连接高于比较运算符　D. 乘方高于乘除</summary><div class="ans"><b>答案：ABCD。</b>解析：Excel 运算符优先级：括号 > 引用运算符（: 空格 ,）> 算术运算符（负号→百分号→乘方→乘除→加减）> 文本连接符 & > 比较运算符。</div></details>
     <details><summary>25. 关于 RANK 函数，正确的有（　）<br>A. 第三参数 0 或省略为降序　B. 第三参数非 0 为升序　C. 排名区域宜用绝对引用　D. 可向下填充批量排名</summary><div class="ans"><b>ABCD。</b>不锁区域会在填充时错位，是综合题最常见扣分点。</div></details>
   </div>
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>四、填空题（2 题）</b></p>

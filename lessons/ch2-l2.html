@@ -544,21 +544,21 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
 
   <p style="font-size:13.5px;color:var(--ink2);margin:0 0 6px"><b>一、判断题（6 题）</b></p>
   <div class="qa">
-    <details><summary>1. ROM 中的信息断电后不会丢失，RAM 中的信息断电后会丢失。</summary><div class="ans"><b>正确。</b>这正是两者最本质的区别。</div></details>
+    <details><summary>1. ROM 中的信息断电后不会丢失，RAM 中的信息断电后会丢失。</summary><div class="ans"><b>答案：正确。</b>解析：ROM（只读存储器）断电后内容不丢失；RAM（随机存取存储器）靠电维持，断电后信息全部丢失。这是两者最本质的区别，也是高频判断题。</div></details>
     <details><summary>2. Cache 的作用是扩大内存的容量。</summary><div class="ans"><b>错误。</b>Cache 容量很小，作用是<b>缓解 CPU 与内存的速度差</b>。</div></details>
-    <details><summary>3. 计算机的虚拟内存是在内存条上划分出来的。</summary><div class="ans"><b>错误。</b>虚拟内存在<b>硬盘</b>上。</div></details>
-    <details><summary>4. 外存储器的容量越大，其读写速度就越快。</summary><div class="ans"><b>错误。</b>容量与速度无关。</div></details>
-    <details><summary>5. 硬盘上一个 3KB 的文件实际占用的空间可能大于 3KB。</summary><div class="ans"><b>正确。</b>按簇分配，最小占用一个簇（常见 4KB）。</div></details>
+    <details><summary>3. 计算机的虚拟内存是在内存条上划分出来的。</summary><div class="ans"><b>答案：错误。</b>解析：虚拟内存是在<b>硬盘</b>（外存）上划出的一块空间，用来暂存内存中不活跃的数据；它只是逻辑上扩充内存，速度远低于真正的内存条。</div></details>
+    <details><summary>4. 外存储器的容量越大，其读写速度就越快。</summary><div class="ans"><b>答案：错误。</b>解析：容量和读写速度没有必然关系。外存容量大但速度慢（2024 年判断第 22 题就考“容量大 ≠ 速度快”），速度由存储介质和接口决定。</div></details>
+    <details><summary>5. 硬盘上一个 3KB 的文件实际占用的空间可能大于 3KB。</summary><div class="ans"><b>答案：正确。</b>解析：磁盘按<b>簇</b>（最小分配单位，常见 4KB）分配空间，文件不足一簇也占一簇，所以 3KB 的文件实际可能占用 4KB。</div></details>
   </div>
 
       <details><summary>6. 硬盘安装在主机箱内，因此属于主机的一部分。</summary><div class="ans"><b>错误。</b>主机只含 <b>CPU 与内存</b>；硬盘属于<b>外存</b>，算外部设备。</div></details>
 
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>二、单项选择题（7 题）</b></p>
   <div class="qa">
-    <details><summary>7. 下列设备中，既是输入设备又是输出设备的是（　）<br>A. 键盘　B. 显示器　C. 触摸屏　D. 打印机</summary><div class="ans"><b>C。</b>2025 单选第 1 题同款。</div></details>
-    <details><summary>8. CPU 由（　）组成<br>A. 运算器和存储器　B. 运算器和控制器　C. 控制器和存储器　D. 寄存器和外存</summary><div class="ans"><b>B。</b></div></details>
+    <details><summary>7. 下列设备中，既是输入设备又是输出设备的是（　）<br>A. 键盘　B. 显示器　C. 触摸屏　D. 打印机</summary><div class="ans"><b>答案：C。</b>解析：触摸屏既能接收手指的触控输入，又能显示画面输出，是“既输入又输出”的设备；键盘只输入，显示器、打印机只输出。2025 年单选第 1 题同款。</div></details>
+    <details><summary>8. CPU 由（　）组成<br>A. 运算器和存储器　B. 运算器和控制器　C. 控制器和存储器　D. 寄存器和外存</summary><div class="ans"><b>答案：B。</b>解析：CPU（中央处理器）由<b>运算器</b>和<b>控制器</b>两大部件组成（寄存器归在 CPU 内部）；存储器是另一个独立部件。</div></details>
     <details><summary>9. 计算机中用于解决 CPU 与内存速度不匹配问题的部件是（　）<br>A. 寄存器　B. Cache　C. 硬盘　D. 虚拟内存</summary><div class="ans"><b>B。</b>Cache 是关键。虚拟内存解决的是"容量不够"，不是"速度差"。</div></details>
-    <details><summary>10. 下列存储器中，断电后数据会丢失的是（　）<br>A. 硬盘　B. U 盘　C. ROM　D. RAM</summary><div class="ans"><b>D。</b>2026 单选第 3 题原题。</div></details>
+    <details><summary>10. 下列存储器中，断电后数据会丢失的是（　）<br>A. 硬盘　B. U 盘　C. ROM　D. RAM</summary><div class="ans"><b>答案：D。</b>解析：RAM 断电即丢；硬盘、U 盘、ROM 断电后数据都还在。2026 年单选第 3 题原题。</div></details>
     <details><summary>11. 表示计算机运算速度的常用指标是（　）<br>A. MIPS　B. dpi　C. Hz 只表示分辨率　D. GB</summary><div class="ans"><b>A。</b>MIPS＝每秒百万条指令；dpi 是打印/扫描分辨率，Hz 是频率，GB 是容量。</div></details>
   </div>
 
@@ -567,7 +567,7 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
 
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>三、填空题（3 题）</b></p>
   <div class="qa">
-    <details><summary>14. 计算机的存储器层次中，速度最快的是 ______。</summary><div class="ans"><b>寄存器</b>（CPU 内部，比 Cache 更快）。</div></details>
+    <details><summary>14. 计算机的存储器层次中，速度最快的是 ______。</summary><div class="ans"><b>答案：寄存器。</b>解析：存储器层次从快到慢依次是：寄存器 → Cache → 内存（RAM/ROM）→ 外存（硬盘、U 盘等）。寄存器在 CPU 内部，速度最快、容量最小。</div></details>
     <details><summary>15. 逻辑运算中，1 与 1 的结果是 ______。</summary><div class="ans"><b>1。</b>逻辑与"有 0 则 0，全 1 才 1"，不进位；算术加法 1+1 才是 10。</div></details>
   <details><summary>16. 表示计算机运算速度、含义为"每秒百万条指令"的单位是 ______。</summary><div class="ans"><b>MIPS。</b>每秒十亿条是 BIPS；主频的单位是 Hz/GHz，容量的单位是 B/KB/MB。</div></details>
   </div>

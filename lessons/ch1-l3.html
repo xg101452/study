@@ -618,7 +618,7 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <p style="font-size:13.5px;color:var(--ink2);margin:0 0 6px"><b>一、判断题（5 题）</b></p>
   <div class="qa">
-    <details><summary>1. 1KB 等于 1000 字节。</summary><div class="ans"><b>错误。</b>1KB = 1024B = 2<sup>10</sup>B。</div></details>
+    <details><summary>1. 1KB 等于 1000 字节。</summary><div class="ans"><b>答案：错误。</b>解析：计算机存储容量按 2 的幂进位：1KB＝2¹⁰B＝1024B。只有硬盘、U 盘厂商标称容量时才按 1000 计。</div></details>
     <details><summary>2. 8 位二进制补码所能表示的整数范围是 −128 ~ +127。</summary><div class="ans"><b>正确。</b>−2<sup>7</sup> ~ 2<sup>7</sup>−1。注意补码没有负零，所以比原码多一个负数。</div></details>
     <details><summary>3. ASCII 码用 8 位二进制编码，共可表示 256 个字符。</summary><div class="ans"><b>错误。</b>ASCII 是 <b>7 位编码、128 个字符</b>；8 位是它"存储时占用的字节宽度"，最高位通常补 0。</div></details>
     <details><summary>4. 一个 16×16 点阵汉字的字形码占 32 个字节。</summary><div class="ans"><b>正确。</b>16×16 = 256 个点，每点 1 位 → 256 bit ÷ 8 = 32 B。</div></details>
@@ -628,7 +628,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>二、单项选择题（5 题）</b></p>
   <div class="qa">
     <details><summary>6. 计算机中存储容量的基本单位是（　）<br>A. 位　B. 字节　C. 字　D. 千字节</summary><div class="ans"><b>B。</b>位是信息最小单位，字节才是容量基本单位——两个"基本/最小"极易混，看清题干问哪个。</div></details>
-    <details><summary>7. 某计算机字长为 32 位，表示该机（　）<br>A. 内存容量为 32 位　B. 一次能处理 32 位二进制数据　C. 有 32 个 CPU　D. 主频为 32MHz</summary><div class="ans"><b>B。</b>字长＝CPU 一次并行处理的二进制位数。</div></details>
+    <details><summary>7. 某计算机字长为 32 位，表示该机（　）<br>A. 内存容量为 32 位　B. 一次能处理 32 位二进制数据　C. 有 32 个 CPU　D. 主频为 32MHz</summary><div class="ans"><b>答案：B。</b>解析：字长是 CPU 一次能并行处理的二进制位数（32 位＝一次处理 4 个字节），它决定运算精度和数据处理能力；与内存容量、CPU 个数、主频都没有直接关系。</div></details>
     <details><summary>8. 已知字符 'A' 的 ASCII 码为 65，则字符 'D' 的 ASCII 码是（　）<br>A. 66　B. 67　C. 68　D. 100</summary><div class="ans"><b>C。</b>A→65，B→66，C→67，D→68，逐个大写字母 +1。</div></details>
     <details><summary>9. 某 8 位补码为 1001 0110，其真值是（　）<br>A. −22　B. −106　C. 150　D. −150</summary><div class="ans"><b>B。</b>最高位 1 → 负。取反加一：10010110 → 01101001 → +1 → 01101010 = 106 → <b>−106</b>。（若误按位权算出 150 再减 256 得 −106 也一样，但方法不同、易错）</div></details>
     <details><summary>10. 某内存地址范围是 1000H～4FFFH，其容量是（　）<br>A. 8 KB　B. 16 KB　C. 20 KB　D. 32 KB</summary><div class="ans"><b>B。</b>4FFFH−1000H=3FFFH，+1=4000H=4×16<sup>3</sup>=4×2<sup>12</sup> B=2<sup>14</sup> B=<b>16 KB</b>。</div></details>
@@ -636,7 +636,7 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>三、填空题（4 题）</b></p>
   <div class="qa">
-    <details><summary>11. 1 GB = ______ MB。</summary><div class="ans"><b>1024。</b></div></details>
+    <details><summary>11. 1 GB = ______ MB。</summary><div class="ans"><b>答案：1024。</b>解析：存储单位按 2¹⁰ 进位：1GB＝2¹⁰MB＝1024MB（同理 1MB＝1024KB）。</div></details>
     <details><summary>12. 一幅 640×480 像素、24 位真彩色的未压缩图像，数据量约为 ______ KB。</summary><div class="ans"><b>900 KB。</b>640×480×24÷8 = 921 600 B；921 600÷1024 = 900 KB。</div></details>
     <details><summary>13. 某汉字的区位码为 1601，则它的机内码是 ______H。</summary><div class="ans"><b>B0A1H。</b>国标码 = 10H+20H=30H、01H+20H=21H → 3021H；机内码 = 3021H+8080H = B0A1H。</div></details>
     <details><summary>14. 汉字的输入码按编码依据分为音码、形码和 ______ 三类。</summary><div class="ans"><b>音形结合码。</b>音码看读音（拼音），形码看字根字形（五笔），音形结合码二者都用。</div></details>
