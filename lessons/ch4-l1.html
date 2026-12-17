@@ -103,6 +103,24 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
+.modebar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:18px 0 0;padding:9px 14px;background:#fff;border:1px solid #efe5e1;border-radius:12px;font-size:12.8px;color:#3b4b59}
+.modebar-t{flex:1 1 220px;min-width:180px}.modebar button{font:inherit;font-weight:700;color:#0b5a75;background:#e9f2f6;border:1px solid #bfdbe6;border-radius:999px;padding:4px 13px;cursor:pointer}
+.flowstudy{margin-top:16px;padding:20px 22px 22px}
+.flowstudy .fs-top{margin-bottom:14px}.flowstudy .fs-k{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:1px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 8px;margin-bottom:7px}
+.flowstudy .fs-top h2{font-family:"Noto Serif SC","Songti SC",serif;font-size:19px;margin:3px 0 0;line-height:1.45}
+.fs-list{display:grid;gap:0}.fs-step{display:flex;gap:13px;position:relative;padding:0 0 17px}
+.fs-step:not(:last-child)::before{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:#d9e8ee}
+.fs-no{flex:0 0 32px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#0e6b8a;color:#fff;font-weight:700;font-size:14px;z-index:1}
+.fs-main{flex:1 1 auto;min-width:0;background:#fbfdfe;border:1px solid #dbeaf0;border-radius:12px;padding:11px 14px 11px}
+.fs-main h3{font-family:"Noto Serif SC","Songti SC",serif;font-size:16.5px;margin:0 0 5px;line-height:1.45;color:#15212c}
+.fs-main p{margin:0;font-size:14px;line-height:1.78;color:#2a3743}.fs-main b{color:#0b5a75}
+.fs-rel{margin-top:7px;font-size:12.8px;line-height:1.65;color:#8a5a00;background:#fbf3dd;border-radius:7px;padding:5px 9px}
+.fs-btn{margin-top:8px;font:inherit;font-size:12px;font-weight:700;color:#0b5a75;background:#fff;border:1px solid #bfdbe6;border-radius:999px;padding:2px 10px;cursor:pointer}
+.fs-btn:hover{background:#e9f2f6}.fs-end{margin-top:2px;font-size:12.8px;color:#3b4b59;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+body:not(.flowmode) .flowstudy{display:none!important}
+body.flowmode .toc,body.flowmode .mainline,body.flowmode main.wrap > section.mod:not(.flowstudy){display:none!important}
+@media(max-width:640px){.flowstudy{padding:16px 13px 17px}.fs-main{padding:10px 11px}.flowstudy .fs-top h2{font-size:17px}}
+
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -216,6 +234,17 @@ body.slim section.mod[data-tier="low"]{display:none}
 </nav>
 
 <main class="wrap">
+<div class="modebar"><span class="modebar-t">默认只显示主线：先按链条理解；要查表格、真题、必背和自测再展开完整讲义。</span><button type="button" id="modeBtn" onclick="__tyzToggleFlow()">展开完整讲义（含表格/真题/自测）</button></div>
+<section class="mod flowstudy" id="flowstudy">
+<div class="fs-top"><span class="fs-k">主线速学</span><h2>按这条链学：每一步都在回答上一步留下的问题</h2></div>
+<div class="fs-list">
+<article class="fs-step"><div class="fs-no">1</div><div class="fs-main"><h3>网络是什么、干什么</h3><p>计算机网络＝地理位置分散、有独立功能的多台计算机，用通信线路和设备连接，在网络协议管理下实现<b>资源共享与数据通信</b>；最主要功能是<b>资源共享</b>，最基本功能是<b>数据通信</b>。</p><div class="fs-rel">↳ 关联：网络可以从覆盖范围、拓扑、体系结构等角度来学。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s1')">看这一节详细讲解 →</button></div></article>
+<article class="fs-step"><div class="fs-no">2</div><div class="fs-main"><h3>发展与分类：先按范围分</h3><p>四代：面向终端→计算机-计算机（分组交换）→开放标准化（OSI）→网络互联（Internet）；按覆盖范围分<b>局域网、城域网、广域网</b>，按使用者分公用网/专用网。</p><div class="fs-rel">↳ 关联：覆盖范围是“大小”，拓扑是“怎么连”，接着看五种拓扑。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s2')">看这一节详细讲解 →</button></div></article>
+<article class="fs-step"><div class="fs-no">3</div><div class="fs-main"><h3>五种拓扑：把节点怎么连起来说清楚</h3><p><b>星型</b>（中心节点故障全网瘫痪）、<b>总线型</b>（共享总线，易冲突）、<b>环型</b>（首尾相连成环）、<b>树型</b>（分层）、<b>网状</b>（可靠性最高、成本高）。</p><div class="fs-rel">↳ 关联：不管什么拓扑，通信都要遵守同一套分层规则，即体系结构。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s3')">看这一节详细讲解 →</button></div></article>
+<article class="fs-step"><div class="fs-no">4</div><div class="fs-main"><h3>体系结构：OSI 七层与 TCP/IP 四层</h3><p>OSI 七层自下而上：<b>物理层、数据链路层、网络层、传输层、会话层、表示层、应用层</b>；TCP/IP 四层：<b>网络接口层、网际层、传输层、应用层</b>；协议三要素语法、语义、时序。</p><div class="fs-rel">↳ 关联：每一层都由对应的网络设备在负责。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s4')">看这一节详细讲解 →</button></div></article>
+<article class="fs-step"><div class="fs-no">5</div><div class="fs-main"><h3>网络设备：谁在哪一层</h3><p><b>网卡</b>（MAC 地址，12 位十六进制）在物理层+链路层；<b>中继器/集线器</b>在物理层；<b>交换机</b>在链路层按 MAC 转发；<b>路由器</b>在网络层按 IP 选路；网关在高层互连。</p><div class="fs-rel">↳ 关联：设备之间还要靠传输介质连接，最后看介质与带宽。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s5')">看这一节详细讲解 →</button></div></article>
+<article class="fs-step"><div class="fs-no">6</div><div class="fs-main"><h3>传输介质与带宽</h3><p><b>双绞线</b>最常用，单段约 100 米；同轴电缆多用于有线电视；光纤速度快、抗干扰、损耗小；还有无线。带宽是最高速率，注意 <b>bps 与 B/s 差 8 倍</b>。</p><div class="fs-rel">↳ 到这里，这一课的主线就串起来了；下面用练习检验。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s6')">看这一节详细讲解 →</button></div></article>
+</div><div class="fs-end"><button type="button" class="fs-btn" onclick="__tyzSetFlow(false)">展开完整讲义</button><span>需要查表、真题、易错清单、必背和自测时再展开。</span></div></section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -612,5 +641,29 @@ body.slim section.mod[data-tier="low"]{display:none}
 </footer>
 
 </main>
+<script>
+(function(){
+  var body=document.body;
+  function setFlow(on){
+    body.classList.toggle('flowmode',!!on);
+    var b=document.getElementById('modeBtn');
+    if(b) b.textContent = on ? '展开完整讲义（含表格/真题/自测）' : '回到主线速学';
+  }
+  window.__tyzSetFlow=setFlow;
+  window.__tyzToggleFlow=function(){
+    var on=!body.classList.contains('flowmode');
+    setFlow(on);
+    if(on){ try{ window.scrollTo(0,0); }catch(e){} }
+  };
+  window.__tyzShowDetail=function(id){
+    setFlow(false);
+    var el=document.getElementById(id);
+    if(el){ try{ el.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){ el.scrollIntoView(); } }
+  };
+  window.__tyzReveal=function(){ setFlow(false); };
+  var startFlow = !(location.hash && /^#s\d/.test(location.hash));
+  setFlow(startFlow);
+})();
+</script>
 </body>
 </html>

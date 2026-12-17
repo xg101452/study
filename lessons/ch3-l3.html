@@ -103,6 +103,24 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
+.modebar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:18px 0 0;padding:9px 14px;background:#fff;border:1px solid #efe5e1;border-radius:12px;font-size:12.8px;color:#3b4b59}
+.modebar-t{flex:1 1 220px;min-width:180px}.modebar button{font:inherit;font-weight:700;color:#0b5a75;background:#e9f2f6;border:1px solid #bfdbe6;border-radius:999px;padding:4px 13px;cursor:pointer}
+.flowstudy{margin-top:16px;padding:20px 22px 22px}
+.flowstudy .fs-top{margin-bottom:14px}.flowstudy .fs-k{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:1px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 8px;margin-bottom:7px}
+.flowstudy .fs-top h2{font-family:"Noto Serif SC","Songti SC",serif;font-size:19px;margin:3px 0 0;line-height:1.45}
+.fs-list{display:grid;gap:0}.fs-step{display:flex;gap:13px;position:relative;padding:0 0 17px}
+.fs-step:not(:last-child)::before{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:#d9e8ee}
+.fs-no{flex:0 0 32px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#0e6b8a;color:#fff;font-weight:700;font-size:14px;z-index:1}
+.fs-main{flex:1 1 auto;min-width:0;background:#fbfdfe;border:1px solid #dbeaf0;border-radius:12px;padding:11px 14px 11px}
+.fs-main h3{font-family:"Noto Serif SC","Songti SC",serif;font-size:16.5px;margin:0 0 5px;line-height:1.45;color:#15212c}
+.fs-main p{margin:0;font-size:14px;line-height:1.78;color:#2a3743}.fs-main b{color:#0b5a75}
+.fs-rel{margin-top:7px;font-size:12.8px;line-height:1.65;color:#8a5a00;background:#fbf3dd;border-radius:7px;padding:5px 9px}
+.fs-btn{margin-top:8px;font:inherit;font-size:12px;font-weight:700;color:#0b5a75;background:#fff;border:1px solid #bfdbe6;border-radius:999px;padding:2px 10px;cursor:pointer}
+.fs-btn:hover{background:#e9f2f6}.fs-end{margin-top:2px;font-size:12.8px;color:#3b4b59;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+body:not(.flowmode) .flowstudy{display:none!important}
+body.flowmode .toc,body.flowmode .mainline,body.flowmode main.wrap > section.mod:not(.flowstudy){display:none!important}
+@media(max-width:640px){.flowstudy{padding:16px 13px 17px}.fs-main{padding:10px 11px}.flowstudy .fs-top h2{font-size:17px}}
+
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -215,6 +233,16 @@ body.slim section.mod[data-tier="low"]{display:none}
 </nav>
 
 <main class="wrap">
+<div class="modebar"><span class="modebar-t">默认只显示主线：先按链条理解；要查表格、真题、必背和自测再展开完整讲义。</span><button type="button" id="modeBtn" onclick="__tyzToggleFlow()">展开完整讲义（含表格/真题/自测）</button></div>
+<section class="mod flowstudy" id="flowstudy">
+<div class="fs-top"><span class="fs-k">主线速学</span><h2>按这条链学：每一步都在回答上一步留下的问题</h2></div>
+<div class="fs-list">
+<article class="fs-step"><div class="fs-no">1</div><div class="fs-main"><h3>三个层级：工作簿⊃工作表⊃单元格</h3><p><b>工作簿</b>是一个 .xlsx 文件，里面有多张<b>工作表</b>，每张表由<b>单元格</b>组成；单元格用“列字母＋行号”表示，如 A1、C3。</p><div class="fs-rel">↳ 关联：在单元格里先学会正确输入各种数据。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s1')">看这一节详细讲解 →</button></div></article>
+<article class="fs-step"><div class="fs-no">2</div><div class="fs-main"><h3>数据录入：文本、分数、日期各有技巧</h3><p>输入编号 001 这类文本型数字：先输英文单引号（′）；输入分数：先输 <b>0＋空格</b>；输入日期用 “/” 或 “-”；以文本开头的数字按文本处理；填充柄可自动填充序列。</p><div class="fs-rel">↳ 关联：输入完成后，用格式化让表格更清楚。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s2')">看这一节详细讲解 →</button></div></article>
+<article class="fs-step"><div class="fs-no">3</div><div class="fs-main"><h3>工作表格式化：只改显示，不改值</h3><p>数值、货币、会计专用、百分比、日期等数字格式只改变<b>显示方式</b>（如 0.25 显示成 25%）；还有条件格式、边框底纹、合并居中、行高列宽、对齐方式。</p><div class="fs-rel">↳ 关联：公式复制时结果会变，关键在单元格地址的引用方式。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s3')">看这一节详细讲解 →</button></div></article>
+<article class="fs-step"><div class="fs-no">4</div><div class="fs-main"><h3>三种引用：$ 锁谁谁不变</h3><p><b>相对引用 A1</b>：复制时行列都偏移；<b>绝对引用 $A$1</b>：行列都不变；<b>混合引用 A$1</b>：锁行不锁列，<b>$A1</b>：锁列不锁行；按 F4 可切换。</p><div class="fs-rel">↳ 关联：掌握了引用，复制公式题就只要算“行列各移了几格”。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s4')">看这一节详细讲解 →</button></div></article>
+<article class="fs-step"><div class="fs-no">5</div><div class="fs-main"><h3>复制公式题：位移法一次算对</h3><p>把原公式复制到目标单元格时，先看<b>行、列各移动了多少</b>，相对引用按位移一起移，绝对引用不动，混合引用只动没锁定的部分。</p><div class="fs-rel">↳ 到这里，这一课的主线就串起来了；下面用练习检验。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s5')">看这一节详细讲解 →</button></div></article>
+</div><div class="fs-end"><button type="button" class="fs-btn" onclick="__tyzSetFlow(false)">展开完整讲义</button><span>需要查表、真题、易错清单、必背和自测时再展开。</span></div></section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -653,5 +681,29 @@ A1 → $A$1 → A$1 → $A1 → A1  （四种状态循环）
 </footer>
 
 </main>
+<script>
+(function(){
+  var body=document.body;
+  function setFlow(on){
+    body.classList.toggle('flowmode',!!on);
+    var b=document.getElementById('modeBtn');
+    if(b) b.textContent = on ? '展开完整讲义（含表格/真题/自测）' : '回到主线速学';
+  }
+  window.__tyzSetFlow=setFlow;
+  window.__tyzToggleFlow=function(){
+    var on=!body.classList.contains('flowmode');
+    setFlow(on);
+    if(on){ try{ window.scrollTo(0,0); }catch(e){} }
+  };
+  window.__tyzShowDetail=function(id){
+    setFlow(false);
+    var el=document.getElementById(id);
+    if(el){ try{ el.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){ el.scrollIntoView(); } }
+  };
+  window.__tyzReveal=function(){ setFlow(false); };
+  var startFlow = !(location.hash && /^#s\d/.test(location.hash));
+  setFlow(startFlow);
+})();
+</script>
 </body>
 </html>

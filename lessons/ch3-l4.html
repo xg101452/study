@@ -103,6 +103,24 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
+.modebar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:18px 0 0;padding:9px 14px;background:#fff;border:1px solid #efe5e1;border-radius:12px;font-size:12.8px;color:#3b4b59}
+.modebar-t{flex:1 1 220px;min-width:180px}.modebar button{font:inherit;font-weight:700;color:#0b5a75;background:#e9f2f6;border:1px solid #bfdbe6;border-radius:999px;padding:4px 13px;cursor:pointer}
+.flowstudy{margin-top:16px;padding:20px 22px 22px}
+.flowstudy .fs-top{margin-bottom:14px}.flowstudy .fs-k{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:1px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 8px;margin-bottom:7px}
+.flowstudy .fs-top h2{font-family:"Noto Serif SC","Songti SC",serif;font-size:19px;margin:3px 0 0;line-height:1.45}
+.fs-list{display:grid;gap:0}.fs-step{display:flex;gap:13px;position:relative;padding:0 0 17px}
+.fs-step:not(:last-child)::before{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:#d9e8ee}
+.fs-no{flex:0 0 32px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#0e6b8a;color:#fff;font-weight:700;font-size:14px;z-index:1}
+.fs-main{flex:1 1 auto;min-width:0;background:#fbfdfe;border:1px solid #dbeaf0;border-radius:12px;padding:11px 14px 11px}
+.fs-main h3{font-family:"Noto Serif SC","Songti SC",serif;font-size:16.5px;margin:0 0 5px;line-height:1.45;color:#15212c}
+.fs-main p{margin:0;font-size:14px;line-height:1.78;color:#2a3743}.fs-main b{color:#0b5a75}
+.fs-rel{margin-top:7px;font-size:12.8px;line-height:1.65;color:#8a5a00;background:#fbf3dd;border-radius:7px;padding:5px 9px}
+.fs-btn{margin-top:8px;font:inherit;font-size:12px;font-weight:700;color:#0b5a75;background:#fff;border:1px solid #bfdbe6;border-radius:999px;padding:2px 10px;cursor:pointer}
+.fs-btn:hover{background:#e9f2f6}.fs-end{margin-top:2px;font-size:12.8px;color:#3b4b59;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+body:not(.flowmode) .flowstudy{display:none!important}
+body.flowmode .toc,body.flowmode .mainline,body.flowmode main.wrap > section.mod:not(.flowstudy){display:none!important}
+@media(max-width:640px){.flowstudy{padding:16px 13px 17px}.fs-main{padding:10px 11px}.flowstudy .fs-top h2{font-size:17px}}
+
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -215,6 +233,16 @@ body.slim section.mod[data-tier="low"]{display:none}
 </nav>
 
 <main class="wrap">
+<div class="modebar"><span class="modebar-t">默认只显示主线：先按链条理解；要查表格、真题、必背和自测再展开完整讲义。</span><button type="button" id="modeBtn" onclick="__tyzToggleFlow()">展开完整讲义（含表格/真题/自测）</button></div>
+<section class="mod flowstudy" id="flowstudy">
+<div class="fs-top"><span class="fs-k">主线速学</span><h2>按这条链学：每一步都在回答上一步留下的问题</h2></div>
+<div class="fs-list">
+<article class="fs-step"><div class="fs-no">1</div><div class="fs-main"><h3>公式基础：等号开头，运算符分四类</h3><p>所有公式以 <b>=</b> 开头；算术运算符 + − * / ^ %；比较运算符 = &gt; &lt; &gt;= &lt;= &lt;&gt;；文本连接符 <b>&amp;</b>；还有引用运算符（冒号、逗号、空格），括号优先。</p><div class="fs-rel">↳ 关联：公式里最常用的是函数，先记函数的通用写法。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s1')">看这一节详细讲解 →</button></div></article>
+<article class="fs-step"><div class="fs-no">2</div><div class="fs-main"><h3>函数通用规律：参数顺序别写反</h3><p><b>=函数名(参数1,参数2,…)</b>；参数之间用英文逗号，文本参数加英文双引号；参数可以是数字、单元格、区域或另一个函数；嵌套时先算最内层。</p><div class="fs-rel">↳ 关联：接下来按类别背常考函数。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s2')">看这一节详细讲解 →</button></div></article>
+<article class="fs-step"><div class="fs-no">3</div><div class="fs-main"><h3>常用函数速查：按作用分组记</h3><p>求和/平均：SUM、AVERAGE、MAX、MIN；计数：COUNT、COUNTA、COUNTIF；条件求和平均：SUMIF、AVERAGEIF；判断：IF、AND、OR；查找：VLOOKUP、HLOOKUP；排名：RANK；文本：LEN、MID、LEFT、RIGHT；还有 ABS、INT、MOD、TODAY 等。</p><div class="fs-rel">↳ 关联：其中 SUM、VLOOKUP、RANK、IF 必须会算。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s3')">看这一节详细讲解 →</button></div></article>
+<article class="fs-step"><div class="fs-no">4</div><div class="fs-main"><h3>四个必须会算的函数</h3><p><b>SUM</b>（重叠区域会重复计算）；<b>VLOOKUP</b>(查找值,区域,列号,精确匹配 FALSE)；<b>RANK</b>(数值,范围,0 降序)；<b>IF</b>(条件,成立值,不成立值)。</p><div class="fs-rel">↳ 关联：算错时先看返回的是哪种错误值。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s4')">看这一节详细讲解 →</button></div></article>
+<article class="fs-step"><div class="fs-no">5</div><div class="fs-main"><h3>常见错误值：看报错找原因</h3><p><b>#DIV/0!</b> 除数为 0；<b>#VALUE!</b> 数据类型不对；<b>#REF!</b> 引用的单元格被删；<b>#NAME?</b> 名称/函数名写错；<b>#N/A</b> 查找不到；<b>#####</b> 列宽不够显示。</p><div class="fs-rel">↳ 到这里，这一课的主线就串起来了；下面用练习检验。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s5')">看这一节详细讲解 →</button></div></article>
+</div><div class="fs-end"><button type="button" class="fs-btn" onclick="__tyzSetFlow(false)">展开完整讲义</button><span>需要查表、真题、易错清单、必背和自测时再展开。</span></div></section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -635,5 +663,29 @@ body.slim section.mod[data-tier="low"]{display:none}
 </footer>
 
 </main>
+<script>
+(function(){
+  var body=document.body;
+  function setFlow(on){
+    body.classList.toggle('flowmode',!!on);
+    var b=document.getElementById('modeBtn');
+    if(b) b.textContent = on ? '展开完整讲义（含表格/真题/自测）' : '回到主线速学';
+  }
+  window.__tyzSetFlow=setFlow;
+  window.__tyzToggleFlow=function(){
+    var on=!body.classList.contains('flowmode');
+    setFlow(on);
+    if(on){ try{ window.scrollTo(0,0); }catch(e){} }
+  };
+  window.__tyzShowDetail=function(id){
+    setFlow(false);
+    var el=document.getElementById(id);
+    if(el){ try{ el.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){ el.scrollIntoView(); } }
+  };
+  window.__tyzReveal=function(){ setFlow(false); };
+  var startFlow = !(location.hash && /^#s\d/.test(location.hash));
+  setFlow(startFlow);
+})();
+</script>
 </body>
 </html>

@@ -157,6 +157,24 @@ footer b{color:var(--ink2)}
 }
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
+.modebar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:18px 0 0;padding:9px 14px;background:#fff;border:1px solid #efe5e1;border-radius:12px;font-size:12.8px;color:#3b4b59}
+.modebar-t{flex:1 1 220px;min-width:180px}.modebar button{font:inherit;font-weight:700;color:#0b5a75;background:#e9f2f6;border:1px solid #bfdbe6;border-radius:999px;padding:4px 13px;cursor:pointer}
+.flowstudy{margin-top:16px;padding:20px 22px 22px}
+.flowstudy .fs-top{margin-bottom:14px}.flowstudy .fs-k{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:1px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 8px;margin-bottom:7px}
+.flowstudy .fs-top h2{font-family:"Noto Serif SC","Songti SC",serif;font-size:19px;margin:3px 0 0;line-height:1.45}
+.fs-list{display:grid;gap:0}.fs-step{display:flex;gap:13px;position:relative;padding:0 0 17px}
+.fs-step:not(:last-child)::before{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:#d9e8ee}
+.fs-no{flex:0 0 32px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#0e6b8a;color:#fff;font-weight:700;font-size:14px;z-index:1}
+.fs-main{flex:1 1 auto;min-width:0;background:#fbfdfe;border:1px solid #dbeaf0;border-radius:12px;padding:11px 14px 11px}
+.fs-main h3{font-family:"Noto Serif SC","Songti SC",serif;font-size:16.5px;margin:0 0 5px;line-height:1.45;color:#15212c}
+.fs-main p{margin:0;font-size:14px;line-height:1.78;color:#2a3743}.fs-main b{color:#0b5a75}
+.fs-rel{margin-top:7px;font-size:12.8px;line-height:1.65;color:#8a5a00;background:#fbf3dd;border-radius:7px;padding:5px 9px}
+.fs-btn{margin-top:8px;font:inherit;font-size:12px;font-weight:700;color:#0b5a75;background:#fff;border:1px solid #bfdbe6;border-radius:999px;padding:2px 10px;cursor:pointer}
+.fs-btn:hover{background:#e9f2f6}.fs-end{margin-top:2px;font-size:12.8px;color:#3b4b59;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+body:not(.flowmode) .flowstudy{display:none!important}
+body.flowmode .toc,body.flowmode .mainline,body.flowmode main.wrap > section.mod:not(.flowstudy){display:none!important}
+@media(max-width:640px){.flowstudy{padding:16px 13px 17px}.fs-main{padding:10px 11px}.flowstudy .fs-top h2{font-size:17px}}
+
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -269,6 +287,16 @@ body.slim section.mod[data-tier="low"]{display:none}
 </nav>
 
 <main class="wrap">
+<div class="modebar"><span class="modebar-t">默认只显示主线：先按链条理解；要查表格、真题、必背和自测再展开完整讲义。</span><button type="button" id="modeBtn" onclick="__tyzToggleFlow()">展开完整讲义（含表格/真题/自测）</button></div>
+<section class="mod flowstudy" id="flowstudy">
+<div class="fs-top"><span class="fs-k">主线速学</span><h2>按这条链学：每一步都在回答上一步留下的问题</h2></div>
+<div class="fs-list">
+<article class="fs-step"><div class="fs-no">1</div><div class="fs-main"><h3>计算机是什么：先抓三个关键词</h3><p>计算机是能按<b>事先存储的程序</b>、<b>自动高速</b>处理数据的电子设备。定义记<b>存储程序、自动高速、数值计算与信息处理</b>；特点记六字<b>快、准、记、判、自、通</b>。</p><div class="fs-rel">↳ 关联：知道它“是什么、能干什么”，才能理解它为什么不断升级换代。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s1')">看这一节详细讲解 →</button></div></article>
+<article class="fs-step"><div class="fs-no">2</div><div class="fs-main"><h3>为什么会发展：四代看物理器件</h3><p>第一代电子管 → 第二代晶体管 → 第三代中小规模集成电路 → 第四代大规模/超大规模集成电路；方向是<b>巨型化、微型化、网络化、智能化</b>。划代看器件，不看操作系统。</p><div class="fs-rel">↳ 关联：每一代都更小、更快、更便宜，用途也从军事科研走向各行各业。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s2')">看这一节详细讲解 →</button></div></article>
+<article class="fs-step"><div class="fs-no">3</div><div class="fs-main"><h3>能用来做什么：分类与应用</h3><p>按处理对象分<b>数字、模拟、混合</b>计算机；按规模分巨型机到微型机。应用记“最早＝<b>科学计算</b>，最广＝<b>数据处理</b>”，还有过程控制、CAD/CAM/CAI 等。</p><div class="fs-rel">↳ 关联：这些应用能自动运行，底层靠的是冯·诺依曼提出的存储程序体系。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s3')">看这一节详细讲解 →</button></div></article>
+<article class="fs-step"><div class="fs-no">4</div><div class="fs-main"><h3>ENIAC 与冯·诺依曼：把历史连成一条线</h3><p>ENIAC（1946，电子管、十进制、弹道计算）是第一种电子计算机，但<b>未采用存储程序</b>；冯·诺依曼（现代计算机之父）提出<b>二进制、存储程序、五大部件</b>，EDVAC 按此设计。</p><div class="fs-rel">↳ 关联：最后把“第一台”各归各家，考试最爱在这里设偷换主语的陷阱。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s4')">看这一节详细讲解 →</button></div></article>
+<article class="fs-step"><div class="fs-no">5</div><div class="fs-main"><h3>四个“第一台”与两位之父</h3><p><b>ENIAC</b> 第一台电子计算机；<b>EDSAC</b> 第一台实际运行的存储程序式计算机；<b>UNIVAC</b> 第一台商用计算机；<b>冯·诺依曼</b>＝现代计算机之父，<b>图灵</b>＝计算机科学之父、人工智能之父。</p><div class="fs-rel">↳ 到这里，这一课的主线就串起来了；下面用练习检验。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s6')">看这一节详细讲解 →</button></div></article>
+</div><div class="fs-end"><button type="button" class="fs-btn" onclick="__tyzSetFlow(false)">展开完整讲义</button><span>需要查表、真题、易错清单、必背和自测时再展开。</span></div></section>
 
 
 <!-- ============ S0 ============ -->
@@ -312,9 +340,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   × "计算机具有逻辑判断能力，所以能完全代替人脑" —— 无创造性、无自主学习能力；<br>
   × "计算机的通用性意味着它能做任何事" —— 通用指"换程序就能换用途"，不是"无所不能"。</div>
 
-  <div class="tip"><b>定义的四个关键词</b>（与上面三句话一一对应）：<b>自动运行</b>（按预存程序自动、连续逐条执行）· <b>数值计算</b> · <b>逻辑计算</b>（比较、判断真假）· <b>存储记忆</b>（内存与外存保存程序和数据）。<br><b>反向判断题：</b>计算机<b>"体积庞大、价格昂贵"不属于它的基本特点</b>；"运算速度快"也不等于"结果一定正确"。</div>
-  
-<div class="tip"><b>计算机的五大特点（只背这五个）：</b><b>运算速度快、计算精度高、具有记忆与逻辑判断功能、能自动运算、支持人机交互</b>（输入指令即给出反馈）。"设备不可靠、故障率高"不是计算机的特点。</div>
+  <div class="tip"><b>定义只记三个关键词：</b><b>存储程序、自动高速、数值计算与信息处理</b>。<b>反向判断题：</b>计算机“体积庞大、价格昂贵”不属于它的基本特点；“运算速度快”也不等于“结果一定正确”。<br><b>特点只背六个字：快、准、记、判、自、通</b>；简答写出“运算速度快、计算精度高、存储容量大/有记忆功能、有逻辑判断能力、能自动运行、通用性强”中的五条即可满分。</div>
   </section>
 
 <!-- ============ S2 发展历史 ============ -->
@@ -643,5 +669,29 @@ body.slim section.mod[data-tier="low"]{display:none}
 </footer>
 
 </main>
+<script>
+(function(){
+  var body=document.body;
+  function setFlow(on){
+    body.classList.toggle('flowmode',!!on);
+    var b=document.getElementById('modeBtn');
+    if(b) b.textContent = on ? '展开完整讲义（含表格/真题/自测）' : '回到主线速学';
+  }
+  window.__tyzSetFlow=setFlow;
+  window.__tyzToggleFlow=function(){
+    var on=!body.classList.contains('flowmode');
+    setFlow(on);
+    if(on){ try{ window.scrollTo(0,0); }catch(e){} }
+  };
+  window.__tyzShowDetail=function(id){
+    setFlow(false);
+    var el=document.getElementById(id);
+    if(el){ try{ el.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){ el.scrollIntoView(); } }
+  };
+  window.__tyzReveal=function(){ setFlow(false); };
+  var startFlow = !(location.hash && /^#s\d/.test(location.hash));
+  setFlow(startFlow);
+})();
+</script>
 </body>
 </html>

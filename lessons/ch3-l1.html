@@ -103,6 +103,24 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
+.modebar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:18px 0 0;padding:9px 14px;background:#fff;border:1px solid #efe5e1;border-radius:12px;font-size:12.8px;color:#3b4b59}
+.modebar-t{flex:1 1 220px;min-width:180px}.modebar button{font:inherit;font-weight:700;color:#0b5a75;background:#e9f2f6;border:1px solid #bfdbe6;border-radius:999px;padding:4px 13px;cursor:pointer}
+.flowstudy{margin-top:16px;padding:20px 22px 22px}
+.flowstudy .fs-top{margin-bottom:14px}.flowstudy .fs-k{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:1px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 8px;margin-bottom:7px}
+.flowstudy .fs-top h2{font-family:"Noto Serif SC","Songti SC",serif;font-size:19px;margin:3px 0 0;line-height:1.45}
+.fs-list{display:grid;gap:0}.fs-step{display:flex;gap:13px;position:relative;padding:0 0 17px}
+.fs-step:not(:last-child)::before{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:#d9e8ee}
+.fs-no{flex:0 0 32px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#0e6b8a;color:#fff;font-weight:700;font-size:14px;z-index:1}
+.fs-main{flex:1 1 auto;min-width:0;background:#fbfdfe;border:1px solid #dbeaf0;border-radius:12px;padding:11px 14px 11px}
+.fs-main h3{font-family:"Noto Serif SC","Songti SC",serif;font-size:16.5px;margin:0 0 5px;line-height:1.45;color:#15212c}
+.fs-main p{margin:0;font-size:14px;line-height:1.78;color:#2a3743}.fs-main b{color:#0b5a75}
+.fs-rel{margin-top:7px;font-size:12.8px;line-height:1.65;color:#8a5a00;background:#fbf3dd;border-radius:7px;padding:5px 9px}
+.fs-btn{margin-top:8px;font:inherit;font-size:12px;font-weight:700;color:#0b5a75;background:#fff;border:1px solid #bfdbe6;border-radius:999px;padding:2px 10px;cursor:pointer}
+.fs-btn:hover{background:#e9f2f6}.fs-end{margin-top:2px;font-size:12.8px;color:#3b4b59;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+body:not(.flowmode) .flowstudy{display:none!important}
+body.flowmode .toc,body.flowmode .mainline,body.flowmode main.wrap > section.mod:not(.flowstudy){display:none!important}
+@media(max-width:640px){.flowstudy{padding:16px 13px 17px}.fs-main{padding:10px 11px}.flowstudy .fs-top h2{font-size:17px}}
+
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -215,6 +233,16 @@ body.slim section.mod[data-tier="low"]{display:none}
 </nav>
 
 <main class="wrap">
+<div class="modebar"><span class="modebar-t">默认只显示主线：先按链条理解；要查表格、真题、必背和自测再展开完整讲义。</span><button type="button" id="modeBtn" onclick="__tyzToggleFlow()">展开完整讲义（含表格/真题/自测）</button></div>
+<section class="mod flowstudy" id="flowstudy">
+<div class="fs-top"><span class="fs-k">主线速学</span><h2>按这条链学：每一步都在回答上一步留下的问题</h2></div>
+<div class="fs-list">
+<article class="fs-step"><div class="fs-no">1</div><div class="fs-main"><h3>文档基础：新建、打开、保存、另存</h3><p>Ctrl+N 新建、Ctrl+O 打开、Ctrl+S 保存、F12 另存为；Word 默认扩展名 <b>.docx</b>，默认模板 normal.dotm；打印预览、关闭各有对应操作。</p><div class="fs-rel">↳ 关联：文档打开后，第一件事是选中要改的文本。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s1')">看这一节详细讲解 →</button></div></article>
+<article class="fs-step"><div class="fs-no">2</div><div class="fs-main"><h3>文本编辑与选定：左侧选定区三击整篇</h3><p>左侧选定区：<b>单击选一行、双击选一段、三击选整篇</b>；Ctrl+A 全选；复制、剪切、粘贴、查找替换（Ctrl+H）都在“开始”选项卡。</p><div class="fs-rel">↳ 关联：选中文字后，先设置“字”的格式，再设置“段”的格式。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s2')">看这一节详细讲解 →</button></div></article>
+<article class="fs-step"><div class="fs-no">3</div><div class="fs-main"><h3>字符格式：只管“字”长什么样</h3><p>字体、字号（中文字号与磅值）、字形（常规/加粗/倾斜，可叠加）、下划线、字体颜色、字符间距、格式刷。</p><div class="fs-rel">↳ 关联：字排好了，段落之间的距离和对齐方式又是另一套设置。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s3')">看这一节详细讲解 →</button></div></article>
+<article class="fs-step"><div class="fs-no">4</div><div class="fs-main"><h3>段落格式：对齐、缩进、行距</h3><p>对齐（两端对齐正文最常用）、<b>首行缩进</b>（只缩第一行）、<b>悬挂缩进</b>（第一行不缩其余缩）、行距、段前段后、项目符号与编号。</p><div class="fs-rel">↳ 关联：最后把内容放进纸张里：页面设置与视图。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s4')">看这一节详细讲解 →</button></div></article>
+<article class="fs-step"><div class="fs-no">5</div><div class="fs-main"><h3>页面设置与视图：纸张、页眉页脚、分栏</h3><p>纸张 A4、方向、页边距；页眉/页脚可放页码（页码可以放在页眉）；分页、分节、分栏；视图有页面、阅读版式、Web 版式、大纲、草稿等，打印前看打印预览。</p><div class="fs-rel">↳ 到这里，这一课的主线就串起来了；下面用练习检验。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s5')">看这一节详细讲解 →</button></div></article>
+</div><div class="fs-end"><button type="button" class="fs-btn" onclick="__tyzSetFlow(false)">展开完整讲义</button><span>需要查表、真题、易错清单、必背和自测时再展开。</span></div></section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -772,5 +800,29 @@ body.slim section.mod[data-tier="low"]{display:none}
 </footer>
 
 </main>
+<script>
+(function(){
+  var body=document.body;
+  function setFlow(on){
+    body.classList.toggle('flowmode',!!on);
+    var b=document.getElementById('modeBtn');
+    if(b) b.textContent = on ? '展开完整讲义（含表格/真题/自测）' : '回到主线速学';
+  }
+  window.__tyzSetFlow=setFlow;
+  window.__tyzToggleFlow=function(){
+    var on=!body.classList.contains('flowmode');
+    setFlow(on);
+    if(on){ try{ window.scrollTo(0,0); }catch(e){} }
+  };
+  window.__tyzShowDetail=function(id){
+    setFlow(false);
+    var el=document.getElementById(id);
+    if(el){ try{ el.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){ el.scrollIntoView(); } }
+  };
+  window.__tyzReveal=function(){ setFlow(false); };
+  var startFlow = !(location.hash && /^#s\d/.test(location.hash));
+  setFlow(startFlow);
+})();
+</script>
 </body>
 </html>
