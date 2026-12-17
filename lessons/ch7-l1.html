@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>第七章第1课 云计算·大数据·物联网·人工智能 · 考点精简（2027 四川专升本）</title>
+<title>第七章第1课 云计算·大数据·物联网·人工智能（2027 四川专升本）</title>
 <style>
 :root{
   --ink:#15212c; --ink2:#3b4b59; --muted:#6b7a88;
@@ -101,6 +101,7 @@ footer{text-align:center;color:var(--muted);font-size:12.5px;padding:28px 20px 5
 footer b{color:var(--ink2)}
 @media print{body{background:#fff;font-size:12.3px}.toc,.btnrow{display:none}.hero{padding:16px 0 10px}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
+.tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -192,25 +193,14 @@ body.slim section.mod[data-tier="low"]{display:none}
     <h1>云计算 · 大数据 · 物联网 · 人工智能
       <span class="light">IaaS·PaaS·SaaS ｜ 大数据 5V ｜ 物联网感知·网络·应用 ｜ AI 里程碑 ｜ 伦理与法律</span>
     </h1>
-    <p class="lead">新技术章只占 <b>5%（约 7 分）</b>，但<b>每年必考</b>，且考点高度集中：<b>云的三种服务模式、大数据特征（哪个不是）、物联网三层、AI 标志事件</b>。这一课背完就能拿满。</p>
+    <p class="lead">本课整理云计算、大数据、物联网、人工智能、区块链与虚拟现实等新技术的核心概念。</p>
 
-    <div class="syl">
-      <div class="syl-box">
-        <h3>考纲原文</h3>
-        <p class="q">七、计算机新技术：1. 云计算：<b>了解</b>基本概念、主要应用行业和典型场景；<b>理解</b>部署模式（公有云、私有云、混合云）；<b>了解</b>服务交付模式（IaaS、PaaS、SaaS）。2. 大数据：<b>了解</b>基本概念、结构类型和核心特征、时代背景、应用场景和发展趋势；<b>了解</b>常见安全问题和风险、安全防护基本措施、相关法律法规。3. 物联网：<b>了解</b>概念、应用领域和发展趋势，与其他技术（大数据、人工智能）的融合；<b>理解</b>感知层、网络层、应用层三层体系结构及每层作用。4. 人工智能：<b>了解</b>定义、基本特征和社会价值、发展历程、典型应用和发展趋势；<b>理解</b>伦理、道德和法律问题。</p>
-      </div>
-      <div class="syl-box">
-        <h3>本课在卷面上值多少</h3>
-        <p class="q warn"><b>2025：单选 8（不属大数据特征＝Validity）、多选 38（云计算 ABCD）、填空 48（感知层）、判断 30（DeepSeek R1）</b>；<b>2026：判断 29（AI 造谣违法）</b>。合计 <b>8～11 分</b>，是"背了就得分"的一块。</p>
-      </div>
-    </div>
+    
   </div>
 </header>
 
 <nav class="toc">
   <div class="wrap">
-    <a href="#lead">人话导学</a>
-    <a href="#s0">考 / 不考</a>
     <a href="#s1">① 云计算</a>
     <a href="#s2">② 三种服务模式</a>
     <a href="#s3">③ 大数据 5V</a>
@@ -221,56 +211,10 @@ body.slim section.mod[data-tier="low"]{display:none}
     <a href="#s7">易错清单</a>
     <a href="#s8">必背 25 条</a>
     <a href="#s9">自测 26 题</a>
-  
-    <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
 </nav>
 
 <main class="wrap">
-<section class="mod" id="lead">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#0e6b8a,#1f6b4a)">读</div>
-    <div><h2>人话导学：先读懂，再背考点</h2>
-    <span class="tag">零基础先读这一节 · 考点只是给刚懂的东西起名字</span></div>
-  </div>
-  <div class="hr"></div>
-  <div class="chain"><span class="ck">数据库/E-R</span><span class="ar">→</span><span class="ck now">云大物智</span><span class="ar">→</span><span class="ck">真题整卷</span></div>
-  <p class="leadq">云、大数据、物联网、AI，这四个词到底各指什么？</p>
-  <div class="leadbody"><b>云计算</b>＝把算力当水电租用（IaaS/PaaS/SaaS 三层）；<b>大数据</b>＝量大到传统工具处理不了（5V）；<b>物联网</b>＝给物装传感器连上网（感知/网络/应用三层）；<b>人工智能</b>＝让机器模拟人的智能。<br>本课记每个的“一句话定义+分层+特征”，都是选择/判断考点。</div>
-  <div class="leadbridge">
-    <span class="lb1">承上：前面是“经典计算机”，这一章是“新玩法”。</span>
-    <span class="lb2">启下：七章完。接下来用真题整卷检验。</span>
-  </div>
-  <div class="leadhow">怎么读本课：① 读懂上面这段 → ② 默认展示全部内容，嫌长可点右上角“只看必考”收起 → ③ 做文末自测，全对就进下一课。</div>
-</section>
-
-
-<section class="mod" id="s0">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#1d3b52,#0e6b8a)">0</div>
-    <div>
-      <h2>本课考 / 不考</h2>
-      <span class="tag">四个主题，四张必背表</span>
-    </div>
-  </div>
-  <div class="hr"></div>
-  <table>
-    <tr><th style="width:74px">考频</th><th style="width:40%">内容</th><th>怎么处理</th></tr>
-    <tr><td class="c"><span class="f f3">★★★</span></td>
-      <td><b>IaaS / PaaS / SaaS 的区分</b> · <b>大数据 5V 与"哪个不是"</b> · <b>物联网三层（感知层在最底层）</b> · <b>AI 三大里程碑</b> · <b>AI 伦理与法律</b></td>
-      <td>必须记准</td></tr>
-    <tr><td class="c"><span class="f f2">★★</span></td>
-      <td>云计算的定义与五大特点 · 公有云/私有云/混合云 · 数据结构三类型 · 物联网定义与典型应用 · AI 定义与典型应用</td>
-      <td>能判断、能列举</td></tr>
-    <tr><td class="c"><span class="f f1">★</span></td>
-      <td>大数据处理流程（采集—存储—分析—可视化）· 国产大模型 · 《数据安全法》《个人信息保护法》</td>
-      <td>认得即可</td></tr>
-    <tr><td class="c"><span class="f f0">✂</span></td>
-      <td class="cut">虚拟化技术细节（Hypervisor、容器编排）· Hadoop/Spark 组件原理 · 神经网络的反向传播推导</td>
-      <td class="cut">考纲"了解"，不会深入</td></tr>
-  </table>
-  <div class="tip"><b>本课"白送分"三句：</b><b>①IaaS 给"机房"、PaaS 给"开发平台"、SaaS 给"能用的软件"；②大数据的特征是 5V，"Validity（有效性）"不是；③物联网三层从下往上是感知层、网络层、应用层。</b></div>
-</section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -439,7 +383,13 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="tip"><b>三层对应三句话：</b>感知层＝<b>全面感知</b>（采集）、网络层＝<b>可靠传递</b>（传输）、应用层＝<b>智能处理</b>（用数据）。<br>
   <b>AIoT</b>＝物联网（IoT）＋人工智能（AI），让设备不只联网还能"看懂、判断"。</div>
   
-<div class="tip"><b>课程口径补充（物联网）：</b>① 物联网简称 <b>IoT</b>，本质是<b>物物相连的互联网</b>，是互联网的延伸与扩展，可实现任意时间、任意地点人与人间/人与物/物与物的信息交互；② 五大关键技术：<b>RFID（电子标签）、传感技术、嵌入式技术、位置服务（GPS 等）、IPv6（128 位，地址数是 IPv4 的 2<sup>96</sup> 倍）</b>；③ 发展趋势＝<b>智能化、规模化、协同化</b>；④ 应用：智能家居、智能交通、智能医疗、智能物流，以及敌情侦查、情报搜集等特殊领域；⑤ 物联网<b>不是</b>与互联网相互独立的全新网络，也不是互联网的另一种叫法——它是互联网的延伸，侧重物与物相连。</div>
+<div class="tip tip-list"><b>课程口径补充（物联网）</b><ul class="tipdots">
+      <li>① 物联网简称 <b>IoT</b>，本质是<b>物物相连的互联网</b>，是互联网的延伸与扩展，可实现任意时间、任意地点人与人间/人与物/物与物的信息交互</li>
+      <li>② 五大关键技术：<b>RFID（电子标签）、传感技术、嵌入式技术、位置服务（GPS 等）、IPv6（128 位，地址数是 IPv4 的 2<sup>96</sup> 倍）</b></li>
+      <li>③ 发展趋势＝<b>智能化、规模化、协同化</b></li>
+      <li>④ 应用：智能家居、智能交通、智能医疗、智能物流，以及敌情侦查、情报搜集等特殊领域</li>
+      <li>⑤ 物联网<b>不是</b>与互联网相互独立的全新网络，也不是互联网的另一种叫法——它是互联网的延伸，侧重物与物相连。</li>
+    </ul></div>
   </section>
 
 <section class="mod" id="s5">
@@ -499,8 +449,15 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>崛起期</b></td><td>20 世纪 90 年代至今</td></tr>
   </table>
 
-  <div class="tip"><b>课程口径补充（人工智能）：</b>① 基本特征：可通过计算和数据为人类提供服务，能感知外界环境并与人类交互互补，具备适应学习特性、可演化迭代；② 社会价值：有利（推动商业制造、承接枯燥重复工作、便利生活）与不利（替代重复/危险岗位造成失业、极端情况存在潜在安全威胁）；③ 发展趋势：由<b>专用智能</b>向<b>通用智能</b>升级、实现<b>人机混合智能</b>、与物联网等学科交叉渗透；④ 典型应用：智能助理、图像处理、机器视觉、安全防护、机器翻译、自动驾驶、服务机器人。<br>
-  <b>待解决的三个层面：</b>伦理（数据隐私、算法偏见、透明度与可解释性）；道德（统一的机器道德标准、自动驾驶责任边界）；法律（数据权益归属、AI 生成内容知识产权、事故责任主体）。</div>
+  <div class="tip tip-list"><b>课程口径补充（人工智能）</b><ul class="tipdots">
+      <li>① 基本特征：可通过计算和数据为人类提供服务，能感知外界环境并与人类交互互补，具备适应学习特性、可演化迭代</li>
+      <li>② 社会价值：有利（推动商业制造、承接枯燥重复工作、便利生活）与不利（替代重复/危险岗位造成失业、极端情况存在潜在安全威胁）</li>
+      <li>③ 发展趋势：由<b>专用智能</b>向<b>通用智能</b>升级、实现<b>人机混合智能</b>、与物联网等学科交叉渗透</li>
+      <li>④ 典型应用：智能助理、图像处理、机器视觉、安全防护、机器翻译、自动驾驶、服务机器人。</li>
+      <li><b>待解决的三个层面：</b>伦理（数据隐私、算法偏见、透明度与可解释性）</li>
+      <li>道德（统一的机器道德标准、自动驾驶责任边界）</li>
+      <li>法律（数据权益归属、AI 生成内容知识产权、事故责任主体）。</li>
+    </ul></div>
   </section>
 
 <section class="mod" id="s5b">
@@ -682,13 +639,11 @@ body.slim section.mod[data-tier="low"]{display:none}
 
 <nav class="lesson-pager" aria-label="课程翻页">
   <a class="pager-prev" href="ch6-l1.html"><span class="pager-k">← 上一课</span><span class="pager-t">第1课 数据库与关系数据库</span></a>
-  <div class="pager-mid"><span class="pager-pos">第七章 · 第1/1课</span><a href="map.html">课程地图</a><a href="#s0">本课目录</a></div>
+  <div class="pager-mid"><span class="pager-pos">第七章 · 第1/1课</span><a href="map.html">课程地图</a></div>
   <a class="pager-next" href="map.html"><span class="pager-k">下一课 →</span><span class="pager-t">课程总览</span></a>
 </nav>
 <footer>
-  <b>依据：</b>四川省教育厅《四川省普通高校专升本考试要求 · 计算机基础》"七、1～4"；<br>
-  真题来源：2024 判断（价值密度）；2025 单选 8、多选 38、填空 48、判断 30；2026 判断 29。<br>
-  Ctrl+P 可打印
+  小野寺计算机基础手账 · 计算机基础复习讲义 · Ctrl+P 可打印
 </footer>
 
 </main>

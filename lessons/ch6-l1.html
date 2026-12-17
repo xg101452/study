@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>第六章第1课 数据库基础与关系数据库 · 考点精简（2027 四川专升本）</title>
+<title>第六章第1课 数据库基础与关系数据库（2027 四川专升本）</title>
 <style>
 :root{
   --ink:#15212c; --ink2:#3b4b59; --muted:#6b7a88;
@@ -101,6 +101,7 @@ footer{text-align:center;color:var(--muted);font-size:12.5px;padding:28px 20px 5
 footer b{color:var(--ink2)}
 @media print{body{background:#fff;font-size:12.3px}.toc,.btnrow{display:none}.hero{padding:16px 0 10px}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
+.tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -192,25 +193,14 @@ body.slim section.mod[data-tier="low"]{display:none}
     <h1>数据库基础与关系数据库
       <span class="light">三个发展阶段 ｜ DB / DBMS / DBS ｜ 数据模型三要素 ｜ E-R 图 ｜ 选择·投影·连接 ｜ SELECT 语句</span>
     </h1>
-    <p class="lead">数据库只占 <b>5%（约 7 分）</b>，但每年稳定出题，属于"性价比很高"的一章：<b>概念少、考法固定</b>。核心只有三件事——<b>谁是 DBMS（别把浏览器算进去）、二维表就是关系模型、选择管行、投影管列</b>。</p>
+    <p class="lead">本课整理数据库基本概念、数据模型、关系模型、关系运算、SQL 与 Access。</p>
 
-    <div class="syl">
-      <div class="syl-box">
-        <h3>考纲原文</h3>
-        <p class="q">六、1. 数据库概念：<b>了解</b>数据管理技术的发展历史；<b>了解</b>数据、记录、数据库、数据库管理系统、数据库应用系统等基本概念；<b>了解</b>数据库系统的组成；<b>了解</b>数据模型的分类。2. 关系数据库的简单应用：<b>了解</b> E-R 图的基本构成和应用，<b>掌握</b> E-R 图的绘制方法；<b>理解</b>关系型数据库基本概念和基本关系运算，<b>掌握</b>“选择、投影、连接”运算的<b>识别和判断方法</b>；<b>了解</b> Access、SQL Server、MySQL、Oracle 等常用数据库管理系统的应用场景。</p>
-      </div>
-      <div class="syl-box">
-        <h3>本课在卷面上值多少</h3>
-        <p class="q warn">2024 判断（主键可由多字段组成→错）；<b>2025 单选 5（不属 DBMS 的是 Chrome）、单选 6（二维表＝关系模型）、单选 7（CREATE 属 DDL）、判断 29（数据模型三要素）</b>；<b>2026：数据库 SELECT 语句题</b>。合计 <b>6～8 分</b>。</p>
-      </div>
-    </div>
+    
   </div>
 </header>
 
 <nav class="toc">
   <div class="wrap">
-    <a href="#lead">人话导学</a>
-    <a href="#s0">考 / 不考</a>
     <a href="#s1">① 三个发展阶段</a>
     <a href="#s2">② 五个概念</a>
     <a href="#s3">③ 数据模型</a>
@@ -220,56 +210,10 @@ body.slim section.mod[data-tier="low"]{display:none}
     <a href="#s7">易错清单</a>
     <a href="#s8">必背 24 条</a>
     <a href="#s9">自测 26 题</a>
-  
-    <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
 </nav>
 
 <main class="wrap">
-<section class="mod" id="lead">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#0e6b8a,#1f6b4a)">读</div>
-    <div><h2>人话导学：先读懂，再背考点</h2>
-    <span class="tag">零基础先读这一节 · 考点只是给刚懂的东西起名字</span></div>
-  </div>
-  <div class="hr"></div>
-  <div class="chain"><span class="ck">三结构+查找排序</span><span class="ar">→</span><span class="ck now">数据库/E-R</span><span class="ar">→</span><span class="ck">云大物智</span></div>
-  <p class="leadq">Excel 也能存数据，为什么还要数据库？</p>
-  <div class="leadbody">Excel 是“一张表给人看”，数据库是“一堆有关系的表给程序用”，能并发、能查询、不冗余。先用 <b>E-R 图</b>把现实画成“实体-联系”，再转成关系（二维表）。表里行＝记录、列＝字段；<b>主键</b>唯一标识一行。<br>本课记 E-R、关系术语、主键/外键。</div>
-  <div class="leadbridge">
-    <span class="lb1">承上：算法处理数据，但数据本身怎么存、怎么管？</span>
-    <span class="lb2">启下：数据库完。最后一章看“新技术”：云大物智。</span>
-  </div>
-  <div class="leadhow">怎么读本课：① 读懂上面这段 → ② 默认展示全部内容，嫌长可点右上角“只看必考”收起 → ③ 做文末自测，全对就进下一课。</div>
-</section>
-
-
-<section class="mod" id="s0">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#1d3b52,#0e6b8a)">0</div>
-    <div>
-      <h2>本课考 / 不考</h2>
-      <span class="tag">7 分里要拿满 6 分</span>
-    </div>
-  </div>
-  <div class="hr"></div>
-  <table>
-    <tr><th style="width:74px">考频</th><th style="width:40%">内容</th><th>怎么处理</th></tr>
-    <tr><td class="c"><span class="f f3">★★★</span></td>
-      <td><b>DB / DBMS / DBS 的区别</b> · <b>谁不属于 DBMS</b> · <b>二维表＝关系模型</b> · <b>选择（行）/ 投影（列）/ 连接</b> · <b>主键、元组、属性</b> · <b>数据模型三要素</b> · <b>SELECT 基本结构</b></td>
-      <td>必须记准</td></tr>
-    <tr><td class="c"><span class="f f2">★★</span></td>
-      <td>数据管理三阶段的特点 · 层次/网状/关系模型的对应图形 · E-R 图三要素与三种联系 · 外键 · CREATE 属 DDL</td>
-      <td>能判断、能连线</td></tr>
-    <tr><td class="c"><span class="f f1">★</span></td>
-      <td>数据库系统组成（数据库、DBMS、应用程序、人员）· 四种常用 DBMS 的定位</td>
-      <td>认得即可</td></tr>
-    <tr><td class="c"><span class="f f0">✂</span></td>
-      <td class="cut">SQL 的多表连接与子查询写法 · 范式（1NF/2NF/3NF）· 视图、索引、存储过程的语法</td>
-      <td class="cut">考纲未列，真题未考</td></tr>
-  </table>
-  <div class="tip"><b>本课最划算的三句：</b><b>①浏览器不是 DBMS；②二维表就是关系模型；③选择管行、投影管列。</b>这三句直接对应 2025 的两道单选。</div>
-</section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -509,10 +453,23 @@ SELECT 姓名 FROM 学生 WHERE 成绩 > 90;</div>
   <b>常用字段属性：</b>字段大小、格式、<b>输入掩码</b>、标题、默认值、<b>有效性规则</b>与有效性文本、必须（是否允许空值）、索引（无/有重复/无重复）。主键字段必须<b>不重复且不为空</b>，自动编号字段可作主键。<br>
   <b>表间关系：</b>数据库工具→关系→添加表→把主表关联字段拖到从表对应字段→勾选<b>实施参照完整性</b>；例如学生表与成绩表通过学号建立<b>一对多</b>关系。</div>
 
-  <div class="tip"><b>Access 查询与 SQL：</b>① 查询分为<b>选择查询</b>（单表/多表）和<b>操作查询</b>（更新查询、生成表查询、追加查询、删除查询）；② SQL 大小写不敏感，约定关键词大写；③ DDL：<b>CREATE TABLE</b> 建表、<b>ALTER TABLE</b> 改表（ADD/ALTER/DROP）、<b>DROP TABLE</b> 删表、CREATE INDEX / DROP INDEX；④ DML：<b>INSERT</b> 插入、<b>DELETE FROM 表 WHERE 条件</b> 删除、<b>UPDATE 表 SET 字段=新值 WHERE 条件</b> 更新；省略 WHERE 会作用于全表；⑤ 查询：SELECT … FROM … WHERE … GROUP BY … HAVING … ORDER BY …（默认升序 ASC，降序 DESC）；<b>WHERE 对应选择运算</b>，<b>HAVING 只能跟在 GROUP BY 之后</b>对分组结果筛选。</div>
+  <div class="tip tip-list"><b>Access 查询与 SQL</b><ul class="tipdots">
+      <li>① 查询分为<b>选择查询</b>（单表/多表）和<b>操作查询</b>（更新查询、生成表查询、追加查询、删除查询）</li>
+      <li>② SQL 大小写不敏感，约定关键词大写</li>
+      <li>③ DDL：<b>CREATE TABLE</b> 建表、<b>ALTER TABLE</b> 改表（ADD/ALTER/DROP）、<b>DROP TABLE</b> 删表、CREATE INDEX / DROP INDEX</li>
+      <li>④ DML：<b>INSERT</b> 插入、<b>DELETE FROM 表 WHERE 条件</b> 删除、<b>UPDATE 表 SET 字段=新值 WHERE 条件</b> 更新</li>
+      <li>省略 WHERE 会作用于全表</li>
+      <li>⑤ 查询：SELECT … FROM … WHERE … GROUP BY … HAVING … ORDER BY …（默认升序 ASC，降序 DESC）</li>
+      <li><b>WHERE 对应选择运算</b>，<b>HAVING 只能跟在 GROUP BY 之后</b>对分组结果筛选。</li>
+    </ul></div>
 
-  <div class="tip"><b>Access 表达式与函数：</b>算术运算符＋、－、＊、／、乘方、整除、<b>MOD（取余）</b>；关系运算符＝、＜、＞、<b>BETWEEN…AND</b>、<b>LIKE</b>（通配符 * 任意多个字符、? 单个字符）；逻辑运算符 NOT、AND、OR；字符串连接用 <b>&</b>。常用函数：DATE（当前日期）、YEAR、AVG、COUNT、SUM、MAX、MIN、<b>FIRST、LAST</b>。日期型常量在 Access 中要用 <b>#…#</b> 包裹。<br>
-  <b>数据库设计五步：</b>需求分析 → <b>概念设计</b>（产出 E-R 图）→ 逻辑设计（转为关系模型等）→ 物理设计 → 验证迭代。</div>
+  <div class="tip tip-list"><b>Access 表达式与函数</b><ul class="tipdots">
+      <li>算术运算符＋、－、＊、／、乘方、整除、<b>MOD（取余）</b></li>
+      <li>关系运算符＝、＜、＞、<b>BETWEEN…AND</b>、<b>LIKE</b>（通配符 * 任意多个字符、? 单个字符）</li>
+      <li>逻辑运算符 NOT、AND、OR</li>
+      <li>字符串连接用 <b>&</b>。常用函数：DATE（当前日期）、YEAR、AVG、COUNT、SUM、MAX、MIN、<b>FIRST、LAST</b>。日期型常量在 Access 中要用 <b>#…#</b> 包裹。</li>
+      <li><b>数据库设计五步：</b>需求分析 → <b>概念设计</b>（产出 E-R 图）→ 逻辑设计（转为关系模型等）→ 物理设计 → 验证迭代。</li>
+    </ul></div>
   </section>
 
 <section class="mod" id="s7">
@@ -644,13 +601,11 @@ SELECT 姓名 FROM 学生 WHERE 成绩 > 90;</div>
 
 <nav class="lesson-pager" aria-label="课程翻页">
   <a class="pager-prev" href="ch5-l2.html"><span class="pager-k">← 上一课</span><span class="pager-t">第2课 三种结构与经典算法</span></a>
-  <div class="pager-mid"><span class="pager-pos">第六章 · 第1/1课</span><a href="map.html">课程地图</a><a href="#s0">本课目录</a></div>
+  <div class="pager-mid"><span class="pager-pos">第六章 · 第1/1课</span><a href="map.html">课程地图</a></div>
   <a class="pager-next" href="ch7-l1.html"><span class="pager-k">下一课 →</span><span class="pager-t">第1课 云计算·大数据·物联网·AI</span></a>
 </nav>
 <footer>
-  <b>依据：</b>四川省教育厅《四川省普通高校专升本考试要求 · 计算机基础》"六、1～2"；<br>
-  真题来源：2024 判断（主键）；2025 单选 5、单选 6、单选 7、判断 29；2026 数据库 SELECT 题。<br>
-  Ctrl+P 可打印
+  小野寺计算机基础手账 · 计算机基础复习讲义 · Ctrl+P 可打印
 </footer>
 
 </main>

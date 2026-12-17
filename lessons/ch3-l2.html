@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>第三章第2课 Word 表格·图文混排·目录·邮件合并 · 考点精简（2027 四川专升本）</title>
+<title>第三章第2课 Word 表格·图文混排·目录·邮件合并（2027 四川专升本）</title>
 <style>
 :root{
   --ink:#15212c; --ink2:#3b4b59; --muted:#6b7a88;
@@ -101,6 +101,7 @@ footer{text-align:center;color:var(--muted);font-size:12.5px;padding:28px 20px 5
 footer b{color:var(--ink2)}
 @media print{body{background:#fff;font-size:12.3px}.toc,.btnrow{display:none}.hero{padding:16px 0 10px}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
+.tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -192,85 +193,27 @@ body.slim section.mod[data-tier="low"]{display:none}
     <h1>Word 表格、图文混排、目录与邮件合并
       <span class="light">表格 ｜ 文字环绕 7 种 ｜ 自动目录 ｜ 邮件合并 5 步 ｜ 2026 综合应用 ｜ 修订与保护 ｜ 打印</span>
     </h1>
-    <p class="lead">Word 的第二半是"<b>综合应用</b>"最爱考的地方。"制作一份带目录的通知""给 200 名新生批量发录取通知书"这类题干，考的就是本课的三个工具：<b>表格、目录、邮件合并</b>。而文字环绕的 7 种，2025 年直接拿来当简答题。</p>
+    <p class="lead">本课整理 Word 的表格制作、图文混排、目录、邮件合并，以及共享、保护和打印。</p>
 
-    <div class="syl">
-      <div class="syl-box">
-        <h3>考纲原文</h3>
-        <p class="q">三、1.（续）：<b>掌握</b>表格的创建、修改、修饰，表格中数据的输入与编辑，数据的<b>排序和计算</b>；<b>掌握</b>图片插入、图形建立与编辑、文本框、艺术字、SmartArt；<b>掌握</b>图、文、表格混排；<b>掌握</b>目录制作与邮件合并；<b>掌握</b>文档的共享、保护和打印。</p>
-      </div>
-      <div class="syl-box">
-        <h3>本课在卷面上值多少</h3>
-        <p class="q warn">2025：单选 9（目录级数）、填空 51（修订）、<b>简答 56（文字环绕 7 种，5 分）</b>，合计 <b>9～10 分</b>；2026：<b>判断 24</b>（Word 图表，1 分）＋<b>综合应用 60</b>（艺术字、首字下沉、水印、项目符号、SmartArt，10 分）。2026 综合题是本课新增的必拿分。</p>
-      </div>
-    </div>
+    
   </div>
 </header>
 
 <nav class="toc">
   <div class="wrap">
-    <a href="#lead">人话导学</a>
-    <a href="#s0">考 / 不考</a>
     <a href="#s1">① 表格制作</a>
     <a href="#s2">② 图文混排</a>
-    <a href="#s2b">②·2026 综合应用</a>
+    <a href="#s2b">②+ 综合应用：五个效果与 Word 图表</a>
     <a href="#s3">③ 目录生成</a>
     <a href="#s4">④ 邮件合并</a>
     <a href="#s5">⑤ 共享·保护·打印</a>
-    <a href="#s6">真题回放</a>
     <a href="#s7">易错清单</a>
     <a href="#s8">必背 14 条</a>
     <a href="#s9">自测 29 题</a>
-  
-    <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
 </nav>
 
 <main class="wrap">
-<section class="mod" id="lead">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#0e6b8a,#1f6b4a)">读</div>
-    <div><h2>人话导学：先读懂，再背考点</h2>
-    <span class="tag">零基础先读这一节 · 考点只是给刚懂的东西起名字</span></div>
-  </div>
-  <div class="hr"></div>
-  <div class="chain"><span class="ck">Word 字/段/页</span><span class="ar">→</span><span class="ck now">表格/图文/目录</span><span class="ar">→</span><span class="ck">Excel 三层+地址</span></div>
-  <p class="leadq">文档里要放表格、图片、目录、批量信函，怎么办？</p>
-  <div class="leadbody">表格是“格子化的文字”；图片要选“<b>环绕方式</b>”决定文字怎么绕着它；目录靠“标题样式”自动生成（不是手打）；邮件合并是“一份模板+一张名单=两百份信”。<br>本课记环绕七方式、目录更新、邮件合并三步，以及 2026 综合的五个效果。</div>
-  <div class="leadbridge">
-    <span class="lb1">承上：上一课会排字和段。</span>
-    <span class="lb2">启下：Word 管“文章”，下一课管“表格数据”：Excel。</span>
-  </div>
-  <div class="leadhow">怎么读本课：① 读懂上面这段 → ② 默认展示全部内容，嫌长可点右上角“只看必考”收起 → ③ 做文末自测，全对就进下一课。</div>
-</section>
-
-
-<section class="mod" id="s0">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#1d3b52,#0e6b8a)">0</div>
-    <div>
-      <h2>本课考 / 不考</h2>
-      <span class="tag">三个"掌握"工具 + 两个位置细节</span>
-    </div>
-  </div>
-  <div class="hr"></div>
-  <table>
-    <tr><th style="width:74px">考频</th><th style="width:40%">内容</th><th>怎么处理</th></tr>
-    <tr><td class="c"><span class="f f3">★★★</span></td>
-      <td><b>文字环绕 7 种</b>（能默写）· <b>目录最多 9 级</b>· 目录生成的前提是"应用标题样式" · <b>邮件合并 5 步</b>与适用场景 · 表格单元格地址与 Tab 键行为</td>
-      <td>必背，可出简答</td></tr>
-    <tr><td class="c"><span class="f f2">★★</span></td>
-      <td>合并/拆分单元格 · 表格与文本互转 · 图片裁剪 · 更新目录 · 修订与批注 · 限制编辑与打开密码 · <b>首字下沉 / 水印 / 项目符号 / 艺术字 / SmartArt / Word 图表</b>（2026 综合应用题）</td>
-      <td>能判断、能解释，并能按题干效果选功能</td></tr>
-    <tr><td class="c"><span class="f f1">★</span></td>
-      <td>文本框 · 打印预览与份数范围 · 表格内简单公式（SUM/AVERAGE）</td>
-      <td>认得用途</td></tr>
-    <tr><td class="c"><span class="f f0">✂</span></td>
-      <td class="cut">域代码的语法（如 { MERGEFIELD 姓名 }）· 图片压缩的具体参数 · 打印驱动的设置项</td>
-      <td class="cut">考纲未要求，真题未涉及</td></tr>
-  </table>
-  <div class="tip"><b>本课的"三问定位法"：</b>题干出现"<b>批量/每人一份</b>"→ 邮件合并；出现"<b>自动生成章节标题列表</b>"→ 目录；出现"<b>图片与文字的位置关系</b>"→ 文字环绕。三个关键词对应三个工具，综合应用题基本靠这个判断。</div>
-</section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -326,10 +269,22 @@ Backspace   可<b>删除单元格、行、列、整张表</b>本身
 
   <div class="tip"><b>跨页长表格必设：</b>选中表头行 → <b>表格工具-布局 → 数据 → "重复标题行"</b>，每页顶部自动重复表头。<br><b>排序：</b>最多可设 <b>3 个关键字</b>，类型支持<b>数字、日期、拼音、笔画</b>。<br><b>公式结果是"域"：</b><b>F9</b> 更新结果，<b>Shift + F9</b> 在"域代码 ↔ 结果"之间切换。<br><b>单元格边距：</b>在"表格属性"里设文字与上下左右边框的留白；外框内框可用<b>不同线型</b>。</div>
   
-<div class="tip"><b>课程补漏（表格）：</b>创建 5 法：①虚拟方格拖动（最多 <b>10 列 8 行</b>）；②"插入表格"对话框输行列；③绘制表格（ESC 退出，可擦除）；④插入 Excel 电子表格（双击再编辑）；⑤快速表格（预设样式）。<br>
-  表格最大 <b>32767 行、63 列</b>，列标 A…Z、AA、AB…最大 <b>BK</b>；选中整行/整列按 <b>Delete</b> 只清内容，按 <b>Backspace</b> 连行列一起删。合并单元格保留所有内容；拆分行/列/表格均在"布局"选项卡；<b>重复标题行</b>在表格工具-布局-数据组，跨页时每页显示表头；边框和底纹在"设计"选项卡。<br>
-  <b>文字表格互转：</b>文本→表格：行由段落标记分隔，列由制表符/逗号/空格/自定义分隔符分隔，插入→表格→文本转换成表格；表格→文本：布局→数据→转换为文本，分隔符可选段落标记/制表符/逗号/自定义。<br>
-  <b>表格计算：</b>布局→数据→公式，公式必须以"="开头，函数 SUM/MAX/MIN，参数 ABOVE（上方）、LEFT（左侧）、RIGHT（右侧）或单元格地址；Word 公式<b>不会自动更新</b>，改数据后右键"更新域"或按 <b>F9</b>。单元格内换行按 Enter，Tab 移到右格，Shift+Tab 移到左格。排序支持按数字/笔画/日期/拼音，升序/降序，最多 <b>3 个关键字</b>，勾选"有标题行"。</div>
+<div class="tip tip-list"><b>补充知识点 · 表格</b><ul class="tipdots">
+      <li>创建 5 法：①虚拟方格拖动（最多 <b>10 列 8 行</b>）</li>
+      <li>②"插入表格"对话框输行列</li>
+      <li>③绘制表格（ESC 退出，可擦除）</li>
+      <li>④插入 Excel 电子表格（双击再编辑）</li>
+      <li>⑤快速表格（预设样式）。</li>
+      <li>表格最大 <b>32767 行、63 列</b>，列标 A…Z、AA、AB…最大 <b>BK</b></li>
+      <li>选中整行/整列按 <b>Delete</b> 只清内容，按 <b>Backspace</b> 连行列一起删。合并单元格保留所有内容</li>
+      <li>拆分行/列/表格均在"布局"选项卡</li>
+      <li><b>重复标题行</b>在表格工具-布局-数据组，跨页时每页显示表头</li>
+      <li>边框和底纹在"设计"选项卡。</li>
+      <li><b>文字表格互转：</b>文本→表格：行由段落标记分隔，列由制表符/逗号/空格/自定义分隔符分隔，插入→表格→文本转换成表格</li>
+      <li>表格→文本：布局→数据→转换为文本，分隔符可选段落标记/制表符/逗号/自定义。</li>
+      <li><b>表格计算：</b>布局→数据→公式，公式必须以"="开头，函数 SUM/MAX/MIN，参数 ABOVE（上方）、LEFT（左侧）、RIGHT（右侧）或单元格地址</li>
+      <li>Word 公式<b>不会自动更新</b>，改数据后右键"更新域"或按 <b>F9</b>。单元格内换行按 Enter，Tab 移到右格，Shift+Tab 移到左格。排序支持按数字/笔画/日期/拼音，升序/降序，最多 <b>3 个关键字</b>，勾选"有标题行"。</li>
+    </ul></div>
   
   <div class="tip"><b>行号：</b>页面布局→行号可给每行加连续编号，含连续、每页重新编号、每节重新编号三种。</div>
   </section>
@@ -404,10 +359,21 @@ Backspace   可<b>删除单元格、行、列、整张表</b>本身
     <tr><td><b>艺术字</b></td><td><b>兼具文本与图形</b>双重属性：既能改字体字号，又能旋转、立体、弯曲</td></tr>
   </table>
   
-<div class="tip"><b>课程补漏（图文混排）：</b>图片三种插入方式：①插入（完全嵌入，源文件移动/改名不影响）；②<b>链接到文件</b>（只存路径，源文件改变同步更新，改名/移动后不显示）；③<b>插入和链接</b>（既嵌入又关联）；另有剪贴画、屏幕截图（可截当前窗口或屏幕剪辑）。<br>
-  图片工具-格式：删除背景（仅改显示、不改原图）、重设图片（一键还原）、锐化/亮度对比度/艺术效果、图片样式、9 个预设位置、裁剪（只隐藏显示区域）、锁定纵横比（取消后改宽高会变形）、旋转 90°/翻转/拖动绿色旋转柄/布局里输入角度。<br>
-  <b>形状：</b>插入→插图→形状；按住 <b>Shift</b> 画正圆/正方形；默认文字环绕为<b>浮于文字上方</b>；可添加文字、对齐、组合；旋转/叠放与图片相同。<br>
-  <b>文本框：</b>插入→文本→文本框（横排/竖排，也可在绘图工具-格式里改文字方向）；<b>艺术字：</b>带填充、描边、映像倒影的特殊文字，直接用艺术字；<b>SmartArt：</b>插入→插图→SmartArt，左侧文字窗格输入，添加形状/调整布局/配色，可把文本转为 SmartArt，也可转为文本或普通形状（转形状后不能转回）。</div>
+<div class="tip tip-list"><b>补充知识点 · 图文混排</b><ul class="tipdots">
+      <li>图片三种插入方式：①插入（完全嵌入，源文件移动/改名不影响）</li>
+      <li>②<b>链接到文件</b>（只存路径，源文件改变同步更新，改名/移动后不显示）</li>
+      <li>③<b>插入和链接</b>（既嵌入又关联）</li>
+      <li>另有剪贴画、屏幕截图（可截当前窗口或屏幕剪辑）。</li>
+      <li>图片工具-格式：删除背景（仅改显示、不改原图）、重设图片（一键还原）、锐化/亮度对比度/艺术效果、图片样式、9 个预设位置、裁剪（只隐藏显示区域）、锁定纵横比（取消后改宽高会变形）、旋转 90°/翻转/拖动绿色旋转柄/布局里输入角度。</li>
+      <li><b>形状：</b>插入→插图→形状</li>
+      <li>按住 <b>Shift</b> 画正圆/正方形</li>
+      <li>默认文字环绕为<b>浮于文字上方</b></li>
+      <li>可添加文字、对齐、组合</li>
+      <li>旋转/叠放与图片相同。</li>
+      <li><b>文本框：</b>插入→文本→文本框（横排/竖排，也可在绘图工具-格式里改文字方向）</li>
+      <li><b>艺术字：</b>带填充、描边、映像倒影的特殊文字，直接用艺术字</li>
+      <li><b>SmartArt：</b>插入→插图→SmartArt，左侧文字窗格输入，添加形状/调整布局/配色，可把文本转为 SmartArt，也可转为文本或普通形状（转形状后不能转回）。</li>
+    </ul></div>
   </section>
 
 <!-- ============ S2B 2026 综合应用 ============ -->
@@ -415,7 +381,7 @@ Backspace   可<b>删除单元格、行、列、整张表</b>本身
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#8c4057,#b05a72)">②+</div>
     <div>
-      <h2>2026 综合应用：五个效果 + Word 图表</h2>
+      <h2>综合应用：五个效果与 Word 图表</h2>
       <span class="tag">2026 综合应用 60 · 10 分；判断 24 · Word 图表</span>
     </div>
   </div>
@@ -480,7 +446,7 @@ Backspace   可<b>删除单元格、行、列、整张表</b>本身
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#b23a2e,#d1584a)">④</div>
     <div>
-      <h2>邮件合并：一次做一份，发出两百份</h2>
+      <h2>邮件合并</h2>
       <span class="tag"><span class="f f3">★★★</span>综合应用题的高频工具</span>
     </div>
   </div>
@@ -570,33 +536,19 @@ Backspace   可<b>删除单元格、行、列、整张表</b>本身
     <tr><td>打印过程</td><td>可设份数；<b>打印中途可以终止</b>，不必等打完</td></tr>
   </table>
   
-<div class="tip"><b>课程补漏（审阅、保护与打印）：</b><b>批注：</b>审阅→新建批注，显示在右侧页边距，可随正文打印，可单条/全部删除。<b>修订：</b>审阅→修订开启后记录增删；新增为红色下划线，删除为红色删除线；审阅→更改组"接受/拒绝"可逐条或全部处理；<b>关闭修订不会清除已有的修订痕迹</b>。<br>
-  <b>文档保护：</b>文件→选项→高级→保存→"始终创建备份副本"，备份扩展名 <b>.wbk</b>（保存在同一文件夹，每次保存替换上一版）；打开权限密码（无密码打不开）在文件→信息→保护文档→用密码加密；<b>修改权限密码</b>（无密码只能只读打开，可在只读下编辑后另存为新文件，不能覆盖原文件）。<br>
-  <b>打印：</b>Ctrl+P；可打全部/所选内容/当前页/页码范围（"-"连续，","不连续），可逐份或逐页打印；<b>文档共享：</b>文件→保存并发送（保存到 Web、电子邮件、保存到 SharePoint、发布博客）。</div>
+<div class="tip tip-list"><b>补充知识点 · 审阅、保护与打印</b><ul class="tipdots">
+      <li><b>批注：</b>审阅→新建批注，显示在右侧页边距，可随正文打印，可单条/全部删除。<b>修订：</b>审阅→修订开启后记录增删</li>
+      <li>新增为红色下划线，删除为红色删除线</li>
+      <li>审阅→更改组"接受/拒绝"可逐条或全部处理</li>
+      <li><b>关闭修订不会清除已有的修订痕迹</b>。</li>
+      <li><b>文档保护：</b>文件→选项→高级→保存→"始终创建备份副本"，备份扩展名 <b>.wbk</b>（保存在同一文件夹，每次保存替换上一版）</li>
+      <li>打开权限密码（无密码打不开）在文件→信息→保护文档→用密码加密</li>
+      <li><b>修改权限密码</b>（无密码只能只读打开，可在只读下编辑后另存为新文件，不能覆盖原文件）。</li>
+      <li><b>打印：</b>Ctrl+P</li>
+      <li>可打全部/所选内容/当前页/页码范围（"-"连续，","不连续），可逐份或逐页打印</li>
+      <li><b>文档共享：</b>文件→保存并发送（保存到 Web、电子邮件、保存到 SharePoint、发布博客）。</li>
+    </ul></div>
   </section>
-
-<section class="mod" id="s6">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#5b6b78,#7d8d99)">真</div>
-    <div>
-      <h2>2025 真题回放（三道）</h2>
-      <span class="tag">2025 年实考卷</span>
-    </div>
-  </div>
-  <div class="hr"></div>
-
-  <div class="qz"><span class="lb">2025 · 单选 9</span><b>2 分</b>　自动目录最多显示（　）级标题<br>
-  A. 3　B. 5　C. 9　D. 不限<br>
-  <span class="no">答案：<b>C</b>。内置标题样式只有 1～9 级。</span></div>
-
-  <div class="qz"><span class="lb">2025 · 简答 56</span><b>5 分</b>　简述图片与文字的环绕方式（至少五种）<br>
-  <span class="no">答案：嵌入型、四周型、紧密型、穿越型、上下型、衬于文字下方、浮于文字上方（<b>七种全列最稳</b>）。</span></div>
-
-  <div class="qz"><span class="lb">2025 · 填空 51</span><b>3 分</b>　记录修改痕迹、可逐条接受或拒绝的功能是 ______<br>
-  <span class="no">答案：<b>修订</b>。</span></div>
-
-  <div class="okbox"><b>2025 这三道题说明：</b>本课的分很多在"<b>列清单</b>"和"<b>填术语</b>"上。<b>7 种环绕、9 级目录、5 步合并、修订/批注</b>要背熟。但 2026 已经改成"<b>给效果，选功能</b>"：判断 24 考 Word 图表，综合应用 60 把艺术字、首字下沉、水印、项目符号、SmartArt 一次考了 10 分——所以上面"2026 综合应用"那张表也要会。</div>
-</section>
 
 <section class="mod" id="s7">
   <div class="mod-h">
@@ -732,13 +684,11 @@ Backspace   可<b>删除单元格、行、列、整张表</b>本身
 
 <nav class="lesson-pager" aria-label="课程翻页">
   <a class="pager-prev" href="ch3-l1.html"><span class="pager-k">← 上一课</span><span class="pager-t">第1课 Word 基本操作与排版</span></a>
-  <div class="pager-mid"><span class="pager-pos">第三章 · 第2/6课</span><a href="map.html">课程地图</a><a href="#s0">本课目录</a></div>
+  <div class="pager-mid"><span class="pager-pos">第三章 · 第2/6课</span><a href="map.html">课程地图</a></div>
   <a class="pager-next" href="ch3-l3.html"><span class="pager-k">下一课 →</span><span class="pager-t">第3课 Excel 基本操作与地址</span></a>
 </nav>
 <footer>
-  <b>依据：</b>四川省教育厅《四川省普通高校专升本考试要求 · 计算机基础》"三、1. 文字处理（表格、图文混排、目录、邮件合并、共享保护打印）"；<br>
-  真题来源：2025 年单选 9、填空 51、简答 56；2026 年判断 24、综合应用 60。<br>
-  Ctrl+P 可打印
+  小野寺计算机基础手账 · 计算机基础复习讲义 · Ctrl+P 可打印
 </footer>
 
 </main>

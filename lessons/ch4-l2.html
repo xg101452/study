@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>第四章第2课 Internet 与网络服务 · 考点精简（2027 四川专升本）</title>
+<title>第四章第2课 Internet 与网络服务（2027 四川专升本）</title>
 <style>
 :root{
   --ink:#15212c; --ink2:#3b4b59; --muted:#6b7a88;
@@ -101,6 +101,7 @@ footer{text-align:center;color:var(--muted);font-size:12.5px;padding:28px 20px 5
 footer b{color:var(--ink2)}
 @media print{body{background:#fff;font-size:12.3px}.toc,.btnrow{display:none}.hero{padding:16px 0 10px}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
+.tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -192,83 +193,26 @@ body.slim section.mod[data-tier="low"]{display:none}
     <h1>Internet 与网络服务
       <span class="light">ARPANET ｜ IPv4 分类 ｜ C 类 254 台主机 ｜ 域名与 DNS ｜ WWW·电子邮件·FTP ｜ 信息检索</span>
     </h1>
-    <p class="lead">这一课有两处"必须会算"：<b>C 类地址最多能连多少台主机</b>（2026 考了）；以及<b>给你一个 IP 判断属于哪一类</b>。其余全是"协议—作用"的对应，比如 SMTP 发信、POP3 收信、HTTP 传网页。</p>
+    <p class="lead">本课讲清 IP 地址分类、C 类网络主机数计算、域名与 DNS，以及 Internet 的主要服务。</p>
 
-    <div class="syl">
-      <div class="syl-box">
-        <h3>考纲原文</h3>
-        <p class="q">四、1.（续）Internet：<b>了解</b> Internet 的起源与发展；<b>理解</b> IP 地址和域名系统；<b>了解</b> Internet 提供的主要服务；<b>理解</b>信息检索的基本概念，<b>了解</b>信息检索的基本流程，<b>掌握</b>利用网络获取有效信息的方法，<b>掌握</b>电子邮件系统的使用方法。</p>
-      </div>
-      <div class="syl-box">
-        <h3>本课在卷面上值多少</h3>
-        <p class="q warn"><b>2026：单选 17（C 类地址最大主机数 254）</b>；2025：单选 14（ping）、判断 26（IP 或域名访问）。合计 <b>6～8 分</b>，稳定出题。</p>
-      </div>
-    </div>
+    
   </div>
 </header>
 
 <nav class="toc">
   <div class="wrap">
-    <a href="#lead">人话导学</a>
-    <a href="#s0">考 / 不考</a>
-    <a href="#s1">① 起源与发展</a>
     <a href="#s2">② IP 地址</a>
-    <a href="#s3">③ 主机数计算</a>
+    <a href="#s3">③ C 类网络的主机数计算</a>
     <a href="#s4">④ 域名与 DNS</a>
     <a href="#s5">⑤ 主要服务</a>
     <a href="#s6">⑥ 信息检索</a>
     <a href="#s7">易错清单</a>
     <a href="#s8">必背 26 条</a>
     <a href="#s9">自测 27 题</a>
-  
-    <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
 </nav>
 
 <main class="wrap">
-<section class="mod" id="lead">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#0e6b8a,#1f6b4a)">读</div>
-    <div><h2>人话导学：先读懂，再背考点</h2>
-    <span class="tag">零基础先读这一节 · 考点只是给刚懂的东西起名字</span></div>
-  </div>
-  <div class="hr"></div>
-  <div class="chain"><span class="ck">网络分类/协议</span><span class="ar">→</span><span class="ck now">IP/域名/服务</span><span class="ar">→</span><span class="ck">CIA/病毒/防火墙</span></div>
-  <p class="leadq">天天用的上网、网址、邮箱，背后是什么？</p>
-  <div class="leadbody">Internet 是最大的网络。网址＝<b>域名</b>（好记）对应 <b>IP</b>（难记），DNS 负责翻译。IP 地址分网络号+主机号，<b>子网掩码</b>用来划这两段。服务各有一个协议：网页 HTTP、邮件 SMTP/POP3、文件 FTP。<br>本课记域名结构、IP 分类、子网掩码、常见服务协议。</div>
-  <div class="leadbridge">
-    <span class="lb1">承上：上一课讲网络怎么连。</span>
-    <span class="lb2">启下：网连通了，下一课讲“怎么不被坏人和病毒害”：信息安全。</span>
-  </div>
-  <div class="leadhow">怎么读本课：① 读懂上面这段 → ② 默认展示全部内容，嫌长可点右上角“只看必考”收起 → ③ 做文末自测，全对就进下一课。</div>
-</section>
-
-<section class="mod" id="s0">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#1d3b52,#0e6b8a)">0</div>
-    <div>
-      <h2>本课考 / 不考</h2>
-      <span class="tag">一个计算 + 一张协议对照表</span>
-    </div>
-  </div>
-  <div class="hr"></div>
-  <table>
-    <tr><th style="width:74px">考频</th><th style="width:40%">内容</th><th>怎么处理</th></tr>
-    <tr><td class="c"><span class="f f3">★★★</span></td>
-      <td><b>IPv4 分类与首字节范围</b> · <b>C 类最多 254 台主机（2⁸−2）</b> · <b>域名结构</b>（www.xxx.com）与顶级域含义 · <b>DNS 的作用</b> · <b>SMTP 发 / POP3 收</b> · HTTP 与 HTTPS · ping 的作用</td>
-      <td>必须记准，含一个计算</td></tr>
-    <tr><td class="c"><span class="f f2">★★</span></td>
-      <td>ARPANET 与 TCP/IP 的地位 · URL 的组成 · 电子邮件地址格式 · FTP 的用途 · 私有地址</td>
-      <td>能对应、能判断</td></tr>
-    <tr><td class="c"><span class="f f1">★</span></td>
-      <td>中国接入 Internet 的时间 · IPv6 的位数 · 搜索引擎与检索符号</td>
-      <td>认得即可</td></tr>
-    <tr><td class="c"><span class="f f0">✂</span></td>
-      <td class="cut">子网划分的具体算法（借位、变长掩码）· 各端口号的完整清单 · BGP/OSPF 协议细节</td>
-      <td class="cut">考纲"了解/理解"，真题未深入</td></tr>
-  </table>
-  <div class="tip"><b>本课最值钱的一条公式：</b><b>可用主机数 ＝ 2<sup>主机位数</sup> − 2</b>（去掉"网络地址"和"广播地址"两个）。C 类主机位 8 位 → 2<sup>8</sup>−2＝<b>254</b>。这条能直接拿下 2026 那道题。</div>
-</section>
 
 <section data-tier="low" class="mod" id="s1">
   <div class="mod-h">
@@ -375,7 +319,7 @@ IPv6 = 128 位，写成 8 组十六进制，如 2001:0db8::1</div>
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#2b4a8b,#4a6bb0)">③</div>
     <div>
-      <h2>一台 C 类网络能连多少台主机（2026 真题）</h2>
+      <h2>C 类网络的主机数计算</h2>
       <span class="tag"><span class="f f3">★★★</span>2<sup>n</sup>−2 的算法</span>
     </div>
   </div>
@@ -558,7 +502,7 @@ www . scedu . gov . cn
     <div class="mod-no" style="background:linear-gradient(135deg,#455a64,#6b7f8a)">⑦</div>
     <div>
       <h2>本课易错清单</h2>
-      <span class="tag">十二条</span>
+      <span class="tag">十四条</span>
     </div>
   </div>
   <div class="hr"></div>
@@ -576,8 +520,8 @@ www . scedu . gov . cn
     <tr><td class="c">10</td><td>FTP 用于浏览网页</td><td>FTP 用于<b>文件传输</b>；浏览网页是 HTTP</td></tr>
     <tr><td class="c">11</td><td>ping 用来上传文件</td><td>ping 用于<b>测试连通性</b></td></tr>
     <tr><td class="c">12</td><td>搜索时加引号会扩大范围</td><td>引号是<b>精确匹配</b>，会缩小范围</td></tr>
-      <tr><td>IP 地址 192.168.1.0 可以分配给某台主机使用。</td><td>C 类里末段为 <b>0</b> 是<b>网络地址</b>、末段为 <b>255</b> 是<b>广播地址</b>，<b>都不能给主机</b>。</td></tr>
-    <tr><td>ISP 就是 Internet 本身。</td><td><b>ISP</b> 是<b>互联网服务提供商</b>（电信、移动、联通），是"接入 Internet 的服务商"，不是 Internet。</td></tr>
+      <tr><td class="c">13</td><td>IP 地址 192.168.1.0 可以分配给某台主机使用。</td><td>C 类里末段为 <b>0</b> 是<b>网络地址</b>、末段为 <b>255</b> 是<b>广播地址</b>，<b>都不能给主机</b>。</td></tr>
+    <tr><td class="c">14</td><td>ISP 就是 Internet 本身。</td><td><b>ISP</b> 是<b>互联网服务提供商</b>（电信、移动、联通），是"接入 Internet 的服务商"，不是 Internet。</td></tr>
 
   </table>
 </section>
@@ -688,13 +632,11 @@ www . scedu . gov . cn
 
 <nav class="lesson-pager" aria-label="课程翻页">
   <a class="pager-prev" href="ch4-l1.html"><span class="pager-k">← 上一课</span><span class="pager-t">第1课 计算机网络基础</span></a>
-  <div class="pager-mid"><span class="pager-pos">第四章 · 第2/3课</span><a href="map.html">课程地图</a><a href="#s0">本课目录</a></div>
+  <div class="pager-mid"><span class="pager-pos">第四章 · 第2/3课</span><a href="map.html">课程地图</a></div>
   <a class="pager-next" href="ch4-l3.html"><span class="pager-k">下一课 →</span><span class="pager-t">第3课 信息安全与信息素养</span></a>
 </nav>
 <footer>
-  <b>依据：</b>四川省教育厅《四川省普通高校专升本考试要求 · 计算机基础》"四、2. Internet"；<br>
-  真题来源：2025 单选 14、判断 26；2026 单选 17。<br>
-  Ctrl+P 可打印
+  小野寺计算机基础手账 · 计算机基础复习讲义 · Ctrl+P 可打印
 </footer>
 
 </main>

@@ -1507,5 +1507,74 @@ a:focus-visible,button:focus-visible,summary:focus-visible,details:focus-visible
   init();
 })();
 </script>
+
+<script>
+/* 整卷错题回流：交卷后把未得满分的题写入主站错题集（tyz2027:errors） */
+(function(){
+  var BK = 'real-2026', KEY = 'tyz2027:real-2026', EK = 'tyz2027:errors';
+  function rd(){ try{ return JSON.parse(localStorage.getItem(EK)||'{}')||{}; }catch(e){ return {}; } }
+  function sv(o){ try{ localStorage.setItem(EK, JSON.stringify(o)); }catch(e){} }
+  function nm(s){ return (s||'').replace(/\s+/g,' ').trim(); }
+  function secName(q){
+    var sec = q.closest ? q.closest('section.mod') : null;
+    var h = sec ? sec.querySelector('h2') : null;
+    return h ? nm(h.textContent) : '';
+  }
+  function collectOpts(q, type){
+    var a = [];
+    if(type === 'judge' || type === 'fill' || type === 'essay') return a;
+    var os = q.querySelectorAll('.op');
+    for(var i=0;i<os.length;i++){
+      var sp = os[i].querySelector('span');
+      a.push({k: os[i].getAttribute('data-k') || '', t: nm(sp ? sp.textContent : os[i].textContent)});
+    }
+    return a;
+  }
+  function sync(){
+    var st = null;
+    try{ st = JSON.parse(localStorage.getItem(KEY) || 'null'); }catch(e){ return; }
+    if(!st || !st.submitted || !st.result || !st.result.q) return;
+    var stamp = st.submittedAt || 1;
+    var e = rd(), changed = false, msg = '';
+    var qs = document.querySelectorAll('.qi[data-qid]');
+    for(var i=0;i<qs.length;i++){
+      var q = qs[i], qid = q.getAttribute('data-qid');
+      var r = st.result.q[qid];
+      if(!r) continue;
+      var id = BK + ':' + qid;
+      var ok = !!r.ok || (parseFloat(r.score) >= parseFloat(r.max));
+      var ex = e[id];
+      if(!ok){
+        if(ex && ex.at === stamp && !ex.fixed) continue;
+        var rec = ex || {count:0};
+        rec.book = BK; rec.qid = qid; rec.id = id;
+        rec.type = q.getAttribute('data-type') || '';
+        rec.section = secName(q);
+        rec.lesson = 0;
+        var qh = q.querySelector('.qh');
+        rec.stem = nm(qh ? qh.textContent : '');
+        rec.options = collectOpts(q, rec.type);
+        rec.answer = q.getAttribute('data-ans') || q.getAttribute('data-key') || '';
+        var ab = q.querySelector('.ansbox');
+        rec.explain = nm(ab ? ab.textContent : '');
+        rec.user = nm(r.user || '').slice(0,300);
+        rec.at = stamp;
+        rec.count = (rec.count || 0) + 1;
+        rec.fixed = false; rec.fixedAt = 0;
+        e[id] = rec; changed = true; msg = 'tyz-error';
+      }else if(ex && !ex.fixed && ex.at !== stamp){
+        ex.fixed = true; ex.fixedAt = Date.now(); ex.at = stamp; changed = true; msg = 'tyz-fixed';
+      }
+    }
+    if(changed){
+      sv(e);
+      try{ if(window.parent && window.parent !== window) window.parent.postMessage({type: msg}, '*'); }catch(err){}
+    }
+  }
+  setInterval(sync, 1200);
+  window.addEventListener('load', sync);
+  document.addEventListener('click', function(){ setTimeout(sync, 200); }, true);
+})();
+</script>
 </body>
 </html>

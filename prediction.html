@@ -537,7 +537,7 @@ footer{margin-top:44px;padding-top:16px;border-top:1px dashed #e2d3ce;color:var(
     else if(s==='done'){ b.className='st done'; b.textContent='✓ 已完成'; }
     else { b.textContent='未做'; }
   }
-  function setst(q,v){ if(v){ data[qid(q)]=v; } else { delete data[qid(q)]; } save(); badge(q); update(); }
+  function setst(q,v){ if(v){ data[qid(q)]=v; } else { delete data[qid(q)]; } save(); badge(q); update(); try{ if(window.__tyzPredHook) window.__tyzPredHook(q,v); }catch(e){} }
   function openAns(q,on){
     var d=q.querySelector('details'); if(!d) return;
     if(on===undefined) on=!d.open; d.open=on;
@@ -709,6 +709,76 @@ footer{margin-top:44px;padding-top:16px;border-top:1px dashed #e2d3ce;color:var(
     data={}; save(); QS.forEach(retry); update();
   });
   update();
+})();
+</script>
+
+<script>
+/* 押题预测错题回流：做题结果同步写入主站错题集（tyz2027:errors） */
+(function(){
+  var BK = 'prediction', EK = 'tyz2027:errors', last = {};
+  function rd(){ try{ return JSON.parse(localStorage.getItem(EK)||'{}')||{}; }catch(e){ return {}; } }
+  function sv(o){ try{ localStorage.setItem(EK, JSON.stringify(o)); }catch(e){} }
+  function nm(s){ return (s||'').replace(/\s+/g,' ').trim(); }
+  function secName(q){
+    var el = q;
+    while(el && el !== document.body){
+      el = el.previousElementSibling;
+      while(el){
+        if(el.tagName === 'H2') return nm(el.textContent);
+        el = el.previousElementSibling;
+      }
+      el = q.parentElement;
+      break;
+    }
+    return '';
+  }
+  function stemOf(q){
+    var ps = q.children, i, txt = '';
+    for(i=0;i<ps.length;i++){
+      if(ps[i].tagName === 'P'){ txt += (txt ? ' ' : '') + nm(ps[i].textContent); }
+    }
+    return txt;
+  }
+  function answerOf(q){
+    var k = q.querySelector('.ans .k');
+    if(!k) return '';
+    var full = k.parentNode.textContent || '';
+    return nm(full.replace(k.textContent, '').replace(/^[：:]/,''));
+  }
+  window.__tyzPredHook = function(q, v){
+    var noEl = q.querySelector('.no'); if(!noEl) return;
+    var qid = nm(noEl.textContent);
+    var id = BK + ':' + qid;
+    var tyEl = q.querySelector('.ty');
+    var tyTxt = tyEl ? nm(tyEl.textContent) : '';
+    var type = 'single';
+    if(tyTxt.indexOf('判断') >= 0) type = 'judge';
+    else if(tyTxt.indexOf('多选') >= 0) type = 'multi';
+    else if(tyTxt.indexOf('填空') >= 0) type = 'fill';
+    else if(tyTxt.indexOf('简答') >= 0 || tyTxt.indexOf('综合') >= 0) type = 'essay';
+    var prev = last[id] || '';
+    last[id] = v || '';
+    if(v === 'wrong'){
+      if(prev === 'wrong') return;
+      var e = rd();
+      var r = e[id] || {count:0};
+      r.book = BK; r.qid = qid; r.id = id; r.type = type;
+      r.section = secName(q); r.lesson = 0;
+      r.stem = stemOf(q);
+      r.options = [];
+      r.answer = answerOf(q);
+      var ab = q.querySelector('.ans'); r.explain = nm(ab ? ab.textContent : '');
+      r.user = '';
+      r.at = Date.now(); r.count = (r.count || 0) + 1; r.fixed = false; r.fixedAt = 0;
+      e[id] = r; sv(e);
+    }else if(v === 'right'){
+      var e2 = rd(), ex = e2[id];
+      if(ex && !ex.fixed){
+        ex.fixed = true; ex.fixedAt = Date.now(); ex.at = Date.now();
+        sv(e2);
+      }
+    }
+  };
 })();
 </script>
 </body>

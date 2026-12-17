@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>第三章第5课 Excel 图表与数据清单 · 考点精简（2027 四川专升本）</title>
+<title>第三章第5课 Excel 图表与数据清单（2027 四川专升本）</title>
 <style>
 :root{
   --ink:#15212c; --ink2:#3b4b59; --muted:#6b7a88;
@@ -101,6 +101,7 @@ footer{text-align:center;color:var(--muted);font-size:12.5px;padding:28px 20px 5
 footer b{color:var(--ink2)}
 @media print{body{background:#fff;font-size:12.3px}.toc,.btnrow{display:none}.hero{padding:16px 0 10px}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
+.tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -192,25 +193,14 @@ body.slim section.mod[data-tier="low"]{display:none}
     <h1>Excel 图表与数据清单
       <span class="light">图表类型选择 ｜ 排序 ｜ 自动筛选与高级筛选 ｜ 分类汇总 ｜ 保护与打印</span>
     </h1>
-    <p class="lead">这一课的题几乎都是"<b>该用哪个工具</b>"：要比较六个班的平均分用什么图、要在 500 行里只看 90 分以上的人用什么功能、要按班级小计总分用什么功能。三个工具对应三种需求，判断对了就得分。</p>
+    <p class="lead">本课整理 Excel 的图表、排序、筛选、分类汇总，以及保护、冻结与打印。</p>
 
-    <div class="syl">
-      <div class="syl-box">
-        <h3>考纲原文</h3>
-        <p class="q">三、2.（续）：<b>掌握</b>图表的制作；<b>掌握</b>数据清单的处理（排序、筛选、分类汇总）；<b>掌握</b>工作簿的保护与打印。</p>
-      </div>
-      <div class="syl-box">
-        <h3>本课在卷面上值多少</h3>
-        <p class="q warn">2025：<b>多选 39（排序，四个选项均正确）</b>；图表与分类汇总常在综合应用题中出现。本课约 <b>4～6 分</b>，属于"记准规则就不会丢"的部分。</p>
-      </div>
-    </div>
+    
   </div>
 </header>
 
 <nav class="toc">
   <div class="wrap">
-    <a href="#lead">人话导学</a>
-    <a href="#s0">考 / 不考</a>
     <a href="#s1">① 图表类型怎么选</a>
     <a href="#s2">② 图表元素与操作</a>
     <a href="#s3">③ 排序</a>
@@ -220,56 +210,10 @@ body.slim section.mod[data-tier="low"]{display:none}
     <a href="#s7">易错清单</a>
     <a href="#s8">必背 14 条</a>
     <a href="#s9">自测 28 题</a>
-  
-    <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
 </nav>
 
 <main class="wrap">
-<section class="mod" id="lead">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#0e6b8a,#1f6b4a)">读</div>
-    <div><h2>人话导学：先读懂，再背考点</h2>
-    <span class="tag">零基础先读这一节 · 考点只是给刚懂的东西起名字</span></div>
-  </div>
-  <div class="hr"></div>
-  <div class="chain"><span class="ck">公式与函数</span><span class="ar">→</span><span class="ck now">图表/排序/筛选</span><span class="ar">→</span><span class="ck">PPT 母版/动画</span></div>
-  <p class="leadq">一堆数字，怎么一眼看出趋势、只看想要的行？</p>
-  <div class="leadbody">图表是“数字的画”：比大小用柱形、看占比用饼图、看趋势用折线。排序是“排队”（可按多个关键字），筛选是“只露出符合条件的行”（数据没删），分类汇总是“先按某列排序再分组求和”。<br>本课记“场景→图形”和“先排序后汇总”。</div>
-  <div class="leadbridge">
-    <span class="lb1">承上：上一课会算。</span>
-    <span class="lb2">启下：Excel 完。下一课做“汇报”：PowerPoint。</span>
-  </div>
-  <div class="leadhow">怎么读本课：① 读懂上面这段 → ② 默认展示全部内容，嫌长可点右上角“只看必考”收起 → ③ 做文末自测，全对就进下一课。</div>
-</section>
-
-
-<section class="mod" id="s0">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#1d3b52,#0e6b8a)">0</div>
-    <div>
-      <h2>本课考 / 不考</h2>
-      <span class="tag">"选工具"型考点</span>
-    </div>
-  </div>
-  <div class="hr"></div>
-  <table>
-    <tr><th style="width:74px">考频</th><th style="width:40%">内容</th><th>怎么处理</th></tr>
-    <tr><td class="c"><span class="f f3">★★★</span></td>
-      <td><b>图表类型与场景对应</b>（柱形比大小、折线看趋势、饼图看占比且只能一个系列）· <b>排序多关键字</b>· <b>分类汇总前必须先排序</b>· 自动筛选 vs 高级筛选</td>
-      <td>必须判断得又快又准</td></tr>
-    <tr><td class="c"><span class="f f2">★★</span></td>
-      <td>图表元素（图表区/绘图区/图例/坐标轴/数据标签）· 数据源变化图表自动更新 · 冻结窗格 · 打印标题行 · 保护工作表</td>
-      <td>能解释、能判断</td></tr>
-    <tr><td class="c"><span class="f f1">★</span></td>
-      <td>自定义序列排序 · 按颜色筛选 · 分级显示 · 图表样式与布局</td>
-      <td>认得名词</td></tr>
-    <tr><td class="c"><span class="f f0">✂</span></td>
-      <td class="cut">数据透视表的字段布局细节 · 图表 VBA 编程 · 三维地图</td>
-      <td class="cut">考纲未要求</td></tr>
-  </table>
-  <div class="tip"><b>本课的三句判断口诀：</b>要比大小 → <b>柱形图</b>；要看走势 → <b>折线图</b>；要看占比 → <b>饼图</b>；要分组小计 → <b>分类汇总</b>；要只显示部分记录 → <b>筛选</b>；要按某列重排 → <b>排序</b>。</div>
-</section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -645,13 +589,11 @@ body.slim section.mod[data-tier="low"]{display:none}
 
 <nav class="lesson-pager" aria-label="课程翻页">
   <a class="pager-prev" href="ch3-l4.html"><span class="pager-k">← 上一课</span><span class="pager-t">第4课 Excel 公式与函数</span></a>
-  <div class="pager-mid"><span class="pager-pos">第三章 · 第5/6课</span><a href="map.html">课程地图</a><a href="#s0">本课目录</a></div>
+  <div class="pager-mid"><span class="pager-pos">第三章 · 第5/6课</span><a href="map.html">课程地图</a></div>
   <a class="pager-next" href="ch3-l6.html"><span class="pager-k">下一课 →</span><span class="pager-t">第6课 PowerPoint 演示文稿</span></a>
 </nav>
 <footer>
-  <b>依据：</b>四川省教育厅《四川省普通高校专升本考试要求 · 计算机基础》"三、2. 电子表格（图表、数据清单、保护与打印）"；<br>
-  真题来源：2025 年多选 39（Excel 排序）。<br>
-  Ctrl+P 可打印
+  小野寺计算机基础手账 · 计算机基础复习讲义 · Ctrl+P 可打印
 </footer>
 
 </main>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>第五章第1课 计算思维与算法基础 · 考点精简（2027 四川专升本）</title>
+<title>第五章第1课 计算思维与算法基础（2027 四川专升本）</title>
 <style>
 :root{
   --ink:#15212c; --ink2:#3b4b59; --muted:#6b7a88;
@@ -101,6 +101,7 @@ footer{text-align:center;color:var(--muted);font-size:12.5px;padding:28px 20px 5
 footer b{color:var(--ink2)}
 @media print{body{background:#fff;font-size:12.3px}.toc,.btnrow{display:none}.hero{padding:16px 0 10px}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
+.tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -192,85 +193,28 @@ body.slim section.mod[data-tier="low"]{display:none}
     <h1>计算思维与算法基础
       <span class="light">计算思维 ｜ 算法五大特性 ｜ 时间复杂度 ｜ 描述方法 ｜ 语言三代 ｜ 源程序·目标程序·编译·解释</span>
     </h1>
-    <p class="lead">开篇先把最容易被扣分的两个点摆出来：<b>"时间复杂度越大效率越高"是错的；"算法不能用自然语言描述"也是错的</b>。这两句都在 2024 的判断里出现过。</p>
+    <p class="lead">本课整理计算思维、算法的特征与描述方法、时间与空间复杂度、程序设计语言和算法设计策略。</p>
 
-    <div class="syl">
-      <div class="syl-box">
-        <h3>考纲原文</h3>
-        <p class="q">五、1. 计算与计算思维：<b>了解</b>计算和计算思维的概念；<b>理解</b>计算思维的本质和思维方式；<b>理解</b>计算机求解问题的基本过程；<b>掌握</b>利用计算思维解决简单计算问题的方法。2. 算法与程序设计：<b>了解</b>算法的概念和基本特征；<b>理解</b>算法复杂度；<b>理解</b>算法的描述方法，<b>掌握</b>常用算法设计策略；<b>了解</b>指令、源程序、目标程序、可执行程序、汇编程序、编译程序、解释程序的概念，<b>理解</b>翻译过程。</p>
-      </div>
-      <div class="syl-box">
-        <h3>本课在卷面上值多少</h3>
-        <p class="q warn">算法章占全卷 <b>10%（约 15 分）</b>，本课承担其中的概念题。2024 判断：时间复杂度方向、自然语言描述、算法特征；<b>2026 综合应用题也与算法有关</b>。单选＋判断常有 <b>2～4 分</b>。</p>
-      </div>
-    </div>
+    
   </div>
 </header>
 
 <nav class="toc">
   <div class="wrap">
-    <a href="#lead">人话导学</a>
-    <a href="#s0">考 / 不考</a>
     <a href="#s1">① 计算与计算思维</a>
     <a href="#s2">② 算法五大特性</a>
     <a href="#s3">③ 复杂度</a>
     <a href="#s4">④ 描述方法</a>
     <a href="#s5">⑤ 语言三代</a>
     <a href="#s6">⑥ 六个程序概念</a>
-    <a href="#s6b">⑥+ 算法设计策略</a>
+    <a href="#s6b">策 算法的设计策略</a>
     <a href="#s7">易错清单</a>
     <a href="#s8">必背 22 条</a>
     <a href="#s9">自测 25 题</a>
-  
-    <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
 </nav>
 
 <main class="wrap">
-<section class="mod" id="lead">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#0e6b8a,#1f6b4a)">读</div>
-    <div><h2>人话导学：先读懂，再背考点</h2>
-    <span class="tag">零基础先读这一节 · 考点只是给刚懂的东西起名字</span></div>
-  </div>
-  <div class="hr"></div>
-  <div class="chain"><span class="ck">CIA/病毒/防火墙</span><span class="ar">→</span><span class="ck now">算法概念/复杂度</span><span class="ar">→</span><span class="ck">三结构+查找排序</span></div>
-  <p class="leadq">遇到一个问题，怎么把它变成电脑能一步步执行的方案？</p>
-  <div class="leadbody">这就是<b>算法</b>：解决问题的有限步骤。先用“计算思维”（抽象、分解、算法、自动化）想清楚，再写出满足五特性（有穷、确定、可行、0+输入、1+输出）的步骤，再用复杂度衡量快慢。<br>本课还认语言三代和编译/解释，以及常见的设计策略。</div>
-  <div class="leadbridge">
-    <span class="lb1">承上：前面学“电脑有什么、怎么用”，这一章学“怎么想问题”。</span>
-    <span class="lb2">启下：会描述算法后，下一课动手看三种结构和几个经典算法的流程图。</span>
-  </div>
-  <div class="leadhow">怎么读本课：① 读懂上面这段 → ② 默认展示全部内容，嫌长可点右上角“只看必考”收起 → ③ 做文末自测，全对就进下一课。</div>
-</section>
-
-
-<section class="mod" id="s0">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#1d3b52,#0e6b8a)">0</div>
-    <div>
-      <h2>本课考 / 不考</h2>
-      <span class="tag">概念题为主，算法思想要能判断</span>
-    </div>
-  </div>
-  <div class="hr"></div>
-  <table>
-    <tr><th style="width:74px">考频</th><th style="width:40%">内容</th><th>怎么处理</th></tr>
-    <tr><td class="c"><span class="f f3">★★★</span></td>
-      <td><b>算法五大特性（有穷性/确定性/可行性/输入/输出）</b> · <b>时间复杂度方向</b> · <b>编译与解释的区别</b> · <b>源程序/目标程序/可执行程序的区别</b> · <b>机器语言是唯一可直接执行的语言</b></td>
-      <td>必须记准</td></tr>
-    <tr><td class="c"><span class="f f2">★★</span></td>
-      <td>算法定义与"程序＝算法＋数据结构" · 常见复杂度量级 · 描述方法四种 · 语言三代划分 · 汇编程序的作用</td>
-      <td>能对应、能判断</td></tr>
-    <tr><td class="c"><span class="f f1">★</span></td>
-      <td>计算与计算思维的概念、特征 · 指令的构成（操作码+操作数）</td>
-      <td>认得即可</td></tr>
-    <tr><td class="c"><span class="f f0">✂</span></td>
-      <td class="cut">具体算法复杂度推导 · 各种排序算法的稳定性分析 · 编译原理的词法/语法分析细节</td>
-      <td class="cut">考纲"了解"，计算题不在此课</td></tr>
-  </table>
-  <div class="tip"><b>本课"一句话原则"：</b>算法题里凡是把"效率"和"复杂度数值"说成<b>同向</b>的，都错——<b>复杂度数值越小，效率越高</b>。</div>
-</section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -546,7 +490,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#1f6b4a,#35996d)">策</div>
     <div>
-      <h2>算法的设计策略：2026 多选考过</h2>
+      <h2>算法的设计策略</h2>
       <span class="tag"><span class="f f2">★★</span>认得名字＋一句话思路即可，不要求写代码</span>
     </div>
   </div>
@@ -578,7 +522,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <div class="mod-no" style="background:linear-gradient(135deg,#455a64,#6b7f8a)">⑦</div>
     <div>
       <h2>本课易错清单</h2>
-      <span class="tag">十二条</span>
+      <span class="tag">十四条</span>
     </div>
   </div>
   <div class="hr"></div>
@@ -596,8 +540,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td class="c">10</td><td>只有高级语言是低级语言</td><td>表述混乱：<b>机器语言、汇编语言属低级语言</b></td></tr>
     <tr><td class="c">11</td><td>解释程序会生成目标程序</td><td><b>不会</b>；编译才生成目标程序</td></tr>
     <tr><td class="c">12</td><td>目标程序就是可执行程序</td><td>目标程序<b>经链接</b>才成为可执行程序</td></tr>
-      <tr><td>算法必须有输入，没有输入就不是算法。</td><td>算法<b>可以 0 个输入</b>（如 Excel 的 TODAY 函数），但<b>至少有 1 个输出</td></tr>
-    <tr><td>解释程序和编译程序都会生成目标程序。</td><td>只有<b>编译</b>产生目标程序；<b>解释</b>边翻译边执行，不产生独立目标程序。</td></tr>
+      <tr><td class="c">13</td><td>算法必须有输入，没有输入就不是算法。</td><td>算法<b>可以 0 个输入</b>（如 Excel 的 TODAY 函数），但<b>至少有 1 个输出</td></tr>
+    <tr><td class="c">14</td><td>解释程序和编译程序都会生成目标程序。</td><td>只有<b>编译</b>产生目标程序；<b>解释</b>边翻译边执行，不产生独立目标程序。</td></tr>
 
   </table>
 </section>
@@ -702,13 +646,11 @@ body.slim section.mod[data-tier="low"]{display:none}
 
 <nav class="lesson-pager" aria-label="课程翻页">
   <a class="pager-prev" href="ch4-l3.html"><span class="pager-k">← 上一课</span><span class="pager-t">第3课 信息安全与信息素养</span></a>
-  <div class="pager-mid"><span class="pager-pos">第五章 · 第1/2课</span><a href="map.html">课程地图</a><a href="#s0">本课目录</a></div>
+  <div class="pager-mid"><span class="pager-pos">第五章 · 第1/2课</span><a href="map.html">课程地图</a></div>
   <a class="pager-next" href="ch5-l2.html"><span class="pager-k">下一课 →</span><span class="pager-t">第2课 三种结构与经典算法</span></a>
 </nav>
 <footer>
-  <b>依据：</b>四川省教育厅《四川省普通高校专升本考试要求 · 计算机基础》"五、1～3"；<br>
-  真题来源：2024 判断（复杂度方向、自然语言描述、算法特征）。<br>
-  Ctrl+P 可打印
+  小野寺计算机基础手账 · 计算机基础复习讲义 · Ctrl+P 可打印
 </footer>
 
 </main>

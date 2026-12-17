@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>第三章第3课 Excel 工作簿·录入·格式化·单元格地址 · 考点精简（2027 四川专升本）</title>
+<title>第三章第3课 Excel 工作簿·录入·格式化·单元格地址（2027 四川专升本）</title>
 <style>
 :root{
   --ink:#15212c; --ink2:#3b4b59; --muted:#6b7a88;
@@ -101,6 +101,7 @@ footer{text-align:center;color:var(--muted);font-size:12.5px;padding:28px 20px 5
 footer b{color:var(--ink2)}
 @media print{body{background:#fff;font-size:12.3px}.toc,.btnrow{display:none}.hero{padding:16px 0 10px}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
+.tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -192,83 +193,26 @@ body.slim section.mod[data-tier="low"]{display:none}
     <h1>Excel 基本操作、格式化与单元格地址
       <span class="light">工作簿/工作表/单元格 ｜ 录入技巧 ｜ 数字格式 ｜ 相对·绝对·混合引用 ｜ 跨表引用</span>
     </h1>
-    <p class="lead">Excel 是第三章里<b>最能拉开差距</b>的一块。四川卷的 Excel 题有一个固定套路：<b>给一个公式，问复制到另一格后变成什么</b>。这类题只考一件事——你会不会分辨 <code>$</code> 锁住了行还是列。</p>
+    <p class="lead">本课整理 Excel 的工作簿与工作表、数据录入、工作表格式化，以及相对、绝对、混合引用。</p>
 
-    <div class="syl">
-      <div class="syl-box">
-        <h3>考纲原文</h3>
-        <p class="q">三、2. 电子表格软件：<b>了解</b>基本概念和基本功能；<b>掌握</b>工作簿和工作表的创建、打开、隐藏、保存和关闭；<b>掌握</b>数据输入编辑、选定与插入删除、复制移动、工作表重命名和<b>工作表窗口的拆分和冻结</b>；<b>掌握</b>快速输入特殊数据、自定义序列填充、快速填充和<b>导入数据</b>；<b>掌握</b>单元格格式、列宽行高、条件格式、样式、<b>自动套用格式</b>；<b>了解</b>相对/绝对/混合地址，<b>掌握</b>正确引用。</p>
-      </div>
-      <div class="syl-box">
-        <h3>本课在卷面上值多少</h3>
-        <p class="q warn">2025：<b>单选 11（引用复制）、单选 12（跨表引用）</b>；2026 也考了引用与区域。本课与第 4、5 课合计约 <b>20 分</b>，是第三章的重心。</p>
-      </div>
-    </div>
+    
   </div>
 </header>
 
 <nav class="toc">
   <div class="wrap">
-    <a href="#lead">人话导学</a>
-    <a href="#s0">考 / 不考</a>
     <a href="#s1">① 三个层级</a>
     <a href="#s2">② 录入技巧</a>
     <a href="#s3">③ 格式化</a>
     <a href="#s4">④ 三种引用</a>
-    <a href="#s5">⑤ 引用题实战</a>
-    <a href="#s6">易错清单</a>
+    <a href="#s5">⑤ 复制公式类题的标准解法</a>
+    <a href="#s6">⑥ 易错清单</a>
     <a href="#s7">必背 14 条</a>
     <a href="#s8">自测 28 题</a>
-  
-    <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
 </nav>
 
 <main class="wrap">
-<section class="mod" id="lead">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#0e6b8a,#1f6b4a)">读</div>
-    <div><h2>人话导学：先读懂，再背考点</h2>
-    <span class="tag">零基础先读这一节 · 考点只是给刚懂的东西起名字</span></div>
-  </div>
-  <div class="hr"></div>
-  <div class="chain"><span class="ck">表格/图文/目录</span><span class="ar">→</span><span class="ck now">Excel 三层+地址</span><span class="ar">→</span><span class="ck">公式与函数</span></div>
-  <p class="leadq">工作簿、工作表、单元格是什么关系？地址怎么写？</p>
-  <div class="leadbody">工作簿＝一本账本，工作表＝账本里的一页，单元格＝页上的一个格子。格子地址＝列字母+行号（B3）。<br>关键在“<b>引用</b>”：相对地址 B3 复制会跟着变，绝对地址 $B$3 复制不变，混合 $B3/B$3 锁一半。本课就把这三种地址和填充柄练熟。</div>
-  <div class="leadbridge">
-    <span class="lb1">承上：Word 处理文章，Excel 处理数据。</span>
-    <span class="lb2">启下：地址会写了，下一课在格子里做计算：公式与函数。</span>
-  </div>
-  <div class="leadhow">怎么读本课：① 读懂上面这段 → ② 默认展示全部内容，嫌长可点右上角“只看必考”收起 → ③ 做文末自测，全对就进下一课。</div>
-</section>
-
-
-<section class="mod" id="s0">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#1d3b52,#0e6b8a)">0</div>
-    <div>
-      <h2>本课考 / 不考</h2>
-      <span class="tag">引用是核心，录入技巧是送分</span>
-    </div>
-  </div>
-  <div class="hr"></div>
-  <table>
-    <tr><th style="width:74px">考频</th><th style="width:40%">内容</th><th>怎么处理</th></tr>
-    <tr><td class="c"><span class="f f3">★★★</span></td>
-      <td><b>相对引用 A1 / 绝对引用 $A$1 / 混合引用 A$1、$A1</b>· <b>F4 切换</b>· <b>公式复制后地址怎么变</b>· <b>跨工作表引用"表名!单元格"</b>· 输入文本型数字（前置 <b>'</b>）· 输入分数（<b>0 空格</b>）</td>
-      <td>必须能算对，不能靠猜</td></tr>
-    <tr><td class="c"><span class="f f2">★★</span></td>
-      <td>文本左对齐、数字右对齐 · 填充柄与序列 · 数字格式（数值/货币/百分比/日期）· 合并居中 · 条件格式 · Alt+Enter 单元格内换行</td>
-      <td>能判断、能解释</td></tr>
-    <tr><td class="c"><span class="f f1">★</span></td>
-      <td>工作簿与工作表的关系 · 工作表重命名/移动/复制/隐藏 · 行高列宽 · 选择性粘贴</td>
-      <td>认得操作</td></tr>
-    <tr><td class="c"><span class="f f0">✂</span></td>
-      <td class="cut">Excel 的行列上限具体数字 · 自定义格式代码（如 [$-409]）· 宏与 VBA</td>
-      <td class="cut">真题未考，考纲未要求</td></tr>
-  </table>
-  <div class="tip"><b>本课最值钱的一句话：</b><code>$</code> 在字母前锁<b>列</b>，在数字前锁<b>行</b>，两个都有就都锁。<b>复制公式时，没被锁的部分才跟着"走"。</b>这句话能解开绝大多数引用题。</div>
-</section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -322,11 +266,24 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>文件快捷键</td><td>新建 <b>Ctrl+N</b>　打开 <b>Ctrl+O</b>　保存 <b>Ctrl+S</b>　关闭工作簿 <b>Ctrl+F4</b></td></tr>
   </table>
   
-<div class="tip"><b>课程补漏（工作簿/工作表/区域）：</b>工作表 <b>1048576 行 × 16384 列</b>（最后列标 XFD）；活动单元格始终只有一个；引用运算符：冒号是区域（连续）、逗号是联合（不连续）、空格是交叉（重叠部分）。<br>
-  工作表：插入（Shift+F11 或标签右侧 + 号）、删除、重命名（双击标签）、移动/复制（Ctrl 拖动＝复制，跨工作簿需同时打开，勾选"建立副本"）；隐藏/取消隐藏（至少保留 1 张可见表）；<b>行列隐藏：Ctrl+9 隐藏行、Ctrl+0 隐藏列</b>，选中两侧再取消隐藏。<br>
-  <b>视图：</b>拆分（选中行/列/单元格后视图→拆分，双击拆分线取消）；冻结（冻结首行/首列/冻结拆分窗格，取消冻结窗格）；<b>分页符</b>：页面布局→分隔符→插入分页符，可删除当前分页符或<b>重设所有分页符</b>；分页预览视图可拖动蓝线调整分页位置；系统自动分页符不能删除。<br>
-  <b>合并：</b>合并后居中/跨越合并/合并单元格；Excel 合并只保留<b>左上角</b>单元格内容（与 Word 不同）；再点一次可取消合并。<br>
-  <b>区域命名：</b>公式→定义名称，或直接点名称框（地址栏）输入后回车，或"根据所选内容创建"；点名称框下拉可选中已命名区域。</div>
+<div class="tip tip-list"><b>补充知识点 · 工作簿/工作表/区域</b><ul class="tipdots">
+      <li>工作表 <b>1048576 行 × 16384 列</b>（最后列标 XFD）</li>
+      <li>活动单元格始终只有一个</li>
+      <li>引用运算符：冒号是区域（连续）、逗号是联合（不连续）、空格是交叉（重叠部分）。</li>
+      <li>工作表：插入（Shift+F11 或标签右侧 + 号）、删除、重命名（双击标签）、移动/复制（Ctrl 拖动＝复制，跨工作簿需同时打开，勾选"建立副本"）</li>
+      <li>隐藏/取消隐藏（至少保留 1 张可见表）</li>
+      <li><b>行列隐藏：Ctrl+9 隐藏行、Ctrl+0 隐藏列</b>，选中两侧再取消隐藏。</li>
+      <li><b>视图：</b>拆分（选中行/列/单元格后视图→拆分，双击拆分线取消）</li>
+      <li>冻结（冻结首行/首列/冻结拆分窗格，取消冻结窗格）</li>
+      <li><b>分页符</b>：页面布局→分隔符→插入分页符，可删除当前分页符或<b>重设所有分页符</b></li>
+      <li>分页预览视图可拖动蓝线调整分页位置</li>
+      <li>系统自动分页符不能删除。</li>
+      <li><b>合并：</b>合并后居中/跨越合并/合并单元格</li>
+      <li>Excel 合并只保留<b>左上角</b>单元格内容（与 Word 不同）</li>
+      <li>再点一次可取消合并。</li>
+      <li><b>区域命名：</b>公式→定义名称，或直接点名称框（地址栏）输入后回车，或"根据所选内容创建"</li>
+      <li>点名称框下拉可选中已命名区域。</li>
+    </ul></div>
   </section>
 
 <section class="mod" id="s2">
@@ -403,9 +360,23 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>自定义序列</b></td><td>文件 → 选项 → 高级 → <b>自定义序列</b>；也可在"开始 → 填充 → 序列"里设<b>等差/等比/日期</b>与<b>终止值</b>（长序列不必手拖）。内置序列已有星期、月份、甲乙丙等</td></tr>
   </table>
   
-<div class="tip"><b>课程补漏（录入、填充与数据处理）：</b>文本型默认<b>左对齐</b>，数值型、日期时间型默认<b>右对齐</b>；以 0 开头的学号/身份证号要先输英文单引号（文本型），超过 15 位数值会变 0；超过 11 位自动变科学计数法（仍是数值型）；分数先输入 <b>0 加空格</b>再输 1/5；负数可直接输负号或用英文括号；<b>Alt+Enter</b> 单元格内换行，<b>Ctrl+Enter</b> 把同一内容填到所有选中单元格；<b>Ctrl+;</b> 当前日期、<b>Ctrl+Shift+;</b> 当前时间。<br>
-  <b>自动填充（填充柄）：</b>直接拖：纯数字/纯文本为复制，日期、文字+数字混合、预设序列（月份/星期/季度/天干地支）自动增减（向下/右增，向上/左减）；按 Ctrl 拖：纯数字按步长 1 递增，其余变复制；相邻两格输入两数再拖生成等差数列（只能沿原方向拖）；等比序列用开始→编辑→填充→系列（日期单位只有年月日/工作日，没有"周"）。<br>
-  <b>数据有效性：</b>数据→数据有效性，可限制整数/小数/序列/日期/时间/文本长度；选"序列"时来源用<b>英文逗号</b>分隔，单元格出现下拉箭头；输入信息/出错警告可设提示。<b>选择性粘贴：</b>可只粘公式/数值/格式/批注/列宽，还能做加/减/乘/除运算。<b>清除</b>（Delete 或清除内容/格式/批注/全部）只删内容不移位；<b>删除</b>单元格会移动周围单元格。<b>自文本导入：</b>数据→获取外部数据→自文本，选编码 GB2312、分隔符，0 开头列设为文本。</div>
+<div class="tip tip-list"><b>补充知识点 · 录入、填充与数据处理</b><ul class="tipdots">
+      <li>文本型默认<b>左对齐</b>，数值型、日期时间型默认<b>右对齐</b></li>
+      <li>以 0 开头的学号/身份证号要先输英文单引号（文本型），超过 15 位数值会变 0</li>
+      <li>超过 11 位自动变科学计数法（仍是数值型）</li>
+      <li>分数先输入 <b>0 加空格</b>再输 1/5</li>
+      <li>负数可直接输负号或用英文括号</li>
+      <li><b>Alt+Enter</b> 单元格内换行，<b>Ctrl+Enter</b> 把同一内容填到所有选中单元格</li>
+      <li><b>Ctrl+;</b> 当前日期、<b>Ctrl+Shift+;</b> 当前时间。</li>
+      <li><b>自动填充（填充柄）：</b>直接拖：纯数字/纯文本为复制，日期、文字+数字混合、预设序列（月份/星期/季度/天干地支）自动增减（向下/右增，向上/左减）</li>
+      <li>按 Ctrl 拖：纯数字按步长 1 递增，其余变复制</li>
+      <li>相邻两格输入两数再拖生成等差数列（只能沿原方向拖）</li>
+      <li>等比序列用开始→编辑→填充→系列（日期单位只有年月日/工作日，没有"周"）。</li>
+      <li><b>数据有效性：</b>数据→数据有效性，可限制整数/小数/序列/日期/时间/文本长度</li>
+      <li>选"序列"时来源用<b>英文逗号</b>分隔，单元格出现下拉箭头</li>
+      <li>输入信息/出错警告可设提示。<b>选择性粘贴：</b>可只粘公式/数值/格式/批注/列宽，还能做加/减/乘/除运算。<b>清除</b>（Delete 或清除内容/格式/批注/全部）只删内容不移位</li>
+      <li><b>删除</b>单元格会移动周围单元格。<b>自文本导入：</b>数据→获取外部数据→自文本，选编码 GB2312、分隔符，0 开头列设为文本。</li>
+    </ul></div>
   </section>
 
 <section class="mod" id="s3">
@@ -504,7 +475,7 @@ A1 → $A$1 → A$1 → $A1 → A1  （四种状态循环）
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#1f6b4a,#35996d)">⑤</div>
     <div>
-      <h2>引用题实战：2025 那道 2 分题</h2>
+      <h2>复制公式类题的标准解法</h2>
       <span class="tag">"复制公式"类题的标准解法</span>
     </div>
   </div>
@@ -672,13 +643,11 @@ A1 → $A$1 → A$1 → $A1 → A1  （四种状态循环）
 
 <nav class="lesson-pager" aria-label="课程翻页">
   <a class="pager-prev" href="ch3-l2.html"><span class="pager-k">← 上一课</span><span class="pager-t">第2课 Word 表格·图文·目录</span></a>
-  <div class="pager-mid"><span class="pager-pos">第三章 · 第3/6课</span><a href="map.html">课程地图</a><a href="#s0">本课目录</a></div>
+  <div class="pager-mid"><span class="pager-pos">第三章 · 第3/6课</span><a href="map.html">课程地图</a></div>
   <a class="pager-next" href="ch3-l4.html"><span class="pager-k">下一课 →</span><span class="pager-t">第4课 Excel 公式与函数</span></a>
 </nav>
 <footer>
-  <b>依据：</b>四川省教育厅《四川省普通高校专升本考试要求 · 计算机基础》"三、2. 电子表格（基本操作、格式化、单元格地址）"；<br>
-  真题来源：2025 年单选 11（引用复制）、单选 12（跨表引用）。<br>
-  Ctrl+P 可打印
+  小野寺计算机基础手账 · 计算机基础复习讲义 · Ctrl+P 可打印
 </footer>
 
 </main>

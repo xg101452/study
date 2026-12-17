@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>第二章第2课 计算机硬件系统 · 考点精简（2027 四川专升本）</title>
+<title>第二章第2课 计算机硬件系统（2027 四川专升本）</title>
 <style>
 :root{
   --ink:#15212c; --ink2:#3b4b59; --muted:#6b7a88;
@@ -102,6 +102,7 @@ footer{text-align:center;color:var(--muted);font-size:12.5px;padding:28px 20px 5
 footer b{color:var(--ink2)}
 @media print{body{background:#fff;font-size:12.3px}.toc,.btnrow{display:none}.hero{padding:16px 0 10px}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
+.tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -193,84 +194,26 @@ body.slim section.mod[data-tier="low"]{display:none}
     <h1>计算机硬件系统
       <span class="light">CPU ｜ 存储器层次 ｜ RAM / ROM / Cache / 虚拟内存 ｜ 输入输出设备 ｜ 性能指标</span>
     </h1>
-    <p class="lead">第二章里考点最密的一课。它的特点是：<b>不用算，但必须分清</b>——RAM 和 ROM 谁断电丢数据、Cache 和内存谁快、外存大会不会更快。这些"分不清"就是判断题的失分点。</p>
+    <p class="lead">本课梳理 CPU、存储器层次、内存与外存、输入输出设备，以及微型计算机的主要性能指标。</p>
 
-    <div class="syl">
-      <div class="syl-box">
-        <h3>考纲原文</h3>
-        <p class="q">二、2. 计算机硬件系统：<b>了解</b>微型计算机五大部件的发展历史和基本功能；<b>理解</b>微型计算机工作原理和工作过程；<b>了解</b>微型计算机主要性能指标。</p>
-      </div>
-      <div class="syl-box">
-        <h3>本课在卷面上值多少</h3>
-        <p class="q warn">2025：单选 1（触摸屏）、判断 21（主频）、22（外存）、24（虚拟内存）、25（簇）；<b>2026：单选 3（RAM 断电）</b>。近两年合计 <b>7 分左右</b>，且几乎全在判断里。</p>
-      </div>
-    </div>
+    
   </div>
 </header>
 
 <nav class="toc">
   <div class="wrap">
-    <a href="#lead">人话导学</a>
-    <a href="#s0">考 / 不考</a>
     <a href="#s1">① CPU</a>
     <a href="#s2">② 存储器层次</a>
     <a href="#s3">③ 内存与外存</a>
     <a href="#s4">④ 输入输出设备</a>
     <a href="#s5">⑤ 性能指标</a>
-    <a href="#s6">2026 真题</a>
     <a href="#s7">易错清单</a>
     <a href="#s8">必背 15 条</a>
     <a href="#s9">自测 16 题</a>
-  
-    <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
 </nav>
 
 <main class="wrap">
-<section class="mod" id="lead">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#0e6b8a,#1f6b4a)">读</div>
-    <div><h2>人话导学：先读懂，再背考点</h2>
-    <span class="tag">零基础先读这一节 · 考点只是给刚懂的东西起名字</span></div>
-  </div>
-  <div class="hr"></div>
-  <div class="chain"><span class="ck">机器五大部件</span><span class="ar">→</span><span class="ck now">硬件性能标签</span><span class="ar">→</span><span class="ck">软件/OS 是管家</span></div>
-  <p class="leadq">CPU、内存、硬盘、U 盘，谁快谁慢？断电谁丢数据？</p>
-  <div class="leadbody">把存储想成“<b>书桌—书架—仓库</b>”：寄存器/缓存是桌面（最快最小），内存是书架（较快、断电清空），硬盘/U 盘/光盘是仓库（慢、大、断电不丢）。CPU 只直接和内存打交道，仓库的东西要先搬上书架才能用。<br>本课就是给每个硬件贴“速度/容量/是否断电丢失”的标签。</div>
-  <div class="leadbridge">
-    <span class="lb1">承上：上一课给了五大部件的“地图”。</span>
-    <span class="lb2">启下：硬件是“身体”，下一课讲“灵魂”：软件与操作系统。</span>
-  </div>
-  <div class="leadhow">怎么读本课：① 读懂上面这段 → ② 默认展示全部内容，嫌长可点右上角“只看必考”收起 → ③ 做文末自测，全对就进下一课。</div>
-</section>
-
-
-<section class="mod" id="s0">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#1d3b52,#0e6b8a)">0</div>
-    <div>
-      <h2>本课考 / 不考</h2>
-      <span class="tag">"理解 + 了解"级别，考辨析、考归属</span>
-    </div>
-  </div>
-  <div class="hr"></div>
-  <table>
-    <tr><th style="width:74px">考频</th><th style="width:40%">内容</th><th>怎么处理</th></tr>
-    <tr><td class="c"><span class="f f3">★★★</span></td>
-      <td>RAM 与 ROM 的区别（断电是否丢失、可否写入）· Cache 的作用（解决 CPU 与内存速度差）· 虚拟内存的实质（<b>硬盘上的一块空间</b>）· 存储器层次"容量与速度反向"· 既是输入又是输出（触摸屏）</td>
-      <td>必须能<b>逐条判断对错</b></td></tr>
-    <tr><td class="c"><span class="f f2">★★</span></td>
-      <td>CPU 的组成（运算器 + 控制器 + 寄存器）· 主频/字长/核心数/缓存 · 硬盘按<b>簇</b>分配空间 · 多线程的作用</td>
-      <td>能说清指标含义与相互关系</td></tr>
-    <tr><td class="c"><span class="f f1">★</span></td>
-      <td>打印机分类（针式/喷墨/激光）· 显示器分辨率与刷新率 · 光盘与 SSD 的定位</td>
-      <td>认得、能归类即可</td></tr>
-    <tr><td class="c"><span class="f f0">✂</span></td>
-      <td class="cut">各代内存 DDR 的参数 · SSD 主控与闪存颗粒类型 · CPU 微架构代号 · 显卡核心参数 · 电源功耗计算</td>
-      <td class="cut">纯参数，考纲无、真题无</td></tr>
-  </table>
-  <div class="tip"><b>本课的核心只有一句话：</b>存储器是一个<b>金字塔</b>——越往上越快越贵越小，越往下越慢越便宜越大。<b>所有关于存储的判断题，本质都在问"你在金字塔的哪一层"。</b></div>
-</section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -360,7 +303,7 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#2b4a8b,#4a6bb0)">③</div>
     <div>
-      <h2>内存与外存：四个必考点</h2>
+      <h2>内存与外存</h2>
       <span class="tag"><span class="f f3">★★★</span>2025 判断 22、24、25 连着三题都在这</span>
     </div>
   </div>
@@ -409,7 +352,7 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#b23a2e,#d1584a)">④</div>
     <div>
-      <h2>输入输出设备：只考"归类"</h2>
+      <h2>输入输出设备</h2>
       <span class="tag"><span class="f f2">★★</span>2025 单选第 1 题就在这</span>
     </div>
   </div>
@@ -468,29 +411,6 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
 
   <div class="tip"><b>三个最容易漏的指标：</b>① <b>外频</b>＝系统总线的工作频率，<b>主频＝外频×倍频</b>；② <b>运算速度</b>常用 <b>MIPS</b>（每秒百万条指令），更大单位是 <b>BIPS</b>（每秒十亿条）；③ <b>存取周期</b>越短，读写越快。<b>非核心指标：</b>硬盘容量、输入输出设备配置——对整机核心性能影响有限，多选题常拿它们当"不属于主要性能指标"的选项。<br><b>两条提速主线：</b><b>流水线</b>把多条指令的不同步骤<b>重叠</b>执行（3 条指令串行 9 ms、流水 5 ms）；<b>多核</b>让多个核心并行工作。<b>多线程</b>解决的是"等 I/O 时 CPU 闲着"，三者别混成一句话。</div>
   </section>
-
-<section class="mod" id="s6">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#6b4a7a,#8f6aa4)">26</div>
-    <div>
-      <h2>2026 年真题（本课部分）</h2>
-      <span class="tag">2026 年 4 月 16 日实考卷 · 考后讲评整理</span>
-    </div>
-  </div>
-  <div class="hr"></div>
-
-  <div class="qz"><span class="lb">2026 · 单选 第 3 题</span><b>2 分</b>　断电后数据会丢失的存储器是（　）<br>
-  A. 硬盘　B. U 盘　C. ROM　D. RAM<br>
-  <span class="no">答案：<b>D</b>。硬盘、U 盘是外存，断电不丢；ROM 只读、断电不丢；只有 <b>RAM（内存条）</b>断电即失。<br>
-  这题的三个干扰项分别代表"外存、外存、只读内存"，<b>它考的不是记忆，而是"能不能把四类存储器按断电特性排好"</b>。</span></div>
-
-  <div class="qz"><span class="lb">2026 · 判断 第 2 题</span><b>1 分</b>　两个二进制数按位进行逻辑与运算，题面给出运算结果为 1001，判断该结果是否正确。<br>
-  <span class="no">答案：<b>正确</b>。<br>
-  逻辑与的规则：<b>1∧1=1，其余（1∧0、0∧1、0∧0）全为 0</b>——"有 0 则 0"。所以只要两个数中某一位有 0，该位结果就是 0；只有两位都是 1，该位才是 1。<br>
-  <b>命题意图：</b>把算术运算与逻辑运算混在一起考。注意区分——<b>算术加法 1+1=10（进位）</b>，<b>逻辑与 1∧1=1（不进位）</b>。</span></div>
-
-  <div class="okbox"><b>2026 在本课给出的信号：</b>①"断电丢不丢"是必考中的必考，2025 判断 22/24、2026 单选 3 连考；②逻辑运算开始以判断题形式出现，且专门和算术运算对照着考。这两条都是"懂了就不会错"的题，别丢。</div>
-</section>
 
 <section class="mod" id="s7">
   <div class="mod-h">
@@ -595,13 +515,11 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
 
 <nav class="lesson-pager" aria-label="课程翻页">
   <a class="pager-prev" href="ch2-l1.html"><span class="pager-k">← 上一课</span><span class="pager-t">第1课 系统组成与体系结构</span></a>
-  <div class="pager-mid"><span class="pager-pos">第二章 · 第2/5课</span><a href="map.html">课程地图</a><a href="#s0">本课目录</a></div>
+  <div class="pager-mid"><span class="pager-pos">第二章 · 第2/5课</span><a href="map.html">课程地图</a></div>
   <a class="pager-next" href="ch2-l3.html"><span class="pager-k">下一课 →</span><span class="pager-t">第3课 软件与操作系统</span></a>
 </nav>
 <footer>
-  <b>依据：</b>四川省教育厅《四川省普通高校专升本考试要求 · 计算机基础》"二、2. 计算机硬件系统"；<br>
-  真题来源：2025 年单选 1、判断 21/22/24/25；2026 年单选 3、判断 2；2024 年判断 4。<br>
-  Ctrl+P 可打印
+  小野寺计算机基础手账 · 计算机基础复习讲义 · Ctrl+P 可打印
 </footer>
 
 </main>

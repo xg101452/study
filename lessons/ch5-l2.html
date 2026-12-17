@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>第五章第2课 三种基本结构与经典算法 · 考点精简（2027 四川专升本）</title>
+<title>第五章第2课 三种基本结构与经典算法（2027 四川专升本）</title>
 <style>
 :root{
   --ink:#15212c; --ink2:#3b4b59; --muted:#6b7a88;
@@ -101,6 +101,7 @@ footer{text-align:center;color:var(--muted);font-size:12.5px;padding:28px 20px 5
 footer b{color:var(--ink2)}
 @media print{body{background:#fff;font-size:12.3px}.toc,.btnrow{display:none}.hero{padding:16px 0 10px}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
+.tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -192,25 +193,14 @@ body.slim section.mod[data-tier="low"]{display:none}
     <h1>三种基本结构与经典算法
       <span class="light">顺序·选择·循环 ｜ while 可能 0 次 ｜ 冒泡 n−1 趟 ｜ 二分必须有序 ｜ 看流程图算结果</span>
     </h1>
-    <p class="lead">这一课是整章<b>最容易拿分也最容易丢分</b>的地方：给一张流程图让你算结果，或者让你数"最多比较多少次"。所有公式都不需要推导，<b>记住几个固定数字就能答题</b>。</p>
+    <p class="lead">本课整理程序的基本结构、流程图符号、查找与排序算法，以及看流程图算结果的步骤。</p>
 
-    <div class="syl">
-      <div class="syl-box">
-        <h3>考纲原文</h3>
-        <p class="q">五、4. 基本结构：<b>理解</b>顺序、选择、循环三种基本结构。5. 流程图：<b>理解</b>流程图的基本符号；<b>能根据流程图判断算法功能与计算结果</b>，涉及累加、累乘、顺序查找、二分查找、冒泡排序。</p>
-      </div>
-      <div class="syl-box">
-        <h3>本课在卷面上值多少</h3>
-        <p class="q warn">2025：判断 34（语句至少执行一次→错）、判断 35（冒泡某趟无交换可结束→对）、填空 54（二进制减法）；<b>2026 综合应用题 2 道（20 分）落在算法章</b>。本课直接影响 <b>10～20 分</b>。</p>
-      </div>
-    </div>
+    
   </div>
 </header>
 
 <nav class="toc">
   <div class="wrap">
-    <a href="#lead">人话导学</a>
-    <a href="#s0">考 / 不考</a>
     <a href="#s1">① 三种结构</a>
     <a href="#s2">② 循环的两种型</a>
     <a href="#s3">③ 流程图符号</a>
@@ -220,56 +210,10 @@ body.slim section.mod[data-tier="low"]{display:none}
     <a href="#s7">⑦ 读图三步法</a>
     <a href="#s8">必背 18 条</a>
     <a href="#s9">自测 21 题</a>
-  
-    <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
 </nav>
 
 <main class="wrap">
-<section class="mod" id="lead">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#0e6b8a,#1f6b4a)">读</div>
-    <div><h2>人话导学：先读懂，再背考点</h2>
-    <span class="tag">零基础先读这一节 · 考点只是给刚懂的东西起名字</span></div>
-  </div>
-  <div class="hr"></div>
-  <div class="chain"><span class="ck">算法概念/复杂度</span><span class="ar">→</span><span class="ck now">三结构+查找排序</span><span class="ar">→</span><span class="ck">数据库/E-R</span></div>
-  <p class="leadq">具体怎么搭一个算法？顺序、选择、循环怎么组合？</p>
-  <div class="leadbody">任何算法都只用三种积木：<b>顺序</b>（一步步）、<b>选择</b>（如果…就…）、<b>循环</b>（重复）。经典算法是搭好的成品：累加/累乘（注意初值）、顺序查找（一个个比）、二分查找（有序才能折半）、冒泡排序（相邻交换）。<br>本课练“看流程图算结果”。</div>
-  <div class="leadbridge">
-    <span class="lb1">承上：上一课知道算法是什么。</span>
-    <span class="lb2">启下：算法会了，下一章看“数据怎么组织存放”：数据库。</span>
-  </div>
-  <div class="leadhow">怎么读本课：① 读懂上面这段 → ② 默认展示全部内容，嫌长可点右上角“只看必考”收起 → ③ 做文末自测，全对就进下一课。</div>
-</section>
-
-
-<section class="mod" id="s0">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#1d3b52,#0e6b8a)">0</div>
-    <div>
-      <h2>本课考 / 不考</h2>
-      <span class="tag">三种结构 + 四个经典算法</span>
-    </div>
-  </div>
-  <div class="hr"></div>
-  <table>
-    <tr><th style="width:74px">考频</th><th style="width:40%">内容</th><th>怎么处理</th></tr>
-    <tr><td class="c"><span class="f f3">★★★</span></td>
-      <td><b>三种基本结构的识别</b> · <b>while 循环体可能一次都不执行</b> · <b>冒泡 n−1 趟、某趟无交换即结束</b> · <b>二分查找必须有序</b> · <b>看流程图算结果</b></td>
-      <td>必须会判断、会算</td></tr>
-    <tr><td class="c"><span class="f f2">★★</span></td>
-      <td>流程图五种基本符号 · 累加/累乘的初值与通项 · 顺序查找最多 n 次 · 二分查找最多 ⌈log₂n⌉ 次</td>
-      <td>记住数字</td></tr>
-    <tr><td class="c"><span class="f f1">★</span></td>
-      <td>选择结构的三种形式（单分支/双分支/多分支）</td>
-      <td>认得即可</td></tr>
-    <tr><td class="c"><span class="f f0">✂</span></td>
-      <td class="cut">其他排序（快排、希尔、堆排）的具体过程 · 递归算法的展开 · 复杂嵌套循环的手工推演</td>
-      <td class="cut">考纲只点冒泡，其余不必深挖</td></tr>
-  </table>
-  <div class="tip"><b>本课"两个固定数字"：</b><b>冒泡排序 n 个数最多做 n−1 趟</b>；<b>顺序查找最多比较 n 次</b>。这两句几乎能直接换成分数。</div>
-</section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -504,8 +448,15 @@ s ← 0 ;  i ← 1
 
 <div class="tip"><b>流程图常考案例——角谷猜想：</b>输入自然数 N，若 N 为<b>偶数</b>执行 <b>N＝N÷2</b>；若 N 为<b>奇数</b>执行 <b>N＝3N＋1</b>；重复直到 <b>N＝1</b>。判断偶数常用条件 <b>N % 2 == 0</b>（% 为取余运算符）。</div>
 
-  <div class="tip"><b>流程图另外两类题的解法：</b>① <b>判断功能</b>——先看输出写的是什么（如"输出 1/0"多与条件判定有关），再看输入和中间判定语句；仍看不出就代入具体数值走一遍反推。② <b>补全空缺</b>——<b>菱形</b>空填判定条件、<b>矩形</b>空填赋值语句；结合已定义变量与最终结果反向推导。③ <b>绘制流程图</b>——开始→变量初始化→输入→循环/选择→输出→结束；菱形必须画"是/否"两条分支，循环要有循环变量更新与终止条件。<br>
-  <b>做题结论：</b>循环流程图三部分＝循环变量初始化＋循环体＋循环终止条件；<b>循环结构中必然包含选择结构</b>（条件判定）；<b>任何算法都必须包含顺序结构</b>。</div>
+  <div class="tip tip-list"><b>流程图另外两类题的解法</b><ul class="tipdots">
+      <li>① <b>判断功能</b>——先看输出写的是什么（如"输出 1/0"多与条件判定有关），再看输入和中间判定语句</li>
+      <li>仍看不出就代入具体数值走一遍反推。② <b>补全空缺</b>——<b>菱形</b>空填判定条件、<b>矩形</b>空填赋值语句</li>
+      <li>结合已定义变量与最终结果反向推导。③ <b>绘制流程图</b>——开始→变量初始化→输入→循环/选择→输出→结束</li>
+      <li>菱形必须画"是/否"两条分支，循环要有循环变量更新与终止条件。</li>
+      <li><b>做题结论：</b>循环流程图三部分＝循环变量初始化＋循环体＋循环终止条件</li>
+      <li><b>循环结构中必然包含选择结构</b>（条件判定）</li>
+      <li><b>任何算法都必须包含顺序结构</b>。</li>
+    </ul></div>
   </section>
 
 <section class="mod" id="s8">
@@ -596,13 +547,11 @@ s ← 0 ;  i ← 1
 
 <nav class="lesson-pager" aria-label="课程翻页">
   <a class="pager-prev" href="ch5-l1.html"><span class="pager-k">← 上一课</span><span class="pager-t">第1课 计算思维与算法基础</span></a>
-  <div class="pager-mid"><span class="pager-pos">第五章 · 第2/2课</span><a href="map.html">课程地图</a><a href="#s0">本课目录</a></div>
+  <div class="pager-mid"><span class="pager-pos">第五章 · 第2/2课</span><a href="map.html">课程地图</a></div>
   <a class="pager-next" href="ch6-l1.html"><span class="pager-k">下一课 →</span><span class="pager-t">第1课 数据库与关系数据库</span></a>
 </nav>
 <footer>
-  <b>依据：</b>四川省教育厅《四川省普通高校专升本考试要求 · 计算机基础》"五、4～5"；<br>
-  真题来源：2024 判断（二分查找前提）；2025 判断 34、判断 35；2026 综合应用题（算法章）。<br>
-  Ctrl+P 可打印
+  小野寺计算机基础手账 · 计算机基础复习讲义 · Ctrl+P 可打印
 </footer>
 
 </main>

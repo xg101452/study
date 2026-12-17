@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>第四章第1课 计算机网络基础 · 考点精简（2027 四川专升本）</title>
+<title>第四章第1课 计算机网络基础（2027 四川专升本）</title>
 <style>
 :root{
   --ink:#15212c; --ink2:#3b4b59; --muted:#6b7a88;
@@ -101,6 +101,7 @@ footer{text-align:center;color:var(--muted);font-size:12.5px;padding:28px 20px 5
 footer b{color:var(--ink2)}
 @media print{body{background:#fff;font-size:12.3px}.toc,.btnrow{display:none}.hero{padding:16px 0 10px}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
+.tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -192,84 +193,27 @@ body.slim section.mod[data-tier="low"]{display:none}
     <h1>计算机网络基础
       <span class="light">功能与分类 ｜ 五种拓扑 ｜ OSI 七层与 TCP/IP 四层 ｜ 网卡·交换机·路由器 ｜ 传输介质与带宽</span>
     </h1>
-    <p class="lead">第四章占 <b>10%（约 15 分）</b>，是"背多分"的一章。网络部分最爱考三件事：<b>哪种设备工作在哪层</b>、<b>拓扑有哪几种</b>、<b>TCP/IP 是不是"只有两个协议"</b>。三个点都在近两年真题里出现过。</p>
+    <p class="lead">本课整理计算机网络的概念、分类、拓扑结构、OSI 与 TCP/IP 体系结构、网络设备和传输介质。</p>
 
-    <div class="syl">
-      <div class="syl-box">
-        <h3>考纲原文</h3>
-        <p class="q">四、1. 计算机网络：<b>了解</b>计算机网络的概念、发展历史、分类、体系结构与拓扑结构；<b>了解</b>网络的硬件组成与常见网络设备。</p>
-      </div>
-      <div class="syl-box">
-        <h3>本课在卷面上值多少</h3>
-        <p class="q warn">2025：单选 15（路由器）、<b>简答 57（五种拓扑，5 分）</b>；2024 判断（TCP/IP 协议族）。合计 <b>7～9 分</b>，简答几乎必考拓扑。</p>
-      </div>
-    </div>
+    
   </div>
 </header>
 
 <nav class="toc">
   <div class="wrap">
-    <a href="#lead">人话导学</a>
-    <a href="#s0">考 / 不考</a>
     <a href="#s1">① 概念与功能</a>
     <a href="#s2">② 发展与分类</a>
-    <a href="#s3">③ 五种拓扑</a>
+    <a href="#s3">③ 五种拓扑结构</a>
     <a href="#s4">④ 体系结构</a>
     <a href="#s5">⑤ 网络设备</a>
     <a href="#s6">⑥ 介质与带宽</a>
     <a href="#s7">易错清单</a>
     <a href="#s8">必背 23 条</a>
     <a href="#s9">自测 25 题</a>
-  
-    <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
 </nav>
 
 <main class="wrap">
-<section class="mod" id="lead">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#0e6b8a,#1f6b4a)">读</div>
-    <div><h2>人话导学：先读懂，再背考点</h2>
-    <span class="tag">零基础先读这一节 · 考点只是给刚懂的东西起名字</span></div>
-  </div>
-  <div class="hr"></div>
-  <div class="chain"><span class="ck">PPT 母版/动画</span><span class="ar">→</span><span class="ck now">网络分类/协议</span><span class="ar">→</span><span class="ck">IP/域名/服务</span></div>
-  <p class="leadq">多台电脑怎么连起来互相说话？</p>
-  <div class="leadbody">网络＝把电脑用线/无线连起来共享资源。按范围分 LAN/MAN/WAN；连起来要设备（网卡、交换机、路由器）和“共同语言”（协议 TCP/IP）。每台机器要有地址（IP）才能被找到。<br>本课记分类、设备、拓扑、OSI/TCP-IP 分层。</div>
-  <div class="leadbridge">
-    <span class="lb1">承上：前面都是“一台电脑”，这一章看“一群电脑”。</span>
-    <span class="lb2">启下：有了地址和协议，下一课看“最大的那个网络”Internet 提供什么服务。</span>
-  </div>
-  <div class="leadhow">怎么读本课：① 读懂上面这段 → ② 默认展示全部内容，嫌长可点右上角“只看必考”收起 → ③ 做文末自测，全对就进下一课。</div>
-</section>
-
-
-<section class="mod" id="s0">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#1d3b52,#0e6b8a)">0</div>
-    <div>
-      <h2>本课考 / 不考</h2>
-      <span class="tag">设备分层 + 拓扑五种的默写</span>
-    </div>
-  </div>
-  <div class="hr"></div>
-  <table>
-    <tr><th style="width:74px">考频</th><th style="width:40%">内容</th><th>怎么处理</th></tr>
-    <tr><td class="c"><span class="f f3">★★★</span></td>
-      <td><b>五种拓扑</b>（星、总线、环、树、网状）· <b>路由器工作在网络层、交换机在数据链路层、集线器在物理层</b> · <b>TCP/IP 是协议族不是两个协议</b> · 网络最主要功能＝<b>资源共享</b> · 局域网/城域网/广域网按范围分</td>
-      <td>简答与选择都能出，必须背</td></tr>
-    <tr><td class="c"><span class="f f2">★★</span></td>
-      <td>OSI 七层名称与顺序 · 带宽单位 bps 与 B/s 的换算 · 双绞线/光纤的特点 · MAC 地址与 IP 地址的分工</td>
-      <td>能对应、能换算</td></tr>
-    <tr><td class="c"><span class="f f1">★</span></td>
-      <td>网络发展四阶段 · 有线/无线 · 公用网与专用网 · 调制解调器的作用</td>
-      <td>认得名词</td></tr>
-    <tr><td class="c"><span class="f f0">✂</span></td>
-      <td class="cut">各层协议的完整清单 · CSMA/CD 的退避算法 · 路由算法的具体实现</td>
-      <td class="cut">考纲未要求，真题未涉及</td></tr>
-  </table>
-  <div class="tip"><b>本课最省力的背法：</b>先背"<b>五拓扑 + 四层设备 + 三范围</b>"这三组数字，再补 OSI 七层的名字。<b>三组数字＝本课 80% 的分。</b></div>
-</section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -360,7 +304,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#2b4a8b,#4a6bb0)">③</div>
     <div>
-      <h2>五种拓扑结构（2025 简答题原题）</h2>
+      <h2>五种拓扑结构</h2>
       <span class="tag"><span class="f f3">★★★</span>必须能默写名字 + 各说一句优缺点</span>
     </div>
   </div>
@@ -529,7 +473,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <div class="mod-no" style="background:linear-gradient(135deg,#455a64,#6b7f8a)">⑦</div>
     <div>
       <h2>本课易错清单</h2>
-      <span class="tag">十二条</span>
+      <span class="tag">十四条</span>
     </div>
   </div>
   <div class="hr"></div>
@@ -547,8 +491,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td class="c">10</td><td>集线器能为每个端口提供独享带宽</td><td>集线器<b>共享带宽</b>；交换机才独享</td></tr>
     <tr><td class="c">11</td><td>100 Mbps 宽带下载速度是 100 MB/s</td><td>≈ <b>12.5 MB/s</b>（÷8）</td></tr>
     <tr><td class="c">12</td><td>MAC 地址是可以随意修改的逻辑地址</td><td>MAC 是<b>物理地址</b>（出厂固定）；IP 才是逻辑地址</td></tr>
-      <tr><td>通信子网由主机和终端组成。</td><td>通信子网＝<b>通信设备＋通信线路</b>；<b>主机、终端</b>属<b>资源子网</b>。</td></tr>
-    <tr><td>速率和带宽是一回事。</td><td>速率是<b>实际</b>传输速度，带宽是链路<b>允许的最高</b>速度；单位同为 <b>bps</b>。</td></tr>
+      <tr><td class="c">13</td><td>通信子网由主机和终端组成。</td><td>通信子网＝<b>通信设备＋通信线路</b>；<b>主机、终端</b>属<b>资源子网</b>。</td></tr>
+    <tr><td class="c">14</td><td>速率和带宽是一回事。</td><td>速率是<b>实际</b>传输速度，带宽是链路<b>允许的最高</b>速度；单位同为 <b>bps</b>。</td></tr>
 
   </table>
 </section>
@@ -658,13 +602,11 @@ body.slim section.mod[data-tier="low"]{display:none}
 
 <nav class="lesson-pager" aria-label="课程翻页">
   <a class="pager-prev" href="ch3-l6.html"><span class="pager-k">← 上一课</span><span class="pager-t">第6课 PowerPoint 演示文稿</span></a>
-  <div class="pager-mid"><span class="pager-pos">第四章 · 第1/3课</span><a href="map.html">课程地图</a><a href="#s0">本课目录</a></div>
+  <div class="pager-mid"><span class="pager-pos">第四章 · 第1/3课</span><a href="map.html">课程地图</a></div>
   <a class="pager-next" href="ch4-l2.html"><span class="pager-k">下一课 →</span><span class="pager-t">第2课 Internet 与网络服务</span></a>
 </nav>
 <footer>
-  <b>依据：</b>四川省教育厅《四川省普通高校专升本考试要求 · 计算机基础》"四、1. 计算机网络"；<br>
-  真题来源：2025 单选 15、简答 57；2024 判断（TCP/IP 协议族）。<br>
-  Ctrl+P 可打印
+  小野寺计算机基础手账 · 计算机基础复习讲义 · Ctrl+P 可打印
 </footer>
 
 </main>

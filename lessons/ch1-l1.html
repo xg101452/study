@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>第1课 计算机概述 · 考点精简（2027 四川专升本）</title>
+<title>第1课 计算机概述（2027 四川专升本）</title>
 <style>
 :root{
   --ink:#15212c; --ink2:#3b4b59; --muted:#6b7a88;
@@ -155,6 +155,7 @@ footer b{color:var(--ink2)}
   details[open] .ans{background:#f4f7f5}
   h3.s{break-after:avoid}
 }
+.tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -243,110 +244,32 @@ body.slim section.mod[data-tier="low"]{display:none}
 <header class="hero">
   <div class="wrap">
     <span class="kicker">2027 四川统招专升本 · 计算机基础 · 第 1 课</span>
-    <h1>计算机概述 · 考点精简
+    <h1>计算机概述
       <span class="light">概念 ｜ 发展历史（四代·四化·五代）｜ 特点 ｜ 分类 ｜ 应用 ｜ ENIAC ｜ 冯·诺依曼</span>
     </h1>
-    <p class="lead">考纲对本课只要求"<b>了解</b>"，是三层要求里最低的一层。真题实测约 <b>5 分</b>，形式是常识性单选与多选，不出论述。所以本页只保留"<b>见过、认得出、能默写</b>"的部分，历史细节全部压掉。</p>
+    <p class="lead">本课梳理计算机的概念、特点、分类与应用，并记住 ENIAC、冯·诺依曼体系和四个“第一台”。</p>
 
-    <div class="syl">
-      <div class="syl-box">
-        <h3>考纲原文</h3>
-        <p class="q">一、计算机基础知识 → <b>1. 计算机概述</b>：<br><b>了解</b>计算机的概念、发展历史、特点、分类和应用。</p>
-        <p style="margin-top:9px">"了解"只要求<b>识记与辨认</b>，不要求展开论述，所以下面把教材背景全部砍掉了。</p>
-      </div>
-      <div class="syl-box">
-        <h3>本课在卷面上值多少</h3>
-        <p style="margin-bottom:6px">判断 15×1 ｜ 单选 20×2 ｜ 多选 10×3<br>填空 10×3 ｜ 简答 3×5 ｜ 综合 2×10　<b>共 150 分</b></p>
-        <p class="q warn">本课实测：2025 年 1 道单选（ENIAC 的器件）＋ 1 道多选（图灵的贡献），<b>约 5 分</b>。投入不必多，但这 5 分基本是白送的，不该丢。</p>
-      </div>
-    </div>
+    
   </div>
 </header>
 
 <nav class="toc">
   <div class="wrap">
-    <a href="#lead">人话导学</a>
-    <a href="#s0">考 / 不考 + 真题</a>
     <a href="#s1">① 概念与特点</a>
     <a href="#s2">② 发展历史</a>
     <a href="#s3">③ 分类与应用</a>
     <a href="#s4">④ ENIAC</a>
     <a href="#s5">⑤ 冯·诺依曼</a>
-    <a href="#s6">⑥ 四个"第一台"</a>
+    <a href="#s6">⑥ 四个“第一台”与代表人物</a>
     <a href="#s7">必背 10 条</a>
     <a href="#s8">自测 18 题</a>
-  
-    <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
 </nav>
 
 <main class="wrap">
-<section class="mod" id="lead">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#0e6b8a,#1f6b4a)">读</div>
-    <div><h2>人话导学：先读懂，再背考点</h2>
-    <span class="tag">零基础先读这一节 · 考点只是给刚懂的东西起名字</span></div>
-  </div>
-  <div class="hr"></div>
-  <div class="chain"><span class="ck">起点</span><span class="ar">→</span><span class="ck now">计算机是什么</span><span class="ar">→</span><span class="ck">数字怎么表示</span></div>
-  <p class="leadq">计算机到底是什么？它和计算器差在哪？</p>
-  <div class="leadbody">把计算机想成一个<b>会自己照着清单干活的工人</b>：你给它一份清单（程序），它就能不用你盯着、一条一条自动做完。计算器只会你按一步它算一步；计算机能“如果……就……”地自己判断，所以才能做办公、做控制、做 AI。<br>这台工人长什么样、怎么来的，就是本课：先认第一台 <b>ENIAC</b>，再认给它定规矩的<b>冯·诺依曼</b>。</div>
-  <div class="leadbridge">
-    <span class="lb1">承上：这是全书起点，不需要任何前置知识。</span>
-    <span class="lb2">启下：工人干活只认 0 和 1，所以下一课学“数制”——它怎么用最简单的两个数字表示一切。</span>
-  </div>
-  <div class="leadhow">怎么读本课：① 读懂上面这段 → ② 默认展示全部内容，嫌长可点右上角“只看必考”收起 → ③ 做文末自测，全对就进下一课。</div>
-</section>
 
 
 <!-- ============ S0 ============ -->
-<section class="mod" id="s0">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#1d3b52,#0e6b8a)">0</div>
-    <div>
-      <h2>本课考 / 不考：一页看完</h2>
-      <span class="tag">先看这张表，再决定要不要往下读</span>
-    </div>
-  </div>
-  <div class="hr"></div>
-
-  <table>
-    <tr><th style="width:74px">考频</th><th style="width:42%">内容</th><th>怎么处理</th></tr>
-    <tr>
-      <td class="c"><span class="f f3">★★★</span></td>
-      <td>ENIAC 六要素 · 冯·诺依曼三要点＋五大部件 · 四代计算机的器件与存储器</td>
-      <td><b>必须默写</b>。判断、单选、填空都从这里出</td>
-    </tr>
-    <tr>
-      <td class="c"><span class="f f2">★★</span></td>
-      <td>计算机定义关键词 · 六大特点 · 三维分类 ＋ 六类规模 · 八大应用 · <b>图灵两项贡献</b> · 四个"第一台"辨析 · <b>发展趋势四化</b></td>
-      <td>能<b>认出来、选出来</b>即可，不必逐字背</td>
-    </tr>
-    <tr>
-      <td class="c"><span class="f f1">★</span></td>
-      <td>巴贝奇"分析机＝雏形" · 图灵奖 · 摩尔定律 · 微处理器划代 · 第五代＝智能计算机</td>
-      <td><b>一句话级别</b>，有印象就行</td>
-    </tr>
-    <tr>
-      <td class="c"><span class="f f0">✂</span></td>
-      <td class="cut">算筹 · 算盘 · 计算尺 · 帕斯卡加法器 · 莱布尼茨乘法器 · 差分机细节 · 分析机五大部件 · 阿达·洛芙莱斯 · 图灵机纸带读写头 · 丘奇-图灵论题 · 停机问题 · ENIAC 的电子管数量与占地面积 · 我国 103 机／银河／天河／神威／龙芯 · 量子／分子／生物／超导／光子计算机</td>
-      <td class="cut"><b>不用背</b>。考纲只到"了解"，真题近年未出现</td>
-    </tr>
-  </table>
-
-  <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:24px 0 8px;padding-left:11px;border-left:4px solid #5b6b78">本课在真题里怎么出现</h3>
-  <div class="qz"><span class="lb">真题</span><b>2025 · 单选 16（2 分）</b>　ENIAC 采用的电子元器件是（　）<br>A. 电子管　B. 晶体管　C. 中小规模集成电路　D. 大规模集成电路　<span class="no">答案 A</span></div>
-  <div class="qz"><span class="lb">真题</span><b>2025 · 多选 44（3 分）</b>　图灵的主要贡献有（　）<br>A. OSI 参考模型的建立　B. 图灵机　C. 量子计算机　D. 图灵测试　<span class="no">答案 BD</span></div>
-
-  <div class="tip"><b>读出两条信息：</b>①本课确实只值 5 分左右，不该占太多时间；②<b>图灵</b>已经是真题多选题，不是"课外人物"，两项贡献必须钉死（下一节就有）。</div>
-
-  <div class="legend">
-    <span><span class="f f3">★★★</span> 必考，会默写</span>
-    <span><span class="f f2">★★</span> 常考，认得出</span>
-    <span><span class="f f1">★</span> 了解，有印象</span>
-    <span><span class="f f0">✂</span> 可跳过</span>
-  </div>
-</section>
 
 <!-- ============ S1 概念与特点 ============ -->
 <section class="mod" id="s1">
@@ -454,7 +377,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#2b4a8b,#4a6bb0)">③</div>
     <div>
-      <h2>分类与应用：只认词，不背解释</h2>
+      <h2>分类与应用</h2>
       <span class="tag"><span class="f f2">★★</span>分类记住三种角度 · 应用记住"最早"和"最广"是两回事</span>
     </div>
   </div>
@@ -593,7 +516,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#9a6b1f,#c08b33)">⑥</div>
     <div>
-      <h2>四个"第一台"与人物：一句话级别</h2>
+      <h2>四个“第一台”与代表人物</h2>
       <span class="tag"><span class="f f2">★★</span>四个"第一台"各归各家，这是一组送分陷阱</span>
     </div>
   </div>
@@ -710,13 +633,11 @@ body.slim section.mod[data-tier="low"]{display:none}
 
 <nav class="lesson-pager" aria-label="课程翻页">
   <a class="pager-prev" href="map.html"><span class="pager-k">← 上一课</span><span class="pager-t">课程总览</span></a>
-  <div class="pager-mid"><span class="pager-pos">第一章 · 第1/3课</span><a href="map.html">课程地图</a><a href="#s0">本课目录</a></div>
+  <div class="pager-mid"><span class="pager-pos">第一章 · 第1/3课</span><a href="map.html">课程地图</a></div>
   <a class="pager-next" href="ch1-l2.html"><span class="pager-k">下一课 →</span><span class="pager-t">第2课 数制及其转换</span></a>
 </nav>
 <footer>
-  <b>依据：</b>四川省教育厅《四川省普通高校专升本考试要求 · 计算机基础》"一、1. 计算机概述"；<br>
-  真题来源：2024、2025 年四川省普通高校专升本统考《计算机基础》试卷（回忆版，考后整理）。<b>2026 年重点题 15 道（考后讲评整理）</b>；10 页 60 题练习卷见《2026 年真题档案》，供整卷练习。2026 年命题仍依据 2024 年考试要求，故 2024、2025 真题对 2027 仍具参考价值。<br>
-  2027 年启用版本以当年省教育厅、省教育考试院通知为准 · Ctrl+P 可打印为一页 A4
+  小野寺计算机基础手账 · 计算机基础复习讲义 · Ctrl+P 可打印
 </footer>
 
 </main>

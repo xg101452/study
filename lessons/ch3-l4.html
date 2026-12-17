@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>第三章第4课 Excel 公式与函数 · 考点精简（2027 四川专升本）</title>
+<title>第三章第4课 Excel 公式与函数（2027 四川专升本）</title>
 <style>
 :root{
   --ink:#15212c; --ink2:#3b4b59; --muted:#6b7a88;
@@ -101,6 +101,7 @@ footer{text-align:center;color:var(--muted);font-size:12.5px;padding:28px 20px 5
 footer b{color:var(--ink2)}
 @media print{body{background:#fff;font-size:12.3px}.toc,.btnrow{display:none}.hero{padding:16px 0 10px}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
+.tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -192,84 +193,26 @@ body.slim section.mod[data-tier="low"]{display:none}
     <h1>Excel 公式与函数
       <span class="light">运算符与优先级 ｜ 考纲 18 个函数 ｜ 参数顺序 ｜ VLOOKUP 四参数 ｜ 八种错误值</span>
     </h1>
-    <p class="lead">这一课是全卷<b>最能稳定拿分</b>的一块：考纲把函数名字都列出来了，一共 18 个，一个不多一个不少。四川卷的 Excel 题几乎都在这 18 个里打转，考的不是"见过没见过"，而是<b>参数顺序对不对、边界条件想没想到</b>。</p>
+    <p class="lead">本课整理 Excel 公式规则、常用函数速查表、需要会算的函数以及八种错误值。</p>
 
-    <div class="syl">
-      <div class="syl-box">
-        <h3>考纲原文</h3>
-        <p class="q">三、2.（续）：<b>掌握</b>公式与函数；<b>掌握</b>数据清单的处理。<br>考纲列举的函数：ABS、SUM、SUMIF、AVERAGE、COUNT、COUNTIF、VLOOKUP、IF、MAX、MIN、RANK、YEAR、MONTH、DAY、MID、LEFT、RIGHT、MOD。</p>
-      </div>
-      <div class="syl-box">
-        <h3>本课在卷面上值多少</h3>
-        <p class="q warn"><b>2026：单选 9（SUM 重叠区域）、单选 11（YEAR 超范围 #NUM!）、单选 12（比较运算返回 TRUE）</b>；2025 填空 50（&amp; 连接）、单选 13（#VALUE!）。近两年 <b>8～10 分</b>，且 2026 一次出三道。</p>
-      </div>
-    </div>
+    
   </div>
 </header>
 
 <nav class="toc">
   <div class="wrap">
-    <a href="#lead">人话导学</a>
-    <a href="#s0">考 / 不考</a>
     <a href="#s1">① 公式与运算符</a>
-    <a href="#s2">② 函数通用规律</a>
-    <a href="#s3">③ 18 个函数速查</a>
-    <a href="#s4">④ 重点四个函数</a>
+    <a href="#s2">② 函数的通用规律</a>
+    <a href="#s3">③ 常用 18 个函数速查表</a>
+    <a href="#s4">④ 需要会算的四个函数</a>
     <a href="#s5">⑤ 错误值对照</a>
-    <a href="#s6">2026 真题</a>
     <a href="#s7">易错清单</a>
     <a href="#s8">必背 16 条</a>
     <a href="#s9">自测 31 题</a>
-  
-    <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
 </nav>
 
 <main class="wrap">
-<section class="mod" id="lead">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#0e6b8a,#1f6b4a)">读</div>
-    <div><h2>人话导学：先读懂，再背考点</h2>
-    <span class="tag">零基础先读这一节 · 考点只是给刚懂的东西起名字</span></div>
-  </div>
-  <div class="hr"></div>
-  <div class="chain"><span class="ck">Excel 三层+地址</span><span class="ar">→</span><span class="ck now">公式与函数</span><span class="ar">→</span><span class="ck">图表/排序/筛选</span></div>
-  <p class="leadq">怎么让 Excel 自己算，而不是我按计算器？</p>
-  <div class="leadbody">公式以 <b>=</b> 开头、引用格子地址，这样改数据结果自动变。函数是“打包好的公式”：SUM 求和、AVERAGE 平均、IF 判断、COUNTIF 条件计数、VLOOKUP 查表、MID/LEFT/RIGHT 截文字。<br>本课记每个函数的“参数顺序”和 2025 综合那串嵌套。</div>
-  <div class="leadbridge">
-    <span class="lb1">承上：上一课会写格子地址。</span>
-    <span class="lb2">启下：会算了，下一课把数据“画出来、理出来”：图表与排序筛选。</span>
-  </div>
-  <div class="leadhow">怎么读本课：① 读懂上面这段 → ② 默认展示全部内容，嫌长可点右上角“只看必考”收起 → ③ 做文末自测，全对就进下一课。</div>
-</section>
-
-
-<section class="mod" id="s0">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#1d3b52,#0e6b8a)">0</div>
-    <div>
-      <h2>本课考 / 不考</h2>
-      <span class="tag">18 个函数是封闭范围，背完就是满分池</span>
-    </div>
-  </div>
-  <div class="hr"></div>
-  <table>
-    <tr><th style="width:74px">考频</th><th style="width:40%">内容</th><th>怎么处理</th></tr>
-    <tr><td class="c"><span class="f f3">★★★</span></td>
-      <td><b>SUM（含重叠区域算两次）</b>· <b>AVERAGE</b>· <b>COUNT / COUNTIF</b>· <b>SUMIF</b>· <b>IF</b>· <b>VLOOKUP 四参数</b>· <b>MID/LEFT/RIGHT</b>· <b>YEAR 超范围 → #NUM!</b>· 比较运算返回 TRUE/FALSE</td>
-      <td>既要记参数顺序，也要会算结果</td></tr>
-    <tr><td class="c"><span class="f f2">★★</span></td>
-      <td>运算符（算术、比较、文本 <b>&amp;</b>、引用）· 八种错误值含义 · RANK 的第三参数 · MOD 判奇偶</td>
-      <td>能对应、能解释</td></tr>
-    <tr><td class="c"><span class="f f1">★</span></td>
-      <td>MAX/MIN/ABS · IF 嵌套 · 函数嵌套时先算内层</td>
-      <td>认得即可，出现也简单</td></tr>
-    <tr><td class="c"><span class="f f0">✂</span></td>
-      <td class="cut">INDEX/MATCH、SUMPRODUCT、OFFSET、数组公式的写法（考纲未列）</td>
-      <td class="cut">没列进考纲，看到也不考</td></tr>
-  </table>
-  <div class="tip"><b>策略提醒：</b>考纲<b>没有</b>列出 INDEX、MATCH、SUMPRODUCT、OFFSET、COUNTA，就不要花时间。把 18 个函数的<b>名字—参数—一个例子</b>背成一张表，是本课唯一要干的事。</div>
-</section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -310,16 +253,25 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <div class="tip"><b>矩形区域的四种等价写法：</b>一个矩形可以用<b>两条对角线的任意两个端点</b>来表示，结果完全相同：<b>A1:B3 = B3:A1 = A3:B1 = B1:A3</b>。题目给"看起来倒着写"的区域，别以为错了。<br><b>给区域起名字：</b>选中区域后在<b>名称框</b>输入名称即可，之后可直接写 <b>=SUM(成绩)</b>。名称必须<b>全局唯一</b>，且<b>不能与单元格地址重名</b>（不能叫 A1）。</div>
   
-<div class="tip"><b>课程补漏（运算符与引用影响）：</b>跨类型优先级：算术 &gt; 文字连接符（&amp;） &gt; 关系运算符 &gt; 逻辑运算符（NOT 非 &gt; AND 与 &gt; OR 或）；关系运算结果只有 TRUE/FALSE。<br>
-  引用：相对 A1；绝对 $A$1；混合 $A1 或 A$1；按 <b>F4</b> 可循环切换。三维地址：同工作簿跨表 <b>工作表名!单元格</b>（如 Sheet2!A1）；跨工作簿 <b>[工作簿名]工作表名!单元格</b>（工作簿名带中括号）。<br>
-  复制/填充：相对部分随行列偏移变化，带 $ 部分不变（列偏移加几、行偏移加几）；<b>移动</b>公式单元格：所有引用都不变；插入/删除行列：位于被引用单元格<b>左上方</b>时对应行列号增减，位于右下方时不变。</div>
+<div class="tip tip-list"><b>补充知识点 · 运算符与引用影响</b><ul class="tipdots">
+      <li>跨类型优先级：算术 &gt; 文字连接符（&amp;） &gt; 关系运算符 &gt; 逻辑运算符（NOT 非 &gt; AND 与 &gt; OR 或）</li>
+      <li>关系运算结果只有 TRUE/FALSE。</li>
+      <li>引用：相对 A1</li>
+      <li>绝对 $A$1</li>
+      <li>混合 $A1 或 A$1</li>
+      <li>按 <b>F4</b> 可循环切换。三维地址：同工作簿跨表 <b>工作表名!单元格</b>（如 Sheet2!A1）</li>
+      <li>跨工作簿 <b>[工作簿名]工作表名!单元格</b>（工作簿名带中括号）。</li>
+      <li>复制/填充：相对部分随行列偏移变化，带 $ 部分不变（列偏移加几、行偏移加几）</li>
+      <li><b>移动</b>公式单元格：所有引用都不变</li>
+      <li>插入/删除行列：位于被引用单元格<b>左上方</b>时对应行列号增减，位于右下方时不变。</li>
+    </ul></div>
   </section>
 
 <section class="mod" id="s2">
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#9a6b1f,#c08b33)">②</div>
     <div>
-      <h2>函数的通用规律（先记这四条，再看具体函数）</h2>
+      <h2>函数的通用规律</h2>
       <span class="tag"><span class="f f2">★★</span>参数顺序是失分主因</span>
     </div>
   </div>
@@ -361,7 +313,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#2b4a8b,#4a6bb0)">③</div>
     <div>
-      <h2>考纲 18 个函数速查表</h2>
+      <h2>常用 18 个函数速查表</h2>
       <span class="tag"><span class="f f3">★★★</span>这张表就是本课的"必背清单"</span>
     </div>
   </div>
@@ -393,16 +345,25 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <div class="tip"><b>补充两条省略规则：</b><b>LEFT / RIGHT 的第二个参数可以省略</b>，省略时默认取 <b>1 个</b>字符，如 =LEFT("橘子计算机") → "橘"；<b>MID 的三个参数都不能省</b>。<br><b>课堂拓展（不在考纲 18 个必背函数内，认得即可）：</b>LEN 数字符个数、LENB 数字节数（汉字算 2 字节）、TODAY() 取当前日期、NOW() 取当前日期与时间。MOD 的<b>除数不能为 0</b>，否则报错；余数符号与<b>除数</b>一致。</div>
   
-<div class="tip"><b>课程补漏（函数细节）：</b><b>MAX/MIN：</b>直接写在参数里的文本/逻辑值会参与比较（FALSE 当 0），通过单元格引用传入则不参与。<b>AND</b> 全真才真，<b>OR</b> 一真即真，可作 IF 第一参数嵌套（如 IF(AND(…),"通过","不通过")）。<br>
-  <b>LEFT(text,n)/RIGHT(text,n)/MID(text,start,n)：</b>从左侧/右侧/指定位置取 n 个字符，MID 从左向右数；如 10 位学号前 4 位 LEFT(A1,4)，第 5 位起 3 位 MID(A1,5,3)。<b>VLOOKUP：</b>第一参数查找值必须在查找区域首列，第三参数为返回列序号，第四参数 FALSE 精确/TRUE 近似；近似匹配要求首列升序；区域按 F4 绝对引用（跨表写 表名!$A$1:$C$9）。<br>
-  <b>INT：</b>向下取整，INT(23.6)=23，INT(-0.23)=-1、INT(-23.4)=-24；<b>ROUND(数,位数)：</b>四舍五入，位数为 0 取整、为负向十位进位（ROUND(48.678,-1)=50）；<b>MOD(被除数,除数)：</b>取余数，如 MOD(5,2)=1；<b>YEAR/MONTH/DAY</b> 返回日期的年/月/日，<b>DATE(年,月,日)</b> 组合日期，<b>TODAY()</b> 返回当前日期。<b>SUMIF/COUNTIF</b> 的条件含文本或比较符时必须用英文双引号；<b>RANK</b> 第三参数 0 或省略为降序、非 0 为升序，排名区域必须绝对引用。</div>
+<div class="tip tip-list"><b>补充知识点 · 函数细节</b><ul class="tipdots">
+      <li><b>MAX/MIN：</b>直接写在参数里的文本/逻辑值会参与比较（FALSE 当 0），通过单元格引用传入则不参与。<b>AND</b> 全真才真，<b>OR</b> 一真即真，可作 IF 第一参数嵌套（如 IF(AND(…),"通过","不通过")）。</li>
+      <li><b>LEFT(text,n)/RIGHT(text,n)/MID(text,start,n)：</b>从左侧/右侧/指定位置取 n 个字符，MID 从左向右数</li>
+      <li>如 10 位学号前 4 位 LEFT(A1,4)，第 5 位起 3 位 MID(A1,5,3)。<b>VLOOKUP：</b>第一参数查找值必须在查找区域首列，第三参数为返回列序号，第四参数 FALSE 精确/TRUE 近似</li>
+      <li>近似匹配要求首列升序</li>
+      <li>区域按 F4 绝对引用（跨表写 表名!$A$1:$C$9）。</li>
+      <li><b>INT：</b>向下取整，INT(23.6)=23，INT(-0.23)=-1、INT(-23.4)=-24</li>
+      <li><b>ROUND(数,位数)：</b>四舍五入，位数为 0 取整、为负向十位进位（ROUND(48.678,-1)=50）</li>
+      <li><b>MOD(被除数,除数)：</b>取余数，如 MOD(5,2)=1</li>
+      <li><b>YEAR/MONTH/DAY</b> 返回日期的年/月/日，<b>DATE(年,月,日)</b> 组合日期，<b>TODAY()</b> 返回当前日期。<b>SUMIF/COUNTIF</b> 的条件含文本或比较符时必须用英文双引号</li>
+      <li><b>RANK</b> 第三参数 0 或省略为降序、非 0 为升序，排名区域必须绝对引用。</li>
+    </ul></div>
   </section>
 
 <section class="mod" id="s4">
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#b23a2e,#d1584a)">④</div>
     <div>
-      <h2>四个必须"会算"的函数</h2>
+      <h2>需要会算的四个函数</h2>
       <span class="tag"><span class="f f3">★★★</span>SUM · VLOOKUP · RANK · IF</span>
     </div>
   </div>
@@ -519,33 +480,6 @@ body.slim section.mod[data-tier="low"]{display:none}
   <span class="no">答案：<b>C</b>。<br>
   <b>比较运算的结果是逻辑值 TRUE / FALSE</b>，不是数字 0/1，也不是文字"相等"。<br>
   <b>但要留个心眼：</b>若把 TRUE 放进算术运算（如 <code>=TRUE+1</code>），它会当 <b>1</b> 参与计算——<b>"显示 TRUE"和"当 1 用"是两件事</b>。</span></div>
-</section>
-
-<section class="mod" id="s6">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#6b4a7a,#8f6aa4)">26</div>
-    <div>
-      <h2>2026 年真题（本课三道完整复盘）</h2>
-      <span class="tag">2026 年 4 月 16 日实考卷 · 考后讲评整理</span>
-    </div>
-  </div>
-  <div class="hr"></div>
-
-  <div class="qz"><span class="lb">2026 · 单选 第 9 题</span><b>2 分</b>　A1:C3 区域各单元格的值均为 1，公式 <code>=SUM(A1:B3,B1:C3)</code> 的结果是（　）<br>
-  A. 6　B. 9　C. <b>12</b>　D. 3<br>
-  <span class="no">答案：<b>C</b>。<br>
-  A1:B3 是 3 行 2 列＝6 格；B1:C3 是 3 行 2 列＝6 格，合计 12。<b>B 列被两块区域重叠覆盖，SUM 不会自动去重，所以算了两次。</b><br>
-  <b>为什么不是 9？</b>9 是"整个 A1:C3 的格子数"，那是"以为会自动合并区域"的人会选的。<b>SUM 只按你给的区域一个个加，绝不替你去重。</b></span></div>
-
-  <div class="qz"><span class="lb">2026 · 单选 第 11 题</span><b>2 分</b>　<code>=YEAR(20500502)</code> 的结果是（　）<br>
-  A. 2050　B. 502　C. 2026　D. <b>#NUM!</b><br>
-  <span class="no">答案：<b>D</b>。参数不是合法日期，序列号超出 Excel 的日期上限，报数值范围错误。</span></div>
-
-  <div class="qz"><span class="lb">2026 · 单选 第 12 题</span><b>2 分</b>　<code>=A1=A2</code>（两者相等）的结果是（　）<br>
-  A. 0　B. 1　C. <b>TRUE</b>　D. 相等<br>
-  <span class="no">答案：<b>C</b>。比较运算只返回 TRUE/FALSE。</span></div>
-
-  <div class="okbox"><b>2026 这三道题在考什么？</b>不是"会不会用函数"，而是"<b>知不知道函数的边界</b>"：SUM 不去重、YEAR 只吃日期、比较只出逻辑值。<b>复习时每学一个函数，问自己一句"它什么情况下会出错"</b>——这正是 2026 的出题方式。</div>
 </section>
 
 <section class="mod" id="s7">
@@ -691,13 +625,11 @@ body.slim section.mod[data-tier="low"]{display:none}
 
 <nav class="lesson-pager" aria-label="课程翻页">
   <a class="pager-prev" href="ch3-l3.html"><span class="pager-k">← 上一课</span><span class="pager-t">第3课 Excel 基本操作与地址</span></a>
-  <div class="pager-mid"><span class="pager-pos">第三章 · 第4/6课</span><a href="map.html">课程地图</a><a href="#s0">本课目录</a></div>
+  <div class="pager-mid"><span class="pager-pos">第三章 · 第4/6课</span><a href="map.html">课程地图</a></div>
   <a class="pager-next" href="ch3-l5.html"><span class="pager-k">下一课 →</span><span class="pager-t">第5课 Excel 图表与数据清单</span></a>
 </nav>
 <footer>
-  <b>依据：</b>四川省教育厅《四川省普通高校专升本考试要求 · 计算机基础》"三、2. 电子表格（公式与函数）"所列 18 个函数；<br>
-  真题来源：2025 单选 13、填空 50；2026 单选 9、单选 11、单选 12。<br>
-  Ctrl+P 可打印
+  小野寺计算机基础手账 · 计算机基础复习讲义 · Ctrl+P 可打印
 </footer>
 
 </main>

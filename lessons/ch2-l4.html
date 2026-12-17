@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>第二章第4课 Windows 基本操作与常用工具 · 考点精简（2027 四川专升本）</title>
+<title>第二章第4课 Windows 基本操作与常用工具（2027 四川专升本）</title>
 <style>
 :root{
   --ink:#15212c; --ink2:#3b4b59; --muted:#6b7a88;
@@ -102,6 +102,7 @@ footer{text-align:center;color:var(--muted);font-size:12.5px;padding:28px 20px 5
 footer b{color:var(--ink2)}
 @media print{body{background:#fff;font-size:12.3px}.toc,.btnrow{display:none}.hero{padding:16px 0 10px}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
+.tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -193,84 +194,26 @@ body.slim section.mod[data-tier="low"]{display:none}
     <h1>Windows 基本操作与常用工具
       <span class="light">图标 ｜ 窗口 ｜ 菜单 ｜ 快捷键 ｜ 资源与任务管理 ｜ 文件与路径 ｜ 压缩与下载</span>
     </h1>
-    <p class="lead">考纲这一节用的是"<b>掌握</b>"，是第二章里唯一要求"会操作"的部分。而笔试只能考"操作→结果"：按了这个键会发生什么、这个文件删了能不能找回、这个通配符能匹配哪些文件。</p>
+    <p class="lead">本课整理 Windows 的窗口、菜单、快捷键、资源管理、文件管理与常用系统工具。</p>
 
-    <div class="syl">
-      <div class="syl-box">
-        <h3>考纲原文</h3>
-        <p class="q">二、3.（续）：<b>掌握</b> Windows 系统的基本使用方法：图标操作、窗口操作、菜单操作、鼠标与键盘操作；资源管理、任务管理、文件管理。<b>了解</b>压缩与解压缩、下载等常用工具软件。</p>
-      </div>
-      <div class="syl-box">
-        <h3>本课在卷面上值多少</h3>
-        <p class="q warn">2025：单选 2（不连续选择）、单选 3（活动窗口截图）、判断 28（回收站）；<b>2026：单选 4（Alt+F4）、单选 5（文件系统树形结构）</b>。合计 <b>6～8 分</b>，是第二章里最好拿的一段。</p>
-      </div>
-    </div>
+    
   </div>
 </header>
 
 <nav class="toc">
   <div class="wrap">
-    <a href="#lead">人话导学</a>
-    <a href="#s0">考 / 不考</a>
     <a href="#s1">① 图标与窗口</a>
     <a href="#s2">② 菜单与鼠标键盘</a>
-    <a href="#s3">③ 快捷键速查</a>
+    <a href="#s3">③ 快捷键速查表</a>
     <a href="#s4">④ 资源与任务管理</a>
     <a href="#s5">⑤ 文件管理</a>
-    <a href="#s6">2026 真题</a>
     <a href="#s7">易错清单</a>
     <a href="#s8">必背 19 条</a>
     <a href="#s9">自测 20 题</a>
-  
-    <button class="btn slimtoggle" type="button" onclick="var b=document.body;b.classList.toggle('slim');this.textContent=b.classList.contains('slim')?'显示全部':'只看必考';">只看必考</button>
   </div>
 </nav>
 
 <main class="wrap">
-<section class="mod" id="lead">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#0e6b8a,#1f6b4a)">读</div>
-    <div><h2>人话导学：先读懂，再背考点</h2>
-    <span class="tag">零基础先读这一节 · 考点只是给刚懂的东西起名字</span></div>
-  </div>
-  <div class="hr"></div>
-  <div class="chain"><span class="ck">软件/OS 是管家</span><span class="ar">→</span><span class="ck now">Windows 操作台</span><span class="ar">→</span><span class="ck">媒体数字化</span></div>
-  <p class="leadq">管家每天帮你干的事（开窗口、存文件、复制粘贴），考试怎么考？</p>
-  <div class="leadbody">把 Windows 想成管家的“操作台”：窗口是它摊开的工单，文件是它保管的档案，资源管理器是档案柜目录。<br>本课不背菜单路径，只记“概念+快捷键+文件规则”：活动窗口只有一个、文件名不能含 \ / : * ? " &lt; &gt; |、通配符 * 和 ?、复制/剪切/粘贴快捷键。</div>
-  <div class="leadbridge">
-    <span class="lb1">承上：上一课说操作系统是大管家。</span>
-    <span class="lb2">启下：管家还要管“声音图像视频”，下一课讲数字媒体。</span>
-  </div>
-  <div class="leadhow">怎么读本课：① 读懂上面这段 → ② 默认展示全部内容，嫌长可点右上角“只看必考”收起 → ③ 做文末自测，全对就进下一课。</div>
-</section>
-
-
-<section class="mod" id="s0">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#1d3b52,#0e6b8a)">0</div>
-    <div>
-      <h2>本课考 / 不考</h2>
-      <span class="tag">"掌握"级别，但只考"操作→结果"</span>
-    </div>
-  </div>
-  <div class="hr"></div>
-  <table>
-    <tr><th style="width:74px">考频</th><th style="width:40%">内容</th><th>怎么处理</th></tr>
-    <tr><td class="c"><span class="f f3">★★★</span></td>
-      <td>快捷键（<b>Alt+F4、Alt+Tab、Ctrl+C/X/V、Shift+Delete、F2、Alt+PrintScreen</b>）· 连续/不连续选择（Shift / Ctrl）· 文件命名规则与非法字符 · <b>通配符 * 与 ?</b>· 删除与回收站（可还原、可设置容量）· 快捷方式与源文件的关系</td>
-      <td>必须记准，一点不能错</td></tr>
-    <tr><td class="c"><span class="f f2">★★</span></td>
-      <td>窗口的组成与活动窗口 · 文件夹的<b>树形结构</b>· 任务管理器的作用 · 文件属性（只读/隐藏）· 扩展名与文件类型</td>
-      <td>能判断、能解释</td></tr>
-    <tr><td class="c"><span class="f f1">★</span></td>
-      <td>压缩与解压缩工具的作用 · 下载工具 · 控制面板的作用</td>
-      <td>认得用途即可</td></tr>
-    <tr><td class="c"><span class="f f0">✂</span></td>
-      <td class="cut">具体菜单层级（"文件→属性→自定义"这种路径）· 各版本 Windows 的界面差异 · 注册表项细节</td>
-      <td class="cut">笔试不考界面位置</td></tr>
-  </table>
-  <div class="tip"><b>一句话定策略：</b>这一课要背的是<b>"键—动作—结果"三列表</b>，不是界面截图。凡题目问"在哪个菜单里"，基本可以跳过；凡问"按这个键会怎样"，必须答得出。</div>
-</section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -336,19 +279,39 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <div class="tip"><b>菜单里的符号（今年真题点）：</b><b>灰色</b>＝当前状态不可用；<b>后面带"…"</b>＝会弹出对话框；<b>右侧黑色三角</b>＝还有<b>下级子菜单（级联菜单）</b>；<b>向下箭头</b>＝菜单未完全展开；<b>右侧"功能键＋字母"</b>＝快捷键（热键）。<br><b>鼠标基本操作只有 5 种：</b>指向、单击、双击、右击、拖动——<b>没有"三击"</b>。键盘分<b>五个区：</b>主键盘区、功能键区、光标控制区、小键盘区、指示灯区；<b>Num Lock</b> 灯灭时小键盘当光标键用；<b>Ctrl＋滚轮</b>可缩放图标视图。</div>
   
-<div class="tip"><b>对话框与窗口的区别：</b>对话框只有<b>关闭</b>按钮（没有最小化/最大化/还原），<b>不能调整边框大小</b>，只能拖标题栏移动，<b>没有菜单栏</b>。<br>
-  <b>控件：</b>复选框（可多选、可全不选）；单选框（同组互相排斥，<b>只能且必须选一个</b>）；下拉列表框；微调框（带上下箭头）；命令按钮：确定（保存并关闭）、取消（放弃并关闭）、应用（保存但不关闭）。<br>
-  <b>菜单四类：</b>开始菜单（开始按钮 / Windows 键 / <b>Ctrl+Esc</b>）；控制菜单（单击左上角图标 / 右键标题栏 / <b>Alt+空格</b>）；命令菜单（菜单栏）；快捷菜单（右键对象 / <b>Shift+F10</b>）。<br>
-  <b>菜单标记：</b>灰色＝当前不可用；带对勾＝复选命令（可多选）；带右三角＝有下级子菜单；带实心圆点＝单选（同组只能选一个）；带省略号＝点击后弹出对话框；单击菜单外任意空白区域可关闭菜单。<br>
-  <b>快捷方式：</b>只是指向原对象的链接，删除快捷方式<b>不影响原文件</b>，原文件删除后快捷方式失效；用 Alt 拖动 / Ctrl+Shift 拖动 / 右键拖动 / "发送到→桌面快捷方式" / 开始菜单拖拽均可创建。<br>
-  <b>窗口操作：</b>拖动<b>标题栏</b>移动；最小化后程序仍在后台运行；双击标题栏可最大化/向下还原；任务栏右键可<b>层叠、堆叠、并排</b>排列窗口；切换用 Alt+Tab（平面）/ Win+Tab（3D）；关闭用 Alt+F4 或关闭按钮。</div>
+<div class="tip tip-list"><b>对话框与窗口的区别</b><ul class="tipdots">
+      <li>对话框只有<b>关闭</b>按钮（没有最小化/最大化/还原），<b>不能调整边框大小</b>，只能拖标题栏移动，<b>没有菜单栏</b>。</li>
+      <li><b>控件：</b>复选框（可多选、可全不选）</li>
+      <li>单选框（同组互相排斥，<b>只能且必须选一个</b>）</li>
+      <li>下拉列表框</li>
+      <li>微调框（带上下箭头）</li>
+      <li>命令按钮：确定（保存并关闭）、取消（放弃并关闭）、应用（保存但不关闭）。</li>
+      <li><b>菜单四类：</b>开始菜单（开始按钮 / Windows 键 / <b>Ctrl+Esc</b>）</li>
+      <li>控制菜单（单击左上角图标 / 右键标题栏 / <b>Alt+空格</b>）</li>
+      <li>命令菜单（菜单栏）</li>
+      <li>快捷菜单（右键对象 / <b>Shift+F10</b>）。</li>
+      <li><b>菜单标记：</b>灰色＝当前不可用</li>
+      <li>带对勾＝复选命令（可多选）</li>
+      <li>带右三角＝有下级子菜单</li>
+      <li>带实心圆点＝单选（同组只能选一个）</li>
+      <li>带省略号＝点击后弹出对话框</li>
+      <li>单击菜单外任意空白区域可关闭菜单。</li>
+      <li><b>快捷方式：</b>只是指向原对象的链接，删除快捷方式<b>不影响原文件</b>，原文件删除后快捷方式失效</li>
+      <li>用 Alt 拖动 / Ctrl+Shift 拖动 / 右键拖动 / "发送到→桌面快捷方式" / 开始菜单拖拽均可创建。</li>
+      <li><b>窗口操作：</b>拖动<b>标题栏</b>移动</li>
+      <li>最小化后程序仍在后台运行</li>
+      <li>双击标题栏可最大化/向下还原</li>
+      <li>任务栏右键可<b>层叠、堆叠、并排</b>排列窗口</li>
+      <li>切换用 Alt+Tab（平面）/ Win+Tab（3D）</li>
+      <li>关闭用 Alt+F4 或关闭按钮。</li>
+    </ul></div>
   </section>
 
 <section class="mod" id="s3">
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#2b4a8b,#4a6bb0)">③</div>
     <div>
-      <h2>快捷键速查表（必背）</h2>
+      <h2>快捷键速查表</h2>
       <span class="tag"><span class="f f3">★★★</span>2025、2026 各考一道，全是这张表里的</span>
     </div>
   </div>
@@ -420,9 +383,16 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="tip"><b>记事本（Notepad）：</b>Windows 自带的<b>纯文本编辑器</b>，只能编辑文字、<b>不能设置格式</b>；默认扩展名是 <b>.txt</b>；体积小、启动快，常用来编辑源程序、配置文件或创建简单网页。<br>
   <b>对比：写字板</b>能设置字体、段落等格式（可存为 .rtf）。<b>“记事本只能处理纯文本、没有格式”是常考判断题。</b></div>
   
-<div class="tip"><b>任务管理器 / 控制面板 / 账户：</b>打开任务管理器：<b>Ctrl+Shift+Esc</b> 或 Ctrl+Alt+Delete 或右键任务栏；"应用程序"选项卡可对未响应程序"结束任务"。控制面板有三种查看方式（<b>类别</b>默认、大图标、小图标）与八大类别；<b>默认打印机</b>图标带对勾，可暂停或取消打印任务。<br>
-  <b>软件卸载：</b>绿色软件无需安装、直接删除文件即可；非绿色软件运行软件目录下 UN 开头的卸载程序，或在控制面板"程序和功能"中卸载。<br>
-  <b>用户账户：</b>管理员 <b>Administrator</b>（权限最高）；标准账户；来宾账户 <b>Guest</b>（权限最低，需管理员启用，无个人专属文件夹）。</div>
+<div class="tip tip-list"><b>任务管理器 / 控制面板 / 账户</b><ul class="tipdots">
+      <li>打开任务管理器：<b>Ctrl+Shift+Esc</b> 或 Ctrl+Alt+Delete 或右键任务栏</li>
+      <li>"应用程序"选项卡可对未响应程序"结束任务"。控制面板有三种查看方式（<b>类别</b>默认、大图标、小图标）与八大类别</li>
+      <li><b>默认打印机</b>图标带对勾，可暂停或取消打印任务。</li>
+      <li><b>软件卸载：</b>绿色软件无需安装、直接删除文件即可</li>
+      <li>非绿色软件运行软件目录下 UN 开头的卸载程序，或在控制面板"程序和功能"中卸载。</li>
+      <li><b>用户账户：</b>管理员 <b>Administrator</b>（权限最高）</li>
+      <li>标准账户</li>
+      <li>来宾账户 <b>Guest</b>（权限最低，需管理员启用，无个人专属文件夹）。</li>
+    </ul></div>
   </section>
 
 <section class="mod" id="s5">
@@ -458,33 +428,20 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <div class="tip"><b>三个"基本单位"按场景分（填空、单选）：</b>操作系统管理信息的单位＝<b>文件</b>；信息存储的基本单位＝<b>字节（B）</b>；磁盘读写的最小单位＝<b>扇区</b>。<br><b>格式的压缩属性：</b><b>BMP 无压缩</b>（体积最大）、<b>WAV 无压缩</b>（音质好、体积大）、<b>MP3 有损压缩</b>（体积小）、<b>JPEG 有损</b>（适合照片）、<b>GIF / PNG 无损</b>（GIF 支持动画、最多 256 色；PNG 支持透明）。<br>文件名禁用 <b>9 个半角字符</b>：\ / : * ? " &lt; &gt; |，<b>全角（中文）字符不受限制</b>。</div>
   
-<div class="tip"><b>文件命名与操作补漏：</b>文件名最多 <b>255 个 ASCII 字符</b>（全汉字最多 127 个）；禁用字符：<b>\ / : * ? " &lt; &gt; |</b>；有多个点号时以<b>最后一个点</b>分隔主文件名和扩展名；英文字母<b>不区分大小写</b>；同一文件夹不能有同名文件。<br>
-  <b>剪贴板在内存（RAM）</b>中，断电信息丢失；<b>回收站只在硬盘</b>上开辟，U 盘/网络删除的文件不入回收站、直接清除；Shift+Delete 永久删除；复制可多次粘贴，剪切只能粘贴一次。<b>拖动规则：</b>同一磁盘左键拖动＝移动、不同磁盘左键拖动＝复制；同盘复制按 Ctrl 拖、异盘移动按 Shift 拖。选择：<b>Shift 连续、Ctrl 不连续</b>，单击空白取消全部，Ctrl 点已选可取消单个。只读属性不能改内容，但可删除、移动；<b>共享是文件夹独有属性</b>。显示隐藏文件：组织→文件夹和搜索选项→查看→显示隐藏文件、文件夹和驱动器。</div>
+<div class="tip tip-list"><b>文件命名与操作补漏</b><ul class="tipdots">
+      <li>文件名最多 <b>255 个 ASCII 字符</b>（全汉字最多 127 个）</li>
+      <li>禁用字符：<b>\ / : * ? " &lt; &gt; |</b></li>
+      <li>有多个点号时以<b>最后一个点</b>分隔主文件名和扩展名</li>
+      <li>英文字母<b>不区分大小写</b></li>
+      <li>同一文件夹不能有同名文件。</li>
+      <li><b>剪贴板在内存（RAM）</b>中，断电信息丢失</li>
+      <li><b>回收站只在硬盘</b>上开辟，U 盘/网络删除的文件不入回收站、直接清除</li>
+      <li>Shift+Delete 永久删除</li>
+      <li>复制可多次粘贴，剪切只能粘贴一次。<b>拖动规则：</b>同一磁盘左键拖动＝移动、不同磁盘左键拖动＝复制</li>
+      <li>同盘复制按 Ctrl 拖、异盘移动按 Shift 拖。选择：<b>Shift 连续、Ctrl 不连续</b>，单击空白取消全部，Ctrl 点已选可取消单个。只读属性不能改内容，但可删除、移动</li>
+      <li><b>共享是文件夹独有属性</b>。显示隐藏文件：组织→文件夹和搜索选项→查看→显示隐藏文件、文件夹和驱动器。</li>
+    </ul></div>
   </section>
-
-<section class="mod" id="s6">
-  <div class="mod-h">
-    <div class="mod-no" style="background:linear-gradient(135deg,#6b4a7a,#8f6aa4)">26</div>
-    <div>
-      <h2>2026 年真题（本课部分）</h2>
-      <span class="tag">2026 年 4 月 16 日实考卷 · 考后讲评整理</span>
-    </div>
-  </div>
-  <div class="hr"></div>
-
-  <div class="qz"><span class="lb">2026 · 单选 第 4 题</span><b>2 分</b>　直接关闭当前活动窗口的快捷键是（　）<br>
-  A. Ctrl + Alt + Delete　B. Alt + Tab　C. Alt + F4　D. Ctrl + F4<br>
-  <span class="no">答案：<b>C</b>。<br>
-  三个干扰项各管一件事：<b>Ctrl+Alt+Delete</b> 打开安全界面（可进任务管理器）；<b>Alt+Tab</b> 切换窗口；<b>Ctrl+F4</b> 关闭当前<b>文档/子窗口</b>，不退出程序。<br>
-  <b>一句话区分：Alt+F4 关"整个程序"，Ctrl+F4 关"程序里的一个窗口"。</b></span></div>
-
-  <div class="qz"><span class="lb">2026 · 单选 第 5 题</span><b>2 分</b>　Windows 中文件系统的组织结构是（　）<br>
-  A. 网状结构　B. 树形结构　C. 线性结构　D. 环状结构<br>
-  <span class="no">答案：<b>B</b>。<br>
-  判断依据：一个文件<b>只能属于一个文件夹</b>，一个文件夹可以有<b>多个子文件夹</b>——一对多的单向关系，就是<b>树</b>。资源管理器的左侧导航窗格就是这棵"倒置的树"。</span></div>
-
-  <div class="okbox"><b>2026 在本课给出的信号：</b>两道题都落在"最基础的常识"上——一个快捷键、一个结构名。这类题不需要推理，只需要<b>没漏背</b>。所以本课的快捷键表和"树形结构"这四个字，必须做到看题即答。</div>
-</section>
 
 <section class="mod" id="s7">
   <div class="mod-h">
@@ -603,13 +560,11 @@ body.slim section.mod[data-tier="low"]{display:none}
 
 <nav class="lesson-pager" aria-label="课程翻页">
   <a class="pager-prev" href="ch2-l3.html"><span class="pager-k">← 上一课</span><span class="pager-t">第3课 软件与操作系统</span></a>
-  <div class="pager-mid"><span class="pager-pos">第二章 · 第4/5课</span><a href="map.html">课程地图</a><a href="#s0">本课目录</a></div>
+  <div class="pager-mid"><span class="pager-pos">第二章 · 第4/5课</span><a href="map.html">课程地图</a></div>
   <a class="pager-next" href="ch2-l5.html"><span class="pager-k">下一课 →</span><span class="pager-t">第5课 数字媒体技术</span></a>
 </nav>
 <footer>
-  <b>依据：</b>四川省教育厅《四川省普通高校专升本考试要求 · 计算机基础》"二、3. 计算机软件系统（Windows 基本使用）"；<br>
-  真题来源：2025 年单选 2、单选 3、判断 28；2026 年单选 4、单选 5。<br>
-  Ctrl+P 可打印
+  小野寺计算机基础手账 · 计算机基础复习讲义 · Ctrl+P 可打印
 </footer>
 
 </main>
