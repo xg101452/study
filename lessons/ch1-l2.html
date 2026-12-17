@@ -121,10 +121,11 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
-.sec-core{margin:0 0 13px;padding:10px 14px;font-size:14.6px;line-height:1.85;color:#20303d;background:#f7fbfc;border-left:4px solid #0e6b8a;border-radius:0 9px 9px 0}
-.sec-core b{color:#0b5a75}
+.kb-cell{background:#f7fbfc!important;border-top:1px dashed #cfe1e8!important;color:#20303d;line-height:1.8}
+.kb-cell b{color:#0b5a75}
+.kb-lb{display:inline-block;font-size:11px;font-weight:700;color:#0b5a75;background:#e3f0f5;border-radius:4px;padding:1px 6px;margin-right:7px;vertical-align:1px;white-space:nowrap}
+.kb-plain{margin:10px 0 0;padding:9px 12px;font-size:14px;line-height:1.8;color:#20303d;background:#f7fbfc;border-radius:8px}
 .sec-next{margin-top:14px;padding-top:9px;border-top:1px dashed #e3d7d2;font-size:12.9px;line-height:1.7;color:#8a5a00}
-.sec-next b{color:#8a5a00}
 
 </style>
 <style id="design-refresh-20261123-lessons">
@@ -252,8 +253,6 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">数制＝一组固定数码＋统一进位规则。三要素：<b>数码</b>（用哪些数字）、<b>基数</b>（数码个数）、<b>位权</b>（某一位代表的权值）。二进制基数 2，逢二进一。</p>
-
   <ul class="tree">
     <li>
       <div class="n l1 b1">数制</div>
@@ -270,6 +269,10 @@ body.slim section.mod[data-tier="low"]{display:none}
   </ul>
 
   
+<div class="kb-plain"><span class="kb-lb">定义</span>十进制 325 = 3×100 + 2×10 + 5×1。这里的 100、10、1 就是"位权"，分别是 10<sup>2</sup>、10<sup>1</sup>、10<sup>0</sup>。<br>
+  二进制 1011 = 1×8 + 0×4 + 1×2 + 1×1，位权是 2<sup>3</sup>、2<sup>2</sup>、2<sup>1</sup>、2<sup>0</sup>。<br>
+  <b>所以"按权展开"＝每一位乘上它的位权再相加</b>，这就是所有进制转十进制的唯一方法，不用背新东西。</div>
+
 
   <table style="margin-top:12px">
     <tr><th style="width:78px">进制</th><th style="width:70px">基数</th><th style="width:190px">数码</th><th>后缀写法</th></tr>
@@ -277,7 +280,14 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td class="c">八进制</td><td class="c">8</td><td>0 ~ 7</td><td><b>O</b>（也写 Q），如 354O</td></tr>
     <tr><td class="c">十进制</td><td class="c">10</td><td>0 ~ 9</td><td><b>D</b>，可省略，如 236D</td></tr>
     <tr><td class="c">十六进制</td><td class="c">16</td><td>0 ~ 9、<b>A ~ F</b>（A=10，B=11，C=12，D=13，E=14，F=15）</td><td><b>H</b>，如 EAH</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>三个易错：</b><br>
+  ① 八进制里<b>不会出现 8、9</b>，十六进制里<b>不会出现 G</b>——题目写成"578O""12G"就一定是错的；<br>
+  ② 判断"十六进制数 A 表示 10"—— <b>对</b>；<br>
+  ③ "基数就是数制的位数"—— 错，基数指<b>数码的个数</b>，不是"位数"。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>进位计数制 vs 非进位计数制（"理解数制"的常考边界）：</b><br><b>进位计数制</b>——同一个数码放在不同位置表示不同的值，<b>逢基数进一</b>；二进制、八进制、十进制、十六进制都属于这一类。<br><b>非进位计数制</b>——数码表示的值<b>不随位置改变</b>，典型代表是<b>罗马数字</b>（Ⅳ 无论写在哪都是 4）。问"下列属于非进位计数制的是"，答案选罗马数字。</td></tr>
+</table>
   <p class="tbl-note">也可写成括号加下标：<b>(1011)<sub>2</sub></b>。考试两种写法都出现过，认得出就行。</p>
 
   <div class="sec-next"><b>往下走：</b>有了基数与位权，任何进制的数都能换算成同一个十进制值。</div>
@@ -294,8 +304,6 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">二、八、十、十六进制只是<b>符号个数和进位规则不同</b>；计算机采用二进制，是因为器件易实现<b>两种稳定状态</b>、运算规则简单、便于逻辑运算、抗干扰强。</p>
-
   <table>
     <tr><th>十进制</th><th class="c">0</th><th class="c">1</th><th class="c">2</th><th class="c">3</th><th class="c">4</th><th class="c">5</th><th class="c">6</th><th class="c">7</th></tr>
     <tr><td>二进制</td><td class="c">0000</td><td class="c">0001</td><td class="c">0010</td><td class="c">0011</td><td class="c">0100</td><td class="c">0101</td><td class="c">0110</td><td class="c">0111</td></tr>
@@ -311,7 +319,11 @@ body.slim section.mod[data-tier="low"]{display:none}
   <table style="margin-top:12px">
     <tr><th>2 的幂</th><th class="c">2<sup>0</sup></th><th class="c">2<sup>1</sup></th><th class="c">2<sup>2</sup></th><th class="c">2<sup>3</sup></th><th class="c">2<sup>4</sup></th><th class="c">2<sup>5</sup></th><th class="c">2<sup>6</sup></th><th class="c">2<sup>7</sup></th><th class="c">2<sup>8</sup></th><th class="c">2<sup>9</sup></th><th class="c">2<sup>10</sup></th></tr>
     <tr><td>值</td><td class="c">1</td><td class="c">2</td><td class="c">4</td><td class="c">8</td><td class="c">16</td><td class="c">32</td><td class="c">64</td><td class="c">128</td><td class="c">256</td><td class="c">512</td><td class="c">1024</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>记到 2<sup>10</sup>=1024 就够用。</b>十进制转二进制时，用"<b>从大到小减</b>"最快：比如 230，先看 128（2<sup>7</sup>）能减 → 230−128=102；64 能减 → 38；32 能减 → 6；4 能减 → 2；2 能减 → 0。对应位为 11100110。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>进制的四种标识法：</b>① 文字说明（如"八进制数 56"）；② 数字下标 (35)<sub>10</sub>；③ <b>后缀字母</b>：<b>B</b> 二进制、<b>O</b> 八进制、<b>D</b> 十进制、<b>H</b> 十六进制；④ 不标注时默认是<b>十进制</b>。R 进制的最大数码为 <b>R−1</b>。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>接下来用这些规则做转换：二↔八按 3 位一组，二↔十六按 4 位一组。</div>
 </section>
@@ -327,18 +339,21 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">计算机采用<b>二进制</b>的四条原因：①电路易实现<b>两种稳定状态</b>（通/断对应 1/0）；②运算规则简单（加法仅 4 条）；③适合表示和实现<b>逻辑运算</b>（真/假）；④抗干扰能力强、可靠性高。</p>
-
   <table>
     <tr><th style="width:56px">#</th><th style="width:150px">理由</th><th>一句解释</th></tr>
     <tr><td class="c">1</td><td><b>易于物理实现</b></td><td>电子器件很容易做出"通/断""高/低"两种稳定状态，正好对应 1 和 0；要做十种稳定状态就难得多</td></tr>
     <tr><td class="c">2</td><td><b>运算规则简单</b></td><td>二进制只有 0、1，加减乘除的规则表极短，硬件电路可以做得非常简单</td></tr>
     <tr><td class="c">3</td><td><b>便于逻辑运算</b></td><td>0 和 1 可以直接对应逻辑"假/真"，与、或、非运算可以和算术运算共用电路</td></tr>
     <tr><td class="c">4</td><td><b>可靠性高、抗干扰强</b></td><td>只有两个状态，判别时不容易因微小偏差出错</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>简答模板（4 分）：</b>计算机内部采用二进制，主要原因是：①二进制只有 0、1 两个数码，易于用电子器件的两种稳定状态实现；②运算规则简单，硬件实现容易；③便于表示和实现逻辑运算；④抗干扰能力强，可靠性高。</td></tr>
 
-  <div class="sec-next"><b>往下走：</b>懂了为什么用二进制，接着掌握不同进制之间怎么转换。</div>
-</section>
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>计算机采用二进制的四条原因（简答常考）：</b>① <b>易于表示、技术实现简单</b>（电路只有通/断两种状态，对应 1/0）；② <b>运算简单</b>（加法仅 4 条规则）；③ <b>适于逻辑运算</b>（真/假对应 1/0）；④ <b>可靠性高</b>（只有两种状态，出错少）。</td></tr>
+</table>
+  
+
+
+  </section>
 
 <!-- ============ S4 转换 ============ -->
 <section class="mod" id="s4">
@@ -351,13 +366,13 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">其他进制→十进制：<b>按权展开求和</b>；十进制→其他进制：整数<b>除基取余、逆序读</b>；二进制↔八/十六进制：<b>3 位/4 位一组</b>。</p>
-
   <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:10px 0 8px;padding-left:11px;border-left:4px solid var(--c4)">规则一　其他进制 → 十进制：按权展开求和</h3>
   <div class="flow">(1011)₂  = 1×2³ + 0×2² + 1×2¹ + 1×2⁰ = 8 + 0 + 2 + 1 = 11
 (354)₈   = 3×8² + 5×8¹ + 4×8⁰ = 192 + 40 + 4 = 236
 (EA)₁₆   = 14×16¹ + 10×16⁰ = 224 + 10 = 234</div>
   
+<div class="kb-plain"><span class="kb-lb">易错</span><b>唯一失分点：</b>十六进制的字母<b>必须先换成数字</b>（E→14，A→10）再乘。直接写 "E×16" 是算不出来的，也是阅卷时最常见的错误。</div>
+
 
   <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid var(--c4)">规则二　十进制 → 其他进制：整数除基取余（倒序）· 小数乘基取整（正序）</h3>
   <div class="flow">【例】236 → 二进制
@@ -376,6 +391,10 @@ body.slim section.mod[data-tier="low"]{display:none}
 0.5   × 2 = 1.0   → 取 1   │  余 0，结束
 结果：(0.625)₁₀ = (0.101)₂</div>
   
+<div class="kb-plain"><span class="kb-lb">定义</span>整数部分：第一次除出来的余数是<b>最低位</b>（因为它是"最后剩下的一点零头"），所以要从后往前读。<br>
+  小数部分：第一次乘出来的整数是<b>最高位</b>（因为它代表 2<sup>−1</sup>＝0.5），所以正着读。<br>
+  这两条方向相反，是这一课最容易记混的地方 —— 记法：<b>整数倒着读，小数顺着读</b>。</div>
+
 
   <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid var(--c4)">规则三　二 ↔ 八 / 十六：分组，以小数点为界</h3>
   <table>
@@ -385,7 +404,25 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>二 → 十六</td><td class="c"><b>4 位一组</b></td><td>同上，4 位一组，其余相同</td></tr>
     <tr><td>十六 → 二</td><td class="c"><b>1 位拆 4 位</b></td><td>E → 1110，A → 1010</td></tr>
     <tr><td><b>八 ↔ 十六</b></td><td class="c">—</td><td><b>必须借二进制中转</b>：八 → 二 → 十六</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>为什么刚好 3 位和 4 位？</b>因为 2<sup>3</sup>=8、2<sup>4</sup>=16 —— 三/四位的二进制刚好能表示 0~7 和 0~15，不多不少。记住这句，就不用强记"3 位是八、4 位是十六"。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2025 · 简答 58（5 分）</b>　在三个无符号数 (11100110)<sub>2</sub>、(354)<sub>8</sub>、(EA)<sub>16</sub> 中哪个数字最大？请分别写出转为十进制的过程和结果。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span>(11100110)<sub>2</sub> = 1×2<sup>7</sup>+1×2<sup>6</sup>+1×2<sup>5</sup>+0×2<sup>4</sup>+0×2<sup>3</sup>+1×2<sup>2</sup>+1×2<sup>1</sup>+0 = 128+64+32+4+2 = <b>230</b><br>
+  (354)<sub>8</sub> = 3×8<sup>2</sup>+5×8<sup>1</sup>+4×8<sup>0</sup> = 192+40+4 = <b>236</b><br>
+  (EA)<sub>16</sub> = 14×16<sup>1</sup>+10×16<sup>0</sup> = 224+10 = <b>234</b><br>
+  因为 236 &gt; 234 &gt; 230，所以 <b>(354)<sub>8</sub> 最大</b>。<br>
+  <span class="no">评分：三个换算各 1 分，比较结论 2 分。只写"354最大"不写过程，通常只给 1～2 分。</span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>分组后的速算（不必按权展开）：</b>3 位二进制从左到右永远是 <b>4-2-1</b>，4 位是 <b>8-4-2-1</b>；某位是 1 就加上对应数，是 0 就跳过。例：<b>1011</b> → 8+0+2+1 = <b>11</b>；<b>110</b> → 4+2+0 = <b>6</b>；<b>1010 1001</b> 按 3 位分组 → 010 | 101 | 001 → 2、5、1 → <b>251</b>（八进制）。<br><b>补零方向别搞反：</b>整数部分在<b>最左边</b>补 0，小数部分在<b>最右边</b>补 0。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>为什么刚好 3 位、4 位：</b>N 位二进制一共有 <b>2<sup>N</sup></b> 种组合（每一位 0/1 两种，按乘法原理连乘），所以 3 位正好 8 种，对应 1 位八进制；4 位正好 16 种，对应 1 位十六进制。这条结论同时也是"16 位无符号数有 2<sup>16</sup> 个"的来源。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>小数转换的终止条件：</b>乘基取整要一直乘到<b>小数部分为 0</b>；如果乘不到 0（如 0.1、0.6 转二进制是无限循环），题目一定会写"保留 n 位小数"，<b>按给定精度截断</b>，不要自己四舍五入。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>转换补漏：</b>① <b>小数点移位</b>：非 0 的 R 进制数，小数点<b>右移 n 位</b>，数值变为原数的 <b>R<sup>n</sup></b> 倍；<b>左移 n 位</b>，数值变为原数的 <b>1/R<sup>n</sup></b>。② 十进制小数转二进制可能<b>无限循环</b>（如 0.2），题目未给精度要求时<b>保留两位小数</b>即可。③ <b>未知进制等式</b>：设进制为 R，把等式两边按权展开成关于 R 的一元一次方程求解；也可先按十进制算一次，比较题干结果大小：结果比十进制大→进制小于 10，反之大于 10。</td></tr>
+</table>
 
   <div class="flow">【例】八进制 354 → 十六进制
 ① 拆成二进制：  3→011   5→101   4→100      得 011 101 100
@@ -408,15 +445,20 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">四则运算按“<b>逢二进一、借一当二</b>”；逻辑运算（与、或、非、异或）是<b>逐位进行、不进位</b>：与＝全 1 才 1，或＝有 1 就 1，异或＝不同为 1。</p>
-
   <table>
     <tr><th style="width:80px">运算</th><th>规则</th><th style="width:190px">例子</th></tr>
     <tr><td><b>加法</b></td><td>逢二进一：0+0=0，0+1=1，1+0=1，<b>1+1=10</b>（本位 0，向高位进 1）</td><td>1011 + 1101 = <b>11000</b>（11+13=24）</td></tr>
     <tr><td><b>减法</b></td><td>借一当二：0−0=0，1−0=1，1−1=0，<b>0−1=1</b>（向高位借 1，本位得 "2−1"）</td><td>10100100 − 10011001 = <b>00001011</b>（164−153=11）</td></tr>
     <tr><td>乘法</td><td>与十进制相同，只是只有 0、1，乘 1 保留、乘 0 得 0</td><td>101 × 11 = <b>1111</b>（5×3=15）</td></tr>
     <tr><td>除法</td><td>与十进制竖式相同，只是商只能是 0 或 1</td><td>110 ÷ 10 = <b>11</b>（6÷2=3）</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2025 · 填空 54（3 分）</b>　无符号数 (10100100)<sub>2</sub> − (10011001)<sub>2</sub> 的结果转十进制为 ______。<span class="no">答案：11</span><br>
+  <span style="color:#6b7a88">两种算法都能拿分：①先各自转十进制 164−153=11；②直接二进制相减得 00001011，再转十进制得 11。<b>稳妥做法是先转十进制</b>，不容易在借位处出错。</span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>一个省时间的技巧：</b>填空题只要求最后结果，不要求过程。所以遇到二进制加减，可以<b>先心算成十进制、算完再换回去</b>，比逐位借位快且不容易错。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>同一节还有逻辑运算：</b>它和四则运算不是一回事——<b>按位对齐、逐位判断，不产生进位或借位</b>。2026 年判断第 22 题就只考了一条"与运算"。</td></tr>
+</table>
 
   
 
@@ -430,7 +472,13 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>或</b>（OR，|）</td><td><b>有 1 就得 1</b>，只有两位全是 0 才得 0</td><td>1101 | 1001 = <b>1101</b></td></tr>
     <tr><td><b>异或</b>（XOR，^）</td><td><b>相同得 0，不同得 1</b></td><td>1101 ^ 1001 = <b>0100</b></td></tr>
     <tr><td><b>非</b>（NOT，~）</td><td><b>逐位取反</b>：0 变 1，1 变 0</td><td>~1010 = <b>0101</b>（按 4 位看）</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>四句口诀：</b>与——<b>全 1 才 1</b>；或——<b>有 1 就 1</b>；异或——<b>不同才 1</b>；非——<b>逐位反过来</b>。做题时先把两个数上下对齐，再一位一位写结果，不要当成十进制相加。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>1 分</b>　二进制数 1101 与二进制数 1001 做与运算的结果为 1001。<br>
+  <span class="no">答案：<b>对</b>。按位与：<b>1101 &amp; 1001 = 1001</b>。从右往左看：1&amp;1=1、0&amp;0=0、1&amp;0=0、1&amp;1=1，所以结果是 1001。<br>
+  这题不需要转十进制；把"与＝全 1 才 1"套到每一位即可。若把"与"误当成加法，会得到 10110，正好掉进陷阱。</span></td></tr>
+</table>
 
   
 

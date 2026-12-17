@@ -104,12 +104,11 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
-.sec-core{margin:0 0 13px;padding:10px 14px;font-size:14.6px;line-height:1.85;color:#20303d;background:#f7fbfc;border-left:4px solid #0e6b8a;border-radius:0 9px 9px 0}
-.sec-core b{color:#0b5a75}
+.kb-cell{background:#f7fbfc!important;border-top:1px dashed #cfe1e8!important;color:#20303d;line-height:1.8}
+.kb-cell b{color:#0b5a75}
+.kb-lb{display:inline-block;font-size:11px;font-weight:700;color:#0b5a75;background:#e3f0f5;border-radius:4px;padding:1px 6px;margin-right:7px;vertical-align:1px;white-space:nowrap}
+.kb-plain{margin:10px 0 0;padding:9px 12px;font-size:14px;line-height:1.8;color:#20303d;background:#f7fbfc;border-radius:8px}
 .sec-next{margin-top:14px;padding-top:9px;border-top:1px dashed #e3d7d2;font-size:12.9px;line-height:1.7;color:#8a5a00}
-.sec-next b{color:#8a5a00}
-
-.sec-note{margin:10px 0 0;font-size:13px;line-height:1.75;color:#4b5c6a;background:none;border:0;padding:0}
 
 </style>
 <style id="design-refresh-20261123-lessons">
@@ -234,8 +233,6 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">硬件看<b>五大部件</b>：运算器、控制器、存储器、输入设备、输出设备；软件＝<b>程序＋数据＋文档</b>，分系统软件（OS、语言处理程序、DBMS 等）和应用软件（Office 等）。</p>
-
   <div class="flow">计算机系统
 ├── 硬件系统（看得见摸得着）
 │     ├── 主机：CPU（运算器 + 控制器）、内存、主板、总线、电源
@@ -250,7 +247,17 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>软件</b></td><td><b>程序 + 数据 + 文档</b>三者的集合（不是"程序"一项）</td><td>"软件就是程序" → <b>错</b></td></tr>
     <tr><td><b>系统软件</b></td><td>管理硬件、支持应用软件运行、<b>由厂商提供</b></td><td>操作系统、编译程序、数据库管理系统</td></tr>
     <tr><td><b>应用软件</b></td><td>为解决<b>某一具体问题</b>而开发</td><td>Word、Excel、浏览器、微信</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>两个高频错法：</b><br>
+  ① "软件就是程序"——错，软件 = <b>程序 + 数据 + 文档</b>；<br>
+  ② "系统软件是用户为解决某个问题开发的"——错，<b>系统软件由厂商提供，应用软件才是为用户的具体需求开发</b>。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">定义</span>硬件是"身体"，软件是"会做的事"。同一台电脑，装 Windows 能做办公，装 Linux 能做服务器——<b>身体一样，能力不同</b>。所以考纲说"计算机系统 = 硬件 + 软件"，强调的就是"缺一个都不算完整系统"。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>三个词对齐（判断、填空都从这里出）：</b>运算器＋控制器＝<b>CPU</b>；输入设备＋输出设备统称 <b>I/O 设备</b>（I＝Input，O＝Output）；硬件是<b>物质基础</b>、软件是<b>灵魂</b>，只有硬件、没有任何软件的计算机叫<b>裸机</b>。<br><b>数据怎么走：</b>外部程序与数据 → 输入设备 → <b>内存</b> → CPU（运算＋控制）→ 内存 → 输出设备。<b>外存不在这个回路里</b>——外存中的程序必须<b>先调入内存</b>，CPU 才能执行。这也是填空题"内存 / 外存位置别写反"的由来。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>补充：</b>硬件系统分<b>主机</b>（CPU＋内存储器）与<b>外设</b>（外存储器、输入设备、输出设备）；<b>裸机</b>＝未安装任何软件的计算机，裸机不能直接运行。计算机人物：冯·诺依曼（现代计算机之父，提出存储程序和程序控制）、查尔斯·巴贝奇（通用计算机之父）、艾伦·图灵（计算机科学之父、人工智能之父）、约翰·阿塔那索夫（电子计算机之父）。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>软件中的程序和数据要被硬件自动执行，靠的是存储程序体系。</div>
 </section>
@@ -264,8 +271,6 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
-
-  <p class="sec-core"><b>采用二进制</b>、<b>存储程序控制</b>、由<b>五大部件</b>组成。程序和数据先存入存储器，计算机按地址自动取指执行，这是它能自动工作的根本原因。</p>
 
   <div class="flow">        输入设备
              ↓
@@ -293,7 +298,16 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>存储器</b></td><td>存放程序和数据</td><td>分<b>内存</b>（主存，CPU 可直接访问）与<b>外存</b>（辅存，需调入内存）</td></tr>
     <tr><td>输入设备</td><td>把外部信息送入计算机</td><td>键盘、鼠标、扫描仪、<b>触摸屏</b>（兼输入输出）</td></tr>
     <tr><td>输出设备</td><td>把结果送出给人或外部</td><td>显示器、打印机、绘图仪、音箱</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>一句话记忆：</b>冯·诺依曼 = <b>二进制 + 存储程序 + 五大部件</b>；其中"<b>存储程序控制</b>"是最本质的特征。<br>人物对照：<b>冯·诺依曼</b>＝现代计算机之父（1945 年提出 EDVAC 方案）；<b>图灵</b>＝计算机科学之父、人工智能之父（1936 年图灵机模型）。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>怎么答"冯·诺依曼体系结构的内容"这道简答（5 分）：</b><br>
+  ①计算机由运算器、控制器、存储器、输入设备、输出设备五大部件组成；②程序和数据以二进制形式表示；③程序和数据存放在存储器中，计算机按存储程序控制方式自动执行；④以<b>运算器为中心</b>改为以存储器为中心（现代改进）。四条按顺序写，不必展开。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>体系的适用边界：</b>现在绝大多数商用微机（台式机、笔记本、手机）<b>仍属冯·诺依曼体系</b>；只有<b>超导、量子、光子</b>等新型计算机才跳出这个体系，还处在科研阶段、<b>不在考试范围</b>。所以判断"现代计算机已不再采用冯·诺依曼体系"→<b>错</b>。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>易错：</b><b>ENIAC 不属于冯·诺依曼计算机</b>（采用十进制、没有存储程序）；<b>EDVAC</b> 是首款采用存储程序原理的冯·诺依曼计算机。<b>存储程序</b>有两层含义：①把程序和数据预先存入存储器；②计算机按程序设定顺序自动逐条执行。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>那指令长什么样、又是怎么一步步执行的？</div>
 </section>
@@ -308,14 +322,14 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core"><b>指令＝操作码＋地址码</b>（做什么＋数据在哪）；<b>程序＝有序指令序列</b>。指令周期：<b>取指令→分析指令→执行指令→写回结果</b>，由程序计数器 PC 指向下一条。</p>
-
   <table>
     <tr><th style="width:110px">概念</th><th>说明</th></tr>
     <tr><td><b>指令</b></td><td>计算机执行一个基本操作的命令。由<b>操作码</b>（做什么）+ <b>地址码</b>（对谁做、数据在哪）两部分组成</td></tr>
     <tr><td><b>程序</b></td><td>为完成某一任务而编写的<b>有序指令序列</b></td></tr>
     <tr><td><b>指令系统</b></td><td>一台计算机<b>全部指令</b>的集合，由硬件决定，是衡量计算机性能的重要标志</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>易错：</b>① 指令的<b>操作码</b>决定"做什么"，<b>地址码</b>决定"数据在哪"，两者不要对调；② 程序是"<b>有序</b>指令序列"，顺序不可乱，"一堆指令"不等于程序；③ 指令系统由<b>硬件</b>决定，不同 CPU 指令系统不同（所以程序不能随便跨平台直接跑）。</td></tr>
+</table>
 
   <div class="flow">指令执行的基本过程（一个指令周期）
 ① 取指令（Fetch）    —— 按程序计数器 PC 的地址，从内存取出指令送到指令寄存器
@@ -338,16 +352,18 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">总线是共享传输通道：<b>数据总线</b>传数据（宽度决定一次传几位）、<b>地址总线</b>传地址（宽度决定寻址空间）、<b>控制总线</b>传控制信号；分片内、系统、外总线。</p>
-
   
+<div class="kb-plain"><span class="kb-lb">定义</span>一堆部件要互相传数据，如果两两之间都拉一根线，线会多到不可收拾。所以约定一条<b>公共通道</b>，所有部件都挂上去、轮流用——这条公共通道就是总线。<b>它的本质是"共享的传输线路"</b>，不是某个零件。</div>
+
 
   <table style="margin-top:12px">
     <tr><th style="width:110px">类型</th><th>传什么</th><th style="width:38%">关键结论</th></tr>
     <tr><td><b>数据总线</b>（DB）</td><td>传送数据</td><td>根数（宽度）＝CPU <b>一次能同时传输的二进制位数</b>，决定字长</td></tr>
     <tr><td><b>地址总线</b>（AB）</td><td>传送地址</td><td>根数决定<b>可寻址的内存空间</b>（n 根 → 2<sup>n</sup> 个单元）</td></tr>
     <tr><td><b>控制总线</b>（CB）</td><td>传送控制信号、时序信号、状态信号</td><td>方向不固定，有单向也有双向</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>这三条合起来就是"系统总线"。</b>2025 年填空 46 问"系统总线分为______、地址总线和控制总线"，答案就是 <b>数据总线</b>——这 3 分几乎等于白送，前提是你知道"系统总线 = 三总线"。</td></tr>
+</table>
 
   
 
@@ -356,7 +372,17 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>内部总线</td><td>CPU 芯片内部</td><td>连接运算器、寄存器等，速度最快</td></tr>
     <tr><td><b>系统总线</b></td><td>主机内部</td><td>连接 CPU、内存、I/O 接口，就是上面那三条</td></tr>
     <tr><td>外部总线</td><td>主机与外部设备之间</td><td>如 USB、串口、并口</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2024 · 判断 3</b>　总线带宽是指总线在同一时刻能同时传输的二进制位数。<br>
+  <span class="no">→ <b>错</b>。"同时传输的二进制位数"是总线<b>宽度</b>；<b>带宽 = 宽度 × 总线频率</b>（单位 B/s），是"单位时间能传多少"。两个概念一宽一快，别混。</span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>三种总线的"方向"规律（判断常考）：</b><b>地址总线单向</b>——只由 CPU 向外发出地址；<b>数据总线、控制总线双向</b>。<br><b>地址位数 → 寻址空间：</b>n 根地址线 → 2<sup>n</sup> 个单元（按字节编址即 2<sup>n</sup> B）。<b>16 位 → 64 KB</b>，<b>20 位 → 1 MB</b>，<b>32 位 → 4 GB</b>；反过来问"内存 4 GB 需要多少根地址线"，答 <b>32 根</b>。<br><b>数据总线位数＝CPU 字长</b>；<b>带宽＝宽度×频率</b>（B/s），别把"宽度"说成"带宽"。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>层次名称有两套说法，别被绕住：</b><b>片内总线</b>（＝内部总线，CPU 芯片内部）· <b>系统总线</b>（主机内部，即数据/地址/控制三条）· <b>通信总线</b>（＝外部总线，主机与外设之间，如 USB）。题目写"片内总线"就是在说内部总线。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>总线补全：</b>按传输方式分<b>串行总线</b>（一条线路逐位传输）与<b>并行总线</b>（多条线路同时传多位）；<b>总线带宽＝工作频率 × 总线位宽 × 传输次数 ÷ 8</b>（位宽＝一次可同时传输的二进制位数）。<br>
+  <b>常见标准/接口：</b><b>PCI</b>（并行局部总线，32/64 位，<b>共享带宽</b>）；<b>PCI-E</b>（多通道<b>串行</b>总线，每设备<b>独享带宽</b>，当前主流）；<b>USB</b>（通用串行总线，支持热插拔）；<b>IEEE 1394</b>（高速串行，可供电，多用于多媒体设备）；<b>HDMI</b>（数字音视频同步传输）；<b>VGA</b>（15 针模拟视频接口）。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>各种线最终集成在一块电路板上，这就是主板与 BIOS。</div>
 </section>
@@ -371,13 +397,16 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core"><b>主板</b>是各部件的<b>连接枢纽</b>，不是运算部件；<b>BIOS</b> 固化在 <b>ROM</b> 中，开机先做自检和初始化；CMOS 存设置，断电靠电池维持。</p>
-
   <table>
     <tr><th style="width:120px">对象</th><th>是什么</th><th style="width:34%">考点</th></tr>
     <tr><td><b>系统主板</b><br>（主机板/母板）</td><td>主机箱内最大的一块电路板，是<b>各部件的连接枢纽</b>，上面有 CPU 插槽、内存插槽、芯片组、BIOS 芯片、I/O 接口和总线</td><td>"主板是连接各部件的<b>枢纽/平台</b>，不是运算部件"</td></tr>
     <tr><td><b>BIOS</b></td><td><b>基本输入输出系统</b>，一段固化在 <b>ROM</b> 中的程序，负责加电自检、初始化硬件、引导操作系统</td><td><b>它不是操作系统的一部分</b>，在操作系统之前运行</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2025 · 判断 23</b>　BIOS 是操作系统的一部分。<br>
+  <span class="no">→ <b>错</b>。BIOS 固化在主板的 ROM 里，负责上电自检和引导，<b>早于操作系统运行</b>；操作系统装在硬盘上，是另一个层次的东西。</span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>顺手记住这条链：</b>加电 → <b>BIOS 自检</b> → 引导程序 → 装入操作系统 → 操作系统接管硬件。所以 BIOS 坏了，机器连"开机"这一步都过不去，更谈不上进系统。</td></tr>
+</table>
 
   
 
@@ -388,7 +417,11 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><th style="width:80px">部件</th><th>位置与分工</th><th style="width:230px">考点</th></tr>
     <tr><td><b>北桥</b></td><td>离 CPU <b>更近</b>，连接 CPU、内存、显卡等<b>高速</b>部件</td><td>起<b>主导</b>作用；芯片组常以<b>北桥</b>命名</td></tr>
     <tr><td><b>南桥</b></td><td>离 CPU 较远，协调硬盘、USB 等<b>输入输出</b>设备的数据</td><td>"南桥管慢、管 I/O"</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>主板</b>又叫<b>母板、系统板</b>，是机箱内<b>最大的集成电路板</b>，由<b>芯片（芯片组、BIOS）＋插槽与接口</b>两部分组成，是各部件的连接枢纽。<b>常见接口：</b>USB（通用串行，接键鼠、U 盘，支持热插拔）· HDMI（高清音视频一线传，当前主流）· VGA（老式视频接口，已逐步淘汰）· 网口、音频口。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>主板别称：</b>主板又称<b>母板、系统板</b>，是微型计算机内部<b>最大的电路板</b>；板上的<b>芯片组</b>是核心部件，决定主板结构与可适配的 CPU，并统一管理 I/O 设备、减轻 CPU 负担。</td></tr>
+</table>
   
   
 
@@ -413,9 +446,11 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td class="c">6</td><td>地址总线决定一次能传多少位数据</td><td>地址总线决定<b>寻址空间</b>，数据总线决定一次传多少位</td></tr>
     <tr><td class="c">7</td><td>BIOS 是操作系统的一部分</td><td>BIOS 在 ROM 中，<b>早于</b>操作系统</td></tr>
     <tr><td class="c">8</td><td>指令的操作码说明数据在哪</td><td><b>操作码</b>说明做什么，<b>地址码</b>才是数据位置</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>本课再补三条边界：</b>① "现代计算机已不采用冯·诺依曼体系"→<b>错</b>（绝大多数商用机仍是）；② "主板芯片组以<b>南桥</b>命名"→<b>错</b>，以<b>北桥</b>命名；③ "地址总线可以双向传输"→<b>错</b>，地址总线<b>单向</b>，数据总线与控制总线才是双向。</td></tr>
+</table>
 
-  <div class="sec-note"><b>本课再补三条边界：</b>① "现代计算机已不采用冯·诺依曼体系"→<b>错</b>（绝大多数商用机仍是）；② "主板芯片组以<b>南桥</b>命名"→<b>错</b>，以<b>北桥</b>命名；③ "地址总线可以双向传输"→<b>错</b>，地址总线<b>单向</b>，数据总线与控制总线才是双向。</div>
+  
   </section>
 
 <section class="mod" id="s7">

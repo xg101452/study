@@ -103,10 +103,11 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
-.sec-core{margin:0 0 13px;padding:10px 14px;font-size:14.6px;line-height:1.85;color:#20303d;background:#f7fbfc;border-left:4px solid #0e6b8a;border-radius:0 9px 9px 0}
-.sec-core b{color:#0b5a75}
+.kb-cell{background:#f7fbfc!important;border-top:1px dashed #cfe1e8!important;color:#20303d;line-height:1.8}
+.kb-cell b{color:#0b5a75}
+.kb-lb{display:inline-block;font-size:11px;font-weight:700;color:#0b5a75;background:#e3f0f5;border-radius:4px;padding:1px 6px;margin-right:7px;vertical-align:1px;white-space:nowrap}
+.kb-plain{margin:10px 0 0;padding:9px 12px;font-size:14px;line-height:1.8;color:#20303d;background:#f7fbfc;border-radius:8px}
 .sec-next{margin-top:14px;padding-top:9px;border-top:1px dashed #e3d7d2;font-size:12.9px;line-height:1.7;color:#8a5a00}
-.sec-next b{color:#8a5a00}
 
 </style>
 <style id="design-refresh-20261123-lessons">
@@ -232,14 +233,15 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core"><b>人工管理</b>：不保存、不共享；<b>文件系统</b>：以文件长期保存，但冗余大、独立性差；<b>数据库系统</b>：由 DBMS 统一管理，共享、冗余小、独立性强。</p>
-
   <table>
     <tr><th style="width:130px">阶段</th><th style="width:110px">时间</th><th>特点</th></tr>
     <tr><td><b>人工管理</b></td><td>20 世纪 50 年代</td><td><b>没有专门的管理软件</b>；数据<b>不长期保存</b>；数据面向程序、<b>不能共享</b>；程序员自己管数据</td></tr>
     <tr><td><b>文件系统</b></td><td>20 世纪 60 年代</td><td>数据以<b>文件</b>形式长期保存，由<b>文件系统</b>管理；但<b>数据冗余大、共享性差、独立性差</b>（数据与程序仍有依赖）</td></tr>
     <tr><td><b>数据库系统</b></td><td>20 世纪 60 年代末至今</td><td><b>数据结构化</b>；<b>共享性高、冗余低</b>；<b>独立性高</b>；由 <b>DBMS 统一管理和控制</b></td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>一条趋势线：</b><b>无管理 → 文件管理 → 数据库管理</b>；<b>冗余从大变小、共享从无到有、独立性从差到好</b>。<br>
+  判断题常这么出：<b>"文件系统阶段数据已完全独立于程序"——错</b>（独立性差）。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>数据库系统里有一串必须分清的缩写：DB、DBMS、DBS。</div>
 </section>
@@ -254,8 +256,6 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">数据是描述事物的符号；记录＝二维表的<b>一行</b>，字段＝<b>一列</b>；<b>DB</b> 是数据库；<b>DBMS</b> 是管理数据库的<b>系统软件</b>；<b>DBS</b>＝数据库＋DBMS＋应用系统＋人员＋硬件。</p>
-
   <table>
     <tr><th style="width:150px">概念</th><th>定义</th></tr>
     <tr><td><b>数据</b></td><td>描述事物的<b>符号记录</b>，包括数字、文字、图形、图像、声音等</td></tr>
@@ -265,7 +265,18 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>数据库管理系统（DBMS）</b></td><td>位于用户与操作系统之间的<b>系统软件</b>，负责<b>定义、操纵、管理、维护</b>数据库</td></tr>
     <tr><td><b>数据库系统（DBS）</b></td><td><b>数据库 + DBMS + 应用程序 + 人员（含 DBA）</b></td></tr>
     <tr><td>数据库应用系统</td><td>面向具体业务、由数据库支持的软件系统（如教务系统、图书管理系统）</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2025 · 单选 5（2 分）</b>　下列软件中，不属于数据库管理系统的是（　）<br>
+  A. MySQL　B. SQL Server　C. <b>Chrome</b>　D. Access<br>
+  <span class="no">答案：<b>C</b>。<b>Chrome 是浏览器</b>，与数据库无关。<br>
+  <b>另外三个都是 DBMS：</b>MySQL（开源）、SQL Server（微软）、Access（Office 自带的小型桌面数据库）。<b>Oracle 也是</b>，一起记住。</span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>DBMS 的四大功能（简答可写）：</b>①<b>数据定义</b>（建表、建库）；②<b>数据操纵</b>（查询、插入、修改、删除）；③<b>数据库运行管理</b>（并发控制、安全性、完整性）；④<b>数据库的建立与维护</b>（备份、恢复、重组）。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>三个词别混：</b><b>DB 是"仓库"</b>（数据本身）；<b>DBMS 是"管理员"</b>（软件）；<b>DBS 是"整套系统"</b>（仓库＋管理员＋应用＋人）。<b>题目问"数据库系统由什么组成"，答的不是"数据+程序"，而是四项。</b></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>课程补充：</b>① <b>数据处理</b>：对数据的收集、存储、加工、传播等一系列活动的总和。② <b>DBMS 是数据库系统的核心</b>，它位于用户与操作系统之间的系统软件层，负责定义、操纵、管理、维护数据库。③ <b>云数据库</b>：部署在云端的数据库，数据存储在网络云端、不占用本地硬件空间，管理便捷、稳定可靠、性价比高（了解）。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>数据在数据库里按什么结构组织？靠数据模型。</div>
 </section>
@@ -280,16 +291,26 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">数据模型三要素：<b>数据结构、数据操作、完整性约束</b>；三种模型：<b>层次模型</b>（树形）、<b>网状模型</b>（节点可有多个父节点）、<b>关系模型</b>（二维表）。</p>
-
   
+<div class="kb-plain"><span class="kb-lb">真题</span><b>2025 · 判断 29</b>　数据模型通常由数据结构、数据操作和完整性约束三部分组成。<br>
+  <span class="no">→ <b>正确</b>。<b>三要素：数据结构（怎么组织）、数据操作（能做什么）、完整性约束（有什么规则）。</b>这句可以直接背。</span></div>
+
 
   <table style="margin-top:12px">
     <tr><th style="width:140px">模型</th><th style="width:150px">结构形态</th><th>特点</th></tr>
     <tr><td><b>层次模型</b></td><td><b>树形</b></td><td>有且仅有一个根节点，<b>一对多</b>；结构简单但不宜表示复杂联系</td></tr>
     <tr><td><b>网状模型</b></td><td><b>图（网状）</b></td><td>可以有多个根节点，<b>多对多</b>；联系灵活但结构复杂</td></tr>
     <tr><td><b>关系模型</b></td><td><b>二维表</b></td><td><b>用表格表示实体与联系</b>，概念单一、易理解、有严格数学基础；<b>当前主流</b></td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2025 · 单选 6（2 分）</b>　用二维表结构表示实体及实体间联系的数据模型称为（　）<br>
+  A. 层次模型　B. 网状模型　C. <b>关系模型</b>　D. 面向对象模型<br>
+  <span class="no">答案：<b>C</b>。<b>看到"二维表"三个字，直接选关系模型。</b>反过来，看到"树形"选层次，"网状/图"选网状。</span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>E-R 图（概念模型，用来设计数据库）：</b>三要素是<b>实体（矩形）、属性（椭圆）、联系（菱形）</b>。联系有三种：<b>一对一（1:1）、一对多（1:n）、多对多（m:n）</b>。<br>
+  例：<b>学生—选修—课程</b> 是<b>多对多</b>；<b>班级—学生</b> 是<b>一对多</b>；<b>人—身份证</b> 是<b>一对一</b>。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>联系类型怎么判断：</b>“一个班有多名学生、一名学生只在一个班” → <b>1:n</b>；“学生选课，一人选多门、一门被多人选” → <b>m:n</b>；“一人一张身份证” → <b>1:1</b>。<b>画图题顺序：先实体、再属性、后联系、最后标类型。</b></td></tr>
+</table>
 
   
 
@@ -308,7 +329,14 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>概念模型</b></td><td>把现实世界抽象成实体与联系，给设计人员和用户看</td><td><b>E-R 图</b></td></tr>
     <tr><td><b>逻辑模型</b></td><td>面向数据库实现的结构描述</td><td>层次、网状、<b>关系模型</b></td></tr>
     <tr><td><b>物理模型</b></td><td>数据在存储介质上<b>怎么存、怎么取</b></td><td>存储结构、索引</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>完整性约束（数据模型三要素之一）分三类：</b><br>
+  ① <b>实体完整性</b>：<b>主键不能为空、不能重复</b>；② <b>参照完整性</b>：<b>外键</b>的取值必须能在被参照表的主键中找到（或为空）；③ <b>用户定义完整性</b>：业务规则，如"性别只能是男/女""年龄 0～150"。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>层次 / 网状模型的判定条件：</b>① <b>层次模型</b>必须<b>同时满足</b>：有且仅有一个无父节点的根节点；其余每个节点有且仅有一个父节点（呈倒立的树）。② <b>网状模型</b>满足以下<b>任意一条</b>即可：允许有一个以上无父节点的节点；允许一个节点有多于一个父节点。<br>
+  <b>关系模型必须满足的四条规则：</b>同一列数据类型相同；行、列的顺序可以任意调换；每个单元格是不可再分的最小数据项（原子性）；任意两行不能完全相同。<br>
+  <b>说明：</b>关系一定是二维表，但<b>普通二维表不一定符合关系的要求</b>（比如存在完全相同的两行就不行）。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>关系模型是考试重点，先把术语对上号。</div>
 </section>
@@ -323,8 +351,6 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core"><b>关系</b>＝一张二维表；<b>元组</b>＝一行；<b>属性</b>＝一列；<b>主键</b>唯一标识一个元组，<b>不能重复、不能为空</b>；<b>外键</b>是本表属性、同时是另一表的主键，用于建立表间联系。</p>
-
   <table>
     <tr><th style="width:130px">术语</th><th>含义（对照表格）</th></tr>
     <tr><td><b>关系</b></td><td>一张<b>二维表</b></td></tr>
@@ -333,7 +359,12 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>主键</b>（主关键字）</td><td><b>唯一标识</b>一个元组的属性或属性组；<b>不能重复、不能为空</b></td></tr>
     <tr><td><b>外键</b>（外关键字）</td><td>本表中的某属性，是<b>另一张表的主键</b>，用于建立两表联系</td></tr>
     <tr><td>候选键</td><td>能唯一标识元组的属性组，选其中一个作主键</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2024 · 判断</b>　关系数据库中的主键只能由一个字段组成。<br>
+  <span class="no">→ <b>错误</b>。<b>主键可以由多个字段共同组成，称为"复合主键"</b>（如"学号+课程号"共同作为选课表的主键）。<b>只要这组字段合起来能唯一标识一行，就可以作主键。</b></span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>一句话对照记：</b><b>关系＝表、元组＝行、属性＝列、主键＝身份证号、外键＝指向别人的身份证号。</b></td></tr>
+</table>
 
   
 
@@ -360,14 +391,20 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core"><b>选择</b>：按条件挑<b>行</b>；<b>投影</b>：按指定列挑<b>列</b>；<b>连接</b>：把两张表按公共属性拼接。</p>
-
   <table>
     <tr><th style="width:120px">运算</th><th style="width:130px">作用对象</th><th>含义</th></tr>
     <tr><td><b>选择</b>（Selection）</td><td><b>行（元组）</b></td><td>按<b>条件筛选出满足条件的行</b>，相当于"挑记录"</td></tr>
     <tr><td><b>投影</b>（Projection）</td><td><b>列（属性）</b></td><td>按<b>指定列</b>取出数据，<b>去掉不需要的列</b>，相当于"挑字段"</td></tr>
     <tr><td><b>连接</b>（Join）</td><td><b>两张表</b></td><td>按<b>公共属性（连接条件）</b>把两张表<b>横向拼成一张</b></td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>口诀：</b><b>选择管行、投影管列、连接管两表。</b><br>
+  记不住就用英文：<b>Select 挑行（WHERE 条件）、Project 挑列（列清单）、Join 拼表</b>。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span>学生表（学号、姓名、性别、班级、成绩）<br>
+  · <b>"找出成绩大于 90 的学生"</b> → <b>选择</b>（筛行）<br>
+  · <b>"只列出学号和姓名两列"</b> → <b>投影</b>（去列）<br>
+  · <b>"把学生表和班级表按班级号拼起来"</b> → <b>连接</b>（拼表）</td></tr>
+</table>
 
   
 
@@ -380,7 +417,12 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>差</b></td><td>在 A 中但不在 B 中的记录</td><td>行减少、列不变</td></tr>
     <tr><td><b>笛卡尔积</b></td><td><b>列相加、行相乘</b>：R 的每条记录与 S 的每条记录逐一组合</td><td><b>M+N 列、i×j 行</b></td></tr>
     <tr><td><b>自然连接</b></td><td>在笛卡尔积基础上，取<b>公共属性等值</b>的记录，再去掉重复的公共列</td><td>列变少、只留匹配行</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>一句话分清：</b><b>选择</b>管<b>行</b>（挑记录）、<b>投影</b>管<b>列</b>（挑字段）、<b>连接</b>管<b>拼表</b>（按公共属性合并）。"只改元组个数、不改属性个数"的运算＝<b>交</b>（并、差也改行不改列）。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>运算前提与连接细分：</b>① 并、交、差运算要求两个关系的<b>关系模式完全相同</b>（列结构一致）；② <b>等值连接</b>：按指定的两列取值相等进行拼接，结果<b>不删除</b>重复同名列，列数＝两表列数之和；③ <b>自然连接</b>：是特殊的等值连接，自动按<b>同名属性</b>等值匹配，并<b>去掉重复的同名列</b>；④ 关系：<b>自然连接一定是等值连接，等值连接不一定是自然连接</b>。<br>
+  <b>判定技巧：</b>单表运算——行变少是选择、列变少是投影；两表运算——行数＝两表行数乘积是笛卡尔积，去掉重复同名列的是自然连接。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>这些运算落到实际数据库语言，就是 SQL。</div>
 </section>
@@ -394,8 +436,6 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
-
-  <p class="sec-core">SQL 查询骨架：<b>SELECT 列名 FROM 表名 WHERE 条件 ORDER BY 排序列 ASC/DESC</b>；常见 DBMS：Access、MySQL、SQL Server、Oracle、DB2、SQLite 等。</p>
 
   <div class="flow">SELECT  列名（投影：要哪些列）
 FROM    表名
@@ -411,7 +451,13 @@ SELECT 姓名 FROM 学生 WHERE 成绩 > 90;</div>
     <tr><td>DROP / ALTER</td><td>DDL</td><td>删除 / 修改表结构</td></tr>
     <tr><td><b>SELECT</b></td><td><b>DQL（查询）</b></td><td>检索数据</td></tr>
     <tr><td>INSERT / UPDATE / DELETE</td><td><b>DML（数据操纵）</b></td><td>插入 / 修改 / 删除记录</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2025 · 单选 7（2 分）</b>　SQL 语言中，用于建立数据库对象的语句是（　）<br>
+  <span class="no">答案：<b>CREATE</b>。<b>看到"建立/创建"，就是 CREATE；它属于 DDL（数据定义语言）。</b><br>
+  <b>同类区分：</b>SELECT 是查询、INSERT 是插入、DROP 是删除。<b>"建"字开头一律 CREATE。</b></span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>2026 还考了一道 SELECT 语句题</b>（给出表与语句，问查询结果/含义）。<b>做法：先看 SELECT 后面列了什么（列），再看 WHERE 限定了什么（行）</b>，然后对着表找答案。<b>不要凭感觉，一定按"列→行"顺序读。</b></td></tr>
+</table>
 
   
 
@@ -433,7 +479,35 @@ SELECT 姓名 FROM 学生 WHERE 成绩 > 90;</div>
     <tr><td><b>Oracle</b></td><td>甲骨文，<b>大型商用</b>，功能强、成本高</td></tr>
     <tr><td><b>MySQL</b></td><td><b>开源免费</b>，中小型网站最常用</td></tr>
     <tr><td><b>DB2</b></td><td>IBM 大型商用，企业核心业务</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>非关系型数据库（NoSQL）：</b>不用二维表组织数据，而采用<b>键值、文档、列族、图</b>等模型，适合<b>海量、高并发、结构不固定</b>的数据。代表：<b>Redis（键值）、MongoDB（文档）、HBase（列族）、Neo4j（图）</b>。<br>
+  <b>易错：</b>NoSQL 不是“没有 SQL”，也不是要取代关系型数据库——关系型数据库仍是主流，NoSQL 是补充。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>SQL＝结构化查询语言</b>，四类核心语句（增删改查）：<b>SELECT</b> 查询、<b>INSERT</b> 插入、<b>UPDATE</b> 更新、<b>DELETE</b> 删除。<br>
+  <b>DBA</b>＝数据库管理员，负责建库、授权、备份与性能维护；<b>DBS</b>＝数据库系统（数据库＋DBMS＋应用程序＋人）。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>Access 2010 基础（考纲"了解"）：</b>数据库文件默认扩展名 <b>.ACCDB</b>；六大对象——<b>表</b>（最基础，所有对象都依托表）、<b>查询</b>、<b>窗体</b>、<b>报表</b>、<b>宏</b>、<b>模块</b>。<br>
+  <b>常用字段属性：</b>字段大小、格式、<b>输入掩码</b>、标题、默认值、<b>有效性规则</b>与有效性文本、必须（是否允许空值）、索引（无/有重复/无重复）。主键字段必须<b>不重复且不为空</b>，自动编号字段可作主键。<br>
+  <b>表间关系：</b>数据库工具→关系→添加表→把主表关联字段拖到从表对应字段→勾选<b>实施参照完整性</b>；例如学生表与成绩表通过学号建立<b>一对多</b>关系。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>Access 查询与 SQL</b><ul class="tipdots">
+      <li>① 查询分为<b>选择查询</b>（单表/多表）和<b>操作查询</b>（更新查询、生成表查询、追加查询、删除查询）</li>
+      <li>② SQL 大小写不敏感，约定关键词大写</li>
+      <li>③ DDL：<b>CREATE TABLE</b> 建表、<b>ALTER TABLE</b> 改表（ADD/ALTER/DROP）、<b>DROP TABLE</b> 删表、CREATE INDEX / DROP INDEX</li>
+      <li>④ DML：<b>INSERT</b> 插入、<b>DELETE FROM 表 WHERE 条件</b> 删除、<b>UPDATE 表 SET 字段=新值 WHERE 条件</b> 更新</li>
+      <li>省略 WHERE 会作用于全表</li>
+      <li>⑤ 查询：SELECT … FROM … WHERE … GROUP BY … HAVING … ORDER BY …（默认升序 ASC，降序 DESC）</li>
+      <li><b>WHERE 对应选择运算</b>，<b>HAVING 只能跟在 GROUP BY 之后</b>对分组结果筛选。</li>
+    </ul></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>Access 表达式与函数</b><ul class="tipdots">
+      <li>算术运算符＋、－、＊、／、乘方、整除、<b>MOD（取余）</b></li>
+      <li>关系运算符＝、＜、＞、<b>BETWEEN…AND</b>、<b>LIKE</b>（通配符 * 任意多个字符、? 单个字符）</li>
+      <li>逻辑运算符 NOT、AND、OR</li>
+      <li>字符串连接用 <b>&</b>。常用函数：DATE（当前日期）、YEAR、AVG、COUNT、SUM、MAX、MIN、<b>FIRST、LAST</b>。日期型常量在 Access 中要用 <b>#…#</b> 包裹。</li>
+      <li><b>数据库设计五步：</b>需求分析 → <b>概念设计</b>（产出 E-R 图）→ 逻辑设计（转为关系模型等）→ 物理设计 → 验证迭代。</li>
+    </ul></td></tr>
+</table>
 
   
 

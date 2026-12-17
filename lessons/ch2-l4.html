@@ -104,12 +104,11 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
-.sec-core{margin:0 0 13px;padding:10px 14px;font-size:14.6px;line-height:1.85;color:#20303d;background:#f7fbfc;border-left:4px solid #0e6b8a;border-radius:0 9px 9px 0}
-.sec-core b{color:#0b5a75}
+.kb-cell{background:#f7fbfc!important;border-top:1px dashed #cfe1e8!important;color:#20303d;line-height:1.8}
+.kb-cell b{color:#0b5a75}
+.kb-lb{display:inline-block;font-size:11px;font-weight:700;color:#0b5a75;background:#e3f0f5;border-radius:4px;padding:1px 6px;margin-right:7px;vertical-align:1px;white-space:nowrap}
+.kb-plain{margin:10px 0 0;padding:9px 12px;font-size:14px;line-height:1.8;color:#20303d;background:#f7fbfc;border-radius:8px}
 .sec-next{margin-top:14px;padding-top:9px;border-top:1px dashed #e3d7d2;font-size:12.9px;line-height:1.7;color:#8a5a00}
-.sec-next b{color:#8a5a00}
-
-.sec-note{margin:10px 0 0;font-size:13px;line-height:1.75;color:#4b5c6a;background:none;border:0;padding:0}
 
 </style>
 <style id="design-refresh-20261123-lessons">
@@ -234,8 +233,6 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">快捷方式图标左下角有<b>小箭头</b>，删除快捷方式不删原文件；文件图标由<b>扩展名</b>决定；同一时刻只有一个<b>活动窗口</b>，标题栏、菜单栏、状态栏各司其职。</p>
-
   <table>
     <tr><th style="width:120px">对象</th><th>要点</th></tr>
     <tr><td><b>快捷方式</b></td><td>指向某个程序的"指针"，图标左下角有<b>小箭头</b>。<b>删除快捷方式不会删除原文件</b>；反之删了原文件，快捷方式就失效</td></tr>
@@ -243,7 +240,20 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>窗口组成</b></td><td>标题栏、菜单栏/功能区、地址栏、工作区、状态栏、滚动条、边框</td></tr>
     <tr><td><b>活动窗口</b></td><td><b>同一时刻只有一个</b>活动窗口（标题栏高亮）；切换用 <b>Alt+Tab</b></td></tr>
     <tr><td>窗口按钮</td><td>最小化（到任务栏）、最大化/还原、关闭；<b>关闭 = 结束该程序</b></td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2025 · 单选 3（2 分）</b>　要将当前<b>活动窗口</b>的画面复制到剪贴板，应按（　）<br>
+  <span class="no">答案：<b>Alt + PrintScreen</b>。<br>
+  对照记忆：<b>PrintScreen</b> 单独按 → 整个屏幕；<b>Alt+PrintScreen</b> → 只抓当前活动窗口。<br>
+  注意"复制到剪贴板"和"保存为图片文件"是两件事：按键只是进剪贴板，还要粘贴到画图/文档里才成为文件。</span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>为什么只考活动窗口？</b>因为"同一时刻只有一个活动窗口"本身就是考点。题目若说"可以同时有多个活动窗口"，一律判错。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>桌面＝系统启动后显示的整个屏幕</b>（填空原话）。图标分三类：<b>系统图标</b>（计算机、回收站）· <b>快捷方式图标</b>（左下角带<b>小箭头</b>，扩展名 <b>.lnk</b>）· <b>用户文件 / 文件夹图标</b>。<br><b>图标排序只有四种：</b>名称、大小、类型、<b>修改日期</b>——<b>没有"创建日期"</b>（多选常拿它当干扰项）；"自动排列"打开后图标统一靠左、<b>不能再随便拖</b>。<br><b>32 位 / 64 位：</b>32 位系统只能运行 32 位程序；<b>64 位系统既能运行 32 位、也能运行 64 位程序</b>（向下兼容）。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>窗口的几条固定结论：</b>拖<b>标题栏</b>移动窗口，拖到屏幕顶部＝最大化；<b>双击标题栏</b>在最大化与还原之间切换；<b>最大化与还原按钮共用同一个位置</b>，不会同时出现；<b>最小化只是收进任务栏，程序仍在后台运行</b>；<b>关闭＝结束该程序</b>（Alt+F4）。切换：<b>Alt+Tab</b>（带预览）· <b>Alt+Esc</b>（不带预览、直接轮换）· <b>Win+Tab</b>（三维任务视图）。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>启动与退出：</b>Win7 开机按 <b>F8</b> 可进入<b>安全模式</b>；<b>切换用户</b>不关闭当前程序直接跳到登录界面；<b>注销</b>关闭当前用户所有程序；<b>锁定</b>保留程序、需输入密码重进；<b>睡眠</b>低耗电、数据留在内存，唤醒快；<b>休眠</b>把内存数据转存到硬盘休眠文件并断电，恢复比睡眠慢。桌面图标四类：系统图标、快捷图标（左下角有小箭头）、文件图标、文件夹图标；任务栏从左到右＝<b>开始按钮、快速启动区、程序按钮区、通知区、显示桌面按钮</b>；任务栏只能放在桌面的上、下、左、右四边，不能放中间。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>认完对象，接下来用鼠标和键盘操作它们。</div>
 </section>
@@ -257,8 +267,6 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
-
-  <p class="sec-core">下拉菜单单击菜单栏打开；<b>快捷菜单</b>右键对象弹出；控制菜单 Alt+空格；鼠标基本操作有单击、双击、右击、拖动。</p>
   <table>
     <tr><th style="width:130px">菜单类型</th><th>打开方式</th><th style="width:30%">说明</th></tr>
     <tr><td>下拉菜单</td><td>单击菜单栏上的项目</td><td>窗口顶部的"文件/编辑/视图"</td></tr>
@@ -273,7 +281,40 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>双击（左键）</td><td>打开文件/文件夹、运行程序</td></tr>
     <tr><td>右击</td><td>弹出快捷菜单</td></tr>
     <tr><td>拖动</td><td>移动对象；<b>按住 Ctrl 拖动＝复制</b>，按住 Shift 拖动＝移动</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>拖动那条别记反：</b>同一磁盘内拖动＝移动，跨磁盘拖动＝复制；<b>加 Ctrl 强制复制，加 Shift 强制移动</b>。考"复制"时最常见的正确项就是"按住 Ctrl 拖动"。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>对话框 vs 窗口（判断、单选的老题眼）：</b>两者<b>唯一共同点</b>是都能<b>移动、关闭</b>；<b>对话框没有菜单栏和工具栏、尺寸固定、不能最大化 / 最小化</b>，只带选项卡。对话框里<b>圆点＝单选</b>（互斥），<b>方框＝复选</b>（可多选）；按钮后面带"…"＝点击会弹出对话框。<br><b>四类菜单怎么打开：</b>开始菜单（<b>Win</b> 键或 <b>Ctrl+Esc</b>）· 控制菜单（<b>标题栏左侧图标</b>单击 / 右击，也可 Alt+空格）· 快捷菜单（<b>右键</b>任意对象，"万物皆可右键"）· 下拉菜单（单击菜单栏，或按 <b>Alt</b> 激活后用字母键）。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>菜单里的符号（今年真题点）：</b><b>灰色</b>＝当前状态不可用；<b>后面带"…"</b>＝会弹出对话框；<b>右侧黑色三角</b>＝还有<b>下级子菜单（级联菜单）</b>；<b>向下箭头</b>＝菜单未完全展开；<b>右侧"功能键＋字母"</b>＝快捷键（热键）。<br><b>鼠标基本操作只有 5 种：</b>指向、单击、双击、右击、拖动——<b>没有"三击"</b>。键盘分<b>五个区：</b>主键盘区、功能键区、光标控制区、小键盘区、指示灯区；<b>Num Lock</b> 灯灭时小键盘当光标键用；<b>Ctrl＋滚轮</b>可缩放图标视图。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>对话框与窗口的区别</b><ul class="tipdots">
+      <li>对话框只有<b>关闭</b>按钮（没有最小化/最大化/还原），<b>不能调整边框大小</b>，只能拖标题栏移动，<b>没有菜单栏</b>。</li>
+      <li><b>控件：</b>复选框（可多选、可全不选）</li>
+      <li>单选框（同组互相排斥，<b>只能且必须选一个</b>）</li>
+      <li>下拉列表框</li>
+      <li>微调框（带上下箭头）</li>
+      <li>命令按钮：确定（保存并关闭）、取消（放弃并关闭）、应用（保存但不关闭）。</li>
+      <li><b>菜单四类：</b>开始菜单（开始按钮 / Windows 键 / <b>Ctrl+Esc</b>）</li>
+      <li>控制菜单（单击左上角图标 / 右键标题栏 / <b>Alt+空格</b>）</li>
+      <li>命令菜单（菜单栏）</li>
+      <li>快捷菜单（右键对象 / <b>Shift+F10</b>）。</li>
+      <li><b>菜单标记：</b>灰色＝当前不可用</li>
+      <li>带对勾＝复选命令（可多选）</li>
+      <li>带右三角＝有下级子菜单</li>
+      <li>带实心圆点＝单选（同组只能选一个）</li>
+      <li>带省略号＝点击后弹出对话框</li>
+      <li>单击菜单外任意空白区域可关闭菜单。</li>
+      <li><b>快捷方式：</b>只是指向原对象的链接，删除快捷方式<b>不影响原文件</b>，原文件删除后快捷方式失效</li>
+      <li>用 Alt 拖动 / Ctrl+Shift 拖动 / 右键拖动 / "发送到→桌面快捷方式" / 开始菜单拖拽均可创建。</li>
+      <li><b>窗口操作：</b>拖动<b>标题栏</b>移动</li>
+      <li>最小化后程序仍在后台运行</li>
+      <li>双击标题栏可最大化/向下还原</li>
+      <li>任务栏右键可<b>层叠、堆叠、并排</b>排列窗口</li>
+      <li>切换用 Alt+Tab（平面）/ Win+Tab（3D）</li>
+      <li>关闭用 Alt+F4 或关闭按钮。</li>
+    </ul></td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>键盘快捷键比鼠标更快，也是考试高频。</div>
 </section>
@@ -288,8 +329,6 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">Ctrl+C/V/X 复制/粘贴/剪切，Ctrl+Z 撤销，Ctrl+A 全选，Ctrl+S 保存；<b>Ctrl+Shift+Esc 直接打开任务管理器</b>；<b>Alt+F4 关闭窗口</b>；<b>Shift+Delete 永久删除</b>。</p>
-
   <table>
     <tr><th style="width:170px">按键</th><th>作用</th><th style="width:34%">同类对比（易混）</th></tr>
     <tr><td><b>Ctrl + C / V / X</b></td><td>复制 / 粘贴 / 剪切</td><td>Ctrl+Z 撤销，Ctrl+A 全选</td></tr>
@@ -302,7 +341,12 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>Ctrl</b> + 单击</td><td>选择<b>不连续</b>的多个对象</td><td><b>Shift</b> + 单击＝选择<b>连续</b>的一段</td></tr>
     <tr><td>Ctrl + 拖动</td><td>拖动的同时<b>复制</b></td><td>Shift + 拖动＝移动</td></tr>
     <tr><td>Win + E</td><td>打开资源管理器（此电脑）</td><td>Win+D 显示桌面；Win+L 锁屏</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2025 · 单选 2（2 分）</b>　在资源管理器中要选定<b>不连续</b>的多个文件，应按住（　）再单击<br>
+  <span class="no">答案：<b>Ctrl</b>。Shift 是"连续一段"，Ctrl 是"挑着选"。这一对年年考，务必分清。</span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>快捷键补充：</b><b>PrtSc</b> 复制整个屏幕画面到剪贴板（答题写全称 Print Screen）；<b>Alt+PrtSc</b> 只复制当前活动窗口；Win 键（或 Ctrl+Esc）打开开始菜单；F1 帮助、F2 重命名、F5 刷新、Ctrl+S 保存、Ctrl+Z 撤销、Ctrl+A 全选、Ctrl+C/X/V、Win+D/Win+M 显示桌面；Ctrl+空格切换中英文输入法；Shift+空格切换全角/半角。资源管理器默认含<b>视频、图片、文档、音乐</b>四个库，可"包含到库中"或新建库。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>文件放哪里、程序卡住怎么办？看资源管理与任务管理。</div>
 </section>
@@ -317,8 +361,6 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">资源管理器是<b>树形结构</b>（根在上、逐级分叉）；任务管理器可以查看进程、结束未响应程序；剪贴板是<b>内存中的临时存储区</b>。</p>
-
   <div class="flow">资源管理器（此电脑）
 └── 桌面 / 文档 / 下载 …
     └── 盘符（C:、D:、E: …）
@@ -330,6 +372,10 @@ body.slim section.mod[data-tier="low"]{display:none}
 ——不是"网状"，也不是"线性/链式"</div>
 
   
+<div class="kb-plain"><span class="kb-lb">真题</span><b>单选 第 5 题（2 分）</b>　Windows 中文件系统的组织结构是（　）<br>
+  <span class="no">答案：<b>树形结构</b>（倒置的树）。<br>
+  干扰项常写成"网状结构""线性结构""环状结构"。<b>判断依据很简单：一个文件只能有一个上级文件夹，但一个文件夹可以有很多下级</b>——单向一对多，正是树。</span></div>
+
 
   <table style="margin-top:12px">
     <tr><th style="width:120px">工具</th><th>作用与考点</th></tr>
@@ -337,7 +383,12 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>控制面板</td><td>系统设置中心：用户账户、程序和功能（卸载）、网络、显示、日期时间等</td></tr>
     <tr><td>回收站</td><td>存放被删除的文件/文件夹；<b>可还原、可清空、容量大小可设置</b>；<b>U 盘和网络位置的文件删除不进回收站</b></td></tr>
     <tr><td>剪贴板</td><td>内存中的一块临时区域，复制/剪切的内容暂存于此；<b>关机后内容消失</b></td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2025 · 判断 28</b>　回收站的大小是固定的，用户不能修改。<br>
+  <span class="no">→ <b>错</b>。右键回收站 → 属性，可以按驱动器分别设置容量上限，超过上限时会提示或自动清除最旧的文件。</span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>四个"管理器"别混：</b><b>任务管理器</b>（看进程、CPU / 内存占用、结束卡死程序，<b>Ctrl+Shift+Esc</b>）· <b>资源管理器</b>（管文件，<b>Win+E</b>）· <b>设备管理器</b>（管硬件与驱动）· <b>控制面板</b>（系统设置总入口，相当于手机的"设置"）。<br><b>磁盘三件事：</b><b>磁盘清理</b>＝删掉无用文件、<b>释放空间</b>；<b>碎片整理</b>＝把零散文件排整齐、<b>提升速度但不释放空间</b>；<b>磁盘查错</b>＝检查并修复磁盘错误。<b>格式化</b>＝划分磁道与扇区；<b>快速格式化</b>只能用于<b>已格式化过</b>的盘，且不做坏道检测。</td></tr>
+</table>
 
   
 
@@ -347,7 +398,21 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><th style="width:120px">对话框的类型</th><th>特点</th><th style="width:27%">典型例子</th></tr>
     <tr><td><b>模式对话框</b></td><td>对话框打开后<b>主窗口被禁止操作</b>，必须先关闭（或确认）它才能回到主窗口</td><td>“另存为”“打开”“打印”</td></tr>
     <tr><td><b>非模式对话框</b></td><td>对话框显示的同时，<b>仍可操作主窗口</b></td><td>“查找和替换”</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>记事本（Notepad）：</b>Windows 自带的<b>纯文本编辑器</b>，只能编辑文字、<b>不能设置格式</b>；默认扩展名是 <b>.txt</b>；体积小、启动快，常用来编辑源程序、配置文件或创建简单网页。<br>
+  <b>对比：写字板</b>能设置字体、段落等格式（可存为 .rtf）。<b>“记事本只能处理纯文本、没有格式”是常考判断题。</b></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>任务管理器 / 控制面板 / 账户</b><ul class="tipdots">
+      <li>打开任务管理器：<b>Ctrl+Shift+Esc</b> 或 Ctrl+Alt+Delete 或右键任务栏</li>
+      <li>"应用程序"选项卡可对未响应程序"结束任务"。控制面板有三种查看方式（<b>类别</b>默认、大图标、小图标）与八大类别</li>
+      <li><b>默认打印机</b>图标带对勾，可暂停或取消打印任务。</li>
+      <li><b>软件卸载：</b>绿色软件无需安装、直接删除文件即可</li>
+      <li>非绿色软件运行软件目录下 UN 开头的卸载程序，或在控制面板"程序和功能"中卸载。</li>
+      <li><b>用户账户：</b>管理员 <b>Administrator</b>（权限最高）</li>
+      <li>标准账户</li>
+      <li>来宾账户 <b>Guest</b>（权限最低，需管理员启用，无个人专属文件夹）。</li>
+    </ul></td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>资源管理器里管理的最小对象是文件和文件夹。</div>
 </section>
@@ -361,8 +426,6 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
-
-  <p class="sec-core">文件名＝主文件名.扩展名；不能含 <b>\ / : * ? " &lt; &gt; |</b>，不区分大小写；通配符 <b>*</b> 代表任意多个字符、<b>?</b> 代表一个字符；路径用反斜杠分级；硬盘删除进回收站，Shift+Delete 不进。快捷方式、回收站、常用工具都属于这里。</p>
 
   <table>
     <tr><th style="width:120px">项目</th><th>规则</th><th style="width:30%">考点</th></tr>
@@ -379,7 +442,27 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>.txt</td><td>纯文本</td><td>.jpg / .png / .bmp</td><td>图像</td></tr>
     <tr><td>.mp3 / .wav</td><td>音频</td><td>.mp4 / .avi</td><td>视频</td></tr>
     <tr><td>.zip / .rar / .7z</td><td>压缩包</td><td>.html / .htm</td><td>网页</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>通配符记一句：</b><b>星号管"一串"，问号管"一个"</b>。<br>例：要找"所有以 a 开头的文本文件"，写 <b>a*.txt</b>；要找"文件名只有两个字符的 bmp"，写 <b>??.bmp</b>。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>三个高频判断：</b>①"Shift+Delete 删除的文件能从回收站还原"——<b>错</b>，它不进回收站；②"U 盘上删除的文件在回收站里"——<b>错</b>，U 盘不走回收站；③"文件扩展名改变后，内容也随之改变"——<b>错</b>，扩展名只影响关联程序。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>三个"基本单位"按场景分（填空、单选）：</b>操作系统管理信息的单位＝<b>文件</b>；信息存储的基本单位＝<b>字节（B）</b>；磁盘读写的最小单位＝<b>扇区</b>。<br><b>格式的压缩属性：</b><b>BMP 无压缩</b>（体积最大）、<b>WAV 无压缩</b>（音质好、体积大）、<b>MP3 有损压缩</b>（体积小）、<b>JPEG 有损</b>（适合照片）、<b>GIF / PNG 无损</b>（GIF 支持动画、最多 256 色；PNG 支持透明）。<br>文件名禁用 <b>9 个半角字符</b>：\ / : * ? " &lt; &gt; |，<b>全角（中文）字符不受限制</b>。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>文件命名与操作补漏</b><ul class="tipdots">
+      <li>文件名最多 <b>255 个 ASCII 字符</b>（全汉字最多 127 个）</li>
+      <li>禁用字符：<b>\ / : * ? " &lt; &gt; |</b></li>
+      <li>有多个点号时以<b>最后一个点</b>分隔主文件名和扩展名</li>
+      <li>英文字母<b>不区分大小写</b></li>
+      <li>同一文件夹不能有同名文件。</li>
+      <li><b>剪贴板在内存（RAM）</b>中，断电信息丢失</li>
+      <li><b>回收站只在硬盘</b>上开辟，U 盘/网络删除的文件不入回收站、直接清除</li>
+      <li>Shift+Delete 永久删除</li>
+      <li>复制可多次粘贴，剪切只能粘贴一次。<b>拖动规则：</b>同一磁盘左键拖动＝移动、不同磁盘左键拖动＝复制</li>
+      <li>同盘复制按 Ctrl 拖、异盘移动按 Shift 拖。选择：<b>Shift 连续、Ctrl 不连续</b>，单击空白取消全部，Ctrl 点已选可取消单个。只读属性不能改内容，但可删除、移动</li>
+      <li><b>共享是文件夹独有属性</b>。显示隐藏文件：组织→文件夹和搜索选项→查看→显示隐藏文件、文件夹和驱动器。</li>
+    </ul></td></tr>
+</table>
 
   
 
@@ -413,9 +496,11 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td class="c">10</td><td>"?" 可代表任意多个字符</td><td>"?" 代表<b>一个</b>字符；"*" 才代表任意多个</td></tr>
     <tr><td class="c">11</td><td>文件夹之间是网状关系</td><td><b>树形结构</b></td></tr>
     <tr><td class="c">12</td><td>Ctrl+F4 与 Alt+F4 效果相同</td><td>Ctrl+F4 关文档窗口，<b>Alt+F4 关程序</b></td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>再补四条：</b>① "磁盘碎片整理可以释放磁盘空间"→<b>错</b>，它只提速、不释放空间；② "对话框可以最大化和调整大小"→<b>错</b>，尺寸固定；③ "菜单项右侧的黑色三角表示快捷键"→<b>错</b>，三角＝<b>还有下级子菜单</b>；④ "鼠标有单击、双击、三击三种基本操作"→<b>错</b>，基本操作 5 种，<b>没有三击</b>。</td></tr>
+</table>
 
-  <div class="sec-note"><b>再补四条：</b>① "磁盘碎片整理可以释放磁盘空间"→<b>错</b>，它只提速、不释放空间；② "对话框可以最大化和调整大小"→<b>错</b>，尺寸固定；③ "菜单项右侧的黑色三角表示快捷键"→<b>错</b>，三角＝<b>还有下级子菜单</b>；④ "鼠标有单击、双击、三击三种基本操作"→<b>错</b>，基本操作 5 种，<b>没有三击</b>。</div>
+  
   </section>
 
 <section class="mod" id="s8">

@@ -103,10 +103,11 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
-.sec-core{margin:0 0 13px;padding:10px 14px;font-size:14.6px;line-height:1.85;color:#20303d;background:#f7fbfc;border-left:4px solid #0e6b8a;border-radius:0 9px 9px 0}
-.sec-core b{color:#0b5a75}
+.kb-cell{background:#f7fbfc!important;border-top:1px dashed #cfe1e8!important;color:#20303d;line-height:1.8}
+.kb-cell b{color:#0b5a75}
+.kb-lb{display:inline-block;font-size:11px;font-weight:700;color:#0b5a75;background:#e3f0f5;border-radius:4px;padding:1px 6px;margin-right:7px;vertical-align:1px;white-space:nowrap}
+.kb-plain{margin:10px 0 0;padding:9px 12px;font-size:14px;line-height:1.8;color:#20303d;background:#f7fbfc;border-radius:8px}
 .sec-next{margin-top:14px;padding-top:9px;border-top:1px dashed #e3d7d2;font-size:12.9px;line-height:1.7;color:#8a5a00}
-.sec-next b{color:#8a5a00}
 
 </style>
 <style id="design-refresh-20261123-lessons">
@@ -232,9 +233,9 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">计算机网络＝地理位置分散、有独立功能的多台计算机，用通信线路和设备连接，在网络协议管理下实现<b>资源共享与数据通信</b>；最主要功能是<b>资源共享</b>，最基本功能是<b>数据通信</b>。</p>
-
   
+<div class="kb-plain"><span class="kb-lb">定义</span>计算机网络是把<b>地理位置分散</b>、具有<b>独立功能</b>的多台计算机，通过<b>通信线路与网络设备</b>连接起来，在<b>网络协议</b>管理下实现<b>资源共享与数据通信</b>的系统。</div>
+
 
   <table style="margin-top:12px">
     <tr><th style="width:130px">功能</th><th>说明</th><th style="width:26%">地位</th></tr>
@@ -242,7 +243,11 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>数据通信</td><td>电子邮件、即时消息、文件传输</td><td>最基本的功能</td></tr>
     <tr><td><b>负荷均衡分布处理</b></td><td>把大型任务拆分后分配给网络内多台空闲计算机协同处理，避免单台超负荷</td><td>提高效率</td></tr>
     <tr><td><b>提高系统可靠性与可用性</b></td><td>网络内多台设备互为备份，一台故障可由另一台接替</td><td>容错、业务不中断</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>题干出现"计算机网络最主要的功能"→ 答<b>资源共享</b>，不要答"数据通信"。</b>数据通信是"最基本"的，资源共享是"最主要/最本质"的——<b>"最基本"和"最主要"在四川卷里是两个不同的答案</b>。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>为什么强调"独立功能"？</b>因为"一台主机 + 若干终端"（如早期终端连主机）不算真正的网络——终端本身不能独立处理任务。<b>判断题常在这里设陷阱。</b></td></tr>
+</table>
 
   
 
@@ -257,7 +262,11 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><th style="width:130px">子网</th><th>由什么组成</th><th style="width:34%">负责什么</th></tr>
     <tr><td><b>通信子网</b></td><td><b>通信设备</b>（路由器、交换机）+ <b>通信线路</b>（网线、光纤）</td><td>数据的<b>转发与传输</b>（管道）</td></tr>
     <tr><td><b>资源子网</b></td><td><b>主机、终端控制器、终端</b>（个人电脑、手机、网络打印机）</td><td>负责数据处理，向用户提供<b>资源与服务</b>（内容）</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>逻辑功能上只分两个子网（2026 统考填空题原话）：</b><br>
+  问"计算机网络从逻辑功能上分为 ______ 和资源子网"→ 填 <b>通信子网</b>。<br>
+  <b>归属别搞反：</b>路由器、交换机、网线属<b>通信子网</b>；主机、手机、终端属<b>资源子网</b>。<br>通信子网负责计算机之间的<b>连接与数据传输</b>（典型设备：路由器）；资源子网负责<b>数据处理、提供网络服务</b>（典型设备：主机）。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>网络可以从覆盖范围、拓扑、体系结构等角度来学。</div>
 </section>
@@ -271,8 +280,6 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
-
-  <p class="sec-core">四代：面向终端→计算机-计算机（分组交换）→开放标准化（OSI）→网络互联（Internet）；按覆盖范围分<b>局域网、城域网、广域网</b>，按使用者分公用网/专用网。</p>
 
   <table>
     <tr><th style="width:120px">阶段</th><th>特征</th></tr>
@@ -290,7 +297,10 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>按拓扑结构</td><td>星型、总线型、环型、树型、网状</td><td>见下一节</td></tr>
     <tr><td>按通信介质</td><td><b>有线网</b>、<b>无线网</b></td><td>有线：双绞线、同轴电缆、光纤；无线：无线电波、红外线、微波、激光，<b>卫星数据通信网也属无线网</b></td></tr>
     <tr><td>按使用性质</td><td><b>公用网</b>、<b>专用网</b></td><td>公用网面向公众开放（移动/联通/电信）；专用网仅供单位内部使用，与外部公网不互通（政务网、军事网等）</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>范围三兄弟的口诀：</b><b>LAN 一个院、MAN 一个城、WAN 一个国家</b>。速度是反过来：<b>LAN 最快，WAN 最慢</b>。<br>
+  考试常问"Internet 属于哪种网络"→ <b>广域网（WAN）</b>，而不是"城域网"。</td></tr>
+</table>
 
   
 
@@ -299,7 +309,11 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>对等网（P2P）</b></td><td>每台计算机<b>既是服务器又是客户机</b>，互相提供资源</td><td>宿舍几台电脑联机</td></tr>
     <tr><td><b>C/S 模式</b></td><td>客户机—服务器，需<b>安装客户端</b>才能用服务</td><td>QQ、微信桌面版</td></tr>
     <tr><td><b>B/S 模式</b></td><td>浏览器—服务器，<b>不用装客户端</b>，开浏览器即可</td><td>网银、教务系统、网页游戏</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>四个阶段一句话各记一个关键词：</b><br>
+  <b>面向终端</b> → <b>分组交换网为中心</b>（阿帕网＝因特网前身）→ <b>体系结构标准化</b>（OSI 参考模型）→ <b>网络互联为核心</b>（Internet）。<br>
+  考试只提前四代：<b>第一代面向终端 → 第二代分组交换 → 第三代体系结构标准化 → 第四代 Internet 为核心</b>；"下一代网络"不是必答项。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>覆盖范围是“大小”，拓扑是“怎么连”，接着看五种拓扑。</div>
 </section>
@@ -313,8 +327,6 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
-
-  <p class="sec-core"><b>星型</b>（中心节点故障全网瘫痪）、<b>总线型</b>（共享总线，易冲突）、<b>环型</b>（首尾相连成环）、<b>树型</b>（分层）、<b>网状</b>（可靠性最高、成本高）。</p>
 
   <div class="flow">① 星型            ② 总线型            ③ 环型
     ○                ○─○─○─○             ○──○
@@ -335,7 +347,15 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>环型</b></td><td>节点<b>首尾相连成环</b>，数据沿环单向（或双向）传递</td><td>传输确定、无冲突；<b>任一节点故障可能断环</b></td></tr>
     <tr><td><b>树型</b></td><td>分级的星型，有根节点与分支</td><td>层次清晰、易管理；依赖上层节点</td></tr>
     <tr><td><b>网状</b></td><td>节点间<b>多路径互连</b>，可绕道</td><td><b>可靠性最高</b>（有冗余路径）；结构复杂、成本高</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2025 · 简答 57（5 分）</b>　简述计算机网络的拓扑结构（至少列出四种）。<br>
+  <span class="no"><b>参考答案（写全五种）：</b>常见的网络拓扑结构有五种：①<b>星型</b>，所有节点连接到一个中心节点，结构简单但中心节点故障会导致全网瘫痪；②<b>总线型</b>，所有节点共享一条传输总线，布线简单但易发生冲突；③<b>环型</b>，节点首尾相连成环，传输顺序确定但单点故障影响较大；④<b>树型</b>，是分级的星型结构，层次清晰便于管理；⑤<b>网状</b>，节点间有多条路径互连，可靠性最高但结构复杂。<br>
+  <b>答法：</b>5 分题列 5 条，<b>每条"名称 + 一句结构 + 一句优缺点"</b>，正好 5 分。</span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>三个"最"要记牢：</b>可靠性<b>最高</b>＝<b>网状</b>；结构<b>最简单</b>＝<b>星型</b>；成本<b>最低/最省线</b>＝<b>总线型</b>。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>拓扑判定补充（随堂检测常考）：</b>① 基本拓扑只有星型、总线型、环型、树型、网状五种，<b>没有"主从型"</b>；② <b>总线型</b>：数据可被总线上所有节点接收，增删设备方便；③ <b>环型</b>：节点只与相邻两个节点连接，传输路径固定、耗时稳定，增删设备复杂；④ <b>树型</b>：星型的延伸，<b>根节点故障则全网瘫痪</b>；⑤ <b>网状</b>：节点两两连接，<b>单个节点故障不影响全网</b>，成本高，主要用于广域网。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>不管什么拓扑，通信都要遵守同一套分层规则，即体系结构。</div>
 </section>
@@ -349,8 +369,6 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
-
-  <p class="sec-core">OSI 七层自下而上：<b>物理层、数据链路层、网络层、传输层、会话层、表示层、应用层</b>；TCP/IP 四层：<b>网络接口层、网际层、传输层、应用层</b>；协议三要素语法、语义、时序。</p>
 
   <table>
     <tr><th style="width:44px">层</th><th style="width:150px">OSI 七层（理论模型）</th><th style="width:170px">TCP/IP 四层（实际标准）</th><th>这一层管什么</th></tr>
@@ -369,7 +387,17 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>传输层</b></td><td>传输层</td><td><b>TCP</b>（传输控制协议）、<b>UDP</b>（用户数据报协议）</td></tr>
     <tr><td><b>网络层（网际层）</b></td><td>网络层</td><td><b>IP</b>（网际协议）、<b>ICMP</b>（网际控制报文协议）、<b>IGMP</b>（网际组管理协议）</td></tr>
     <tr><td><b>网络接口层</b></td><td>物理层 + 数据链路层</td><td>接收物理帧、传输数据报（本身不规定具体协议）</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>TCP/IP 的地位与分层：</b>是 Internet 的<b>国际标准（工业标准）</b>，计算机只要能接入 Internet 就必须遵循；整个协议族包含 <b>100 多个协议</b>，以其中的 TCP 和 IP 命名。<br>
+  <b>OSI 各层关键词：</b>物理层传<b>比特流</b>；数据链路层<b>检错重发</b>；网络层<b>路由选择</b>；传输层<b>报文传输</b>；会话层<b>协调进程交互</b>；表示层<b>加密压缩</b>；应用层<b>语义匹配</b>。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2024 · 判断</b>　TCP/IP 协议族就是 TCP 和 IP 两个协议。<br>
+  <span class="no">→ <b>错</b>。<b>TCP/IP 是一个"协议族/协议栈"</b>，除 TCP 与 IP 外还包含 <b>UDP、HTTP、FTP、SMTP、DNS、ARP、ICMP</b> 等大量协议。<b>"族"字本身就说明它是一群协议。</b></span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>三个层次常识：</b>①OSI 是<b>理论/参考模型</b>（七层），TCP/IP 是<b>事实标准</b>（四层）；②分层的好处是"<b>各层独立、对等通信</b>"，改一层不影响其他层；③<b>数据在发送时逐层封装（加头），接收时逐层解封装（去头）</b>。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>七层顺序记忆：</b>从下往上——<b>物、数、网、传、会、表、应</b>。取谐音："<b>物数网传会表应</b>"。倒过来背也可以："应用—表示—会话—传输—网络—链路—物理"。</td></tr>
+</table>
 
   
 
@@ -384,7 +412,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>语义</b></td><td>规定<b>说什么</b>：对协议元素的解释（报文含义）</td></tr>
     <tr><td><b>语法</b></td><td>规定<b>怎么说</b>：信息传输的<b>格式</b>与编码规范</td></tr>
     <tr><td><b>时序（又称规则）</b></td><td>规定<b>何时说</b>：事件的执行<b>顺序</b>与速度匹配</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>什么叫网络协议：</b>通信双方<b>共同遵守的规则</b>——相当于两个国家的人交流前先约定说同一种语言。<b>没有协议，只是"连着的机器"，不是网络。</b></td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>每一层都由对应的网络设备在负责。</div>
 </section>
@@ -399,8 +429,6 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core"><b>网卡</b>（MAC 地址，12 位十六进制）在物理层+链路层；<b>中继器/集线器</b>在物理层；<b>交换机</b>在链路层按 MAC 转发；<b>路由器</b>在网络层按 IP 选路；网关在高层互连。</p>
-
   <table>
     <tr><th style="width:130px">设备</th><th style="width:130px">工作层次</th><th>作用</th></tr>
     <tr><td><b>网卡（NIC）</b></td><td>物理层 + 链路层</td><td>别称<b>网络适配器、网络接口卡</b>，是计算机接入网络的桥梁；内置唯一的 <b>MAC 地址</b>（物理地址）：<b>12 位十六进制数</b>，每 2 位一组用短杠分隔</td></tr>
@@ -413,7 +441,22 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>网关 Gateway</td><td>高层</td><td><b>协议转换</b>，连接两个<b>协议不同</b>的网络；做题时通常把所连<b>路由器的 IP 地址</b>作为默认网关；一台计算机可配置多个网关，只指定一个<b>默认网关</b></td></tr>
     <tr><td>无线 AP</td><td>链路层</td><td>提供 Wi-Fi 接入点</td></tr>
     <tr><td>防火墙</td><td>网络层/应用层</td><td>按规则过滤进出流量（下一课细讲）</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2025 · 单选 15（2 分）</b>　实现不同网络之间互联、并根据 IP 地址选择路径的设备是（　）<br>
+  A. 集线器　B. 交换机　C. <b>路由器</b>　D. 中继器<br>
+  <span class="no">答案：<b>C</b>。<br>
+  <b>三个关键词锁定路由器：</b>"<b>不同网络之间</b>"、"<b>IP 地址</b>"、"<b>选择路径</b>"。<br>
+  对照：集线器（物理层，只放大信号）、交换机（链路层，按 MAC 转发）、中继器（物理层，延长距离）——<b>它们都不能连接"不同网络"</b>。</span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>一句分层口诀：</b><b>集线器在物理层、交换机在链路层、路由器在网络层</b>——"<b>越聪明的设备在越上层</b>"。交换机看 MAC，路由器看 IP。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>三个细节常被拿来当干扰项：</b><br>
+  ① <b>集线器＝多端口的中继器</b>，两者都在<b>物理层</b>，只搬比特流、<b>不认地址</b>；<br>
+  ② 中继器只用于<b>相同类型的网络</b>，功能是<b>放大整形、延长距离</b>，不改协议、不改网络性质；<br>
+  ③ 网卡（网络适配器）是计算机接入网络的<b>接口设备</b>，有全球唯一的 <b>48 位（12 位十六进制）MAC 地址</b>，用 <b>ipconfig /all</b> 可查看。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>网关与默认网关：</b>计算机自己找不到出口时，会把数据交给<b>默认网关</b>转发；同一局域网内主机的默认网关，就是所连<b>路由器对应接口的 IP 地址</b>。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>设备之间还要靠传输介质连接，最后看介质与带宽。</div>
 </section>
@@ -428,15 +471,20 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core"><b>双绞线</b>最常用，单段约 100 米；同轴电缆多用于有线电视；光纤速度快、抗干扰、损耗小；还有无线。带宽是最高速率，注意 <b>bps 与 B/s 差 8 倍</b>。</p>
-
   <table>
     <tr><th style="width:120px">介质</th><th>特点</th></tr>
     <tr><td><b>双绞线</b></td><td>最常用（网线），<b>有效距离约 100 米</b>；分屏蔽/非屏蔽；超五类、六类支持千兆；<b>多用于局域网组网</b></td></tr>
     <tr><td>同轴电缆</td><td>早期总线型网络使用，<b>多用于有线电视网</b></td></tr>
     <tr><td><b>光纤</b></td><td><b>优点：</b>重量轻、体积小、传输速率快、带宽高、损耗小、无串音干扰、保密性好、抗电磁干扰能力强；<b>缺点：</b>只能单向传输、成本高、连接技术复杂；分单模（远距离）与多模（短距离）</td></tr>
     <tr><td>无线</td><td>无线电频率通信、红外通信、微波通信、激光通信；Wi-Fi、蓝牙、蜂窝（4G/5G）；灵活但受干扰、安全性较弱</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>带宽与下载速度的换算（每年都可能考）：</b><br>
+  <b>带宽单位是 bps（比特/秒）</b>，<b>下载速度单位常是 B/s（字节/秒）</b>，<b>1 B = 8 bit</b>。<br>
+  所以<b>100 Mbps 的宽带，理论最高下载速度 ≈ 100 ÷ 8 = 12.5 MB/s</b>。<br>
+  <b>看到"100M 宽带下载 100MB/s"——一定是错的。</b></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>MAC 地址 vs IP 地址：</b><b>MAC</b> 是网卡的<b>物理地址</b>（出厂固定，48 位），用于<b>同一局域网内</b>寻址；<b>IP</b> 是<b>逻辑地址</b>（可配置、可变化），用于<b>跨网络</b>寻址。<b>交换机认 MAC，路由器认 IP。</b></td></tr>
+</table>
 
   
 
@@ -447,7 +495,13 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>速率</b>（比特率）</td><td>数据<b>实际</b>传输的快慢</td><td>bps、Mbps（位/秒）</td></tr>
     <tr><td><b>带宽</b></td><td>链路<b>允许的最高</b>传输速率（上限）</td><td>与速率相同（位/秒）</td></tr>
     <tr><td><b>吞吐量</b></td><td>单位时间内通过某个网络（或信道）的<b>实际</b>数据量</td><td>bps、B/s 等</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>两个例子记住换算：</b><br>
+  100 Mbps 宽带 ≈ 100 ÷ 8 = <b>12.5 MB/s</b>；<b>8 Mbps ≈ 1 MB/s</b>。<br>
+  题干说"速率"是<b>实际速度</b>，说"带宽"是<b>最高速度</b>，说"吞吐量"是单位时间内<b>实际通过</b>的数据量；<b>三者单位都是 bps（或 B/s），注意 b 与 B 的 8 倍关系</b>。<br>
+  <b>速率单位换算：</b>K、M、G 之间是 <b>1000 倍</b>（1 kbps = 1000 bps、1 Mbps = 1000 kbps、1 Gbps = 1000 Mbps）；<b>B/s（字节/秒）与 bit/s（比特/秒）之间是 8 倍</b>。<br>
+  <b>三者关系：</b>速率是这时刻实际传输快慢，带宽是链路能支持的<b>最高</b>速率，吞吐量是单位时间内<b>实际通过</b>的数据量，三者含义不同。</td></tr>
+</table>
 
   
   </section>

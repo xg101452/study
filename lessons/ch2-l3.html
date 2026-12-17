@@ -104,12 +104,11 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
-.sec-core{margin:0 0 13px;padding:10px 14px;font-size:14.6px;line-height:1.85;color:#20303d;background:#f7fbfc;border-left:4px solid #0e6b8a;border-radius:0 9px 9px 0}
-.sec-core b{color:#0b5a75}
+.kb-cell{background:#f7fbfc!important;border-top:1px dashed #cfe1e8!important;color:#20303d;line-height:1.8}
+.kb-cell b{color:#0b5a75}
+.kb-lb{display:inline-block;font-size:11px;font-weight:700;color:#0b5a75;background:#e3f0f5;border-radius:4px;padding:1px 6px;margin-right:7px;vertical-align:1px;white-space:nowrap}
+.kb-plain{margin:10px 0 0;padding:9px 12px;font-size:14px;line-height:1.8;color:#20303d;background:#f7fbfc;border-radius:8px}
 .sec-next{margin-top:14px;padding-top:9px;border-top:1px dashed #e3d7d2;font-size:12.9px;line-height:1.7;color:#8a5a00}
-.sec-next b{color:#8a5a00}
-
-.sec-note{margin:10px 0 0;font-size:13px;line-height:1.75;color:#4b5c6a;background:none;border:0;padding:0}
 
 </style>
 <style id="design-refresh-20261123-lessons">
@@ -233,8 +232,6 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">软件三要素缺一不可。系统软件＝<b>操作系统、语言处理程序、数据库管理系统（DBMS）、系统支撑服务程序</b>；应用软件＝为具体问题开发的通用/专用软件。</p>
-
   <div class="flow">软件 = 程序 + 数据 + 文档        （三者缺一不可，不是"只有程序"）
 
 软件系统
@@ -253,7 +250,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>来源</td><td><b>由厂商/专业公司提供</b></td><td>可由用户或软件公司开发</td></tr>
     <tr><td>典型</td><td>Windows、Linux、编译程序、DBMS</td><td>Word、Excel、微信、浏览器</td></tr>
     <tr><td>地位</td><td>没有它，应用软件无法运行</td><td>没有它，机器能跑但"没事可干"</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>两个判断题模板：</b>①"软件就是程序"——<b>错</b>（还有数据和文档）；②"系统软件是用户为解决某个问题开发的"——<b>错</b>（那是应用软件）。这两句话 2026 年还以多选的形式出现过，属于年年可考的老陷阱。</td></tr>
+</table>
 
   
 
@@ -263,7 +262,11 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>机器语言</b></td><td><b>能</b>（二进制指令）</td><td>速度最快、可读性最差、可移植性差（与硬件绑定）</td><td>低级语言</td></tr>
     <tr><td><b>汇编语言</b></td><td>不能，需<b>汇编程序</b>翻译</td><td>用英文<b>助记符</b>代替二进制，仍面向硬件</td><td>低级语言</td></tr>
     <tr><td><b>高级语言</b></td><td>不能，需编译/解释</td><td>接近自然语言、可读性强、可移植性好（C、Python、Java）</td><td>高级语言</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>一条完整的链：</b>源程序（人写的）→ <b>语言处理程序</b>（翻译工具）→ 目标程序（机器语言）→ 运行。<br><b>解释方式：</b>逐句翻译、逐句执行，<b>不生成</b>独立目标程序，速度慢；<b>编译方式：</b>整篇翻译完再执行，<b>生成</b>独立目标程序，速度快。<br><b>两头对齐：</b>与人类自然语言最接近的是<b>高级语言</b>，与计算机本身最接近的是<b>机器语言</b>。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>归类只记一条：</b><b>数据库管理系统（DBMS）属于系统软件</b>，和操作系统、语言处理程序、系统支撑服务程序并列；Office、浏览器、财务软件才属于应用软件。<b>语言处理程序（汇编/编译/解释程序）也属于系统软件。</b></td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>所有系统软件里，操作系统是最基本、最核心的那一个。</div>
 </section>
@@ -278,16 +281,20 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">OS 是管理计算机软硬件资源、控制程序运行、为用户提供操作接口的<b>最基本系统软件</b>；既是资源管理者，也是用户与计算机之间的接口和运行平台。</p>
-
   
+<div class="kb-plain"><span class="kb-lb">定义</span>操作系统是<b>管理计算机硬件与软件资源、控制程序运行、并为用户提供操作接口的系统软件</b>，是<b>最基本的系统软件</b>，是用户与计算机之间的<b>接口</b>。</div>
+
 
   <table style="margin-top:12px">
     <tr><th style="width:130px">身份</th><th>含义</th></tr>
     <tr><td><b>资源管理者</b></td><td>管处理器、内存、设备、文件——这就是"五大功能"的来源</td></tr>
     <tr><td><b>用户接口</b></td><td>让用户能操作机器：命令行、图形界面、系统调用</td></tr>
     <tr><td><b>运行平台</b></td><td>所有应用软件都跑在 OS 之上，OS 提供运行环境</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>这条层次链能直接答三个判断：</b>①OS 是最基本的系统软件（对）；②OS 属于应用软件（错）；③应用软件可以直接控制硬件（错，必须通过 OS）。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>按"用户数＋任务数"分三档（选择题常考）：</b>DOS＝<b>单用户单任务</b>；Windows XP＝<b>单用户多任务</b>；Windows 7 及以后、Unix、Linux＝<b>多用户多任务</b>。笼统说"Windows"时按<b>多用户多任务</b>答，只有明确写 XP 才答单用户多任务。<br><b>按界面分：</b>命令行界面（DOS）与图形用户界面（Windows）。<b>按功能分：</b>批处理、分时、实时、网络、嵌入式、移动 OS。</td></tr>
+</table>
 
   <div class="flow">层次结构（从下往上）
 硬件 → 操作系统 → 其他系统软件 → 应用软件 → 用户
@@ -307,8 +314,6 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">OS 的发展顺序：手工操作 → <b>批处理</b>（提高 CPU 利用率）→ <b>分时</b>（时间片、多用户交互）→ <b>实时</b>（严格时限内响应）。按用户/任务分单用户、多用户、单任务、多任务：DOS＝单用户单任务，Windows XP＝单用户多任务，Windows 7 及以后、Unix、Linux＝多用户多任务；Linux 开源，鸿蒙是分布式操作系统。</p>
-
   <table>
     <tr><th style="width:110px">阶段</th><th>特征</th><th style="width:26%">解决的问题</th></tr>
     <tr><td>手工操作</td><td>用户独占机器，人工装纸带/插线</td><td>效率极低，CPU 大量空闲</td></tr>
@@ -316,7 +321,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>分时</b></td><td>把 CPU 时间切成<b>时间片</b>，轮流分给多个终端用户</td><td>实现<b>多用户交互</b>，每人都觉得"独占"</td></tr>
     <tr><td><b>实时</b></td><td>在<b>严格的时间限制内</b>响应外部事件</td><td>用于工业控制、军事、医疗等"来不及就出事"的场景</td></tr>
     <tr><td>网络 / 分布式 / 个人 / 移动</td><td>联网共享资源；多台机器协同；PC 与手机普及</td><td>资源共享、可靠性、便携</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>分时 vs 实时，一句话分清：</b>分时是"<b>大家轮流用，人人有份</b>"（追求公平与交互）；实时是"<b>必须马上响应</b>"（追求时限与可靠）。题目里出现"时间片"→分时；出现"限时响应/工业控制"→实时。</td></tr>
+</table>
 
   
 
@@ -326,10 +333,30 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>按用户数</td><td>单用户 OS、多用户 OS</td></tr>
     <tr><td>按任务数</td><td>单任务 OS、多任务 OS</td></tr>
     <tr><td>按硬件/场景</td><td>网络 OS、分布式 OS、嵌入式 OS、移动 OS</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>课程补充</b><ul class="tipdots">
+      <li>① 按功能分类还有<b>网络操作系统、分布式操作系统、个人计算机操作系统</b></li>
+      <li>② 常见系统特征：<b>DOS</b>＝单用户单任务<b>命令行</b></li>
+      <li><b>Windows XP</b>＝单用户多任务图形界面</li>
+      <li><b>Unix</b>＝多用户多任务<b>分时</b>操作系统</li>
+      <li><b>Linux</b>＝开源的开放式操作系统</li>
+      <li><b>MacOS</b>＝苹果桌面系统</li>
+      <li><b>iOS</b>＝苹果移动系统</li>
+      <li><b>安卓</b>＝开源移动系统</li>
+      <li><b>鸿蒙</b>＝华为自研<b>分布式</b>操作系统。</li>
+      <li>③ <b>进程特征</b>：动态性（最核心）、并发性、独立性、异步性、结构性</li>
+      <li><b>进程状态</b>：就绪、执行（运行）、挂起（等待事件）。</li>
+      <li>④ <b>虚拟内存</b>：内存不够时借用<b>硬盘</b>空间临时充当内存</li>
+      <li>虚拟内存最大容量与 CPU <b>地址总线位数</b>有关（地址总线 N 位，最大容量 2<sup>N</sup> 字节）。</li>
+    </ul></td></tr>
 
-  <div class="sec-next"><b>往下走：</b>不同 OS 有不同特点，但都要承担同样的五大功能。</div>
-</section>
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>进程状态名称：</b>就绪状态、<b>执行状态</b>（运行）、挂起（阻塞）状态。</td></tr>
+</table>
+
+
+  
+  
+  </section>
 
 <section class="mod" id="s4">
   <div class="mod-h">
@@ -341,8 +368,6 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core"><b>处理器管理、存储器管理、设备管理、文件管理、用户接口</b>；第五项只记“用户接口”（命令接口、图形界面、程序接口）。</p>
-
   <table>
     <tr><th style="width:44px">#</th><th style="width:150px">功能</th><th>具体做什么</th></tr>
     <tr><td class="c">1</td><td><b>处理器管理</b><br>（进程管理）</td><td>为进程分配 CPU、进行<b>进程调度</b>、进程的创建与撤销、处理同步与互斥。<b>核心是"让 CPU 不停工"</b></td></tr>
@@ -350,7 +375,21 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td class="c">3</td><td><b>设备管理</b></td><td>设备的分配与回收、驱动程序的调用、<b>缓冲技术</b>、即插即用的识别</td></tr>
     <tr><td class="c">4</td><td><b>文件管理</b></td><td>文件的组织与目录管理、<b>按名存取</b>、读写、共享与保护、磁盘空间分配</td></tr>
     <tr><td class="c">5</td><td><b>用户接口</b></td><td><b>命令接口</b>（命令行）、<b>图形用户界面</b>（窗口/图标/菜单）、<b>程序接口</b>（系统调用）</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>第五项只记"用户接口"：</b>五大功能＝<b>处理器管理、存储器管理、设备管理、文件管理、用户接口</b>；题目若混入"作业管理"，<b>不选</b>。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2025 · 判断 27</b>　进程与程序是一一对应的关系。<br>
+  <span class="no">→ <b>错</b>。<br>
+  <b>程序</b>是静态的、存放在磁盘上的指令集合；<b>进程</b>是程序在内存中的<b>一次执行过程</b>，是动态的、有生命周期的。<br>
+  <b>关系是"多对多"</b>：同一个程序可以被多次运行，产生多个进程（如开了三个 Word 窗口）；一个进程也可以调用多个程序。所以既不是"一一对应"，也不是"程序就是进程"。</span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>怎么答"操作系统的基本功能"这道简答（5 分）：</b>先一句总起"操作系统是最基本的系统软件，负责管理计算机的软硬件资源并为用户提供接口"，再分五条（处理器管理、存储器管理、设备管理、文件管理、用户接口），每条后面加半句解释。<b>总—分条—每条一句</b>，这是四川简答的标准结构。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>进程的三个基本状态（判断、填空都考）：</b><b>就绪</b>（万事俱备，只等 CPU）→ <b>运行</b>（正占用 CPU）→ <b>阻塞 / 等待</b>（等 I/O 或某事件）→ 事件完成又回到就绪。<b>线程</b>是比进程<b>更小</b>的执行单元，一个进程可含多个线程；程序<b>静态</b>、进程<b>动态</b>，一个程序可对应多个进程。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>用户接口三类：</b><b>命令接口</b>（脱机命令接口 / 联机命令接口，如 CMD）、<b>程序接口</b>（系统调用，用户程序获取系统服务的唯一途径）、<b>图形接口</b>（点击图标窗口操作，当前主流）。<br>
+  <b>OS 四大特征：</b><b>并发性、共享性、虚拟性、异步性</b>（异步性也叫不确定性）。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>同样一套功能，不同 OS 按用户数、任务数、用途分成不同类型。</div>
 </section>
@@ -365,8 +404,6 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">按用户/任务分：单用户单任务、单用户多任务、多用户多任务；按功能分批处理、分时、实时、网络、嵌入式、移动；Linux 开源、Unix/Linux 多用户多任务；国产有麒麟、统信 UOS、鸿蒙等。</p>
-
   <table>
     <tr><th style="width:110px">系统</th><th>特点</th><th style="width:30%">考点提示</th></tr>
     <tr><td><b>Windows</b></td><td>图形界面友好、易用、兼容性强、多任务；商业授权收费</td><td>"Windows 是应用软件"是错的，它是 OS</td></tr>
@@ -376,7 +413,15 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>Android</td><td>移动 OS，<b>基于 Linux 内核</b>，开源</td><td>"Android 基于 Linux"是常考的对应关系</td></tr>
     <tr><td>iOS</td><td>移动 OS，类 Unix，<b>闭源</b>，仅苹果设备</td><td>与 Android 对照：一个开源一个闭源</td></tr>
     <tr><td><b>国产 OS</b></td><td><b>麒麟</b>（银河麒麟/中标麒麟）、<b>统信 UOS</b>、<b>鸿蒙 HarmonyOS</b></td><td>这三个名字要记住，是多选的答案来源</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2025 · 多选 36（3 分）</b>　下列属于国产操作系统的是（　）　A. 麒麟　B. 鸿蒙　C. UOS　D. Windows<br>
+  <span class="no">答案：<b>ABC</b>。Windows 是美国的商业系统，唯一的排除项。<br>
+  <b>这类题的套路：</b>三个国产 + 一个国外，只要记住"麒麟、鸿蒙、UOS"三个名字，剩下那个自动排除。</span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>特点对比口诀：</b>Windows <b>好用</b>、Linux <b>免费又稳</b>、macOS <b>只认苹果</b>、Android <b>开源靠 Linux</b>、iOS <b>封闭</b>、国产认<b>麒麟鸿蒙UOS</b>。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>典型代表记牢：</b><b>分时</b>——Windows、Unix、Linux（时间片轮转，人人有份）；<b>实时</b>——导弹发射、工业控制、机票订票（严格限时响应，来不及就出事）；<b>网络 OS</b>——Windows Server、Unix、Linux（装在服务器上，提供网络服务）。</td></tr>
+</table>
 
   
 
@@ -406,9 +451,11 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td class="c">8</td><td>鸿蒙、UOS 是国外系统</td><td>都是<b>国产</b>操作系统</td></tr>
     <tr><td class="c">9</td><td>没有操作系统，应用软件也能直接控制硬件</td><td>必须通过 OS 提供的接口</td></tr>
     <tr><td class="c">10</td><td>编译程序属于应用软件</td><td>语言处理程序属于<b>系统软件</b></td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>再补三条：</b>① "Windows XP 是多用户多任务系统"→<b>错</b>，XP 是<b>单用户多任务</b>；② "汇编语言能被计算机直接执行"→<b>错</b>，须先经<b>汇编程序</b>翻译成机器语言；③ "解释方式会生成目标程序"→<b>错</b>，解释逐句执行、<b>不生成</b>独立目标程序。</td></tr>
+</table>
 
-  <div class="sec-note"><b>再补三条：</b>① "Windows XP 是多用户多任务系统"→<b>错</b>，XP 是<b>单用户多任务</b>；② "汇编语言能被计算机直接执行"→<b>错</b>，须先经<b>汇编程序</b>翻译成机器语言；③ "解释方式会生成目标程序"→<b>错</b>，解释逐句执行、<b>不生成</b>独立目标程序。</div>
+  
   </section>
 
 <section class="mod" id="s7">

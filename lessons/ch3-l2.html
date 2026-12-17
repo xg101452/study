@@ -103,10 +103,11 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
-.sec-core{margin:0 0 13px;padding:10px 14px;font-size:14.6px;line-height:1.85;color:#20303d;background:#f7fbfc;border-left:4px solid #0e6b8a;border-radius:0 9px 9px 0}
-.sec-core b{color:#0b5a75}
+.kb-cell{background:#f7fbfc!important;border-top:1px dashed #cfe1e8!important;color:#20303d;line-height:1.8}
+.kb-cell b{color:#0b5a75}
+.kb-lb{display:inline-block;font-size:11px;font-weight:700;color:#0b5a75;background:#e3f0f5;border-radius:4px;padding:1px 6px;margin-right:7px;vertical-align:1px;white-space:nowrap}
+.kb-plain{margin:10px 0 0;padding:9px 12px;font-size:14px;line-height:1.8;color:#20303d;background:#f7fbfc;border-radius:8px}
 .sec-next{margin-top:14px;padding-top:9px;border-top:1px dashed #e3d7d2;font-size:12.9px;line-height:1.7;color:#8a5a00}
-.sec-next b{color:#8a5a00}
 
 </style>
 <style id="design-refresh-20261123-lessons">
@@ -232,8 +233,6 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">插入表格、绘制表格、文本转换成表格；单元格可以<b>合并/拆分</b>，表格也可以拆分；<b>Tab</b> 跳到下一单元格，行末按 Tab 新增一行；表格可排序、可套公式。</p>
-
   <table>
     <tr><th style="width:150px">操作</th><th>说明</th></tr>
     <tr><td>创建表格</td><td>①"插入表格"指定行列；②"绘制表格"手动画线；③<b>文本转换成表格</b>（按逗号/制表符分列）</td></tr>
@@ -244,7 +243,11 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>内容对齐</td><td>单元格内文字可设<b>水平+垂直</b>对齐（靠上/居中/靠下 × 左/中/右，共 9 种）</td></tr>
     <tr><td><b>数据排序</b></td><td>“表格工具→排序”：可设<b>主要关键字、次要关键字</b>，选<b>升序/降序</b>，并指定<b>有无标题行</b>；排序以<b>整列</b>为单位，不能只排某列中的一段</td></tr>
     <tr><td><b>表格计算</b></td><td>“表格工具→公式”：<b>=SUM(ABOVE)</b> 对本列上方求和，也可用 AVERAGE/MAX/MIN/COUNT；方向参数 LEFT/RIGHT/ABOVE/BELOW；结果是<b>域</b>，源数据改动后选中按 <b>F9</b> 更新</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>Tab 在表格里的三种命运：</b>中间格子→<b>下一格</b>；最后一格→<b>多一行</b>；配合 Shift→<b>回上一格</b>。题目问"在表格末格按 Tab 会怎样"，答案就是"<b>新增一行</b>"。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>别把"拆分表格"和"拆分单元格"搞混：</b>拆分<b>单元格</b>是把一格切成几格（表还在）；拆分<b>表格</b>是把一张表从某一行<b>断成两张表</b>。</td></tr>
+</table>
 
   
 
@@ -267,7 +270,28 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>一行 / 一列</td><td>行：页面<b>左侧空白区</b>单击；列：列的<b>顶端</b>单击</td></tr>
     <tr><td>连续 / 不连续</td><td>连续按 <b>Shift</b> 点首尾；不连续按 <b>Ctrl</b> 逐个点</td></tr>
     <tr><td>整个表格</td><td>点表格<b>左上角十字全选柄</b>，或按住 <b>Alt</b> 在页面左侧双击</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>跨页长表格必设：</b>选中表头行 → <b>表格工具-布局 → 数据 → "重复标题行"</b>，每页顶部自动重复表头。<br><b>排序：</b>最多可设 <b>3 个关键字</b>，类型支持<b>数字、日期、拼音、笔画</b>。<br><b>公式结果是"域"：</b><b>F9</b> 更新结果，<b>Shift + F9</b> 在"域代码 ↔ 结果"之间切换。<br><b>单元格边距：</b>在"表格属性"里设文字与上下左右边框的留白；外框内框可用<b>不同线型</b>。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>补充知识点 · 表格</b><ul class="tipdots">
+      <li>创建 5 法：①虚拟方格拖动（最多 <b>10 列 8 行</b>）</li>
+      <li>②"插入表格"对话框输行列</li>
+      <li>③绘制表格（ESC 退出，可擦除）</li>
+      <li>④插入 Excel 电子表格（双击再编辑）</li>
+      <li>⑤快速表格（预设样式）。</li>
+      <li>表格最大 <b>32767 行、63 列</b>，列标 A…Z、AA、AB…最大 <b>BK</b></li>
+      <li>选中整行/整列按 <b>Delete</b> 只清内容，按 <b>Backspace</b> 连行列一起删。合并单元格保留所有内容</li>
+      <li>拆分行/列/表格均在"布局"选项卡</li>
+      <li><b>重复标题行</b>在表格工具-布局-数据组，跨页时每页显示表头</li>
+      <li>边框和底纹在"设计"选项卡。</li>
+      <li><b>文字表格互转：</b>文本→表格：行由段落标记分隔，列由制表符/逗号/空格/自定义分隔符分隔，插入→表格→文本转换成表格</li>
+      <li>表格→文本：布局→数据→转换为文本，分隔符可选段落标记/制表符/逗号/自定义。</li>
+      <li><b>表格计算：</b>布局→数据→公式，公式必须以"="开头，函数 SUM/MAX/MIN，参数 ABOVE（上方）、LEFT（左侧）、RIGHT（右侧）或单元格地址</li>
+      <li>Word 公式<b>不会自动更新</b>，改数据后右键"更新域"或按 <b>F9</b>。单元格内换行按 Enter，Tab 移到右格，Shift+Tab 移到左格。排序支持按数字/笔画/日期/拼音，升序/降序，最多 <b>3 个关键字</b>，勾选"有标题行"。</li>
+    </ul></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>行号：</b>页面布局→行号可给每行加连续编号，含连续、每页重新编号、每节重新编号三种。</td></tr>
+</table>
 
   <div class="flow">增删行列与清除内容
 Delete      只清除选中部分的<b>内容</b>，单元格/行/列还在
@@ -289,8 +313,6 @@ Backspace   可<b>删除单元格、行、列、整张表</b>本身
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">文字环绕 7 种：<b>嵌入型（默认）、四周型、紧密型、穿越型、上下型、衬于文字下方、浮于文字上方</b>；图片可以裁剪、缩放、设置亮度和对比度。</p>
-
   <table>
     <tr><th style="width:44px">#</th><th style="width:150px">环绕方式</th><th>含义</th></tr>
     <tr><td class="c">1</td><td><b>嵌入型</b></td><td>图片当做一个<b>大字符</b>放在文字行中，只能随文字移动——<b>默认方式</b></td></tr>
@@ -300,7 +322,13 @@ Backspace   可<b>删除单元格、行、列、整张表</b>本身
     <tr><td class="c">5</td><td><b>上下型</b></td><td>图片独占一行，文字只在图片的<b>上方和下方</b></td></tr>
     <tr><td class="c">6</td><td><b>衬于文字下方</b></td><td>图片在文字<b>后面</b>，像"水印/背景"</td></tr>
     <tr><td class="c">7</td><td><b>浮于文字上方</b></td><td>图片在文字<b>前面</b>，会遮住文字</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2025 · 简答 56（5 分）</b>　简述 Word 中图片与文字环绕的方式（至少列出五种）。<br>
+  <span class="no"><b>参考答案（写全七种最保险）：</b>Word 中图片的文字环绕方式包括：<b>嵌入型</b>（作为字符插入行内）、<b>四周型</b>（沿矩形边框环绕）、<b>紧密型</b>（沿图片轮廓环绕）、<b>穿越型</b>（可穿过轮廓空白处）、<b>上下型</b>（文字只在图片上下）、<b>衬于文字下方</b>（图片作为背景）、<b>浮于文字上方</b>（图片覆盖文字），共 7 种。<br>
+  <b>答法提示：</b>考纲类简答按"<b>总起一句 + 逐条列举 + 每条四到六个字解释</b>"写，5 分题列 5～7 条即可拿满。</span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>记忆顺序：</b>先记"<b>一行内</b>"（嵌入型）→ 再记"<b>绕</b>"的三种（四周、紧密、穿越，从"矩形"到"轮廓"到"穿过去"）→ 再记"<b>上下</b>"→ 最后记"<b>前后</b>"（衬于下、浮于上）。按"内—绕—上下—前后"四组背，比硬记七个词快得多。</td></tr>
+</table>
 
   
 
@@ -313,7 +341,10 @@ Backspace   可<b>删除单元格、行、列、整张表</b>本身
     <tr><td>SmartArt</td><td>快速做流程图、组织结构图、循环图</td></tr>
     <tr><td>图表</td><td>插入→图表→柱形图 / 饼图 / 散点图；数据在嵌入的 Excel 表格中，Word 支持多种图表</td></tr>
     <tr><td>图片裁剪</td><td>剪掉多余部分，<b>不改变原图文件</b>，只改显示区域</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>1 分</b>　在 Word 中，可以插入散点图、柱状图和饼图。<br>
+  <span class="no">答案：<b>对</b>。Word 的"插入→图表"提供柱形图、饼图、折线图、散点图等多种类型；图表数据在随图表打开的 Excel 表格中填写或修改。</span></td></tr>
+</table>
 
   
 
@@ -346,7 +377,23 @@ Backspace   可<b>删除单元格、行、列、整张表</b>本身
     <tr><td><b>形状</b></td><td>插入 → 形状；<b>黄色控制点</b>调弧度等专属参数；"编辑形状 → <b>更改形状</b>/<b>编辑顶点</b>"可改成任意不规则形；<b>线条、箭头类不能加文字</b>，封闭形状可右键"编辑文字"；按 <b>Ctrl 或 Shift</b> 多选后右键"<b>组合</b>"成整体，可"取消组合"</td></tr>
     <tr><td><b>文本框</b></td><td>可插入内置样式，也可绘制<b>横向/纵向</b>文本框；<b>选中框整体</b>即可改文字方向，不必选中框内文字；是<b>容器</b>，可放图片、项目符号；删除文本框会<b>连同框内内容一起删</b>；可创建"<b>文本框链接</b>"让文字跨框流动（<b>不是超链接</b>）</td></tr>
     <tr><td><b>艺术字</b></td><td><b>兼具文本与图形</b>双重属性：既能改字体字号，又能旋转、立体、弯曲</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>补充知识点 · 图文混排</b><ul class="tipdots">
+      <li>图片三种插入方式：①插入（完全嵌入，源文件移动/改名不影响）</li>
+      <li>②<b>链接到文件</b>（只存路径，源文件改变同步更新，改名/移动后不显示）</li>
+      <li>③<b>插入和链接</b>（既嵌入又关联）</li>
+      <li>另有剪贴画、屏幕截图（可截当前窗口或屏幕剪辑）。</li>
+      <li>图片工具-格式：删除背景（仅改显示、不改原图）、重设图片（一键还原）、锐化/亮度对比度/艺术效果、图片样式、9 个预设位置、裁剪（只隐藏显示区域）、锁定纵横比（取消后改宽高会变形）、旋转 90°/翻转/拖动绿色旋转柄/布局里输入角度。</li>
+      <li><b>形状：</b>插入→插图→形状</li>
+      <li>按住 <b>Shift</b> 画正圆/正方形</li>
+      <li>默认文字环绕为<b>浮于文字上方</b></li>
+      <li>可添加文字、对齐、组合</li>
+      <li>旋转/叠放与图片相同。</li>
+      <li><b>文本框：</b>插入→文本→文本框（横排/竖排，也可在绘图工具-格式里改文字方向）</li>
+      <li><b>艺术字：</b>带填充、描边、映像倒影的特殊文字，直接用艺术字</li>
+      <li><b>SmartArt：</b>插入→插图→SmartArt，左侧文字窗格输入，添加形状/调整布局/配色，可把文本转为 SmartArt，也可转为文本或普通形状（转形状后不能转回）。</li>
+    </ul></td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>图片之外还有艺术字、首字下沉、文本框等综合效果。</div>
 </section>
@@ -362,8 +409,6 @@ Backspace   可<b>删除单元格、行、列、整张表</b>本身
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">标题艺术化→<b>艺术字</b>；首字放大下沉→<b>首字下沉</b>；多栏排版→<b>分栏</b>；图片衬底→<b>衬于文字下方</b>；图表随表格数据更新→<b>Word 图表</b>。</p>
-
   <table>
     <tr><th style="width:170px">题干里的效果</th><th style="width:130px">应使用的功能</th><th>操作要点 / 易错点</th></tr>
     <tr><td>标题做成艺术化文字</td><td><b>艺术字</b></td><td>插入→艺术字→输入标题→选样式；本质仍是文字，可改内容、可设字体</td></tr>
@@ -372,7 +417,17 @@ Backspace   可<b>删除单元格、行、列、整张表</b>本身
     <tr><td>多条并列内容前有圆点/符号</td><td><b>项目符号</b></td><td>选中段落→开始→项目符号；它是段落格式，不是手动敲一个"●"</td></tr>
     <tr><td>文末出现职位结构图</td><td><b>SmartArt</b></td><td>插入→SmartArt→层次结构图；在图形内输入部门名称，可增删形状</td></tr>
     <tr><td>文档中插入统计图</td><td><b>图表</b></td><td>插入→图表→柱形图/饼图/散点图；数据在随图表打开的 Excel 表格中修改</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>2026 第 60 题的对应关系：</b>标题→<b>艺术字</b>；"由"字→<b>首字下沉</b>；背景"学院学生会"→<b>文字水印</b>；"三、竞选条件"各段→<b>项目符号</b>；职位结构图→<b>SmartArt（层次结构图）</b>。看到"艺术化/背景/结构图"这类描述，先想这五个功能，不要去找"字体加粗"或"插入图片"。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>10 分</b>　图（a）的文本在 Word 中经过编辑和排版后的效果如图（b）所示。<br>
+  （1）写出实现标题"学院学生会竞选通知"效果的方法。<br>
+  （2）写出实现第一段第一个字"由"字效果的方法。<br>
+  （3）写出出现背景"学院学生会"效果的方法。<br>
+  （4）写出实现文中"三、竞选条件"各段落效果的方法。<br>
+  （5）写出实现文末"学院学生会职位结构图"效果的方法。<br>
+  <span class="no"><b>参考答案：</b>（1）插入<b>艺术字</b>，输入标题并设置艺术字样式；（2）选中"由"字，使用<b>首字下沉</b>；（3）通过"页面背景→水印"插入<b>文字水印</b>"学院学生会"；（4）选中相关段落，使用<b>项目符号</b>；（5）插入<b>SmartArt</b>，选择<b>层次结构图</b>并填写部门名称。每小题 2 分。</span></td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>长篇文档要自动生成目录，不能手打。</div>
 </section>
@@ -387,8 +442,6 @@ Backspace   可<b>删除单元格、行、列、整张表</b>本身
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">先给各级标题应用<b>标题样式</b>，再用“引用→目录”自动生成；正文改动后右键<b>更新域</b>（F9）；最多支持 9 级。</p>
-
   <div class="flow">正确做法
 ① 给各级标题应用"标题样式"（标题1、标题2 … 标题9）
 ② 光标定位到要放目录的位置（通常在正文前）
@@ -398,6 +451,28 @@ Backspace   可<b>删除单元格、行、列、整张表</b>本身
 错误做法（也是最常见的错）
 ✗ 只是把标题手动加粗、放大字号  → 目录生成不出来
    （因为 Word 认的是"样式"，不是"看起来像标题"）</div>
+
+  
+<div class="kb-plain"><span class="kb-lb">真题</span><b>2025 · 单选 9（2 分）</b>　Word 中自动生成目录时，最多可以显示的标题级别数是（　）<br>
+  <span class="no">答案：<b>9 级</b>。<br>
+  <b>依据：</b>Word 内置的标题样式只有"标题 1"到"标题 9"共 9 级，所以目录最多显示 9 级。题目若问"3 级"，那是"默认显示 3 级"，不是"最多"。</span></div>
+
+
+  
+<div class="kb-plain"><span class="kb-lb">补充</span><b>两个"必须知道"：</b>①目录的<b>前提是应用标题样式</b>，不是手动排版；②目录本质是一个<b>域</b>，页面内容或页码变了必须<b>更新域</b>，否则目录里的页码是旧的。</div>
+
+
+  
+<div class="kb-plain"><span class="kb-lb">易错</span><b>目录的三个高频易错点：</b>①自动生成目录在<b>"引用"选项卡</b>，<b>不是"插入"选项卡</b>　★最爱考；②更新时选"<b>更新整个目录</b>"而不是"只更新页码"，否则改过的标题文字不会同步；③目录自带超链接，按住 <b>Ctrl 单击</b>条目可跳到对应标题；选中整个目录按 <b>Delete</b> 即可删除。</div>
+
+
+  
+<div class="kb-plain"><span class="kb-lb">补充</span><b>配套技巧：</b>应用标题样式后，勾选 <b>视图 → 导航窗格</b>，左侧会自动出现层级导航，可快速跳转；插入目录时还能设置<b>显示级别</b>与<b>制表符前导符</b>（那串小点）。默认标题样式不合适时，<b>右键样式 → 修改</b>即可，全文同步生效。</div>
+
+  
+
+<div class="kb-plain"><span class="kb-lb">补充</span><b>课程补漏（目录、脚注尾注、题注与索引）：</b>自动目录的前提是给标题设置<b>大纲级别（1–9 级，1 级最高）</b>或标题样式；引用→目录→插入目录可设显示级别、前导符；内容变后"更新目录"/右键更新域/<b>F9</b>，可选只更新页码或整个目录。<br>
+  <b>脚注</b>显示在对应<b>页面底端</b>，<b>尾注</b>显示在<b>文档末尾</b>（引用→脚注组）；鼠标悬停标记可看内容。<b>题注</b>为图片/表格自动编号（引用→题注→插入题注，可新建标签）；<b>索引</b>：先"标记索引项"再"插入索引"，可按拼音/笔画排序、设栏数。</div>
 
   <div class="sec-next"><b>往下走：</b>批量生成通知书、成绩单这类重复文档，用邮件合并。</div>
 </section>
@@ -412,9 +487,10 @@ Backspace   可<b>删除单元格、行、列、整张表</b>本身
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">一句话：<b>主文档（不变内容）＋数据源（每人不同的数据）→批量生成</b>；步骤：创建主文档→选择数据源→插入合并域→预览结果→完成合并。</p>
-
   
+<div class="kb-plain"><span class="kb-lb">定义</span><b>邮件合并 = 主文档（不变的部分） + 数据源（每人不同的部分） → 批量生成多份文档。</b>
+  典型场景：录取通知书、成绩单、邀请函、工资条、准考证。</div>
+
 
   <div class="flow">五个步骤（按顺序背）
 ① 创建主文档        写好共同的文字与版式（如"亲爱的 ___ 同学：…"）
@@ -431,7 +507,11 @@ Backspace   可<b>删除单元格、行、列、整张表</b>本身
     <tr><td>数据源用什么</td><td>通常是<b>表格</b>（Excel/Word 表格/Access），<b>首行是字段名</b>，下面是记录</td></tr>
     <tr><td>合并后原文变吗</td><td><b>主文档不变</b>，合并结果输出到<b>新文档</b>（也可直接打印）</td></tr>
     <tr><td>能用手工复制吗</td><td>能，但邮件合并的<b>意义就是自动化、不出错</b>——这正是它被考的原因</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>考试答法：</b>简答"简述邮件合并的步骤"，就写上面五步，每步加半句解释；综合应用"为 200 名新生制作录取通知书"，先答"用<b>邮件合并</b>"，再写五步，最后补一句"数据源为新生信息表，首行为字段名"。这就够 10 分了。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>邮件合并要点：</b>邮件→选择收件人→使用现有列表（Excel 数据源）→插入合并域→完成并合并（可编辑单个文档/打印/发送邮件）；主文档存固定内容，数据源存可变字段，缺一不可。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>多人改稿、定稿交付时，再用批注、修订和保护。</div>
 </section>
@@ -446,8 +526,6 @@ Backspace   可<b>删除单元格、行、列、整张表</b>本身
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core"><b>批注</b>不改正文；<b>修订</b>记录每次增删改，可接受/拒绝；可设置打开密码、限制编辑；打印时可设置份数、范围、双面。</p>
-
   <table>
     <tr><th style="width:130px">功能</th><th>说明</th></tr>
     <tr><td><b>批注</b></td><td>对某段文字加"旁注"，<b>不改变正文内容</b></td></tr>
@@ -457,7 +535,11 @@ Backspace   可<b>删除单元格、行、列、整张表</b>本身
     <tr><td><b>限制编辑</b></td><td>可设为"只读""仅允许批注""仅允许填写窗体"，<b>能打开但不能随意改</b></td></tr>
     <tr><td>标记为最终</td><td>提示"此为最终版"，属于<b>提醒</b>而非强制保护</td></tr>
     <tr><td>共享</td><td>通过 OneDrive/共享链接协作，多人同时编辑</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2025 · 填空 51（3 分）</b>　Word 中多人协作修改文档时，能记录修改痕迹、并可逐条接受或拒绝的功能是 ______。<br>
+  <span class="no">答案：<b>修订</b>（修订功能/修订模式）。<br>
+  <b>别答"批注"</b>：批注只是加旁注，<b>不记录对正文的修改</b>；能"接受/拒绝"的才是修订。</span></td></tr>
+</table>
 
   
 
@@ -467,7 +549,9 @@ Backspace   可<b>删除单元格、行、列、整张表</b>本身
     <tr><td>打印预览</td><td>先看效果再打印，避免浪费纸</td></tr>
     <tr><td>可设置项</td><td>份数、打印范围（全部/当前页/页码范围）、单双面、每页版数（如 2 版）、纸张与缩放</td></tr>
     <tr><td>打印内容</td><td>可只打印<b>奇数页/偶数页</b>，便于双面装订</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>保护的两个层次别混：</b><b>打开密码</b>管"能不能打开"；<b>限制编辑</b>管"打开后能不能改"。题目说"文件可以打开但不能修改"，答案必须是<b>限制编辑</b>。</td></tr>
+</table>
 
   
 
@@ -491,7 +575,20 @@ Backspace   可<b>删除单元格、行、列、整张表</b>本身
     <tr><td><b>页码范围的写法</b></td><td><b>短横线"-"表示连续</b>，<b>逗号","表示不连续</b>。如 <b>1-3,6-10</b> 共打印 <b>8 页</b>　★易错</td></tr>
     <tr><td>打印预览</td><td>可看页眉页脚与分栏、可设页面参数，但<b>不能修改文档内容</b></td></tr>
     <tr><td>打印过程</td><td>可设份数；<b>打印中途可以终止</b>，不必等打完</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>补充知识点 · 审阅、保护与打印</b><ul class="tipdots">
+      <li><b>批注：</b>审阅→新建批注，显示在右侧页边距，可随正文打印，可单条/全部删除。<b>修订：</b>审阅→修订开启后记录增删</li>
+      <li>新增为红色下划线，删除为红色删除线</li>
+      <li>审阅→更改组"接受/拒绝"可逐条或全部处理</li>
+      <li><b>关闭修订不会清除已有的修订痕迹</b>。</li>
+      <li><b>文档保护：</b>文件→选项→高级→保存→"始终创建备份副本"，备份扩展名 <b>.wbk</b>（保存在同一文件夹，每次保存替换上一版）</li>
+      <li>打开权限密码（无密码打不开）在文件→信息→保护文档→用密码加密</li>
+      <li><b>修改权限密码</b>（无密码只能只读打开，可在只读下编辑后另存为新文件，不能覆盖原文件）。</li>
+      <li><b>打印：</b>Ctrl+P</li>
+      <li>可打全部/所选内容/当前页/页码范围（"-"连续，","不连续），可逐份或逐页打印</li>
+      <li><b>文档共享：</b>文件→保存并发送（保存到 Web、电子邮件、保存到 SharePoint、发布博客）。</li>
+    </ul></td></tr>
+</table>
   
 
   </section>

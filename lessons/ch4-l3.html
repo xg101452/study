@@ -103,10 +103,11 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
-.sec-core{margin:0 0 13px;padding:10px 14px;font-size:14.6px;line-height:1.85;color:#20303d;background:#f7fbfc;border-left:4px solid #0e6b8a;border-radius:0 9px 9px 0}
-.sec-core b{color:#0b5a75}
+.kb-cell{background:#f7fbfc!important;border-top:1px dashed #cfe1e8!important;color:#20303d;line-height:1.8}
+.kb-cell b{color:#0b5a75}
+.kb-lb{display:inline-block;font-size:11px;font-weight:700;color:#0b5a75;background:#e3f0f5;border-radius:4px;padding:1px 6px;margin-right:7px;vertical-align:1px;white-space:nowrap}
+.kb-plain{margin:10px 0 0;padding:9px 12px;font-size:14px;line-height:1.8;color:#20303d;background:#f7fbfc;border-radius:8px}
 .sec-next{margin-top:14px;padding-top:9px;border-top:1px dashed #e3d7d2;font-size:12.9px;line-height:1.7;color:#8a5a00}
-.sec-next b{color:#8a5a00}
 
 </style>
 <style id="design-refresh-20261123-lessons">
@@ -232,14 +233,21 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core"><b>保密性</b>（不被未授权获取）、<b>完整性</b>（不被非法篡改）、<b>可用性</b>（授权用户需要时能用）；可控性、不可否认性是补充性质。被看到→保密性，被改动→完整性，用不了→可用性。</p>
-
   <table>
     <tr><th style="width:130px">要素</th><th>含义</th><th style="width:32%">被破坏时的例子</th></tr>
     <tr><td><b>保密性</b><br>Confidentiality</td><td>信息<b>不被未授权者获取</b></td><td>密码泄露、聊天记录被窃</td></tr>
     <tr><td><b>完整性</b><br>Integrity</td><td>信息<b>不被非法篡改</b>，保持真实完整</td><td>成绩被人偷偷改动、文件被植入内容</td></tr>
     <tr><td><b>可用性</b><br>Availability</td><td>授权用户<b>需要时能用</b></td><td>网站被 DDoS 打瘫、系统崩溃</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>记法：</b>三个要素就是 <b>CIA</b>——<b>C</b>onfidentiality 保密、<b>I</b>ntegrity 完整、<b>A</b>vailability 可用。<br>
+  考试常给一个场景问"破坏了哪个要素"：<b>被看到→保密性；被改动→完整性；用不了→可用性</b>。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>补充两个常说到的性质：</b><b>可控性</b>（信息传播与内容可管理）与<b>不可否认性</b>（事后不能赖账，靠数字签名实现）。多选题若把"可控性/不可否认性"列进来，一般也算正确项。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>信息安全的定义（可背）：</b>保护信息系统的<b>硬件、软件、数据</b>及<b>人员、物理环境</b>不受偶然或恶意的破坏、更改、泄露，系统能<b>连续可靠正常运行</b>。<br>
+  <b>四个基本特征：完整性（与精确性）、可用性、保密性、可控性</b>——比 CIA 多一个<b>可控性</b>，多选题别漏。<br>
+  <b>威胁来源四类：</b>① <b>自然因素</b>（火灾、水灾、雷击）② <b>系统自身故障</b>（硬件损坏、软件缺陷）③ <b>人为操作失误</b>（误删、误配）④ <b>蓄意破坏</b>（黑客、病毒、内部作案）。</td></tr>
+</table>
 
   
 
@@ -252,7 +260,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>自然威胁</b></td><td>具有不可抗拒性：火灾、水灾等自然灾害，恶劣的场地环境，电磁辐射干扰，网络设备自然老化等</td></tr>
     <tr><td><b>人为威胁（非攻击类）</b></td><td>系统固有的安全缺陷、软件设计 Bug、网络拓扑结构隐患、线缆窃听 / 拨号冒用 / 冒名顶替、AI 合成等新型信息诈骗</td></tr>
     <tr><td><b>人为攻击</b></td><td>① <b>偶然事故</b>（无恶意企图，但造成损坏）；② <b>恶意攻击</b>：<b>被动攻击</b>——<b>不影响</b>系统正常使用（如窃听、截获数据、流量分析）；<b>主动攻击</b>——<b>影响</b>系统正常使用（如冒充、伪造、植入病毒、非法添加数据）</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>主动 / 被动攻击的判定标准（一句话）：</b>看这种攻击<b>会不会影响系统的正常使用</b>——不影响＝被动攻击（窃听、截获、流量分析）；影响＝主动攻击（冒充、伪造、篡改、重放、植入病毒、非法添加数据）。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>知道被破坏的后果，就用对应技术去防。</div>
 </section>
@@ -267,8 +277,6 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">对称加密一钥快（DES/AES）；非对称加密公钥加密私钥解密（RSA）；<b>数字签名＝私钥签名、公钥验签</b>，保证身份真实、完整性、不可否认；访问控制遵循最小权限；备份防勒索。</p>
-
   <table>
     <tr><th style="width:140px">技术</th><th>作用</th></tr>
     <tr><td><b>加密技术</b></td><td><b>对称加密</b>（加密解密同一密钥，快，如 DES/AES）；<b>非对称加密</b>（公钥+私钥一对，慢，如 RSA）</td></tr>
@@ -279,7 +287,15 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>入侵检测 IDS</b> / 漏洞扫描</td><td><b>入侵检测系统 IDS</b>（硬件或软件）：实时识别对系统资源的<b>非授权使用</b>，及时<b>判断、记录、报警</b>；漏洞扫描器检查系统漏洞</td></tr>
     <tr><td><b>数字证书</b></td><td>由权威 <b>CA 中心</b>发行、以<b>密码学</b>为基础，结合数字签名、数字信封、时间戳服务等技术的电子文档；包含用户身份信息，具有安全性与保密性，用于网上身份认证、<b>防范电子交易欺诈</b></td></tr>
     <tr><td><b>备份与恢复</b></td><td>数据定时备份（本地+异地/云），是<b>对抗勒索病毒最有效的手段</b></td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2025 · 多选 42（3 分）</b>　关于数字签名，下列说法正确的是（　）<br>
+  <span class="no">答案：<b>BCD</b>。<br>
+  正确项：<b>用发送者的私钥进行签名</b>、<b>接收者用发送者的公钥验证</b>、<b>可保证信息的不可否认性</b>。<br>
+  <b>错误项通常是：</b>"数字签名的主要作用是<b>对文件内容加密</b>"——<b>签名不等于加密</b>：加密是"不让别人看"，签名是"证明是谁发的、有没有被改"。<b>抓住这一条就能排除。</b></span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>公私钥方向别弄反（背这句话）：</b><b>签名用私钥，验签用公钥；加密用对方公钥，解密用自己的私钥。</b><br>
+  私钥＝自己的印章（只有自己能用）；公钥＝公开的验证工具。</td></tr>
+</table>
 
   
 
@@ -293,7 +309,15 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>解密</b></td><td>把密文<b>还原成明文</b>的过程</td></tr>
     <tr><td><b>密钥</b></td><td>控制加密、解密算法运行的<b>秘密信息</b>，仅由合法用户掌握（如"字母加 5 移位"加密中，5 就是密钥）</td></tr>
     <tr><td><b>破译</b></td><td>非法接收者截获密文后，试图反向还原出明文的行为</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>加密技术＝加密算法＋密钥，其中算法是核心。</b><br>
+  <b>对称加密：</b>DES、IDEA、AES；最古老的是<b>凯撒密码</b>（换位/代换类）。<br>
+  <b>非对称加密：</b>RSA（最常用）、<b>背包算法</b>。<br>
+  <b>记法：</b>对称＝一把钥匙开一把锁（快、适合大批数据）；非对称＝公钥给别人、私钥留自己（慢、适合传密钥与签名）。<br>
+  <b>对称加密特点：</b>加密密钥＝解密密钥（或可互相推出），操作简单快捷、密钥较短、破译难度高；缺点是密钥一旦泄露，全部数据都暴露。<br>
+  <b>非对称加密特点：</b>加密密钥≠解密密钥，<b>公钥</b>可公开、用于加密；<b>私钥</b>仅持有者保管、用于解密；安全性高，但速度慢、成本高。<br>
+  <b>公钥体制要点：</b>公钥和加密算法可以公开，私钥和待传明文必须保密；<b>防止网络传输泄密最有效的方法＝数据加密</b>。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>技术之外，最常见的威胁是计算机病毒。</div>
 </section>
@@ -308,9 +332,9 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">病毒是插入程序中的、能破坏数据或功能、<b>自我复制</b>的代码；主口径六特征：<b>传染性（最本质）、潜伏性、破坏性、隐蔽性、可触发性、衍生性</b>；分类：引导区、文件型、复合型、宏病毒、网络型（蠕虫自复制耗资源，木马开后门窃数据）；防治六条按“查杀、软件、补丁、规范、权限、备份”。</p>
-
   
+<div class="kb-plain"><span class="kb-lb">定义</span>计算机病毒是<b>编制或在计算机程序中插入的</b>、<b>破坏计算机功能或毁坏数据</b>、<b>影响计算机使用</b>、并能<b>自我复制</b>的一组计算机指令或程序代码。</div>
+
 
   <table style="margin-top:12px">
     <tr><th style="width:160px">特征（主口径六条）</th><th>含义 / 考试提示</th></tr>
@@ -320,7 +344,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>④ 隐蔽性</b></td><td>藏在正常程序或文件中，不易被发现</td></tr>
     <tr><td><b>⑤ 可触发性</b></td><td>满足特定条件（日期、次数等）才发作</td></tr>
     <tr><td><b>⑥ 衍生性（变异性）</b></td><td>可被改写或变形，产生新变种</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>辨析（只做选项判断，不背）：</b>部分资料还会列<b>寄生性</b>（依附程序/文件存活）、<b>不可预见性</b>（变异后后果难预判）；多选题出现算对，简答题只写上面六条主口径，不要两套混写。</td></tr>
+</table>
 
   
 
@@ -331,7 +357,14 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>复合型病毒</td><td>同时感染引导区与文件</td></tr>
     <tr><td><b>宏病毒</b></td><td>感染 <b>Word/Excel 文档中的宏</b>，通过文档传播</td></tr>
     <tr><td><b>网络型</b>（蠕虫、木马）</td><td><b>蠕虫</b>：自我复制、<b>主动通过网络传播</b>（系统漏洞、邮件、聊天工具、局域网共享文件夹），大量复制<b>占满存储空间</b>导致服务瘫痪；<b>木马</b>：伪装成正常程序，通过邮件、聊天工具、恶意网页传播，利用漏洞窃取本地数据回传给攻击者，<b>不会主动占满系统资源</b></td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>判断 第 27 题</b>　计算机感染病毒后，只能通过重装操作系统才能清除。<br>
+  <span class="no">→ <b>错</b>。<br>
+  清除病毒的常规手段有：<b>用杀毒软件查杀、手工删除可疑文件与注册表项、从干净备份恢复、打补丁修复漏洞</b>；<b>重装系统是最后手段，不是唯一手段</b>。<br>
+  <b>"只能…才…"这种句式在安全题里几乎必错。</b></span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>防治六条（简答按这六条写）：</b>① 外来存储介质、外部软件接入前先<b>病毒查杀</b>；② 安装<b>防病毒软件/防病毒卡/病毒防火墙</b>并及时更新病毒库；③ <b>及时打系统与软件补丁</b>；④ <b>不随意下载来源不明软件、不打开来历不明邮件和陌生链接</b>；⑤ <b>设置文件、数据库、设备的访问权限</b>；⑥ <b>定期备份重要数据</b>。<b>最后补一句"杀毒软件不能保证 100% 安全"更稳。</b></td></tr>
+</table>
 
   
 
@@ -350,7 +383,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>② 通过<b>不可移动的计算机硬件设备</b></td><td>病毒固化在<b>主板、芯片</b>等硬件里（较少见）</td></tr>
     <tr><td>③ 通过<b>移动存储设备</b></td><td><b>U 盘、移动硬盘、光盘</b>等</td></tr>
     <tr><td>④ 通过<b>点对点通信系统和无线通道</b></td><td>蓝牙、无线局域网等</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>四条传播途径记成一句话：</b>网络、不可移动硬件、移动存储、点对点通信和无线通道。</td></tr>
+</table>
 
   
 
@@ -390,9 +425,9 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">防火墙在内外网之间按规则监控过滤进出流量，可软可硬；四大功能：<b>监控进出数据、过滤不安全服务、留存安全日志、管控内部访问</b>；<b>不能杀毒、不能防内部滥用、不能防绕过/物理途径、不能拦截垃圾邮件</b>。</p>
-
   
+<div class="kb-plain"><span class="kb-lb">定义</span>防火墙是设置在<b>内部网络与外部网络之间</b>的<b>安全屏障</b>，按预设规则<b>监控与过滤进出流量</b>，允许合法访问、阻断非法访问。</div>
+
 
   <table style="margin-top:12px">
     <tr><th style="width:130px">维度</th><th>要点</th></tr>
@@ -400,7 +435,18 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>常见类型</td><td><b>包过滤</b>（按 IP/端口规则）、<b>应用代理</b>（代理转发、内容检查）、<b>状态检测</b>（跟踪连接状态）</td></tr>
     <tr><td><b>能做的</b></td><td>过滤非法 IP/端口、阻断未授权访问、记录日志、实现 NAT 与地址隐藏</td></tr>
     <tr><td><b>不能做的</b></td><td><b>不能查杀病毒</b>（那是杀毒软件的活）；<b>不能防止内部人员的合法权限滥用</b>；<b>不能防住绕过它的攻击</b>（如 U 盘带入、拨号外联）；对<b>已授权流量的内容</b>也无能为力</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2024 · 判断</b>　防火墙既可以是硬件设备，也可以是软件程序。<br>
+  <span class="no">→ <b>正确</b>。企业出口常用<b>硬件防火墙</b>，个人电脑上装的是<b>软件防火墙</b>。</span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>三条"防火墙做不到"必须记：</b>①<b>杀毒</b>（防火墙只看"谁能进出"，不看"文件里有没有毒"）；②<b>防内部作案</b>（内网用户有合法权限，防火墙管不了他做什么）；③<b>防物理途径</b>（U 盘拷入、内网直连）。<b>题目里出现"防火墙可以查杀病毒"——一定错。</b></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>防火墙的四大功能（背四个词）：</b><br>
+  ① <b>监控进出数据</b>（全程校验内外网往来信息）② <b>过滤不安全服务</b>（按规则拦截未授权访问）③ <b>留存安全日志</b>（记录通信行为便于追溯）④ <b>管控内部访问</b>（限制内部用户访问高风险站点，防数据外泄）。<br>
+  <b>再加三条"不能"：</b>不能<b>检测/清除本机病毒</b>；不能<b>识别/查杀内网内部</b>已感染病毒；不能<b>拦截垃圾邮件</b>（那是邮件网关/反垃圾系统的活）。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>补充一句话：</b><b>Windows 系统自带防火墙默认开启</b>，非必要不要关闭；防火墙可以是软件，也可以是"硬件设备＋嵌入控制软件"的软硬件结合形态（见上表"形式"）。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>机器防住了，个人信息和个人操作也要防。</div>
 </section>
@@ -415,8 +461,6 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">钓鱼网站、撞库、恶意二维码、公共 Wi-Fi、APP 过度索权、假冒客服；原则：<b>合法、正当、必要</b>，最小化收集；相关三法：《网络安全法》《数据安全法》《个人信息保护法》。</p>
-
   <table>
     <tr><th style="width:130px">风险</th><th>怎么发生的</th><th style="width:30%">怎么防</th></tr>
     <tr><td><b>钓鱼网站</b></td><td>仿冒银行/购物页面骗取账号密码</td><td>核对<b>域名</b>、看 HTTPS 锁标、从官方入口进入</td></tr>
@@ -425,7 +469,11 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>公共 Wi-Fi 窃听</td><td>连不加密的免费 Wi-Fi，流量被截获</td><td>不在公共 Wi-Fi 登录网银；用手机流量或 VPN</td></tr>
     <tr><td>APP 过度索权</td><td>一个手电筒 App 要通讯录、定位、麦克风权限</td><td>按需授权，关闭非必要权限</td></tr>
     <tr><td>假冒客服/冒充公检法</td><td>电话/短信诱导转账、共享屏幕</td><td><b>主动回拨官方号码核实</b>；不共享屏幕、不转账</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>三条法律名称要记：</b>《<b>网络安全法</b>》《<b>数据安全法</b>》《<b>个人信息保护法</b>》。<b>处理个人信息应遵循"合法、正当、必要"原则，最小化收集。</b></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>个人防护五句口诀：</b><b>强密码、多验证、少授权、勤更新、常备份</b>。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>最后从“技术防护”上升到“人的素养与责任”。</div>
 </section>
@@ -440,15 +488,29 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">信息素养四要素：<b>意识、知识、能力、道德</b>（四能力：获取、评价、处理、创造）；伦理底线：无害、公正、平等、互利；自律：自尊、自主、慎独、诚信；辨假先看来源、价值取向、时效性。</p>
-
   <table>
     <tr><th style="width:130px">要素</th><th>含义</th></tr>
     <tr><td><b>信息意识</b></td><td>知道"我需要什么信息"、对信息保持敏感</td></tr>
     <tr><td><b>信息知识</b></td><td>了解信息源、检索工具、信息组织与评价的基本知识</td></tr>
     <tr><td><b>信息能力</b></td><td>能检索、筛选、加工、表达、创造信息</td></tr>
     <tr><td><b>信息道德</b></td><td>合法合规、尊重知识产权与隐私、不传播虚假信息</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2025 · 多选 37（3 分）</b>　数字素养/信息素养包括（　）<br>
+  <span class="no">答案：<b>ABCD（四项均正确）</b>。对应<b>信息意识、信息知识、信息能力、信息道德</b>四个方面。<br>
+  <b>提醒：</b>四川卷这类"四要素"题，四项往往都对，<b>不要习惯性去找"错的那一项"</b>。</span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2025 · 判断 33</b>　网络伦理的构建需要从技术、法律、伦理三个方面共同推进。<br>
+  <span class="no">→ <b>正确</b>。<b>技术是基础、法律是底线、伦理是自觉</b>，三者缺一不可。<b>只靠技术或只靠法律都不够</b>——这也是判断题的常设陷阱。</span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>判断 第 29 题</b>　利用 AI 合成技术制作并传播不实新闻，属于违法违规行为。<br>
+  <span class="no">→ <b>正确</b>。<br>
+  这类题 2026 专门设了一道，说明"<b>新技术 + 伦理法律</b>"已成新考点。记住两条：①<b>AI 生成内容不得用于造谣、诈骗、侵权</b>；②<b>转发之前先核实，不造谣不传谣是网络社会的基本责任</b>。</span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>社会责任四条：</b><b>不造谣不传谣</b>、<b>尊重知识产权</b>、<b>保护他人隐私</b>、<b>抵制网络暴力与诈骗</b>。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>信息素养的定义：</b>能<b>确定、检索、评估并有效利用</b>信息的能力。<br>
+  <b>四项能力：获取、评价、处理、创造</b>（与"意识/知识/能力/道德"四要素是两个并列的提法，选择题都会用）。</td></tr>
+</table>
 
   
 
@@ -464,7 +526,23 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><th style="width:120px">信息伦理</th><th>内容</th></tr>
     <tr><td><b>底线（底线伦理）</b></td><td><b>无害、公正、平等、互利</b></td></tr>
     <tr><td><b>自律</b></td><td><b>自尊、自主、慎独、诚信</b></td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>信息伦理的定义（又称信息道德）</b><ul class="tipdots">
+      <li>调整信息开发、传播、管理、利用过程中<b>人与人、个人与社会之间信息关系</b>的行为规范总和。</li>
+      <li><b>计算机伦理学：</b>研究计算机信息与网络技术伦理道德问题的新兴学科，涵盖隐私保护、计算机犯罪、知识产权等七部分</li>
+      <li><b>自律中的"慎独"</b>＝独处时也要谨慎约束自己的行为，不损害他人权益。</li>
+      <li><b>国外行业准则（了解）：</b>美国计算机协会（ACM）要求保护知识产权、尊重个人隐私</li>
+      <li>英国信息人员准则要求不损害公众与第三方权益</li>
+      <li>IEEE 会员规范要求以大众安全健康福祉优先、如实陈述评估、规避利益冲突。</li>
+    </ul></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>辨别虚假信息的七个办法：</b>① 查<b>来源</b>是否权威 ② 判断内容是否<b>合乎常理</b> ③ <b>多方比对</b>主流媒体 ④ 看语言是否<b>夸张煽动</b> ⑤ 图片/音频/视频<b>可被伪造</b>（AI 合成） ⑥ 核对<b>时间戳</b>是否旧闻新炒 ⑦ 看<b>转发链接</b>是否指向山寨站。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>虚假信息辨别三看（课程重点）：</b>① <b>看信息来源是否正规</b>——不点击浏览器已标记"危险/有安全威胁"的链接和不明广告；② <b>看价值取向</b>——是否符合当下主流价值观；③ <b>看时效性</b>——优先选近期信息，可用浏览器的"时间筛选"过滤过时旧闻。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>五部相关法规：</b>《<b>计算机软件保护条例</b>》《<b>计算机信息系统安全保护条例</b>》《<b>计算机信息网络国际联网安全保护管理办法</b>》《<b>计算机病毒防治管理办法</b>》《<b>网络安全法</b>》。<br>
+  <b>知识产权的三部法：</b>《<b>商标法</b>》《<b>专利法</b>》《<b>著作权法</b>》（软件著作权受著作权法保护）。</td></tr>
+</table>
 
   
 

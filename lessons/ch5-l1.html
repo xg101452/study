@@ -103,10 +103,11 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
-.sec-core{margin:0 0 13px;padding:10px 14px;font-size:14.6px;line-height:1.85;color:#20303d;background:#f7fbfc;border-left:4px solid #0e6b8a;border-radius:0 9px 9px 0}
-.sec-core b{color:#0b5a75}
+.kb-cell{background:#f7fbfc!important;border-top:1px dashed #cfe1e8!important;color:#20303d;line-height:1.8}
+.kb-cell b{color:#0b5a75}
+.kb-lb{display:inline-block;font-size:11px;font-weight:700;color:#0b5a75;background:#e3f0f5;border-radius:4px;padding:1px 6px;margin-right:7px;vertical-align:1px;white-space:nowrap}
+.kb-plain{margin:10px 0 0;padding:9px 12px;font-size:14px;line-height:1.8;color:#20303d;background:#f7fbfc;border-radius:8px}
 .sec-next{margin-top:14px;padding-top:9px;border-top:1px dashed #e3d7d2;font-size:12.9px;line-height:1.7;color:#8a5a00}
-.sec-next b{color:#8a5a00}
 
 </style>
 <style id="design-refresh-20261123-lessons">
@@ -232,11 +233,13 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
-
-  <p class="sec-core">计算＝数据＋操作；计算思维是运用计算机科学基本概念去<b>求解问题、设计系统、理解人类行为</b>；本质＝<b>抽象＋自动化</b>；四类思维方式：逻辑、算法、网络、系统；七类基本方法：约简转化、递归并行、抽象分解、建模优化、冗余容错、启发式推理、资源折中。</p>
   
+<div class="kb-plain"><span class="kb-lb">定义</span><b>计算</b>不只是"算术"，而是<b>对数据和规则的操作过程</b>：给定输入（数据）→ 按一定规则（算法）加工 → 得到输出（结果）。<b>计算＝数据＋操作。</b></div>
+
 
   
+<div class="kb-plain"><span class="kb-lb">定义</span><b>计算思维</b>是运用计算机科学的<b>基本概念与方法</b>去<b>求解问题、设计系统、理解人类行为</b>的一种思维方式。它<b>不是"会用电脑"，而是"像计算机科学家那样想问题"</b>。</div>
+
 
   <table style="margin-top:12px">
     <tr><th style="width:170px">核心框架（按库课口径）</th><th>内容</th></tr>
@@ -245,7 +248,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>本质（高频）</b></td><td><b>抽象＋自动化</b>：抽象＝去掉无关信息、提取核心要素并数字化/符号化表示；自动化＝把求解规则转化为可分步执行的流程，交给计算机完成</td></tr>
     <tr><td><b>四类思维方式</b></td><td><b>逻辑思维、算法思维、网络思维、系统思维</b></td></tr>
     <tr><td><b>求解问题两步</b></td><td>① <b>问题抽象</b>（形式化符号约束、数学建模）→ ② <b>自动化实现</b>（设计算法 → 流程图 → 编写程序代码）</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>三大科学思维：</b><b>理论思维、实验思维、计算思维</b>（现代科学的三大支柱，选择、填空常考）。</td></tr>
+</table>
 
   
 
@@ -268,7 +273,10 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>⑤ 冗余与容错</b></td><td>预防、保护、冗余、纠错，让系统能从最坏状态自行恢复</td></tr>
     <tr><td><b>⑥ 启发式推理</b></td><td>信息不确定时，凭经验和规则进行规划、学习与调度</td></tr>
     <tr><td><b>⑦ 资源折中</b></td><td>在时间、空间、处理能力、存储容量之间做合理权衡</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>七类方法口诀：</b>约简转化、递归并行、抽象分解、建模优化、冗余容错、启发推理、资源折中。<br>
+  <b>案例·猴子吃桃：</b>第 10 天剩 1 个，倒推前一天＝(后一天＋1)×2，再转化为流程图和程序执行，正是"问题抽象→自动化"的完整过程。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>要把“想法”变成计算机能做的东西，就需要一个精确的解法——算法。</div>
 </section>
@@ -283,9 +291,9 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">算法是解决问题的<b>方法与步骤</b>，是有穷的指令序列；五特性：<b>有穷性、确定性、可行性、输入（0 个或多个）、输出（至少 1 个）</b>；<b>程序＝算法＋数据结构</b>。</p>
-
   
+<div class="kb-plain"><span class="kb-lb">定义</span><b>算法</b>是<b>解决问题的方法与步骤</b>，是对特定问题求解过程的<b>精确描述</b>，是一组<b>有穷的指令序列</b>。</div>
+
 
   <table style="margin-top:12px">
     <tr><th style="width:120px">特性</th><th>含义</th><th style="width:33%">反例（这样就不算算法）</th></tr>
@@ -294,7 +302,11 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>可行性</b></td><td>每一步都能<b>实际执行</b>，且在有限时间内完成</td><td>"求出 π 的最后一位"</td></tr>
     <tr><td><b>输入</b></td><td>有 <b>0 个或多个</b>输入</td><td>—（<b>可以没有输入</b>）</td></tr>
     <tr><td><b>输出</b></td><td>有 <b>1 个或多个</b>输出</td><td><b>没有输出的不叫算法</b></td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>最容易错的两处：</b>①<b>"输入"可以是 0 个</b>（例如直接输出 1 到 100 的和，不需要外部数据），但<b>"输出"至少 1 个</b>；②<b>有穷性 ≠ 确定性</b>：有穷性管"会不会停"，确定性管"每步是否唯一"。<b>题目常把两者互换来考。</b></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>沃思公式要记：</b><b>程序 ＝ 算法 ＋ 数据结构</b>。算法决定"怎么算"，数据结构决定"数据怎么存"。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>不同算法谁更高效，要看复杂度。</div>
 </section>
@@ -309,9 +321,9 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core"><b>时间复杂度</b>看运行时间随规模 n 的增长趋势，<b>空间复杂度</b>看额外空间；大 O 只取最高阶、去系数；效率：<b>O(1)＜O(log n)＜O(n)＜O(n log n)＜O(n²)＜O(2ⁿ)</b>，数值越大效率越低。</p>
-
   
+<div class="kb-plain"><span class="kb-lb">定义</span><b>时间复杂度</b>衡量算法<b>运行时间随问题规模 n 增长的趋势</b>；<b>空间复杂度</b>衡量算法<b>额外占用存储空间随 n 增长的趋势</b>。二者都用 <b>大 O 记号</b>表示，<b>只看最高阶项、忽略常数与低阶项</b>。</div>
+
 
   <table style="margin-top:12px">
     <tr><th style="width:130px">量级</th><th style="width:150px">典型算法</th><th>n＝1000 时的粗略次数</th></tr>
@@ -320,7 +332,15 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>O(n)</b></td><td><b>顺序查找</b>、一次遍历求和</td><td>1000</td></tr>
     <tr><td><b>O(n log₂n)</b></td><td>快速排序、归并排序</td><td>约 10 000</td></tr>
     <tr><td><b>O(n²)</b></td><td><b>冒泡排序</b>、简单选择排序、双重循环</td><td>1 000 000</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>效率排序（从小到大，越靠左越快）：</b><b>O(1) ＜ O(log n) ＜ O(n) ＜ O(n log n) ＜ O(n²) ＜ O(2ⁿ)</b>。<br>
+  <b>复杂度数值越大 → 效率越低。</b></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2024 · 判断</b>　算法的时间复杂度越高，算法的执行效率越高。<br>
+  <span class="no">→ <b>错误</b>。<b>时间复杂度越高，说明运算量增长越快，效率越低</b>。这是本课最经典的一道"方向题"。</span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>再看一个常考细节：</b><b>O(2n²+3n+5) 应写成 O(n²)</b>——去掉常数系数、去掉低阶项。题目给"某算法执行了 3n²+2n 次，其时间复杂度是"，答 <b>O(n²)</b>。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>算法写出来还要让人看懂、让计算机执行，所以要有描述方法。</div>
 </section>
@@ -335,8 +355,6 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">自然语言通俗但易歧义；流程图直观；N-S 图（盒图）结构清晰；伪代码最接近程序；另外还有程序设计语言。流程图符号：圆角起止、平行四边形输入输出、矩形处理、菱形判断（1 入 2 出）；当型先判断可执行 0 次，直到型先执行至少 1 次。</p>
-
   <table>
     <tr><th style="width:140px">方法</th><th>优点</th><th style="width:34%">缺点</th></tr>
     <tr><td><b>自然语言</b></td><td>通俗易懂，不需要专业知识</td><td><b>易产生歧义</b>、不够严谨、篇幅长</td></tr>
@@ -344,7 +362,12 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>N-S 图（盒图）</td><td>结构清晰、不能随意跳转、便于结构化设计</td><td>不易表达复杂嵌套</td></tr>
     <tr><td><b>伪代码</b></td><td>介于自然语言与程序语言之间，<b>便于转写成程序</b></td><td>不是真正的程序，不能直接运行</td></tr>
     <tr><td>程序设计语言</td><td>可直接编译运行、最精确</td><td>受语法限制、不便交流</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2024 · 判断</b>　算法不能用自然语言来描述。<br>
+  <span class="no">→ <b>错误</b>。<b>自然语言是算法的描述方法之一</b>，只是它<b>容易有歧义、不够严谨</b>，所以通常更推荐流程图或伪代码。<b>"不能用"改"不推荐用"才成立。</b></span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>四种常用方法一句话总结：</b><b>自然语言最通俗、流程图最直观、伪代码最好转程序、程序语言最精确。</b></td></tr>
+</table>
 
   
 
@@ -356,7 +379,10 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>输入 / 输出框</b></td><td><b>平行四边形</b></td></tr>
     <tr><td><b>处理框</b></td><td><b>矩形</b></td></tr>
     <tr><td><b>判断框</b></td><td><b>菱形</b>：<b>1 个入口、2 个出口</b>，分支标 <b>Y/N</b>（真/假）且必须成对，不能混用</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>描述方法其实有五种：</b>自然语言、流程图、<b>盒图（N-S 图）</b>、伪代码、<b>程序设计语言</b>（直接用 Java 等写出可运行代码）。<br>
+  盒图里循环也分<b>当型</b>（先判断后执行）与<b>直到型</b>（先执行后判断）；<b>要求循环体至少执行一次，必须用直到型</b>。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>流程图最终要翻译成计算机能执行的语言。</div>
 </section>
@@ -371,15 +397,24 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core"><b>机器语言</b>是二进制，唯一可直接执行；<b>汇编语言</b>用助记符，需汇编程序翻译；<b>高级语言</b>需编译或解释；编译整体翻译生成目标程序、执行快；解释逐条翻译不生成目标程序、执行慢。</p>
-
   <table>
     <tr><th style="width:130px">代</th><th style="width:150px">语言</th><th>特点</th></tr>
     <tr><td><b>第一代</b></td><td><b>机器语言</b></td><td>由<b>二进制指令</b>构成，<b>计算机唯一能直接识别和执行</b>的语言；难记难写难改，依赖具体机型</td></tr>
     <tr><td><b>第二代</b></td><td><b>汇编语言</b></td><td>用<b>助记符</b>代替二进制操作码（如 ADD、MOV），<b>仍需翻译成机器语言才能执行</b>；与硬件密切相关</td></tr>
     <tr><td><b>第三代</b></td><td><b>高级语言</b></td><td>面向问题、接近自然语言与数学表达，<b>通用性强、可移植</b>，如 C、C++、Java、Python、Go</td></tr>
     <tr><td>（发展）</td><td>非过程化 / 面向对象</td><td>从"怎么做"转向"做什么"；面向对象以<b>类与对象</b>为核心</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>三代记法：</b><b>机器（二进制）→ 汇编（助记符）→ 高级（C/Java/Python）</b>。<b>机器语言和汇编语言都是"低级语言"</b>（面向硬件），<b>高级语言才面向人</b>。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>必错点：</b>①"汇编语言可以直接被计算机执行"——<b>错</b>，必须经<b>汇编程序</b>翻译；②"高级语言可以被计算机直接执行"——<b>错</b>，必须经<b>编译或解释</b>；③<b>只有机器语言能直接被 CPU 执行</b>。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>编译的完整链路（背这条箭头）：</b>高级语言<b>源程序</b> →（<b>编译程序</b>）→ <b>目标程序</b> →（<b>连接程序</b>）→ <b>可执行程序</b>，才能运行。<br>
+  <b>解释程序</b>边翻译边执行，<b>不产生独立的目标程序</b>，所以"编译能产生目标程序、解释不能"是常考判断。<br>
+  <b>语言处理程序</b>（汇编程序、编译程序、解释程序）都属于<b>系统软件</b>；汇编程序只翻译汇编语言，<b>不同语言的翻译程序不通用</b>。<br>
+  <b>可移植性：</b>机器语言最差 → 汇编语言差 → 高级语言最好。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>语言小史补一句：</b><b>Fortran</b> 是 1954 年诞生的<b>第一个高级语言</b>（面向过程，适合数值计算）；面向过程还有 BASIC、C；面向对象有 VB、C++、Java、Python。执行速度：机器语言最快 → 汇编语言次之 → 高级语言最慢。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>程序写出来之前，算法还要选对设计策略。</div>
 </section>
@@ -393,8 +428,6 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
-
-  <p class="sec-core">源程序（人写的代码）→ <b>编译程序</b>（高级语言整体翻译）或<b>汇编程序</b>（汇编语言翻译）→ <b>目标程序</b>（.obj，还不能直接运行）→ <b>链接程序</b>→ <b>可执行程序</b>（.exe）。<b>编译</b>一次翻译生成目标程序、执行快；<b>解释</b>逐条翻译、不生成目标程序、执行慢。结构化程序设计遵循<b>自顶向下、逐步细化、模块化</b>，三种基本结构是顺序、选择、循环；面向对象以<b>类与对象</b>为核心，特征为封装、继承、多态。</p>
 
   <div class="flow">高级语言源程序（.c / .cpp / .py）
         │  编译程序（编译）
@@ -418,7 +451,16 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>汇编程序</b></td><td>把<b>汇编语言源程序翻译成机器语言目标程序</b>的工具</td></tr>
     <tr><td><b>编译程序</b></td><td>把<b>高级语言源程序整体翻译成目标程序</b>；<b>一次翻译、以后直接运行</b>；<b>发现错误会一次性报告，不生成目标程序</b></td></tr>
     <tr><td><b>解释程序</b></td><td><b>逐条翻译、逐条执行</b>，<b>不生成目标程序</b>；<b>运行慢但便于调试</b></td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>编译 vs 解释（三句对比，背下来）：</b><br>
+  ①<b>编译</b>：一次翻完→生成目标程序→<b>执行快</b>→改了源程序要<b>重新编译</b>。<br>
+  ②<b>解释</b>：边翻边执行→<b>不生成目标程序</b>→<b>执行慢</b>→改一句就能重跑。<br>
+  ③<b>共同点：都要把高级语言翻译成机器能懂的形式。</b></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>判断题高频陷阱：</b>"解释程序会生成目标程序"——<b>错</b>；"编译程序逐条翻译逐条执行"——<b>错</b>（那是解释）；"目标程序可以直接运行"——<b>错</b>，要链接成可执行程序。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>结构化程序设计（简答常考）：</b>遵循<b>自顶向下、逐步细化、模块化</b>的原则；每个模块采用<b>单入口、单出口</b>的控制结构，<b>尽量避免 goto 语句</b>；三种基础控制结构为顺序、选择、循环（循环中必然包含用于条件判定的选择结构）。</td></tr>
+</table>
 
   
 
@@ -436,9 +478,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>多态</b></td><td>同一类的不同对象收到<b>相同消息</b>时，做出<b>不同的响应</b></td></tr>
     <tr><td><b>消息与事件</b></td><td>消息是对象间传递信息的载体；事件是能触发对象执行对应功能的动作（程序由事件驱动）</td></tr>
   </table>
-
-  <div class="sec-next"><b>往下走：</b>会写程序后，再看解题套路——算法的设计策略。</div>
-</section>
+  </section>
 
 <section class="mod" id="s6b">
   <div class="mod-h">
@@ -450,9 +490,9 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core"><b>枚举、递推、递归、分治、贪心、回溯、动态规划</b>；分治子问题相互独立，动态规划子问题重叠、保存结果避免重复计算；递归是自己调用自己，递推是由前项推后项。</p>
-
   
+<div class="kb-plain"><span class="kb-lb">定义</span>设计策略就是“<b>解问题的套路</b>”。同一道题（比如走迷宫）可以有不同的套路：一个个试、拆成小迷宫、每步挑看起来最好的、走不通就退回来……这些套路各有名字，考试只考“<b>认名字＋认思路</b>”。</div>
+
 
   <table style="margin-top:12px">
     <tr><th style="width:110px">策略</th><th>一句话思路</th><th style="width:30%">典型例子</th></tr>
@@ -463,7 +503,12 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>贪心</b></td><td>每步选<b>当前最优</b>，不回退</td><td>找零尽量用大面额</td></tr>
     <tr><td><b>回溯</b></td><td>试探着走，<b>走不通就退回</b>上一步换路</td><td>八皇后、走迷宫</td></tr>
     <tr><td><b>动态规划</b></td><td>拆成<b>重叠子问题</b>，保存子问题解避免重复算</td><td>背包问题、最短路径</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2026 · 多选</b>　常见的算法设计策略有（　）<br>A. 回溯法　B. 递归法　C. 贪心法　D. 动态规划法　<span class="no">答案 ABCD</span><br>
+  <span style="color:#6b7a88">四个都是上表里的策略名，全选。这类多选题只要选项是“策略名”且没有混入“排序/查找具体算法”，基本全对。</span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>两组易混：</b>①<b>递归</b>强调“自己调用自己”，<b>递推</b>强调“由前推后”，别互换；②<b>分治</b>的子问题<b>相互独立</b>，<b>动态规划</b>的子问题<b>相互重叠</b>（所以才要存起来）。<b>二分查找</b>是分治思想，<b>冒泡排序</b>不属于这些策略而是具体排序算法。</td></tr>
+</table>
 
   
 

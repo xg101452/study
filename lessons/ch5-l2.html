@@ -103,10 +103,11 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
-.sec-core{margin:0 0 13px;padding:10px 14px;font-size:14.6px;line-height:1.85;color:#20303d;background:#f7fbfc;border-left:4px solid #0e6b8a;border-radius:0 9px 9px 0}
-.sec-core b{color:#0b5a75}
+.kb-cell{background:#f7fbfc!important;border-top:1px dashed #cfe1e8!important;color:#20303d;line-height:1.8}
+.kb-cell b{color:#0b5a75}
+.kb-lb{display:inline-block;font-size:11px;font-weight:700;color:#0b5a75;background:#e3f0f5;border-radius:4px;padding:1px 6px;margin-right:7px;vertical-align:1px;white-space:nowrap}
+.kb-plain{margin:10px 0 0;padding:9px 12px;font-size:14px;line-height:1.8;color:#20303d;background:#f7fbfc;border-radius:8px}
 .sec-next{margin-top:14px;padding-top:9px;border-top:1px dashed #e3d7d2;font-size:12.9px;line-height:1.7;color:#8a5a00}
-.sec-next b{color:#8a5a00}
 
 </style>
 <style id="design-refresh-20261123-lessons">
@@ -232,14 +233,16 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">任何程序都由三种结构组合而成，共同点是<b>单入口、单出口</b>：顺序按书写顺序执行；选择根据条件走分支；循环在条件成立时重复执行循环体。</p>
-
   <table>
     <tr><th style="width:120px">结构</th><th>执行方式</th><th style="width:32%">典型语句</th></tr>
     <tr><td><b>顺序结构</b></td><td>按书写顺序<b>从上到下逐条执行</b>，每条执行一次</td><td>赋值、输入、输出</td></tr>
     <tr><td><b>选择结构</b></td><td>根据<b>条件是否成立</b>决定走哪条分支，<b>必有一条被执行</b></td><td>if、if-else、switch / 多分支</td></tr>
     <tr><td><b>循环结构</b></td><td>条件成立时<b>反复执行</b>循环体，直到条件不成立</td><td>while、do-while、for</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>三种结构的共同特征（判断题爱考）：</b>①<b>只有一个入口和一个出口</b>；②<b>结构内的每一部分都有机会被执行到</b>（不存在永远走不到的死代码）；③<b>结构内不存在死循环</b>。<b>这三条就是"结构化程序设计"的基本要求。</b></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>结构化程序设计的三种基本结构：顺序、选择、循环。</b>模块化是设计原则，不是基本结构，选项里出现不选。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>循环里最常考的是“先判断还是先执行”。</div>
 </section>
@@ -253,8 +256,6 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
-
-  <p class="sec-core"><b>当型（while）</b>先判断后执行，条件一开始不成立时循环体执行<b>0 次</b>；<b>直到型（do-while）</b>先执行后判断，循环体<b>至少执行 1 次</b>。</p>
 
   <div class="flow">当型（while）：先判断，后执行
   ┌→ 判断条件 ─ 假 → 退出
@@ -276,7 +277,13 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>最少执行次数</td><td><b>0 次</b></td><td><b>1 次</b></td></tr>
     <tr><td>条件为真时</td><td>继续执行</td><td><b>继续执行</b>（真→回去）</td></tr>
     <tr><td>适用</td><td>可能一次都不做的情况</td><td>至少要执行一次的情况</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2025 · 判断 34</b>　在循环结构中，循环体中的语句至少会被执行一次。<br>
+  <span class="no">→ <b>错误</b>。<b>当型（while）循环先判断条件，条件一开始就为假时，循环体一次都不执行。</b>"至少执行一次"只对<b>直到型</b>成立。<br>
+  <b>看到"至少执行一次""一定执行"这类绝对化表述，先想 while。</b></span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>另一个常见坑：</b><b>for 循环</b> <code style="background:#f6ebe8;padding:1px 5px;border-radius:4px">for(i=1;i&lt;=n;i++)</code> 的循环体执行 <b>n 次</b>；而 <code style="background:#f6ebe8;padding:1px 5px;border-radius:4px">for(i=0;i&lt;n;i++)</code> 也是 <b>n 次</b>。<b>数次数看的是初值与终值的关系，不是看写法。</b></td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>循环结构写进流程图，要先认清各种图框。</div>
 </section>
@@ -291,8 +298,6 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">起止框＝圆角矩形/椭圆；输入输出框＝平行四边形；处理框＝矩形；判断框＝菱形（1 入 2 出）；连接点＝小圆；流程线带箭头表示执行方向。</p>
-
   <table>
     <tr><th style="width:150px">符号（形状）</th><th>名称</th><th>用途</th></tr>
     <tr><td><b>圆角矩形 / 椭圆</b></td><td><b>起止框</b></td><td>表示算法的<b>开始与结束</b></td></tr>
@@ -302,7 +307,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>圆形 / 小圆</td><td>连接点</td><td>连接流程图的断开部分</td></tr>
     <tr><td>带箭头直线</td><td>流程线</td><td>表示<b>执行方向</b></td></tr>
     <tr><td>注释符（虚线框）</td><td>注释</td><td>对流程的说明</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>四句话记形状：</b><b>圆角起止、矩形处理、菱形判断、平行四边形输入输出</b>。<b>看到菱形，就找"是/否"分支；看到平行四边形，就知道在读数或印数。</b></td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>认完图框，开始用循环算数列。</div>
 </section>
@@ -316,8 +323,6 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
-
-  <p class="sec-core">累加求和初值 <b>s=0</b>，累乘求阶乘初值 <b>p=1</b>；循环变量要初始化、每轮更新、在条件不成立时停止，否则会死循环；1+2+…+n＝n(n+1)/2。</p>
 
   <div class="flow">累加 1+2+3+…+n
   s ← 0            ← 初值必须是 0
@@ -337,6 +342,14 @@ body.slim section.mod[data-tier="low"]{display:none}
   输出 p
   结果 = n!            n=5 → 120</div>
 
+  
+<div class="kb-plain"><span class="kb-lb">易错</span><b>初值三句话：</b><b>累加初值写 0，累乘初值写 1，计数器初值看起点。</b><br>
+  如果把累乘的 p 初始化成 0，无论乘多少次结果都是 0——<b>这是流程图题最常见的"埋雷"方式</b>，做题时第一眼就去看初值。</div>
+
+
+  
+<div class="kb-plain"><span class="kb-lb">补充</span><b>变体：累加偶数和</b>（1～100 的偶数之和＝2550）。做法是循环里加一个判断 <b>i 除以 2 余数为 0</b> 才累加，<b>这就是"循环＋选择"的组合</b>，也是综合题最爱考的形式。</div>
+
   <div class="sec-next"><b>往下走：</b>循环不仅能算数列，还能在数据中查找。</div>
 </section>
 
@@ -350,8 +363,6 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core"><b>顺序查找</b>无前提，从头逐个比较，最多 n 次；<b>二分查找</b>必须<b>有序</b>，每次与中间元素比较排除一半，最多约 log₂n 次（n=1000 约 10 次）。</p>
-
   <table>
     <tr><th style="width:120px">对比项</th><th>顺序查找</th><th>二分查找（折半查找）</th></tr>
     <tr><td><b>前提</b></td><td><b>无要求</b>，任何序列都行</td><td><b>必须有序</b>（递增或递减均可）——2024 判断考过</td></tr>
@@ -360,7 +371,18 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>平均比较次数</td><td>(n+1)/2</td><td>约 log₂n</td></tr>
     <tr><td>时间复杂度</td><td><b>O(n)</b></td><td><b>O(log₂n)</b></td></tr>
     <tr><td>适用</td><td>数据少、无序、频繁插入删除</td><td>数据多、有序、很少变动</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2024 · 判断</b>　二分查找法要求线性表必须按关键字递减有序排列。<br>
+  <span class="no">→ <b>错误</b>。原题表述为"必须递增有序"，也错——<b>递增或递减有序都可以</b>，关键是<b>有序</b>。所以"必须是递增""必须是递减"这类限定都不对。<br>
+  <b>记结论：二分查找的前提是"有序"，不是"递增有序"。</b></span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>算次数的小技巧：</b>二分查找 n 个元素，最多比较 <b>⌈log₂n⌉</b> 次。<b>2⁹＝512、2¹⁰＝1024</b>，所以 <b>1000 个元素最多 10 次</b>，<b>100 个元素最多 7 次</b>（2⁶＝64 不够，2⁷＝128 够）。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>两种查找的"次数账"（选择题常算）：</b><br>
+  <b>顺序查找</b>：不要求有序，从头逐个比；查找成功平均比较 <b>(n+1)/2</b> 次，最多 <b>n</b> 次。<br>
+  <b>二分（折半）查找</b>：<b>必须有序</b>（升序降序都行），每次砍掉一半，最多比较 <b>⌊log₂n⌋+1</b> 次；<b>无序表不能直接用</b>。<br>
+  <b>二分三句核心：</b>① 中间下标 <b>M = INT((L+R)/2)</b>（向下取整）；② 目标在左半区 → <b>R = M−1</b>；目标在右半区 → <b>L = M+1</b>；③ 循环条件 <b>L ≤ R</b>，一旦 <b>L &gt; R</b> 即查找失败。</td></tr>
+</table>
 
   <div class="sec-next"><b>往下走：</b>除了查找，最常考的就是排序。</div>
 </section>
@@ -375,9 +397,9 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">从头比较相邻两个数，大的往后换；n 个数最多 <b>n−1 趟</b>，第 i 趟比较 <b>n−i 次</b>；如果某趟没有交换就可以提前结束。</p>
-
   
+<div class="kb-plain"><span class="kb-lb">定义</span>从头开始，<b>相邻两个数比较，大的往后换</b>；走完一趟，<b>最大的数就"冒"到了最后一位</b>。下一趟只在前 n−1 个里继续，直到全部有序。</div>
+
 
   <table style="margin-top:12px">
     <tr><th style="width:170px">问题</th><th>答案</th></tr>
@@ -386,7 +408,22 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>总共比较多少次（最坏）</td><td><b>n(n−1)/2</b></td></tr>
     <tr><td>时间复杂度</td><td><b>O(n²)</b></td></tr>
     <tr><td><b>什么时候可以提前结束</b></td><td><b>某一趟没有发生任何交换</b>，说明已经有序，可立即结束</td></tr>
-  </table>
+  
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2025 · 判断 35</b>　在冒泡排序过程中，如果某一趟比较没有发生任何数据交换，则可以提前结束排序。<br>
+  <span class="no">→ <b>正确</b>。<b>没有交换＝相邻元素都已满足顺序＝整个序列已有序</b>，再比较下去也是白做。<b>这也是冒泡排序"最好情况 O(n)"的原因</b>（原序列已有序时只需一趟）。</span></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>三个数字背下来：</b><b>n−1 趟、第 i 趟比 n−i 次、总共 n(n−1)/2 次。</b><br>
+  例：<b>5 个数排序</b>→ 最多 <b>4 趟</b>，比较 <b>4+3+2+1＝10</b> 次。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>冒泡的方向别搞错：</b>升序排列时，每趟把<b>最大的</b>送到末尾（<b>大的往后换</b>）；降序则相反。<b>题目问"第一趟结束后哪个数一定在最终位置"——答"最大（或最小）的那个数"。</b></td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">记忆</span><b>冒泡排序的三个数（n 个元素）：</b><br>
+  ① 最多 <b>n−1 趟</b>；② 第 i 趟比较 <b>n−i 次</b>（每趟把当前最大"冒"到末尾，末尾已定位的不再比）；③ 总比较次数最多 <b>n(n−1)/2</b> 次。<br>
+  <b>提前结束：</b>设一个<b>标志变量</b>，某趟<b>一次交换都没发生</b>就说明已有序，立即结束（最好情况只需 1 趟、n−1 次比较）。<br>
+  <b>数组角标：</b>C 语言习惯从 <b>0</b> 开始（a[0]～a[n−1]），教材示例常用 <b>1</b> 开始（a[1]～a[n]）；<b>按题目给的角标走，别自己改</b>。</td></tr>
+
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">定义</span>把序列分成"已排好的前段"和"未排好的后段"：每一轮从后段中<b>选出最小（或最大）的元素</b>，与后段的<b>第一个元素交换位置</b>。这样每轮从前往后确定一个元素的位置。</td></tr>
+</table>
 
   
 
@@ -419,8 +456,6 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <p class="sec-core">①找初值：循环前每个变量等于几；②找条件：什么条件下继续、什么条件下停；③找规律：循环体每轮对变量做了什么；把 n 代成 3 或 4 手跑一遍验证。</p>
-
   <div class="flow">第一步：找初值 —— 循环开始前，每个变量等于几？
 第二步：找条件 —— 循环在什么条件下继续？什么时候停？
 第三步：找规律 —— 循环体每次对变量做了什么？（加？乘？交换？）
@@ -428,14 +463,41 @@ body.slim section.mod[data-tier="low"]{display:none}
 三步走完，把 n 取小一点（如 n=3、4）手工跑一遍，答案就出来了。</div>
 
   
+<div class="kb-plain"><span class="kb-lb">真题</span><b>看下面流程，写出输出结果（n 输入为 5）</b><br>
+  <div class="flow" style="margin:8px 0 0">输入 n
+s ← 0 ;  i ← 1
+当 i ≤ n 时：
+    s ← s + i × i
+    i ← i + 1
+输出 s</div>
+  <span class="no">解析：这是<b>平方累加</b>。s ＝ 1²+2²+3²+4²+5² ＝ 1+4+9+16+25 ＝ <b>55</b>。<br>
+  <b>识别关键：</b>初值 0 → 是累加；循环体是 <b>i×i</b> 而不是 i → 加的是平方，不是自然数。</span></div>
+
 
   
+<div class="kb-plain"><span class="kb-lb">补充</span><b>四类"看图说功能"的标准答案：</b><br>
+  ① <b>s←s+i</b> → <b>累加求和</b>；② <b>p←p*i</b> → <b>累乘求阶乘</b>；③ <b>比较并交换 + 双层循环</b> → <b>排序（冒泡）</b>；④ <b>有序序列中取中间比较、缩小区间</b> → <b>二分查找</b>。</div>
+
 
   
+<div class="kb-plain"><span class="kb-lb">补充</span><b>答题格式提醒：</b>综合应用题按<b>步骤给分</b>。写"功能"时不要只写"求和"，要写<b>"求 1 到 n 的平方和"</b>；写"结果"时把<b>算式和数值都写上</b>，例如"1²+2²+…+5²＝55"。</div>
 
+
+
+<div class="kb-plain"><span class="kb-lb">补充</span><b>流程图常考案例——角谷猜想：</b>输入自然数 N，若 N 为<b>偶数</b>执行 <b>N＝N÷2</b>；若 N 为<b>奇数</b>执行 <b>N＝3N＋1</b>；重复直到 <b>N＝1</b>。判断偶数常用条件 <b>N % 2 == 0</b>（% 为取余运算符）。</div>
 
 
   
+<div class="kb-plain"><span class="kb-lb">补充</span><b>流程图另外两类题的解法</b><ul class="tipdots">
+      <li>① <b>判断功能</b>——先看输出写的是什么（如"输出 1/0"多与条件判定有关），再看输入和中间判定语句</li>
+      <li>仍看不出就代入具体数值走一遍反推。② <b>补全空缺</b>——<b>菱形</b>空填判定条件、<b>矩形</b>空填赋值语句</li>
+      <li>结合已定义变量与最终结果反向推导。③ <b>绘制流程图</b>——开始→变量初始化→输入→循环/选择→输出→结束</li>
+      <li>菱形必须画"是/否"两条分支，循环要有循环变量更新与终止条件。</li>
+      <li><b>做题结论：</b>循环流程图三部分＝循环变量初始化＋循环体＋循环终止条件</li>
+      <li><b>循环结构中必然包含选择结构</b>（条件判定）</li>
+      <li><b>任何算法都必须包含顺序结构</b>。</li>
+    </ul></div>
+
   </section>
 
 <section class="mod" id="s8">
