@@ -102,6 +102,7 @@ footer b{color:var(--ink2)}
 @media print{body{background:#fff;font-size:12.3px}.toc,.btnrow{display:none}.hero{padding:16px 0 10px}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
+.mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -194,6 +195,7 @@ body.slim section.mod[data-tier="low"]{display:none}
       <span class="light">ARPANET ｜ IPv4 分类 ｜ C 类 254 台主机 ｜ 域名与 DNS ｜ WWW·电子邮件·FTP ｜ 信息检索</span>
     </h1>
     <p class="lead">本课讲清 IP 地址分类、C 类网络主机数计算、域名与 DNS，以及 Internet 的主要服务。</p>
+    <div class="mainline"><b>本课主线</b><a href="#s2">② IP 地址</a><span class="ar">→</span><a href="#s3">③ C 类网络的主机数计算</a><span class="ar">→</span><a href="#s4">④ 域名与 DNS</a><span class="ar">→</span><a href="#s5">⑤ 主要服务</a><span class="ar">→</span><a href="#s6">⑥ 信息检索</a></div>
 
     
   </div>
@@ -366,7 +368,7 @@ www . scedu . gov . cn
  └───────────────────── 主机名（www 表示网站服务器）</div>
 
   <div class="okbox"><b>域名是什么：</b>IP 地址是数字、不好记忆，域名就是 <b>IP 地址的字符型表示形式</b>，是面向用户的字符型主机命名机制。<br>
-  <b>对应关系（课程口径）：</b><b>一个 IP 地址可以对应多个域名，一个域名只能唯一对应一个 IP 地址</b>；"域名与 IP 一一对应"的说法在任何情况下都错。</div>
+  <b>对应关系（只记这一条）：</b><b>一个 IP 地址可以对应多个域名，一个域名只能对应一个 IP 地址</b>；所以域名与 IP <b>不是一一对应</b>。</div>
 
   <div class="tip"><b>域名命名规则：</b>域名总长度不超过 <b>255</b> 个字符；每一层不超过 <b>63</b> 个字符；只能由<b>字母、数字、连字符</b>组成（不能含汉字）；每层以<b>字母</b>开头、以<b>字母或数字</b>结尾；<b>不区分英文字母大小写</b>。</div>
 
@@ -384,9 +386,7 @@ www . scedu . gov . cn
   <span class="no">→ <b>正确</b>。<b>域名只是 IP 的"别名"</b>，DNS 把它翻译成 IP；直接输入 IP 同样能打开网站（只是记忆不便、且一个 IP 上可能挂多个网站时会有差异）。<br>
   <b>记住"域名→IP"的方向：</b>DNS 做的是<b>域名解析</b>，即"<b>把域名翻译成 IP</b>"，不是反过来。</span></div>
 
-  <div class="okbox"><b>对应关系（判断题素材）：</b>① <b>一个 IP 地址可以对应多个域名</b>（一台服务器上可放多个网站）；② <b>一个域名只能唯一对应一个 IP 地址</b>（课程口径）；③ 所以域名与 IP <b>不是一一对应</b>。<b>凡是说"域名与 IP 一一对应"的，一律错。</b></div>
-
-  <div class="tip"><b>域名服务器（DNS 服务器）：</b>运行域名服务程序的主机，负责把<b>域名解析成 IP 地址</b>。我国互联网络的域名体系最高级为 <b>cn</b>（.com.cn、.edu.cn、.gov.cn 都归它管）。</div>
+    <div class="tip"><b>域名服务器（DNS 服务器）：</b>运行域名服务程序的主机，负责把<b>域名解析成 IP 地址</b>。我国互联网络的域名体系最高级为 <b>cn</b>（.com.cn、.edu.cn、.gov.cn 都归它管）。</div>
   <div class="tip"><b>HTML 与 URL：</b><b>HTML</b>（超文本标记语言）是制作 <b>WWW 网页</b>的标记语言，网页文件扩展名为 <b>.htm / .html</b>（一个网页是一个文件，多个相关网页组成 <b>Web 站点/网站</b>）；<b>URL（统一资源定位器）</b>的格式＝<b>资源类型://主机名:端口号/文件路径/文件名</b>，主机名可用域名或 IP 地址。<br><b>默认端口：</b>WWW（HTTP）是 <b>80</b>，HTTPS 是 <b>443</b>；资源类型（协议）常见 HTTP、HTTPS、FTP；URL 书写时各段用正斜杠"/"分隔。</div>
 </section>
 
@@ -514,7 +514,7 @@ www . scedu . gov . cn
     <tr><td class="c">4</td><td>一个 C 类网络可容纳 256 台主机</td><td><b>254</b>（2⁸−2，去掉网络与广播地址）</td></tr>
     <tr><td class="c">5</td><td>192.168.1.0 可以分配给主机</td><td>那是<b>网络地址</b>，不能分配给主机</td></tr>
     <tr><td class="c">6</td><td>DNS 把 IP 翻译成域名</td><td>DNS 做<b>域名→IP</b> 的解析</td></tr>
-    <tr><td class="c">7</td><td>域名与 IP 地址一一对应</td><td>可<b>多对多</b>，不是一一对应</td></tr>
+    <tr><td class="c">7</td><td>域名与 IP 地址一一对应</td><td><b>一个 IP 可对应多个域名，一个域名只对应一个 IP</b>，不是一一对应</td></tr>
     <tr><td class="c">8</td><td>.edu 表示政府机构</td><td>.edu 是<b>教育</b>；.gov 才是政府</td></tr>
     <tr><td class="c">9</td><td>收电子邮件用 SMTP</td><td>发信 <b>SMTP</b>；收信 <b>POP3/IMAP</b></td></tr>
     <tr><td class="c">10</td><td>FTP 用于浏览网页</td><td>FTP 用于<b>文件传输</b>；浏览网页是 HTTP</td></tr>

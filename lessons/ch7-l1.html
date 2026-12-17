@@ -102,6 +102,7 @@ footer b{color:var(--ink2)}
 @media print{body{background:#fff;font-size:12.3px}.toc,.btnrow{display:none}.hero{padding:16px 0 10px}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
+.mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -194,6 +195,7 @@ body.slim section.mod[data-tier="low"]{display:none}
       <span class="light">IaaS·PaaS·SaaS ｜ 大数据 5V ｜ 物联网感知·网络·应用 ｜ AI 里程碑 ｜ 伦理与法律</span>
     </h1>
     <p class="lead">本课整理云计算、大数据、物联网、人工智能、区块链与虚拟现实等新技术的核心概念。</p>
+    <div class="mainline"><b>本课主线</b><a href="#s1">① 云计算</a><span class="ar">→</span><a href="#s2">② 三种服务模式</a><span class="ar">→</span><a href="#s3">③ 大数据 5V</a><span class="ar">→</span><a href="#s4">④ 物联网三层</a><span class="ar">→</span><a href="#s5">⑤ 人工智能</a><span class="ar">→</span><a href="#s5b">⑤+ 区块链与 VR</a><span class="ar">→</span><a href="#s6">⑥ 伦理与法律</a></div>
 
     
   </div>
@@ -226,39 +228,32 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <div class="human"><span class="lb">定义（人话版）</span>
-  <b>云计算</b>是通过网络<b>按需、按量</b>获取计算资源（服务器、存储、网络、软件）的服务模式——<b>像用电一样，用多少付多少，不用自己建机房</b>。
+  <div class="human"><span class="lb">定义（一句话）</span>
+  <b>云计算</b>是通过<b>网络按需、按量</b>提供<b>可计量</b>计算资源（算力、存储、软件）的服务模式，像用电一样用多少付多少，不用自己建机房。关键词：<b>动态易扩展、虚拟化、按需付费</b>。
   </div>
 
   <table style="margin-top:12px">
-    <tr><th style="width:140px">特点</th><th>含义</th></tr>
+    <tr><th style="width:140px">五个基本特征</th><th>含义</th></tr>
     <tr><td><b>按需自助服务</b></td><td>用户自己申请、自己开通，无需人工干预</td></tr>
     <tr><td><b>广泛的网络接入</b></td><td>通过网络（电脑、手机）随时访问</td></tr>
-    <tr><td><b>资源池化</b></td><td>大量资源组成共享池，<b>按需分配、位置透明</b></td></tr>
+    <tr><td><b>资源池化</b></td><td>资源组成共享池，<b>按需分配、位置透明</b></td></tr>
     <tr><td><b>弹性伸缩</b></td><td>高峰扩容、低谷缩容，<b>快速弹性</b></td></tr>
     <tr><td><b>可计量服务</b></td><td>使用量可计量、<b>按使用付费</b></td></tr>
   </table>
 
+  <div class="mem"><b>核心特征（四词）：</b><b>分布式资源共享、跨地域超大规模、资源抽象（虚拟性）、高可靠性</b>。<br>
+  <b>常见应用：</b>云存储（百度网盘）、云主机、云安全、云办公（腾讯文档多人协同）、个人云（手机云空间）；<b>阿里云企业邮箱、现成网站服务属于 SaaS</b>。</div>
+
   <div class="qz"><span class="lb">真题</span><b>2025 · 多选 38（3 分）</b>　关于云计算，下列说法正确的是（　）<br>
-  <span class="no">答案：<b>ABCD（四项均正确）</b>。常见正确项包括：<b>按需付费、资源池化、弹性伸缩、通过网络提供服务</b>。<br>
-  <b>提醒：</b>四川卷这道题四项全对，<b>别硬找错项</b>。</span></div>
+  <span class="no">答案：<b>ABCD（四项均正确）</b>。常见正确项：<b>按需付费、资源池化、弹性伸缩、通过网络提供服务</b>；四川卷这道题四项全对，别硬找错项。</span></div>
 
   <table style="margin-top:12px">
     <tr><th style="width:140px">部署模式</th><th>说明</th></tr>
     <tr><td><b>公有云</b></td><td>服务商建设、<b>向社会公众开放</b>（阿里云、腾讯云、华为云）</td></tr>
     <tr><td><b>私有云</b></td><td>某单位<b>自建自用</b>，数据可控、安全性高，成本高</td></tr>
     <tr><td><b>混合云</b></td><td><b>公有云＋私有云</b>组合，敏感数据放私有、弹性业务放公有</td></tr>
+    <tr><td><b>社区云</b><br>（行业云）</td><td>面向<b>两个及以上特定组织</b>（如某市所有医院）提供服务；考纲主记前三种，多选出现社区云一般也算对</td></tr>
   </table>
-
-  <div class="okbox"><b>典型应用场景：</b>云存储与备份、云办公与协同、云主机/云数据库、视频转码与渲染、大数据分析平台、企业 ERP/CRM 上云。</div>
-
-  <div class="mem"><b>云计算的定义（一句话）：</b>云计算是<b>分布式计算</b>的一种，通过<b>网络按需</b>提供<b>可计量</b>的计算服务（算力、存储、软件）。<br>
-  <b>三个核心特征：</b>① <b>超大规模</b>（服务商算力极强）；② <b>资源抽象</b>（用户不用管底层在哪台机器）；③ <b>高可靠</b>（自动更新、备份，用户免维护）。</div>
-
-  <div class="tip"><b>部署模式还有个"社区云"（行业云）：</b>面向<b>两个及以上特定组织</b>（如某市所有医院）提供服务，介于私有云与公有云之间。<br>
-  考纲要求掌握的三种＝<b>公有云、私有云、混合云</b>；多选题把<b>社区云</b>列进来一般也算对。</div>
-  
-<div class="tip"><b>课程口径补充（云计算）：</b>定义关键词＝<b>动态易扩展、虚拟化、按需付费（按使用量付费）</b>；四大核心特征＝<b>分布式资源共享、跨地域超大规模、资源抽象（虚拟性）、高可靠性</b>；常见落地应用＝云存储（百度网盘）、云主机、云安全、云办公（腾讯文档多人协同）、个人云（手机云空间）。<b>阿里云企业邮箱、现成网站服务属于 SaaS</b>。</div>
   </section>
 
 <section class="mod" id="s2">
@@ -279,23 +274,23 @@ body.slim section.mod[data-tier="low"]{display:none}
   </table>
 
   <div class="mem"><b>一句话分辨：</b><b>IaaS 给"地皮"、PaaS 给"装修好的毛坯房+工具"、SaaS 给"拎包入住"。</b><br>
-  换成用户视角：<b>自己装系统 → IaaS；自己写代码部署 → PaaS；只管用功能 → SaaS。</b></div>
+  用户视角：<b>自己装系统 → IaaS；自己写代码部署 → PaaS；只管用功能 → SaaS。</b></div>
 
-  <div class="warnbox"><b>易错点：</b>三个模式<b>没有高低级之分</b>，是"服务层次不同"。<b>层级从底到顶是 IaaS → PaaS → SaaS</b>；越往上，用户管得越少、越省事。</div>
+  <div class="warnbox"><b>易错点：</b>三个模式<b>没有高低级之分</b>，只是服务层次不同；层级从底到顶 <b>IaaS → PaaS → SaaS</b>，越往上用户管得越少、越省事。</div>
 </section>
 
 <section class="mod" id="s3">
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#2b4a8b,#4a6bb0)">③</div>
     <div>
-      <h2>大数据：5V 特征与三个"V"的陷阱</h2>
+      <h2>大数据：5V 特征与数据类型</h2>
       <span class="tag"><span class="f f3">★★★</span>2025 单选第 8 题</span>
     </div>
   </div>
   <div class="hr"></div>
 
   <div class="human"><span class="lb">定义</span>
-  <b>大数据</b>是指<b>规模巨大、类型多样、产生速度快</b>，<b>无法在可接受时间内用常规软件工具</b>进行采集、存储、管理和分析的数据集合。
+  <b>大数据</b>是指<b>规模巨大、类型多样、产生速度快</b>，<b>无法在可接受时间内用常规软件工具</b>进行采集、存储、管理和分析的数据集合；数据量级从 <b>TB 到 PB、EB、ZB</b>。
   </div>
 
   <table style="margin-top:12px">
@@ -309,35 +304,22 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <div class="qz"><span class="lb">真题</span><b>2025 · 单选 8（2 分）</b>　下列不属于大数据特征的是（　）<br>
   A. Volume　B. Velocity　C. <b>Validity</b>　D. Variety<br>
-  <span class="no">答案：<b>C</b>。<b>大数据的 5V 是 Volume、Velocity、Variety、Value、Veracity</b>；<b>Validity（有效性）不在其中</b>。<br>
-  <b>这是典型的"拼一个看着很像的词"来钓鱼</b>——所以 5V 要按英文原词背，别只记中文。</span></div>
-
-  <div class="qz"><span class="lb">真题</span><b>2024 · 判断</b>　大数据的价值密度低，但整体价值高。<br>
-  <span class="no">→ <b>正确</b>。<b>"价值密度低"是大数据的典型特征</b>：数据量越大，单位数据的有用信息越稀疏，但汇总分析后整体价值很高。</span></div>
+  <span class="no">答案：<b>C</b>。<b>5V＝Volume、Velocity、Variety、Value、Veracity</b>；<b>Validity（有效性）不在其中</b>，要按英文原词背。<br>
+  <b>2024 · 判断：</b>大数据的价值密度低，但整体价值高 → <b>正确</b>。</span></div>
 
   <table style="margin-top:12px">
-    <tr><th style="width:150px">按结构分类</th><th>例子</th></tr>
-    <tr><td><b>结构化数据</b></td><td>能用二维表表示：数据库表、Excel 表格</td></tr>
-    <tr><td><b>半结构化数据</b></td><td>有一定结构但不严格：XML、JSON、HTML</td></tr>
-    <tr><td><b>非结构化数据</b></td><td>无固定结构：文本、图片、音视频、日志</td></tr>
-  </table>
-
-  <div class="mem"><b>处理流程四步：</b><b>数据采集 → 数据存储 → 数据分析挖掘 → 数据可视化与应用</b>。</div>
-
-<div class="tip"><b>大数据的安全风险与防护：</b>风险＝数据泄露与滥用、隐私追踪（用户画像/定位）、数据篡改伪造、平台集中存放的供应链风险。<b>防护</b>＝分类分级、脱敏与加密、最小必要采集、访问控制与审计、备份与应急。<b>法规</b>＝《网络安全法》《数据安全法》《个人信息保护法》。</div>
-
-
-  <table style="margin-top:12px">
-    <tr><th style="width:130px">数据类型</th><th>特征</th><th style="width:30%">例子</th></tr>
-    <tr><td><b>结构化数据</b></td><td>行列规整、能直接入库</td><td>Excel 表、关系数据库记录</td></tr>
+    <tr><th style="width:130px">按结构分类</th><th>特征</th><th style="width:30%">例子</th></tr>
+    <tr><td><b>结构化数据</b></td><td>行列规整、能用二维表表示、可直接入库</td><td>Excel 表、关系数据库记录</td></tr>
     <tr><td><b>半结构化数据</b></td><td>有一定标记但结构不固定</td><td><b>HTML 网页、XML、JSON</b></td></tr>
-    <tr><td><b>非结构化数据</b></td><td>无法直接用二维表表示</td><td><b>语音、图片、视频</b>（占比最高）</td></tr>
+    <tr><td><b>非结构化数据</b></td><td>无固定结构、无法直接用二维表表示</td><td><b>文本、语音、图片、视频、日志</b>（占比最高）</td></tr>
   </table>
 
-  <div class="mem"><b>大数据思维的三个转变（简答常考）：</b><br>
-  ① <b>全体代替抽样</b>——能统计全部就统计全部；② <b>允许不精确</b>——少量脏数据不影响整体结论；③ <b>重相关、轻因果</b>——知道"买啤酒的人常买尿布"就够，不必先证明为什么。</div>
-  
-<div class="tip"><b>课程口径补充（大数据）：</b>① 数据量级：<b>PB、EB、ZB</b> 级，增长率高、类型多样；② 结构占比：<b>结构化数据仅占约 5%</b>，<b>半结构化＋非结构化数据超过 90%</b>；③ 发展驱动要素：存储设备容量提升、CPU 处理能力增强、网络带宽扩容、数据生成方式变革；④ 安全防护措施：数据加密、访问控制、数据备份恢复、网络安全防护、<b>敏感数据脱敏</b>、安全审计日志分析；⑤ 大数据思维三条＝<b>全量样本（全体代替抽样）、容错兼容（允许不精确）、关联分析（重相关、轻因果）</b>。</div>
+  <div class="mem"><b>处理流程四步：</b><b>数据采集 → 数据存储 → 数据分析挖掘 → 数据可视化与应用</b>。<br>
+  <b>结构占比：</b>结构化约 <b>5%</b>，半结构化＋非结构化<b>超过 90%</b>。<br>
+  <b>大数据思维三个转变：</b>① <b>全体代替抽样</b>（全量样本）；② <b>允许不精确</b>（容错兼容）；③ <b>重相关、轻因果</b>（关联分析）。<br>
+  <b>发展驱动：</b>存储容量提升、CPU 处理能力增强、网络带宽扩容、数据生成方式变革。</div>
+
+  <div class="tip"><b>安全与防护：</b>风险＝数据泄露与滥用、隐私追踪、数据篡改伪造、集中存放的供应链风险；防护＝分类分级、<b>脱敏与加密</b>、最小必要采集、访问控制、备份恢复、安全审计日志；法规＝《网络安全法》《数据安全法》《个人信息保护法》。</div>
   </section>
 
 <section class="mod" id="s4">
@@ -351,7 +333,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="hr"></div>
 
   <div class="human"><span class="lb">定义</span>
-  <b>物联网</b>是通过<b>射频识别（RFID）、传感器、全球定位系统</b>等信息传感设备，<b>把物品与互联网连接起来</b>，进行信息交换与通信，实现对物品的<b>智能化识别、定位、跟踪、监控和管理</b>的网络。
+  <b>物联网（IoT）</b>是通过<b>射频识别（RFID）、传感器、全球定位系统</b>等信息传感设备，<b>把物品与互联网连接起来</b>，进行信息交换与通信，实现对物品<b>智能化识别、定位、跟踪、监控和管理</b>的网络。本质是<b>物物相连的互联网</b>，是互联网的<b>延伸与扩展</b>，不是独立的新网络，也不是互联网的另一种叫法。
   </div>
 
   <div class="flow">物联网三层（从下往上）
@@ -364,84 +346,60 @@ body.slim section.mod[data-tier="low"]{display:none}
 └─────────────────────────────┘</div>
 
   <div class="qz"><span class="lb">真题</span><b>2025 · 填空 48（3 分）</b>　物联网体系结构从下往上依次为 ______、网络层、应用层。<br>
-  <span class="no">答案：<b>感知层</b>。<br>
-  <b>记忆抓手：</b>最下面是"感知"（传感器采集），中间是"网络"（传输），最上面是"应用"（给人用）。<b>顺序不能颠倒。</b></span></div>
-
-  <div class="okbox"><b>典型应用：</b>智能家居（门锁、空调）、智慧城市（路灯、停车）、车联网与自动驾驶、工业互联网、智能农业（土壤监测）、智慧医疗（可穿戴设备）。</div>
-
-  <div class="tip"><b>三个"网"的关系（可能出判断题）：</b><b>物联网</b>解决"物与物"的连接；<b>互联网</b>解决"人与人/人与信息"的连接；<b>大数据</b>是物联网产生的海量数据的"加工厂"；<b>AI</b>是让这些数据"变聪明"的大脑。<b>四者互相支撑，不是替代关系。</b></div>
+  <span class="no">答案：<b>感知层</b>。<b>记法：</b>最下面"感知"（采集），中间"网络"（传输），最上面"应用"（使用），顺序不能颠倒。</span></div>
 
   <table style="margin-top:12px">
-    <tr><th style="width:150px">关键技术</th><th>作用</th></tr>
+    <tr><th style="width:150px">关键技术</th><th>作用 / 考点</th></tr>
     <tr><td><b>RFID 射频识别</b></td><td>俗称<b>电子标签</b>，"让物品开口说话"；门禁卡、ETC、仓储盘点</td></tr>
     <tr><td><b>传感技术</b></td><td>把物理量转成电信号，相当于人的<b>感觉器官</b></td></tr>
     <tr><td><b>嵌入式技术</b></td><td>软件嵌进硬件，<b>体积小、响应快、自动化程度高</b></td></tr>
     <tr><td><b>位置服务</b></td><td>遥感 + <b>GPS</b> + <b>GIS</b> + 电子地图，解决"在哪"</td></tr>
-    <tr><td><b>IPv6</b></td><td>IPv4 只有 <b>32 位</b>地址不够用，IPv6 是 <b>128 位</b>，能撑起海量设备联网</td></tr>
+    <tr><td><b>IPv6</b></td><td>IPv4 只有 <b>32 位</b>不够用，IPv6 是 <b>128 位</b>，地址数是 IPv4 的 <b>2<sup>96</sup></b> 倍</td></tr>
   </table>
 
-  <div class="tip"><b>三层对应三句话：</b>感知层＝<b>全面感知</b>（采集）、网络层＝<b>可靠传递</b>（传输）、应用层＝<b>智能处理</b>（用数据）。<br>
-  <b>AIoT</b>＝物联网（IoT）＋人工智能（AI），让设备不只联网还能"看懂、判断"。</div>
-  
-<div class="tip tip-list"><b>课程口径补充（物联网）</b><ul class="tipdots">
-      <li>① 物联网简称 <b>IoT</b>，本质是<b>物物相连的互联网</b>，是互联网的延伸与扩展，可实现任意时间、任意地点人与人间/人与物/物与物的信息交互</li>
-      <li>② 五大关键技术：<b>RFID（电子标签）、传感技术、嵌入式技术、位置服务（GPS 等）、IPv6（128 位，地址数是 IPv4 的 2<sup>96</sup> 倍）</b></li>
-      <li>③ 发展趋势＝<b>智能化、规模化、协同化</b></li>
-      <li>④ 应用：智能家居、智能交通、智能医疗、智能物流，以及敌情侦查、情报搜集等特殊领域</li>
-      <li>⑤ 物联网<b>不是</b>与互联网相互独立的全新网络，也不是互联网的另一种叫法——它是互联网的延伸，侧重物与物相连。</li>
-    </ul></div>
+  <div class="mem"><b>三层一句话：</b>感知层＝<b>全面感知</b>（采集）、网络层＝<b>可靠传递</b>（传输）、应用层＝<b>智能处理</b>（用数据）。<br>
+  <b>四者关系：</b>物联网解决"物与物"连接；互联网解决"人与人/人与信息"连接；大数据是数据"加工厂"；AI 是让数据"变聪明"的大脑——<b>互相支撑，不是替代关系</b>。<br>
+  <b>发展趋势：</b>智能化、规模化、协同化。<b>AIoT</b>＝物联网（IoT）＋人工智能（AI）。</div>
+
+  <div class="okbox"><b>典型应用：</b>智能家居、智慧城市、车联网与自动驾驶、工业互联网、智能农业、智慧医疗、智能物流，以及敌情侦查、情报搜集等特殊领域。</div>
   </section>
 
 <section class="mod" id="s5">
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#1f6b4a,#35996d)">⑤</div>
     <div>
-      <h2>人工智能：三个必须记住的时间点</h2>
+      <h2>人工智能：概念、里程碑与三要素</h2>
       <span class="tag"><span class="f f3">★★★</span>2025 判断 30：DeepSeek R1</span>
     </div>
   </div>
   <div class="hr"></div>
 
   <div class="human"><span class="lb">定义</span>
-  <b>人工智能（AI）</b>是研究<b>让机器模拟、延伸和扩展人类智能</b>的科学，包括<b>感知、学习、推理、决策、语言理解</b>等能力。
+  <b>人工智能（AI）</b>是研究、开发用于<b>模拟、延伸和扩展人的智能</b>的理论、方法、技术及应用系统的一门技术科学；包括<b>感知、学习、推理、决策、语言理解</b>等能力，实现的根本途径是<b>机器学习</b>。
   </div>
 
   <table style="margin-top:12px">
-    <tr><th style="width:150px">里程碑</th><th>要点</th></tr>
+    <tr><th style="width:160px">年份 / 里程碑</th><th>要点</th></tr>
     <tr><td><b>1950 图灵测试</b></td><td>图灵提出"<b>机器能否思考</b>"的测试方法，被称为<b>计算机科学之父、人工智能之父</b></td></tr>
     <tr><td><b>1956 达特茅斯会议</b></td><td><b>"人工智能"一词正式提出</b>，标志 AI 作为学科诞生</td></tr>
+    <tr><td><b>1968 首台智能机器人</b></td><td><b>Shakey</b></td></tr>
     <tr><td>1997 深蓝</td><td>IBM 深蓝<b>战胜国际象棋世界冠军</b>卡斯帕罗夫</td></tr>
     <tr><td>2016 AlphaGo</td><td><b>战胜围棋世界冠军</b>李世石，深度学习引起广泛关注</td></tr>
-    <tr><td>近年大模型</td><td><b>ChatGPT、DeepSeek、通义千问、文心一言</b>等大语言模型（LLM）</td></tr>
+    <tr><td>2022 ChatGPT</td><td><b>AIGC（生成式 AI）爆发</b>：文心一言、Midjourney、Sora 等</td></tr>
+    <tr><td>近年大模型</td><td><b>ChatGPT、DeepSeek、通义千问、文心一言、豆包、混元</b>等大语言模型（LLM）</td></tr>
   </table>
 
   <div class="qz"><span class="lb">真题</span><b>2025 · 判断 30</b>　DeepSeek R1 是我国自主研发的大语言模型。<br>
-  <span class="no">→ <b>正确</b>。<b>DeepSeek（深度求索）是国产大模型</b>；同类国产大模型还有<b>通义千问、文心一言、豆包、混元</b>等。<b>看到"我国自主研发的大模型"，一般判对。</b></span></div>
+  <span class="no">→ <b>正确</b>。<b>DeepSeek（深度求索）是国产大模型</b>；看到"我国自主研发的大模型"一般判对。</span></div>
 
-  <div class="okbox"><b>典型应用（能列举三条即可）：</b>语音识别与合成（智能音箱）、图像识别（人脸识别、医学影像）、机器翻译、智能推荐、自动驾驶、智能客服、AIGC（AI 生成文本/图片/视频）。</div>
+  <div class="mem"><b>三要素（三驾马车）：</b><b>数据（燃料）＋算法（引擎）＋算力（马力）</b>；<b>深度学习</b>是主流方法，需要大量标注数据与强大算力。<br>
+  <b>四大能力：</b><b>感知（获取数据）、学习（自主优化）、推理（逻辑分析）、交互（多模态交流）</b>。<br>
+  <b>待解决的三层面：</b>伦理（数据隐私、算法偏见、透明度与可解释性）、道德（统一的机器道德标准、自动驾驶责任边界）、法律（数据权益归属、AI 生成内容知识产权、事故责任主体）。</div>
 
-  <div class="mem"><b>"三驾马车"记法：</b><b>数据（燃料）＋ 算法（引擎）＋ 算力（马力）</b>，三者共同驱动人工智能。<b>深度学习</b>是目前主流方法，<b>需要大量标注数据与强大算力</b>。</div>
-
-  <div class="mem"><b>人工智能的定义：</b>用<b>计算机（程序）模拟人类智能行为</b>的技术，实现的根本途径是<b>机器学习</b>。<br>
-  <b>四大能力：感知（获取数据）、学习（自主优化）、推理（逻辑分析）、交互（多模态交流）</b>。</div>
+  <div class="okbox"><b>典型应用：</b>机器人、模式识别系统（人脸 / 语音识别）、自然语言处理程序（机器翻译、ChatGPT）、智能检索系统；以及智能助理、图像处理、机器视觉、安全防护、自动驾驶、服务机器人。</div>
 
   <table style="margin-top:12px">
-    <tr><th style="width:110px">年份</th><th>里程碑</th></tr>
-    <tr><td><b>1950</b></td><td><b>图灵测试</b>：判断机器是否具有智能的测试方法</td></tr>
-    <tr><td><b>1956</b></td><td><b>达特茅斯会议</b>：首次提出"人工智能"这一术语（AI 诞生年）</td></tr>
-    <tr><td><b>1968</b></td><td>首台智能机器人 <b>Shakey</b></td></tr>
-    <tr><td><b>1997</b></td><td>IBM <b>深蓝</b>战胜国际象棋世界冠军</td></tr>
-    <tr><td><b>2016</b></td><td><b>AlphaGo</b> 战胜围棋世界冠军李世石</td></tr>
-    <tr><td><b>2022</b></td><td><b>ChatGPT</b> 上线，<b>AIGC</b>（生成式 AI）爆发：文心一言、Midjourney、Sora</td></tr>
-  </table>
-
-  <div class="tip"><b>AI 三要素：数据、算法、算力</b>——喂的数据越多、算法越好、算力越强，模型能力越强。</div>
-
-  <div class="mem"><b>人工智能的定义：</b>研究、开发用于<b>模拟、延伸和扩展人的智能</b>的理论、方法、技术及应用系统的一门新的技术科学。<br>
-  <b>典型应用：机器人、模式识别系统（人脸 / 语音识别）、自然语言处理程序（机器翻译、ChatGPT）、智能检索系统。</b></div>
-  
-<table style="margin-top:12px">
-    <tr><th style="width:150px">AI 发展历程（五阶段）</th><th>时间</th></tr>
+    <tr><th style="width:160px">AI 发展五阶段</th><th>时间</th></tr>
     <tr><td><b>萌芽期</b></td><td>1956 年以前</td></tr>
     <tr><td><b>黄金期</b></td><td>1956 年—1974 年</td></tr>
     <tr><td><b>瓶颈期</b></td><td>1974 年—1980 年</td></tr>
@@ -449,15 +407,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>崛起期</b></td><td>20 世纪 90 年代至今</td></tr>
   </table>
 
-  <div class="tip tip-list"><b>课程口径补充（人工智能）</b><ul class="tipdots">
-      <li>① 基本特征：可通过计算和数据为人类提供服务，能感知外界环境并与人类交互互补，具备适应学习特性、可演化迭代</li>
-      <li>② 社会价值：有利（推动商业制造、承接枯燥重复工作、便利生活）与不利（替代重复/危险岗位造成失业、极端情况存在潜在安全威胁）</li>
-      <li>③ 发展趋势：由<b>专用智能</b>向<b>通用智能</b>升级、实现<b>人机混合智能</b>、与物联网等学科交叉渗透</li>
-      <li>④ 典型应用：智能助理、图像处理、机器视觉、安全防护、机器翻译、自动驾驶、服务机器人。</li>
-      <li><b>待解决的三个层面：</b>伦理（数据隐私、算法偏见、透明度与可解释性）</li>
-      <li>道德（统一的机器道德标准、自动驾驶责任边界）</li>
-      <li>法律（数据权益归属、AI 生成内容知识产权、事故责任主体）。</li>
-    </ul></div>
+  <div class="tip"><b>发展趋势：</b>由<b>专用智能</b>向<b>通用智能</b>升级，实现<b>人机混合智能</b>，与物联网等学科交叉渗透。<b>社会价值：</b>推动生产生活、承接重复工作；也可能替代部分岗位、带来安全与伦理风险。</div>
   </section>
 
 <section class="mod" id="s5b">
@@ -560,13 +510,13 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td class="c">12</td><td>里程碑：<b>1950 图灵测试、1956 达特茅斯会议（AI 诞生）、1997 深蓝、2016 AlphaGo</b></td></tr>
     <tr><td class="c">13</td><td><b>图灵</b>＝计算机科学之父 / AI 之父；<b>冯·诺依曼</b>＝现代计算机之父</td></tr>
     <tr><td class="c">14</td><td>国产大模型：<b>DeepSeek、通义千问、文心一言、豆包</b>；<b>不得用 AI 造谣诈骗侵权</b>（2026 判断 29）</td></tr>
-      <tr><td class="c">15</td><td>云计算＝分布式计算＋<b>按需、可计量</b>；三特征＝<b>超大规模、资源抽象、高可靠</b>；部署含社区云</td></tr>
+      <tr><td class="c">15</td><td>云计算核心特征：<b>分布式资源共享、跨地域超大规模、资源抽象（虚拟性）、高可靠性</b>；部署默认记<b>公有云、私有云、混合云</b>，社区云是行业云补充</td></tr>
     <tr><td class="c">16</td><td>物联网技术＝<b>RFID（电子标签）、传感、嵌入式、位置服务（GPS/GIS）、IPv6</b></td></tr>
     <tr><td class="c">17</td><td>AI 四能力＝<b>感知、学习、推理、交互</b>；<b>1950 图灵测试 / 1956 达特茅斯 / 1997 深蓝 / 2016 AlphaGo</b></td></tr>
 <tr><td class="c">18</td><td><b>区块链</b>：起源于<b>比特币</b>；基础技术＝<b>哈希运算、数字签名、P2P 网络、共识算法、智能合约</b>；特性＝<b>透明可信、防篡改可追溯、去信任、系统高可靠</b></td></tr>
     <tr><td class="c">19</td><td><b>虚拟现实（VR）</b>：又称<b>虚拟灵境 / 人工环境</b>；三特征＝<b>沉浸性、交互性、想象性</b></td></tr>
     <tr><td class="c">20</td><td><b>AI 的典型应用：</b>机器人、<b>模式识别系统</b>、<b>自然语言处理程序</b>、<b>智能检索系统</b></td></tr>
-<tr><td class="c">21</td><td><b>云计算关键词</b>：动态易扩展、虚拟化、按需付费（按使用量付费）；核心特征＝分布式资源共享、跨地域超大规模、资源抽象、高可靠性；应用＝云存储（百度网盘）、云主机、云安全、云办公（腾讯文档）、个人云</td></tr>
+<tr><td class="c">21</td><td><b>云计算关键词</b>：动态易扩展、虚拟化、按需付费；应用＝云存储（百度网盘）、云主机、云安全、云办公（腾讯文档）、个人云；<b>阿里云企业邮箱、现成网站服务属 SaaS</b></td></tr>
     <tr><td class="c">22</td><td><b>大数据结构占比</b>：结构化约 <b>5%</b>，半结构＋非结构化超过 <b>90%</b>；驱动＝存储容量、CPU 处理能力、网络带宽、数据生成方式变革；防护＝加密、访问控制、备份恢复、脱敏、安全审计日志</td></tr>
     <tr><td class="c">23</td><td><b>物联网发展趋势</b>：智能化、规模化、协同化；IPv6 为 128 位、地址数是 IPv4 的 <b>2<sup>96</sup></b> 倍；RFID＝电子标签；物联网是互联网的<b>延伸与扩展</b>（不是独立网络）</td></tr>
     <tr><td class="c">24</td><td><b>AI 发展五阶段</b>：1956 前萌芽期 → 1956–1974 黄金期 → 1974–1980 瓶颈期 → 20 世纪 80 年代繁荣期 → 20 世纪 90 年代至今崛起期；应用：智能助理、图像处理、机器视觉、安全防护、机器翻译、自动驾驶、服务机器人</td></tr>
@@ -624,8 +574,8 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <p style="font-size:13.5px;color:var(--ink2);margin:16px 0 6px"><b>五、补充练习（5 题）</b></p>
   <div class="qa">
-    <details><summary>22. 下列不属于云计算按部署模式划分的类型是（　）<br>A. 公有云　B. 私有云　C. 混合云　D. 闪电云</summary><div class="ans"><b>答案：D。</b>解析：云计算按部署模式分为<b>公有云、私有云、混合云</b>（有的还列社区云/行业云），"闪电云"不是云计算的部署模式。</div></details>
-    <details><summary>23. 按课程口径，下列属于云计算核心特征的是（　）<br>A. 资源抽象　B. 价值密度低　C. 地址空间巨大　D. 处理速度慢</summary><div class="ans"><b>答案：A。</b>解析：云计算的四大核心特征是<b>分布式资源共享、跨地域超大规模、资源抽象（虚拟性）、高可靠性</b>。价值密度低是大数据的特征；地址空间巨大是 IPv6 的特点。</div></details>
+    <details><summary>22. 下列不属于云计算按部署模式划分的类型是（　）<br>A. 公有云　B. 私有云　C. 混合云　D. 闪电云</summary><div class="ans"><b>答案：D。</b>解析：云计算按部署模式分为<b>公有云、私有云、混合云</b>（社区云是行业云补充），"闪电云"不是云计算的部署模式。</div></details>
+    <details><summary>23. 下列属于云计算核心特征的是（　）<br>A. 资源抽象　B. 价值密度低　C. 地址空间巨大　D. 处理速度慢</summary><div class="ans"><b>答案：A。</b>解析：云计算的四大核心特征：<b>分布式资源共享、跨地域超大规模、资源抽象（虚拟性）、高可靠性</b>。价值密度低是大数据特征，地址空间巨大是 IPv6 的特点。</div></details>
     <details><summary>24. 在大数据中，非结构化与半结构化数据占比超过 90%，结构化数据仅占约 5%。</summary><div class="ans"><b>答案：正确。</b>解析：大数据中<b>结构化数据仅占约 5%</b>（多存储于关系型数据库），<b>半结构化数据</b>（邮件、HTML、自定义报表等）和<b>非结构化数据</b>（文本、音视频、图片等）<b>占比超过 90%</b>。</div></details>
     <details><summary>25. 物联网的发展趋势是（　）<br>A. 智能化、规模化、协同化　B. 分散化、人工化　C. 只用于军事领域　D. 与大数据、人工智能无关</summary><div class="ans"><b>答案：A。</b>解析：物联网主要朝着<b>智能化、规模化、协同化</b>三个方向发展，并将与大数据、人工智能等技术深度融合；应用覆盖智能家居、智能交通、智能医疗、智能物流等民用和特殊领域。</div></details>
     <details><summary>26. 简述人工智能发展历程的五个阶段。</summary><div class="ans"><b>参考答案：</b>① 1956 年以前的<b>萌芽期</b>；② 1956—1974 年的<b>黄金期</b>；③ 1974—1980 年的<b>瓶颈期</b>；④ 20 世纪 80 年代的<b>繁荣期</b>；⑤ 20 世纪 90 年代至今的<b>崛起期</b>。</div></details>

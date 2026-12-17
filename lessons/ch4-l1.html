@@ -102,6 +102,7 @@ footer b{color:var(--ink2)}
 @media print{body{background:#fff;font-size:12.3px}.toc,.btnrow{display:none}.hero{padding:16px 0 10px}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
+.mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -194,6 +195,7 @@ body.slim section.mod[data-tier="low"]{display:none}
       <span class="light">功能与分类 ｜ 五种拓扑 ｜ OSI 七层与 TCP/IP 四层 ｜ 网卡·交换机·路由器 ｜ 传输介质与带宽</span>
     </h1>
     <p class="lead">本课整理计算机网络的概念、分类、拓扑结构、OSI 与 TCP/IP 体系结构、网络设备和传输介质。</p>
+    <div class="mainline"><b>本课主线</b><a href="#s1">① 概念与功能</a><span class="ar">→</span><a href="#s2">② 发展与分类</a><span class="ar">→</span><a href="#s3">③ 五种拓扑结构</a><span class="ar">→</span><a href="#s4">④ 体系结构</a><span class="ar">→</span><a href="#s5">⑤ 网络设备</a><span class="ar">→</span><a href="#s6">⑥ 介质与带宽</a></div>
 
     
   </div>
@@ -297,7 +299,7 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <div class="mem"><b>四个阶段一句话各记一个关键词：</b><br>
   <b>面向终端</b> → <b>分组交换网为中心</b>（阿帕网＝因特网前身）→ <b>体系结构标准化</b>（OSI 参考模型）→ <b>网络互联为核心</b>（Internet）。<br>
-  部分教材还有"第五代＝下一代网络"，应试答<b>前四个</b>即可。</div>
+  考试只提前四代：<b>第一代面向终端 → 第二代分组交换 → 第三代体系结构标准化 → 第四代 Internet 为核心</b>；"下一代网络"不是必答项。</div>
   </section>
 
 <section class="mod" id="s3">
@@ -383,7 +385,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><th style="width:120px">协议三要素</th><th>含义</th></tr>
     <tr><td><b>语义</b></td><td>规定<b>说什么</b>：对协议元素的解释（报文含义）</td></tr>
     <tr><td><b>语法</b></td><td>规定<b>怎么说</b>：信息传输的<b>格式</b>与编码规范</td></tr>
-    <tr><td><b>时序（规则）</b></td><td>规定<b>何时说</b>：事件的执行<b>顺序</b>与速度匹配（课程口径称"规则"）</td></tr>
+    <tr><td><b>时序（又称规则）</b></td><td>规定<b>何时说</b>：事件的执行<b>顺序</b>与速度匹配</td></tr>
   </table>
 
   <div class="tip"><b>什么叫网络协议：</b>通信双方<b>共同遵守的规则</b>——相当于两个国家的人交流前先约定说同一种语言。<b>没有协议，只是"连着的机器"，不是网络。</b></div>

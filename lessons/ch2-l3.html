@@ -103,6 +103,7 @@ footer b{color:var(--ink2)}
 @media print{body{background:#fff;font-size:12.3px}.toc,.btnrow{display:none}.hero{padding:16px 0 10px}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
+.mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -195,6 +196,7 @@ body.slim section.mod[data-tier="low"]{display:none}
       <span class="light">软件三要素 ｜ OS 的定位 ｜ 发展四阶段 ｜ 五大管理功能 ｜ Windows / Linux / 国产 OS</span>
     </h1>
     <p class="lead">本课整理软件的分类、操作系统的概念与五大功能，以及常见操作系统和国产操作系统。</p>
+    <div class="mainline"><b>本课主线</b><a href="#s1">① 软件与软件系统</a><span class="ar">→</span><a href="#s2">② OS 是什么</a><span class="ar">→</span><a href="#s4">④ 操作系统的五大功能</a><span class="ar">→</span><a href="#s5">⑤ 主流 OS 与国产</a></div>
 
     
   </div>
@@ -254,7 +256,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>高级语言</b></td><td>不能，需编译/解释</td><td>接近自然语言、可读性强、可移植性好（C、Python、Java）</td><td>高级语言</td></tr>
   </table>
   <div class="tip"><b>一条完整的链：</b>源程序（人写的）→ <b>语言处理程序</b>（翻译工具）→ 目标程序（机器语言）→ 运行。<br><b>解释方式：</b>逐句翻译、逐句执行，<b>不生成</b>独立目标程序，速度慢；<b>编译方式：</b>整篇翻译完再执行，<b>生成</b>独立目标程序，速度快。<br><b>两头对齐：</b>与人类自然语言最接近的是<b>高级语言</b>，与计算机本身最接近的是<b>机器语言</b>。</div>
-  <div class="warnbox"><b>归类提示（教材口径有差异）：</b>多数教材把<b>数据库管理系统</b>算进系统软件，本省参考教材把它归为<b>应用软件</b>。遇到单独考归类的题，<b>以题干给出的分类标准 / 指定教材为准</b>，别硬顶；但"<b>语言处理程序属于系统软件</b>"这一条是确定的。</div>
+  <div class="warnbox"><b>归类只记一条：</b><b>数据库管理系统（DBMS）属于系统软件</b>，和操作系统、语言处理程序、系统支撑服务程序并列；Office、浏览器、财务软件才属于应用软件。<b>语言处理程序（汇编/编译/解释程序）也属于系统软件。</b></div>
   </section>
 
 <section class="mod" id="s2">
@@ -355,7 +357,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td class="c">5</td><td><b>用户接口</b></td><td><b>命令接口</b>（命令行）、<b>图形用户界面</b>（窗口/图标/菜单）、<b>程序接口</b>（系统调用）</td></tr>
   </table>
 
-  <div class="warnbox"><b>这里有个四川卷特有的坑：</b>不少教材把第五项写成"<b>作业管理</b>"。四川考纲原文列的是"<b>用户接口</b>"，所以多选题若给出"作业管理"和"用户接口"两个选项，<b>按考纲选"用户接口"</b>。答题时以考纲为准，不要被旧教材带偏。</div>
+  <div class="warnbox"><b>第五项只记"用户接口"：</b>五大功能＝<b>处理器管理、存储器管理、设备管理、文件管理、用户接口</b>；题目若混入"作业管理"，<b>不选</b>。</div>
 
   <div class="qz"><span class="lb">真题</span><b>2025 · 判断 27</b>　进程与程序是一一对应的关系。<br>
   <span class="no">→ <b>错</b>。<br>

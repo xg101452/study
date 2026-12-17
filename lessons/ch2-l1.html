@@ -103,6 +103,7 @@ footer b{color:var(--ink2)}
 @media print{body{background:#fff;font-size:12.3px}.toc,.btnrow{display:none}.hero{padding:16px 0 10px}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
+.mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -195,6 +196,7 @@ body.slim section.mod[data-tier="low"]{display:none}
       <span class="light">硬件 + 软件 ｜ 冯·诺依曼三要点 ｜ 指令执行过程 ｜ 总线 ｜ 主板与 BIOS</span>
     </h1>
     <p class="lead">本课从计算机系统的组成入手，讲清硬件五大部件、指令执行、总线，以及主板与 BIOS 的基础知识。</p>
+    <div class="mainline"><b>本课主线</b><a href="#s1">① 系统组成</a><span class="ar">→</span><a href="#s2">② 冯·诺依曼体系</a><span class="ar">→</span><a href="#s3">③ 指令与执行过程</a><span class="ar">→</span><a href="#s4">④ 总线</a><span class="ar">→</span><a href="#s5">⑤ 主板与 BIOS</a></div>
 
     
   </div>
@@ -322,9 +324,10 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="flow">指令执行的基本过程（一个指令周期）
 ① 取指令（Fetch）    —— 按程序计数器 PC 的地址，从内存取出指令送到指令寄存器
 ② 分析指令（Decode） —— 控制器对操作码译码，判断要做什么
-③ 执行指令（Execute）—— 由运算器或相应部件完成操作，结果写回寄存器或内存（有的教材把"存结果"单列为第 ④ 步）
+③ 执行指令（Execute）—— 由运算器或相应部件完成操作
+④ 写回结果（Writeback）—— 把执行结果写回寄存器或内存
 
-三步循环往复 → 这就是"存储程序控制"在工作</div>
+四步循环往复 → 这就是"存储程序控制"在工作</div>
 
   <div class="warnbox"><b>易错：</b>① 指令的<b>操作码</b>决定"做什么"，<b>地址码</b>决定"数据在哪"，两者不要对调；② 程序是"<b>有序</b>指令序列"，顺序不可乱，"一堆指令"不等于程序；③ 指令系统由<b>硬件</b>决定，不同 CPU 指令系统不同（所以程序不能随便跨平台直接跑）。</div>
 </section>

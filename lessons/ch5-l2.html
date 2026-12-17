@@ -102,6 +102,7 @@ footer b{color:var(--ink2)}
 @media print{body{background:#fff;font-size:12.3px}.toc,.btnrow{display:none}.hero{padding:16px 0 10px}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
+.mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -194,6 +195,7 @@ body.slim section.mod[data-tier="low"]{display:none}
       <span class="light">顺序·选择·循环 ｜ while 可能 0 次 ｜ 冒泡 n−1 趟 ｜ 二分必须有序 ｜ 看流程图算结果</span>
     </h1>
     <p class="lead">本课整理程序的基本结构、流程图符号、查找与排序算法，以及看流程图算结果的步骤。</p>
+    <div class="mainline"><b>本课主线</b><a href="#s1">① 三种结构</a><span class="ar">→</span><a href="#s2">② 循环的两种型</a><span class="ar">→</span><a href="#s3">③ 流程图符号</a><span class="ar">→</span><a href="#s4">④ 累加与累乘</a><span class="ar">→</span><a href="#s5">⑤ 顺序与二分查找</a><span class="ar">→</span><a href="#s6">⑥ 冒泡排序</a><span class="ar">→</span><a href="#s7">⑦ 读图三步法</a></div>
 
     
   </div>
@@ -234,7 +236,7 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <div class="okbox"><b>三种结构的共同特征（判断题爱考）：</b>①<b>只有一个入口和一个出口</b>；②<b>结构内的每一部分都有机会被执行到</b>（不存在永远走不到的死代码）；③<b>结构内不存在死循环</b>。<b>这三条就是"结构化程序设计"的基本要求。</b></div>
 
-  <div class="mem"><b>结构化程序设计的三种基本结构：顺序、选择、循环。</b>（有的教材加"模块化"，但基本结构只有这三种。）</div>
+  <div class="mem"><b>结构化程序设计的三种基本结构：顺序、选择、循环。</b>模块化是设计原则，不是基本结构，选项里出现不选。</div>
 </section>
 
 <section class="mod" id="s2">

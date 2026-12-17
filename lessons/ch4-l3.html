@@ -102,6 +102,7 @@ footer b{color:var(--ink2)}
 @media print{body{background:#fff;font-size:12.3px}.toc,.btnrow{display:none}.hero{padding:16px 0 10px}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
+.mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
 </style>
 <style id="design-refresh-20261123-lessons">
 /* 2026-11-23 全站排版与可读性统一：正文 16px、辅助文字对比度、触控与键盘焦点 */
@@ -194,6 +195,7 @@ body.slim section.mod[data-tier="low"]{display:none}
       <span class="light">保密性·完整性·可用性 ｜ 加密与数字签名 ｜ 病毒六特征 ｜ 防火墙能与不能 ｜ 个人信息保护 ｜ 网络伦理</span>
     </h1>
     <p class="lead">本课整理信息安全特征、信息安全技术、计算机病毒、防火墙、个人信息安全和信息素养。</p>
+    <div class="mainline"><b>本课主线</b><a href="#s1">① 三要素</a><span class="ar">→</span><a href="#s2">② 安全技术</a><span class="ar">→</span><a href="#s3">③ 计算机病毒</a><span class="ar">→</span><a href="#s4">④ 防火墙</a><span class="ar">→</span><a href="#s5">⑤ 个人信息安全</a><span class="ar">→</span><a href="#s6">⑥ 信息素养与伦理</a></div>
 
     
   </div>
@@ -315,18 +317,16 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
 
   <table style="margin-top:12px">
-    <tr><th style="width:150px">特征</th><th style="width:150px">应试主口径（六特征）</th><th style="width:160px">课程口径（六特征）</th><th>含义 / 考试提示</th></tr>
-    <tr><td><b>传染性</b></td><td><b>✓（最本质）</b></td><td><b>✓（最本质）</b></td><td>能自我复制并传播到其他文件或计算机；两套口径都把它作为<b>最本质特征</b></td></tr>
-    <tr><td><b>潜伏性</b></td><td>✓</td><td>✓</td><td>侵入后不立即发作，可隐藏一段时间</td></tr>
-    <tr><td><b>破坏性</b></td><td>✓</td><td>✓</td><td>删除文件、破坏数据或影响系统运行；问“病毒与正常程序的区别”时答<b>破坏性</b></td></tr>
-    <tr><td><b>隐蔽性</b></td><td>✓</td><td>✓</td><td>藏在正常程序或文件中，不易被发现</td></tr>
-    <tr><td><b>可触发性</b></td><td>✓</td><td>—</td><td>满足特定条件（日期、次数等）才发作</td></tr>
-    <tr><td><b>衍生性</b>（变异性）</td><td>✓</td><td>—</td><td>可被改写或变形，产生新变种</td></tr>
-    <tr><td><b>寄生性</b></td><td>—</td><td>✓</td><td>病毒必须依附于某个程序或文件才能存活</td></tr>
-    <tr><td><b>不可预见性</b></td><td>—</td><td>✓</td><td>病毒会变异，破坏后果难以预判</td></tr>
+    <tr><th style="width:160px">特征（主口径六条）</th><th>含义 / 考试提示</th></tr>
+    <tr><td><b>① 传染性（最本质）</b></td><td>能自我复制并传播到其他文件或计算机；问“最本质的特征”就答它</td></tr>
+    <tr><td><b>② 潜伏性</b></td><td>侵入后不立即发作，可隐藏一段时间</td></tr>
+    <tr><td><b>③ 破坏性</b></td><td>删除文件、破坏数据或影响系统运行；问“病毒与正常程序的区别”答破坏性</td></tr>
+    <tr><td><b>④ 隐蔽性</b></td><td>藏在正常程序或文件中，不易被发现</td></tr>
+    <tr><td><b>⑤ 可触发性</b></td><td>满足特定条件（日期、次数等）才发作</td></tr>
+    <tr><td><b>⑥ 衍生性（变异性）</b></td><td>可被改写或变形，产生新变种</td></tr>
   </table>
 
-  <div class="tip"><b>一张表记法：</b>两套口径共有的 4 个是<b>传染性、潜伏性、破坏性、隐蔽性</b>；应试主口径另有<b>可触发性、衍生性</b>；课程口径另有<b>寄生性、不可预见性</b>。简答/多选问“计算机病毒的特征”时，优先写<b>应试主口径六特征</b>；选项里出现<b>寄生性、不可预见性</b>也属于病毒特征，不要当错项；问“最本质的特征”统一答<b>传染性</b>。</div>
+  <div class="tip"><b>辨析（只做选项判断，不背）：</b>部分资料还会列<b>寄生性</b>（依附程序/文件存活）、<b>不可预见性</b>（变异后后果难预判）；多选题出现算对，简答题只写上面六条主口径，不要两套混写。</div>
 
   <table style="margin-top:12px">
     <tr><th style="width:150px">分类（按传染方式）</th><th>说明</th></tr>
@@ -342,9 +342,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   清除病毒的常规手段有：<b>用杀毒软件查杀、手工删除可疑文件与注册表项、从干净备份恢复、打补丁修复漏洞</b>；<b>重装系统是最后手段，不是唯一手段</b>。<br>
   <b>"只能…才…"这种句式在安全题里几乎必错。</b></span></div>
 
-  <div class="okbox"><b>防治五条（简答可写）：</b>①安装<b>杀毒软件并保持病毒库更新</b>；②<b>及时打系统与软件补丁</b>；③<b>不打开陌生邮件附件、不点不明链接、不装来源不明的软件</b>；④<b>U 盘/移动硬盘先查毒再使用</b>；⑤<b>定期备份重要数据</b>。<b>再加一句"杀毒软件不能保证 100% 安全"更稳。</b></div>
-
-  <div class="tip"><b>课程口径防治五条：</b>① 外来存储介质、外部软件接入前先<b>病毒查杀</b>；② 定期备份系统盘、数据盘的重要数据；③ 遵守上网规范：不随意下载来源不明的软件，不打开来历不明的邮件和陌生链接；④ <b>设置文件、数据库、设备的访问权限</b>；⑤ 安装<b>防病毒软件、防病毒卡、病毒防火墙</b>。</div>
+  <div class="okbox"><b>防治六条（简答按这六条写）：</b>① 外来存储介质、外部软件接入前先<b>病毒查杀</b>；② 安装<b>防病毒软件/防病毒卡/病毒防火墙</b>并及时更新病毒库；③ <b>及时打系统与软件补丁</b>；④ <b>不随意下载来源不明软件、不打开来历不明邮件和陌生链接</b>；⑤ <b>设置文件、数据库、设备的访问权限</b>；⑥ <b>定期备份重要数据</b>。<b>最后补一句"杀毒软件不能保证 100% 安全"更稳。</b></div>
 
   <table style="margin-top:12px">
     <tr><th style="width:150px">分类角度</th><th>类型</th></tr>
@@ -415,19 +413,10 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="warnbox"><b>三条"防火墙做不到"必须记：</b>①<b>杀毒</b>（防火墙只看"谁能进出"，不看"文件里有没有毒"）；②<b>防内部作案</b>（内网用户有合法权限，防火墙管不了他做什么）；③<b>防物理途径</b>（U 盘拷入、内网直连）。<b>题目里出现"防火墙可以查杀病毒"——一定错。</b></div>
 
   <div class="mem"><b>防火墙的四大功能（背四个词）：</b><br>
-  ① <b>数据包监测</b>（逐个检查进出报文）② <b>访问控制列表</b>（按 IP/端口规则放行或拒绝）③ <b>状态检查</b>（跟踪连接状态）④ <b>日志记录与警报</b>（留下记录、异常报警）。<br>
-  <b>四个"不能"再补三条：</b>不能<b>检测/清除本机病毒</b>；不能<b>阻止用户双击打开带毒文件</b>；不能<b>拦截垃圾邮件</b>（那是邮件网关/反垃圾系统的活）。</div>
+  ① <b>监控进出数据</b>（全程校验内外网往来信息）② <b>过滤不安全服务</b>（按规则拦截未授权访问）③ <b>留存安全日志</b>（记录通信行为便于追溯）④ <b>管控内部访问</b>（限制内部用户访问高风险站点，防数据外泄）。<br>
+  <b>再加三条"不能"：</b>不能<b>检测/清除本机病毒</b>；不能<b>识别/查杀内网内部</b>已感染病毒；不能<b>拦截垃圾邮件</b>（那是邮件网关/反垃圾系统的活）。</div>
 
-  <div class="tip tip-list"><b>课程口径补充</b><ul class="tipdots">
-      <li>防火墙可以是<b>软件</b>，也可以是<b>硬件设备＋嵌入控制软件</b>的软硬件结合形态</li>
-      <li><b>Windows 系统自带防火墙默认处于开启状态</b>，非必要不要关闭（阻止未授权用户通过网络访问本机）。</li>
-      <li><b>四大功能另一种表述：</b>① <b>监控进出数据</b>（全程校验内外网往来信息）</li>
-      <li>② <b>过滤不安全服务</b>（拦截未授权访问、禁止不安全服务接入）</li>
-      <li>③ <b>留存安全日志</b>（记录通信行为便于追溯）</li>
-      <li>④ <b>管控内部访问</b>（限制内部用户访问高风险特殊站点，防数据外泄）。</li>
-      <li><b>另外两个局限：</b>无法识别/查杀<b>内网内部</b>设备已感染的病毒</li>
-      <li><b>不能拦截垃圾邮件</b>。</li>
-    </ul></div>
+  <div class="tip"><b>补充一句话：</b><b>Windows 系统自带防火墙默认开启</b>，非必要不要关闭；防火墙可以是软件，也可以是"硬件设备＋嵌入控制软件"的软硬件结合形态（见上表"形式"）。</div>
   </section>
 
 <section class="mod" id="s5">
@@ -551,7 +540,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td class="c">11</td><td>签名用公钥、验签用私钥</td><td><b>私钥签名、公钥验签</b></td></tr>
     <tr><td class="c">12</td><td>信息素养只包括会用电脑</td><td>含<b>意识、知识、能力、道德</b>四方面</td></tr>
       <tr><td class="c">13</td><td>防火墙能检测并清除本机病毒。</td><td>不能。<b>看谁进出、不看文件有毒没毒</b>；杀毒靠杀毒软件。</td></tr>
-    <tr><td class="c">14</td><td>信息安全的特征只有保密性、完整性、可用性三个。</td><td>基本特征还有<b>可控性</b>（部分教材加<b>不可否认性</b>），多选题别漏。</td></tr>
+    <tr><td class="c">14</td><td>信息安全的特征只有保密性、完整性、可用性三个。</td><td>基本特征有四个：<b>完整性、可用性、保密性、可控性</b>；<b>不可否认性</b>是多选可选项，问“基本特征”不写它。</td></tr>
 
   </table>
 </section>
@@ -573,7 +562,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td class="c">4</td><td>数字签名：<b>私钥签名、公钥验签</b>，保证身份真实、完整、<b>不可否认</b></td></tr>
     <tr><td class="c">5</td><td>访问控制遵循<b>最小权限原则</b>；<b>备份</b>是对抗勒索病毒最有效的手段</td></tr>
     <tr><td class="c">6</td><td>病毒定义要点：<b>插入的程序代码 + 破坏功能或数据 + 自我复制</b></td></tr>
-    <tr><td class="c">7</td><td>病毒六特征（应试主口径）：<b>传染性（最本质）、潜伏性、破坏性、隐蔽性、可触发性、衍生性</b>；课程口径差异见第③节对照表</td></tr>
+    <tr><td class="c">7</td><td>病毒六特征（只背这一套）：<b>传染性（最本质）、潜伏性、破坏性、隐蔽性、可触发性、衍生性</b></td></tr>
     <tr><td class="c">8</td><td>分类：<b>引导区、文件型、复合型、宏病毒、网络型（蠕虫、木马）</b></td></tr>
     <tr><td class="c">9</td><td><b>蠕虫</b>自我复制、主动传播；<b>木马</b>伪装+远程控制，一般不自我复制</td></tr>
     <tr><td class="c">10</td><td>防治：<b>杀毒软件+更新病毒库、打补丁、不点陌生链接、U 盘先查毒、定期备份</b>；<b>不是只能重装</b></td></tr>
@@ -591,7 +580,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td class="c">22</td><td><b>对称加密</b>：加解密密钥相同（或可互推），快、密钥短；<b>非对称</b>：公钥加密、私钥解密，公钥和算法可公开，私钥和明文必须保密</td></tr>
     <tr><td class="c">23</td><td><b>密钥</b>＝控制加解密算法运行的秘密信息，仅合法用户掌握；<b>破译</b>＝截获密文后非法还原明文；防网络传输泄密最有效的方法＝<b>数据加密</b></td></tr>
     <tr><td class="c">24</td><td><b>Windows 防火墙默认开启</b>；防火墙不能查杀病毒、不能防不经过它的内网攻击、不能拦截垃圾邮件</td></tr>
-    <tr><td class="c">25</td><td><b>按寄生方式分：引导型、文件型、复合型</b>；课程口径的寄生性、不可预见性等特征已在第③节对照表合并，避免混背</td></tr>
+    <tr><td class="c">25</td><td>按寄生方式分：<b>引导型、文件型、复合型</b></td></tr>
     <tr><td class="c">26</td><td><b>信息伦理</b>又称信息道德；底线＝<b>无害、公正、平等、互利</b>，自律＝<b>自尊、自主、慎独、诚信</b>（慎独＝独处时也谨慎自律）</td></tr>
     <tr><td class="c">27</td><td><b>辨假三看</b>：来源是否正规、价值取向是否符合主流价值观、时效性；<b>法规</b>：1994 安全保护条例、1997 入罪、2000 决定、2005 互联网新闻信息服务管理规定；<b>自律</b>：2006 文明上网自律公约、2012 抵制网络谣言倡议书、2013 七条底线</td></tr>
 
@@ -632,7 +621,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="qa">
     <details><summary>13. 信息安全的三个基本要素是保密性、完整性和 ______。</summary><div class="ans"><b>答案：可用性。</b>解析：CIA 三要素：保密性（不泄露）、完整性（不被篡改）、<b>可用性</b>（需要时能合法使用）。</div></details>
     <details><summary>14. 计算机病毒最本质的特征是 ______。</summary><div class="ans"><b>答案：传染性。</b>解析：计算机病毒最本质的特征是传染性（自我复制、感染别的程序或文件），这是它区别于普通恶意程序的根本点。</div></details>
-    <details><summary>15. 简述计算机病毒的特征。</summary><div class="ans"><b>参考答案：</b>①<b>传染性</b>，能自我复制并传播，是最本质的特征；②<b>潜伏性</b>，侵入后不立即发作；③<b>破坏性</b>，破坏数据或影响系统运行；④<b>隐蔽性</b>，藏于正常程序中不易察觉；⑤<b>可触发性</b>，满足特定条件才发作；⑥<b>衍生性</b>，可变形产生新变种。（课程口径还把寄生性、不可预见性列为特征，见第③节对照表；多选出现不要当错项）</div></details>
+    <details><summary>15. 简述计算机病毒的特征。</summary><div class="ans"><b>参考答案：</b>①<b>传染性</b>，能自我复制并传播，是最本质的特征；②<b>潜伏性</b>，侵入后不立即发作；③<b>破坏性</b>，破坏数据或影响系统运行；④<b>隐蔽性</b>，藏于正常程序中不易察觉；⑤<b>可触发性</b>，满足特定条件才发作；⑥<b>衍生性</b>，可变形产生新变种。</div></details>
     <details><summary>16. 简述防火墙的作用与局限。</summary><div class="ans"><b>参考答案：</b>①<b>作用</b>：设置在内部网络与外部网络之间，按预设规则<b>监控和过滤进出流量</b>，阻断未授权访问、允许合法通信，并可记录日志；形式上有硬件防火墙与软件防火墙。②<b>局限</b>：<b>不能查杀病毒</b>；<b>不能防止内部人员合法权限的滥用</b>；<b>不能防范绕过防火墙的途径</b>（如 U 盘拷贝、内网直连），因此需与杀毒软件、访问控制、备份等措施配合使用。</div></details>
         <details><summary>17. 信息伦理的底线包括无害、公正、平等和 ______。</summary><div class="ans"><b>答案：互利。</b>解析：信息伦理底线包括无害、公正、平等、<b>互利</b>；自律包括自尊、自主、慎独、诚信。</div></details>
 </div>
