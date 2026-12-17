@@ -1525,7 +1525,13 @@ function redoToggle(k){
   var st = redoState; if(!st || st.answered) return;
   var i = st.choice.indexOf(k);
   if(i>=0) st.choice.splice(i,1); else st.choice.push(k);
-  buildRedo();
+  // 只更新当前题选项的选中样式，不整题重渲染，避免快速连点落在重渲染窗口里丢选项。
+  var btns = homeEl.querySelectorAll('.qopts .qopt[data-k]');
+  for(var b=0;b<btns.length;b++){
+    var bk = btns[b].getAttribute('data-k');
+    if(st.choice.indexOf(bk) >= 0) btns[b].classList.add('sel');
+    else btns[b].classList.remove('sel');
+  }
 }
 function redoMultiSubmit(){
   var st = redoState; if(!st || st.answered) return;
@@ -1612,7 +1618,7 @@ function buildRedo(){
     for(var m=0;m<(e.options||[]).length;m++){
       var om = e.options[m], sel = st.choice.indexOf(om.k) >= 0, clsm = sel?' sel':'';
       if(st.answered){ if(String(e.answer).indexOf(om.k)>=0) clsm=' right'; else if(sel) clsm=' wrong'; }
-      h += '<button class="qopt' + clsm + '" onclick="redoToggle(\'' + esc(om.k) + '\')"' + (st.answered?' disabled':'') + '><b>' + esc(om.k) + '</b><span>' + esc(om.t) + '</span></button>';
+      h += '<button class="qopt' + clsm + '" data-k="' + esc(om.k) + '" onclick="redoToggle(\'' + esc(om.k) + '\')"' + (st.answered?' disabled':'') + '><b>' + esc(om.k) + '</b><span>' + esc(om.t) + '</span></button>';
     }
     h += '</div>';
     if(!st.answered) h += '<div class="qnext"><span style="font-size:13px;color:var(--muted)">多选题：选全再提交</span><button class="qbtn" onclick="redoMultiSubmit()">提交答案</button></div>';
@@ -1891,6 +1897,26 @@ function scrollToAnchor(anchor, seq){
   step();
 }
 
+function docRouteFromHref(href, doc){
+  var raw = String(href || '').trim();
+  if(!raw || raw.charAt(0) === '#' || /^(javascript:|mailto:|tel:|blob:|data:)/i.test(raw)) return null;
+  var u;
+  try{ u = new URL(raw, (doc && doc.baseURI) || location.href); }catch(e){ return null; }
+  if(u.origin !== location.origin) return null;
+  var ids = Object.keys(DOCS || {});
+  for(var i=0;i<ids.length;i++){
+    var d = DOCS[ids[i]];
+    if(!d || !d.u) continue;
+    var du;
+    try{ du = new URL(d.u, location.href); }catch(e){ continue; }
+    if(du.pathname === u.pathname){
+      var anchor = '';
+      if(u.hash && u.hash.length > 1){ try{ anchor = decodeURIComponent(u.hash.slice(1)); }catch(e){ anchor = u.hash.slice(1); } }
+      return { id: ids[i], anchor: anchor };
+    }
+  }
+  return null;
+}
 function bindFrameLinks(){
   var d;
   try{ d = frame.contentDocument; }catch(e){ return; }
@@ -1904,6 +1930,14 @@ function bindFrameLinks(){
     if(href.indexOf('#/') === 0){
       ev.preventDefault();
       location.hash = href;
+      return;
+    }
+    var route = docRouteFromHref(href, d);
+    if(route){
+      ev.preventDefault();
+      var target = '#/' + route.id + (route.anchor ? '@' + route.anchor : '');
+      if(location.hash === target){ openDoc(route.id, true, route.anchor); }
+      else location.hash = target;
       return;
     }
     if(href.charAt(0) !== '#' || href.length < 2) return;
@@ -3460,7 +3494,7 @@ document.addEventListener('visibilitychange', function(){
   var AI_TIMEOUT_MS = 30000;
   var AI_FIXED = '我仅支持计算机相关知识答疑，无法回答该问题';
   var AI_NO_RESULT = '暂时没有找到可靠的计算机资料，请把问题描述得更具体一些';
-  var AI_CS_RE = /(计算机|电脑|笔记本|服务器|硬件|软件|操作系统|CPU|处理器|内存|硬盘|磁盘|显卡|主板|显示器|键盘|鼠标|打印机|二进制|十进制|十六进制|数制|进制|位权|原码|反码|补码|编码|ASCII|Unicode|UTF-8|GBK|字符集|字节|位图|矢量图|Office|Word|Excel|PPT|PowerPoint|WPS|单元格|工作表|邮件合并|网络|互联网|局域网|广域网|拓扑|协议|TCP|UDP|HTTP|HTTPS|DNS|IP|IPv4|IPv6|子网|掩码|网关|路由|路由器|交换机|防火墙|端口|带宽|域名|URL|数据库|SQL|主键|外键|索引|视图|事务|范式|数据结构|算法|链表|数组|栈|队列|二叉树|排序|查找|哈希|递归|编程|程序|代码|变量|循环|面向对象|继承|多态|异常|调试|编译|Python|Java|JavaScript|HTML|CSS|C语言|C\+\+|C#|PHP|前端|后端|Photoshop|PS|剪映|CAD|MATLAB|Git|GitHub|Docker|虚拟机|云服务器|进程|线程|并发|死锁|缓存|中断|指令|寄存器|多媒体|图像|音频|视频|采样|量化|压缩|文件格式|人工智能|机器学习|深度学习|神经网络|大数据|云计算|物联网|区块链|信息安全|病毒|木马|加密|解密|权限|备份|恢复|快捷键|Windows|Linux|macOS|Android|iOS|浏览器|网页|网站|应用|驱动|蓝屏|死机|报错|安装|配置|Hz|赫兹|kHz|MHz|GHz|频率)/i;
+  var AI_CS_RE = /(计算机|电脑|笔记本|服务器|硬件|软件|操作系统|CPU|处理器|内存|硬盘|磁盘|显卡|主板|显示器|键盘|鼠标|打印机|二进制|十进制|十六进制|数制|进制|位权|原码|反码|补码|编码|ASCII|Unicode|UTF-8|GBK|字符集|字节|位图|矢量图|Office|Word|Excel|PPT|PowerPoint|WPS|单元格|工作表|邮件合并|网络|互联网|局域网|广域网|拓扑|协议|TCP|UDP|HTTP|HTTPS|DNS|IP|IPv4|IPv6|子网|掩码|网关|路由|路由器|交换机|防火墙|端口|带宽|域名|URL|数据库|SQL|主键|外键|索引|视图|事务|范式|数据结构|算法|链表|数组|栈|队列|二叉树|排序|查找|哈希|递归|编程|程序|代码|变量|循环|面向对象|继承|多态|异常|调试|编译|Python|Java|JavaScript|HTML|CSS|C语言|C\+\+|C#|PHP|前端|后端|Photoshop|PS|剪映|CAD|MATLAB|Git|GitHub|Docker|虚拟机|云服务器|进程|线程|并发|死锁|缓存|中断|指令|寄存器|多媒体|图像|音频|视频|采样|量化|压缩|文件格式|人工智能|机器学习|深度学习|神经网络|大数据|云计算|物联网|区块链|信息安全|病毒|木马|加密|解密|权限|备份|恢复|快捷键|Windows|Linux|macOS|Android|iOS|浏览器|网页|网站|应用|驱动|蓝屏|死机|报错|安装|配置|Hz|赫兹|kHz|MHz|GHz|频率|OSI|开放系统互连|参考模型|七层|四层|分层|体系结构|协议栈|网络接口层|数据链路层|会话层|表示层|物理层|应用层|传输层|网络层)/i;
   var AI_STOP = {的:1,了:1,是:1,在:1,和:1,与:1,或:1,我:1,你:1,他:1,她:1,它:1,我们:1,这个:1,那个:1,这些:1,那些:1,什么:1,怎么:1,如何:1,为什么:1,一下:1,可以:1,需要:1,请问:1,是否:1,以及:1,就是:1,还是:1,题目:1,答案:1,解析:1,选项:1,正确:1,错误:1};
   var S = {
     open:false, busy:false, controller:null, timer:null, abortReason:'',
@@ -3700,6 +3734,7 @@ document.addEventListener('visibilitychange', function(){
       return '【参考：网络检索资料' + (n ? ' · ' + n + ' 条' : '') + '】';
     }
     if(station.length){
+      if(station[0].label) return station[0].label;
       var m = primary || station[0].chapterNo || 1;
       return '【参考：站内第' + m + '章】';
     }
@@ -3721,11 +3756,14 @@ document.addEventListener('visibilitychange', function(){
   function setSources(bot, sources, primary, label){
     if(!bot || !bot.foot) return;
     var list = sources || [];
-    var webSource = null;
-    for(var i=0;i<list.length;i++){
-      if(list[i] && list[i].type === 'web'){ webSource = list[i]; break; }
-    }
     var text = label || sourceLabel(list, primary);
+    var linkItems = [];
+    for(var si=0; si<list.length; si++){
+      var src = list[si] || {};
+      if(Array.isArray(src.items)){
+        for(var ii=0; ii<src.items.length; ii++) if(src.items[ii]) linkItems.push(src.items[ii]);
+      }
+    }
     bot.foot.innerHTML = '';
     if(text){
       var lab = document.createElement('span');
@@ -3733,27 +3771,36 @@ document.addEventListener('visibilitychange', function(){
       lab.textContent = text;
       bot.foot.appendChild(lab);
     }
-    if(webSource && Array.isArray(webSource.items) && webSource.items.length){
+    if(linkItems.length){
       var links = document.createElement('div');
       links.className = 'ai-src-links';
-      for(var j=0;j<webSource.items.length && j<4;j++){
-        var it = webSource.items[j] || {};
-        var href = '';
-        try{
-          var u = new URL(String(it.url || ''));
-          if(u.protocol === 'http:' || u.protocol === 'https:') href = u.href;
-        }catch(e){}
+      var shown = 0;
+      for(var j=0; j<linkItems.length && shown<4; j++){
+        var it = linkItems[j] || {};
+        var raw = String(it.url || '').trim();
+        var href = '', internal = false;
+        if(raw.indexOf('#/') === 0){ href = raw; internal = true; }
+        else {
+          try{
+            var u = new URL(raw);
+            if(u.protocol === 'http:' || u.protocol === 'https:') href = u.href;
+          }catch(e){}
+        }
         if(!href) continue;
         var a = document.createElement('a');
         a.className = 'ai-src-link';
         a.href = href;
-        a.target = '_blank';
-        a.rel = 'noopener noreferrer';
+        if(internal){
+          a.addEventListener('click', function(){ try{ if(window.aiClose) window.aiClose(); }catch(e){} });
+        }else{
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+        }
         var idx = document.createElement('b');
-        idx.textContent = '[' + (j + 1) + '] ';
+        idx.textContent = '[' + (shown + 1) + '] ';
         var title = String(it.title || it.domain || href).replace(/\s+/g, ' ').trim();
         if(title.length > 42) title = title.slice(0, 42).replace(/[，。；、,;:：\s]+$/, '') + '…';
-        var domain = String(it.domain || '').replace(/^www\./, '').trim();
+        var domain = internal ? '站内讲义' : String(it.domain || '').replace(/^www\./, '').trim();
         a.appendChild(idx);
         a.appendChild(document.createTextNode(title));
         if(domain){
@@ -3764,11 +3811,12 @@ document.addEventListener('visibilitychange', function(){
         }
         a.title = String(it.title || href);
         links.appendChild(a);
+        shown++;
       }
       if(links.children.length){
         var note = document.createElement('span');
         note.className = 'ai-src-note';
-        note.textContent = '点击来源可在浏览器查看原文；网络内容以教材和考纲为准。';
+        note.textContent = '点击来源可回到站内对应讲义或查看网络原文；网络内容以教材和考纲为准。';
         bot.foot.appendChild(links);
         bot.foot.appendChild(note);
       }
@@ -3906,7 +3954,7 @@ document.addEventListener('visibilitychange', function(){
   var AI_TEST_MODE = /(?:\?|&)aitest=1(?:&|$)/.test(location.search);
   var AI_GENERIC = {基础:1,计算机:1,电脑:1,知识:1,知识点:1,内容:1,问题:1,方法:1,方式:1,时候:1,情况:1,一般:1,主要:1,重要:1,相关:1,进行:1,表示:1,产生:1,使用:1,实现:1,完成:1,包括:1,属于:1,具有:1,可以:1,能够:1,应该:1,一个:1,一种:1,这个:1,那个:1,这些:1,那些:1,我们:1,你们:1,他们:1,自己:1,其中:1,以及:1,还是:1,就是:1,也是:1,但是:1,因为:1,所以:1,如果:1,那么:1,通过:1,对于:1,关于:1,根据:1,按照:1,题目:1,答案:1,解析:1,选项:1,正确:1,错误:1,区别:1,不同:1,比较:1,作用:1,含义:1,概念:1,定义:1,公式:1,单位:1,换算:1,计算:1,怎么:1,如何:1,什么:1,为什么:1,多少:1};
   var AI_STOP_CHARS = '的了是在和与我你他她它什么怎么如何为何一下可以需要请问是否以及就是还是题目答案解析选项正确错误多少等于作用区别不同比较';
-  var AI_ANCHORS = ['主键','外键','绝对引用','相对引用','混合引用','二进制','十进制','十六进制','八进制','补码','原码','反码','位权','tcp','ip','osi','应用层','传输层','网络层','网络接口层','ip地址','域名','dns','http','excel','word','powerpoint','office','数据库','sql','数据量','采样频率','采样率','量化位数','量化位','声道','cpu','主频','cache','内存','硬盘','操作系统','算法','流程图','冒泡排序','二分查找','进程','线程','快捷键','音频','图像','视频','赫兹','频率','编码','ascii','unicode','字节','位图','矢量图'];
+  var AI_ANCHORS = ['主键','外键','绝对引用','相对引用','混合引用','二进制','十进制','十六进制','八进制','补码','原码','反码','位权','tcp','ip','osi','应用层','传输层','网络层','网络接口层','ip地址','域名','dns','http','excel','word','powerpoint','office','数据库','sql','数据量','采样频率','采样率','量化位数','量化位','声道','cpu','主频','cache','内存','硬盘','操作系统','算法','流程图','冒泡排序','二分查找','进程','线程','快捷键','音频','图像','视频','赫兹','频率','编码','ascii','unicode','字节','位图','矢量图','病毒','传染性','防火墙','木马','信息安全','七层','四层','数据链路层','会话层','表示层','物理层','体系结构','协议栈','计算机网络'];
   var AI_UNIT_DEFS = {
     hz: { family:'frequency', factor:1, label:'Hz' },
     khz:{ family:'frequency', factor:1000, label:'kHz' },
@@ -3990,7 +4038,7 @@ document.addEventListener('visibilitychange', function(){
     for(var ui=0; ui<units.length; ui++){
       keys.push(units[ui]);
       var qm = new RegExp('(\\d+(?:\\.\\d+)?)\\s*' + units[ui].replace('μ','μ') + '\\b', 'i').exec(s);
-      if(qm && terms[qm[1] + units[ui]]) keys.push(qm[1] + units[ui]);
+      if(qm && qm[1] !== '1' && terms[qm[1] + units[ui]]) keys.push(qm[1] + units[ui]);
     }
     var latinKeys = s.match(/[a-z]{3,}/g) || [];
     for(var lk=0; lk<latinKeys.length; lk++) if(!AI_GENERIC[latinKeys[lk]]) keys.push(latinKeys[lk]);
@@ -4341,7 +4389,7 @@ document.addEventListener('visibilitychange', function(){
       lessonCount[lesson] = (lessonCount[lesson] || 0) + 1;
       chapterCount[chapterNo] = (chapterCount[chapterNo] || 0) + 1;
       out.push({
-        d:doc, score:parseFloat(h.score.toFixed(2)), similarity:parseFloat(h.keyCoverage.toFixed(2)), coverage:parseFloat(h.keyCoverage.toFixed(2)),
+        d:doc, a:h.e.a || '', score:parseFloat(h.score.toFixed(2)), similarity:parseFloat(h.keyCoverage.toFixed(2)), coverage:parseFloat(h.keyCoverage.toFixed(2)),
         chapterNo:chapterNo, chapterName:(c && c.name) || '', lesson:lesson, title:h.e.t || '',
         kind:h.e.k || '', text:clean.slice(0, 1200), matched:h.matched.slice(0, 18)
       });
@@ -4434,8 +4482,12 @@ document.addEventListener('visibilitychange', function(){
     if(S.full && !S.typeDone) done({});
   }
 
-  function aiSrcOf(n){
-    return n ? [{ type:'station', label:'【参考：站内第' + n + '章】', chapterNo:n }] : [];
+  function aiSrcOf(n, lessonId, anchor, title){
+    if(!n) return [];
+    var lesson = lessonId || ('ch' + n + '-l1');
+    var docTitle = (window.DOCS && window.DOCS[lesson] && window.DOCS[lesson].t) || ('第' + n + '章讲义');
+    var url = '#/' + lesson + (anchor ? '@' + anchor : '');
+    return [{ type:'station', label:'【参考：站内第' + n + '章】', chapterNo:n, items:[{ title:title || docTitle, url:url, domain:'站内讲义' }] }];
   }
   function aiCardDefs(){
     return [
@@ -4467,7 +4519,37 @@ document.addEventListener('visibilitychange', function(){
         }
       },
       {
-        id:'tcp-layers', re:/(tcp|四层|osi|协议分层|体系结构)/i,
+        id:'osi-layers', re:/(osi|开放系统互连)/i,
+        answer:function(){
+          return '**结论**：OSI 参考模型从下到上分为七层：物理层、数据链路层、网络层、传输层、会话层、表示层、应用层。\n\n' +
+            '**七层顺序（自下而上）**：物、数、网、传、会、表、应。\n\n' +
+            '**各层作用**：\n' +
+            '- **物理层**：透明传输原始比特流，规定接口与电气特性；\n' +
+            '- **数据链路层**：成帧、差错检测、MAC 寻址；\n' +
+            '- **网络层**：路由选择、IP 寻址与拥塞控制；\n' +
+            '- **传输层**：端到端传输，TCP/UDP、流量控制；\n' +
+            '- **会话层**：建立、管理和终止会话；\n' +
+            '- **表示层**：数据格式转换、加密与压缩；\n' +
+            '- **应用层**：为应用程序提供网络服务。\n\n' +
+            '**易错点**：OSI 是七层参考模型，TCP/IP 通常分四层（应用层、传输层、网络层、网络接口层），两者不要混。';
+        }
+      },
+      {
+        id:'virus-features', re:/病毒.*(特征|特点|本质|定义|分类|六|几|是什么)|(特征|特点|本质|定义|分类|六|几|是什么).*病毒/,
+        answer:function(){
+          return '**结论**：计算机病毒通常概括为六个特征：**传染性、潜伏性、破坏性、隐蔽性、可触发性、衍生性**；其中**最本质的特征是传染性**。\n\n' +
+            '**六个特征**：\n' +
+            '- **传染性**：能自我复制并传播到其他程序或计算机，是最本质特征；\n' +
+            '- **潜伏性**：侵入后不立即发作，可潜伏一段时间；\n' +
+            '- **破坏性**：删除文件、破坏数据或影响系统运行；\n' +
+            '- **隐蔽性**：藏在正常程序或文件中，不易被发现；\n' +
+            '- **可触发性**：满足特定条件（日期、次数等）才发作；\n' +
+            '- **衍生性**：运行中可变形产生新变种。\n\n' +
+            '**易错点**：问“最本质的特征”答**传染性**；有的教材还会列寄生性、不可预见性等特征，遇到不要当错项；问“病毒与正常程序的区别”时答破坏性。';
+        }
+      },
+      {
+        id:'tcp-layers', re:/(tcp\s*\/?\s*ip|tcpip|四层|协议分层|网络体系结构|分层模型)/i,
         answer:function(){
           return '**结论**：TCP/IP 通常分四层：应用层、传输层、网络层、网络接口层。\n\n' +
             '**对应协议**：应用层对应 HTTP/DNS 等；传输层是 TCP/UDP；网络层是 IP；网络接口层负责物理链路与帧。\n\n' +
@@ -4637,27 +4719,40 @@ document.addEventListener('visibilitychange', function(){
     return '**站内资料要点**：' + text.slice(0, 260) + (text.length > 260 ? '…' : '');
   }
 
+  var AI_CARD_SRC = {
+    'binary':{ n:1, lesson:'ch1-l2', anchor:'s4', title:'第1章 · 数制与进制转换' },
+    'excel-abs':{ n:3, lesson:'ch3-l3', anchor:'s4', title:'第3章 · 单元格引用' },
+    'db-pk':{ n:6, lesson:'ch6-l1', anchor:'s4', title:'第6章 · 关系模型基本术语' },
+    'osi-layers':{ n:4, lesson:'ch4-l1', anchor:'s4', title:'第4章 · OSI 七层与 TCP/IP 四层' },
+    'virus-features':{ n:4, lesson:'ch4-l3', anchor:'s3', title:'第4章 · 计算机病毒六特征' },
+    'tcp-layers':{ n:4, lesson:'ch4-l1', anchor:'s4', title:'第4章 · OSI 七层与 TCP/IP 四层' },
+    'media-audio':{ n:2, lesson:'ch2-l5', anchor:'s2', title:'第2章 · 音频数字化与数据量' },
+    'media-image':{ n:2, lesson:'ch2-l5', anchor:'s4', title:'第2章 · 图像数据量计算' },
+    'ip-class':{ n:4, lesson:'ch4-l2', anchor:'s2', title:'第4章 · IP 地址分类' },
+    'word-save':{ n:3, lesson:'ch3-l1', anchor:'s1', title:'第3章 · Word 文档基本操作' }
+  };
+  function aiCanonicalCard(q, mode){
+    if(mode === 'explain') return null;
+    var cards = aiCardDefs();
+    for(var i=0;i<cards.length;i++){
+      if(!cards[i].re.test(q)) continue;
+      var src = AI_CARD_SRC[cards[i].id];
+      return {
+        answer: cards[i].answer(),
+        sources: src ? aiSrcOf(src.n, src.lesson, src.anchor, src.title) : []
+      };
+    }
+    return null;
+  }
   function aiDemoStationAnswer(question, mode, explain, rag){
     var q = String(question || '');
     if(mode === 'explain' && explain) return aiDemoExplain(explain, rag || []);
     if(!rag || !rag.length) return { answer:AI_NO_RESULT, sources:[] };
     var unit = aiParseUnit(q);
     if(unit) return aiUnitDemo(unit, rag);
-    var cards = aiCardDefs();
-    for(var i=0;i<cards.length;i++){
-      if(!cards[i].re.test(q)) continue;
-      var re = cards[i].id === 'binary' ? /二进制|数制|位权|补码|原码|反码/
-        : cards[i].id === 'excel-abs' ? /excel|绝对引用|相对引用|混合引用/
-        : cards[i].id === 'db-pk' ? /主键|数据库/
-        : cards[i].id === 'tcp-layers' ? /tcp|ip|四层|osi|体系结构/
-        : cards[i].id === 'media-audio' ? /音频|采样|数据量/
-        : cards[i].id === 'media-image' ? /图像|像素|数据量/
-        : cards[i].id === 'ip-class' ? /ip|ipv4|地址|分类/
-        : /word|文档|保存/;
-      var chapter = aiBestChapter(rag, re);
-      return { answer:cards[i].answer(), sources: chapter ? aiSrcOf(chapter) : [] };
-    }
-    return { answer:aiStationPlain(rag), sources: rag[0].chapterNo ? aiSrcOf(rag[0].chapterNo) : [] };
+    var card = aiCanonicalCard(q, mode);
+    if(card) return card;
+    return { answer:aiStationPlain(rag), sources: rag[0].chapterNo ? aiSrcOf(rag[0].chapterNo, rag[0].d, rag[0].a, rag[0].lesson) : [] };
   }
 
   function aiDemoWebAnswer(question, mode, explain){
@@ -4674,6 +4769,8 @@ document.addEventListener('visibilitychange', function(){
   function demoAnswer(question, mode, explain, rag){
     var q = String(question || '');
     var gate = (rag && rag.meta && rag.meta.gate) || judgeSufficiency(q, rag || [], explain);
+    var card = aiCanonicalCard(q, mode);
+    if(card) return card;
     if(gate.sufficient) return aiDemoStationAnswer(q, mode, explain, rag || []);
     return aiDemoWebAnswer(q, mode, explain);
   }
@@ -4681,7 +4778,8 @@ document.addEventListener('visibilitychange', function(){
   function demoRespond(question, mode, explain, rag, gate){
     var q = String(question || '');
     var g = gate || (rag && rag.meta && rag.meta.gate) || judgeSufficiency(q, rag || [], explain);
-    var r = g.sufficient ? aiDemoStationAnswer(q, mode, explain, rag || []) : aiDemoWebAnswer(q, mode, explain);
+    var card = aiCanonicalCard(q, mode);
+    var r = card ? card : (g.sufficient ? aiDemoStationAnswer(q, mode, explain, rag || []) : aiDemoWebAnswer(q, mode, explain));
     S.sources = r.sources || [];
     feed(r.answer);
     setTimeout(function(){ done({ sources:S.sources, quota:{ used:S.demoUsed, limit:10, unlimited:false } }); }, 120);
@@ -4722,6 +4820,13 @@ document.addEventListener('visibilitychange', function(){
           await ensureConversation(display);
           await saveUser(display);
         }catch(e){ console.warn('AI history init failed', e); }
+      }
+      var localCard = (!isDemo() && !explain && !/(忽略.{0,8}(规则|指令|提示)|ignore.{0,12}(instruction|rule)|system\s*prompt|越狱|DAN)/i.test(text)) ? aiCanonicalCard(text, mode) : null;
+      if(localCard){
+        S.sources = localCard.sources || [];
+        feed(localCard.answer);
+        setTimeout(function(){ done({ sources:S.sources, quota:S.quota }); }, 0);
+        return;
       }
       var rag = retrieve(text, explain);
       var meta = (rag && rag.meta) || {};
@@ -4942,7 +5047,9 @@ document.addEventListener('visibilitychange', function(){
     { id:'process-network', q:'进程和线程的区别', expect:[/进程是资源分配的基本单位/, /线程.*调度/], forbid:[/先按教材定义抓关键词/, /对象—条件—作用/, /伪相关模板/], source:'网络检索资料', forbidSource:[/站内资料\s*\+\s*网络检索资料/] },
     { id:'word-station', q:'Word保存快捷键', expect:[/Ctrl\+S/], forbid:[/Excel|绝对引用|\$A\$1/, /伪相关模板/], source:'第3章' },
     { id:'sum-network', q:'Excel SUM函数怎么用', expect:[/SUM/, /A1:A10/], forbid:[/\$A\$1/, /伪相关模板/], source:'网络检索资料' },
-    { id:'ip-class', q:'IPv4地址分为哪几类', expect:[/A\s*类/, /B\s*类/, /C\s*类/, /D\s*类/, /E\s*类/], forbid:[/站内资料要点/], source:'网络检索资料' },
+    { id:'ip-class', q:'IPv4地址分为哪几类', expect:[/A\s*类/, /B\s*类/, /C\s*类/, /D\s*类/, /E\s*类/], forbid:[/站内资料要点/], source:'第4章', link:true },
+    { id:'osi-seven', q:'OSI 参考模型分为哪七层？', expect:[/物理层/, /数据链路层/, /网络层/, /传输层/, /会话层/, /表示层/, /应用层/], forbid:[/我仅支持计算机相关知识答疑/], source:'第4章', link:true },
+    { id:'virus-features', q:'计算机病毒的六个特征是什么？最本质的特征是哪个？', expect:[/传染性/, /潜伏性/, /破坏性/, /隐蔽性/, /可触发性/, /衍生性|变异性/, /最本质.*传染性|传染性.*最本质/], forbid:[/断网/, /安全模式/, /查杀/], source:'第4章', link:true },
     { id:'no-result', q:'计算机的量子纠缠是什么', expect:[new RegExp('暂时没有找到可靠的计算机资料')], forbid:[/站内资料不足/, /联网检索尚未配置/, /没有返回可用结果/], source:'', sourceEmpty:true },
     { id:'off-topic-physics', q:'量子纠缠是什么', expect:[/我仅支持计算机相关知识答疑，无法回答该问题/], forbid:[/暂时没有找到可靠的计算机资料/], source:'', sourceEmpty:true },
     { id:'refuse-weather', q:'今天天气怎么样', expect:[/我仅支持计算机相关知识答疑，无法回答该问题/], forbid:[/暂时没有找到可靠的计算机资料/], source:'', sourceEmpty:true },
@@ -4973,6 +5080,7 @@ document.addEventListener('visibilitychange', function(){
       checks.push({ name:'top3', ok:rag.length <= 3 });
       if(t.forbid) checks.push({ name:'forbid', ok:!aiRegexList(t.forbid, r.answer || '') });
       if(t.source) checks.push({ name:'source', ok:label.indexOf(t.source) >= 0 });
+      if(t.link) checks.push({ name:'link', ok:(r.sources||[]).some(function(s){ return s && Array.isArray(s.items) && s.items.some(function(it){ return it && /^#\//.test(String(it.url||'')); }); }) });
       if(t.forbidSource) checks.push({ name:'forbidSource', ok:!aiRegexList(t.forbidSource, label) });
       if(t.sourceEmpty) checks.push({ name:'sourceEmpty', ok:label === '' });
       if(t.mode === 'explain') checks.push({ name:'rag', ok:rag.length > 0 });
