@@ -103,23 +103,10 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
-.modebar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:18px 0 0;padding:9px 14px;background:#fff;border:1px solid #efe5e1;border-radius:12px;font-size:12.8px;color:#3b4b59}
-.modebar-t{flex:1 1 220px;min-width:180px}.modebar button{font:inherit;font-weight:700;color:#0b5a75;background:#e9f2f6;border:1px solid #bfdbe6;border-radius:999px;padding:4px 13px;cursor:pointer}
-.flowstudy{margin-top:16px;padding:20px 22px 22px}
-.flowstudy .fs-top{margin-bottom:14px}.flowstudy .fs-k{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:1px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 8px;margin-bottom:7px}
-.flowstudy .fs-top h2{font-family:"Noto Serif SC","Songti SC",serif;font-size:19px;margin:3px 0 0;line-height:1.45}
-.fs-list{display:grid;gap:0}.fs-step{display:flex;gap:13px;position:relative;padding:0 0 17px}
-.fs-step:not(:last-child)::before{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:#d9e8ee}
-.fs-no{flex:0 0 32px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#0e6b8a;color:#fff;font-weight:700;font-size:14px;z-index:1}
-.fs-main{flex:1 1 auto;min-width:0;background:#fbfdfe;border:1px solid #dbeaf0;border-radius:12px;padding:11px 14px 11px}
-.fs-main h3{font-family:"Noto Serif SC","Songti SC",serif;font-size:16.5px;margin:0 0 5px;line-height:1.45;color:#15212c}
-.fs-main p{margin:0;font-size:14px;line-height:1.78;color:#2a3743}.fs-main b{color:#0b5a75}
-.fs-rel{margin-top:7px;font-size:12.8px;line-height:1.65;color:#8a5a00;background:#fbf3dd;border-radius:7px;padding:5px 9px}
-.fs-btn{margin-top:8px;font:inherit;font-size:12px;font-weight:700;color:#0b5a75;background:#fff;border:1px solid #bfdbe6;border-radius:999px;padding:2px 10px;cursor:pointer}
-.fs-btn:hover{background:#e9f2f6}.fs-end{margin-top:2px;font-size:12.8px;color:#3b4b59;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-body:not(.flowmode) .flowstudy{display:none!important}
-body.flowmode .toc,body.flowmode .mainline,body.flowmode main.wrap > section.mod:not(.flowstudy){display:none!important}
-@media(max-width:640px){.flowstudy{padding:16px 13px 17px}.fs-main{padding:10px 11px}.flowstudy .fs-top h2{font-size:17px}}
+.sec-core{margin:0 0 13px;padding:10px 14px;font-size:14.6px;line-height:1.85;color:#20303d;background:#f7fbfc;border-left:4px solid #0e6b8a;border-radius:0 9px 9px 0}
+.sec-core b{color:#0b5a75}
+.sec-next{margin-top:14px;padding-top:9px;border-top:1px dashed #e3d7d2;font-size:12.9px;line-height:1.7;color:#8a5a00}
+.sec-next b{color:#8a5a00}
 
 </style>
 <style id="design-refresh-20261123-lessons">
@@ -234,17 +221,6 @@ body.slim section.mod[data-tier="low"]{display:none}
 </nav>
 
 <main class="wrap">
-<div class="modebar"><span class="modebar-t">默认只显示主线：先按链条理解；要查表格、真题、必背和自测再展开完整讲义。</span><button type="button" id="modeBtn" onclick="__tyzToggleFlow()">展开完整讲义（含表格/真题/自测）</button></div>
-<section class="mod flowstudy" id="flowstudy">
-<div class="fs-top"><span class="fs-k">主线速学</span><h2>按这条链学：每一步都在回答上一步留下的问题</h2></div>
-<div class="fs-list">
-<article class="fs-step"><div class="fs-no">1</div><div class="fs-main"><h3>图表类型：场景决定图形</h3><p><b>柱形图</b>比较各项大小；<b>折线图</b>看随时间变化的趋势；<b>饼图</b>看各部分占整体的比例（只能一个数据系列）；<b>条形图</b>比较类别；<b>散点图</b>看两变量关系。</p><div class="fs-rel">↳ 关联：选好图表后，再看图表由哪些元素组成。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s1')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">2</div><div class="fs-main"><h3>图表元素与操作</h3><p>图表区＝整个外框，绘图区＝真正画图形的内部；还有图表标题、坐标轴、图例、数据标签；数据源改变时图表自动更新；图表既可放本表也可放新工作表。</p><div class="fs-rel">↳ 关联：图表看完，接下来处理数据清单：先排序。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s2')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">3</div><div class="fs-main"><h3>排序：单关键字与多关键字</h3><p>选中数据区内任一单元格即可排序；多个条件在“自定义排序”里设<b>主要关键字、次要关键字</b>；还可以按自定义序列排序；注意“扩展选定区域”。</p><div class="fs-rel">↳ 关联：排好序后，用筛选只看想要的记录。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s3')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">4</div><div class="fs-main"><h3>筛选：只显示、不删除</h3><p><b>自动筛选</b>：列标题出现下拉箭头，按值/文本/数字/颜色/日期筛选；<b>高级筛选</b>：另建条件区域，指定列表区域与条件区域；筛选只是隐藏不满足的行，并不删除数据。</p><div class="fs-rel">↳ 关联：分类汇总前必须先按分类字段排序。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s4')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">5</div><div class="fs-main"><h3>分类汇总：先排序，再汇总</h3><p>分类汇总＝按某字段分组统计；前提是<b>先按分类字段排序</b>；设置分类字段、汇总方式（求和/计数/平均等）、选定汇总项；可以分级显示、取消汇总。</p><div class="fs-rel">↳ 关联：最后是工作表的保护、冻结与打印。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s5')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">6</div><div class="fs-main"><h3>保护、冻结与打印</h3><p><b>保护工作表</b>后单元格不能修改，<b>保护工作簿</b>保护结构或窗口；<b>冻结窗格</b>固定表头/首列；打印可设置打印区域、打印标题行（每页重复）、页眉页脚和分页预览。</p><div class="fs-rel">↳ 到这里，这一课的主线就串起来了；下面用练习检验。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s6')">看这一节详细讲解 →</button></div></article>
-</div><div class="fs-end"><button type="button" class="fs-btn" onclick="__tyzSetFlow(false)">展开完整讲义</button><span>需要查表、真题、易错清单、必背和自测时再展开。</span></div></section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -255,6 +231,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core"><b>柱形图</b>比较各项大小；<b>折线图</b>看随时间变化的趋势；<b>饼图</b>看各部分占整体的比例（只能一个数据系列）；<b>条形图</b>比较类别；<b>散点图</b>看两变量关系。</p>
 
   <table>
     <tr><th style="width:110px">图表类型</th><th>适合表达</th><th style="width:30%">典型题干关键词</th></tr>
@@ -267,19 +245,18 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>雷达图</td><td>多个维度的<b>综合能力</b>对比</td><td>"六项能力评估"</td></tr>
   </table>
 
-  <div class="warnbox"><b>饼图的那条铁律：</b>饼图<b>只能表示一个数据系列</b>（一圈加起来是 100%）。若数据有两列以上（如"上半年"和"下半年"两列），必须改用<b>复合饼图/条形图</b>，题目说"饼图可以同时表示多列数据"——<b>一定错</b>。</div>
+  
 
-  <div class="mem"><b>三个最常见的选择题答案：</b>比较大小→<b>柱形图</b>；看趋势→<b>折线图</b>；看占比→<b>饼图</b>。这三个占了图表题的绝大多数。</div>
+  
 
   <div class="flow">变形图表认一下（选择题会拿它们混）
 <b>圆环图</b>   饼图的变形，可以表示<b>多个</b>数据系列（饼图只能一个）
 <b>气泡图</b>   散点图的变形，用气泡大小再表达第三个变量
 <b>条形图</b>   就是<b>横过来的柱形图</b>，比较关系不变
 股价图、曲面图  了解即可，不是重点</div>
-  
-<div class="tip"><b>课程补漏（图表）：</b>图表分<b>嵌入式图表</b>（与数据源在同一工作表，可一起打印）和<b>独立图表</b>（单独占一张图表工作表），两类都与数据源动态关联，改数据自动更新。类型：柱形图比大小、折线图看趋势、饼图看占比、条形图、面积图、散点图、雷达图、曲面图。<br>
-  <b>设计选项卡：</b>更改图表类型、选择数据（增删系列/调整顺序）、切换行/列（交换分类轴与系列）、图表布局；<b>格式选项卡：</b>给选中的图表元素设形状/艺术字样式；拖动边框调大小，Delete 删除图表。</div>
-  </section>
+
+  <div class="sec-next"><b>往下走：</b>选好图表后，再看图表由哪些元素组成。</div>
+</section>
 
 <section class="mod" id="s2">
   <div class="mod-h">
@@ -290,6 +267,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core">图表区＝整个外框，绘图区＝真正画图形的内部；还有图表标题、坐标轴、图例、数据标签；数据源改变时图表自动更新；图表既可放本表也可放新工作表。</p>
 
   <table>
     <tr><th style="width:130px">元素</th><th>含义</th></tr>
@@ -302,7 +281,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>网格线</td><td>辅助读数的横竖线</td></tr>
   </table>
 
-  <div class="okbox"><b>"图表会随数据变吗？"</b>——<b>会。</b>图表与数据源是<b>链接</b>关系：改动工作表中被引用的数据，图表自动更新；删除数据源区域，图表会缺块或报错。<b>但把图表"复制成图片"贴到别处后就不再联动。</b></div>
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:150px">两种图表位置</th><th>说明</th></tr>
@@ -310,10 +289,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>图表工作表</b></td><td>单独占一张工作表，只放图表</td></tr>
   </table>
 
-  <div class="tip"><b>操作路径只需记"三步"：</b>①选中数据区域（<b>含列标题</b>）；②插入→选择图表类型；③在图表工具里调整标题、图例、样式。<b>综合应用题写这三步就够，不必写"点哪个按钮"。</b></div>
-
-  <div class="tip"><b>创建图表的两条路：</b>①<b>先选中数据清单</b>（含列标题）→ 插入 → 选图表类型；②先插入<b>空白图表</b>，再右键"选择数据"指定数据源。<br><b>选中图表后会自动出现三个专属选项卡，各管一段：</b><br><b>设计</b>——改图表类型、<b>切换行/列</b>、增删数据系列、套用图表样式；<b>布局</b>——标题、图例、数据标签、坐标轴的<b>显示与位置</b>；<b>格式</b>——颜色、刻度、绘图区样式等<b>美化</b>。</div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>图表看完，接下来处理数据清单：先排序。</div>
+</section>
 
 <section class="mod" id="s3">
   <div class="mod-h">
@@ -325,6 +302,8 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
+  <p class="sec-core">选中数据区内任一单元格即可排序；多个条件在“自定义排序”里设<b>主要关键字、次要关键字</b>；还可以按自定义序列排序；注意“扩展选定区域”。</p>
+
   <table>
     <tr><th style="width:150px">排序方式</th><th>说明</th></tr>
     <tr><td>简单排序</td><td>选中某列任一单元格 → 升序（A→Z、小→大）或降序</td></tr>
@@ -334,16 +313,13 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>排序方向</td><td>每个关键字都可选<b>升序或降序</b></td></tr>
   </table>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 多选 39（3 分）</b>　关于 Excel 排序，下列说法正确的是（　）<br>
-  <span class="no">答案：<b>ABCD（四个选项均正确）</b>。<br>
-  考点覆盖：<b>可按多个关键字排序</b>、<b>可按自定义序列排序</b>、<b>可选升序或降序</b>、<b>可按颜色排序</b>。<br>
-  <b>这类"全对"的多选题提醒一件事：</b>四川卷多选不给"必须挑错"的心理暗示，<b>选项本身正确就该选</b>，不要为了凑"一定有一个错的"而漏选。</span></div>
+  
 
-  <div class="warnbox"><b>排序前必查三件事：</b>①<b>不要选中整列</b>后直接排序（会把标题行也排进去或错位），正确做法是选中<b>数据区内任一格</b>或整片数据区；②数据区<b>不能有合并单元格</b>；③<b>分类汇总后再排序会打乱分组</b>，顺序应当是"先排序 → 再分类汇总"。</div>
+  
 
-  <div class="mem"><b>为什么排序会"串行"？</b>因为 Excel 默认按<b>整行</b>移动，只要选中区域完整，一行里的姓名、班级、分数会一起走；但如果只选中了分数那一列就排序，就会出现"分数变了、姓名没变"的错位——<b>这是最常见的操作事故，也是判断/应用题爱考的坑。</b></div>
+  
 
-  <div class="warnbox"><b>两个数字型考点：</b>①Excel 2010 的自定义排序<b>最多支持 64 个排序关键字</b>；②排序默认<b>按列</b>进行（比较同一列不同行的值），在"排序"对话框里点"选项"可改成<b>按行</b>排序。另外"排序依据"除数值外，还可选<b>单元格颜色、字体颜色、条件格式图标</b>。</div>
+  
 
   <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid #0e6b8a">先判断：这是不是一张合格的"数据清单"</h3>
   <table>
@@ -353,10 +329,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>避免空行空列</td><td>尽量不要有空行、空列（<b>非硬性</b>，但会影响排序筛选的识别范围）</td></tr>
   </table>
 
-  <div class="tip">数据清单是<b>排序、筛选、分类汇总的共同前提</b>。按 <b>Ctrl + T</b> 可把清单转成<b>超级表</b>，自动带表头筛选、隔行美化，并出现"表工具-设计"选项卡。</div>
-  
-<div class="tip"><b>排序规则：</b>升序：数值小→大、字母 A→Z、逻辑值 FALSE→TRUE；降序相反。<b>空白单元格始终排在最后</b>；Excel 最多 64 个排序关键字（Word 表格仅 3 个）；排序对话框"选项"可按行（横向）排序，也可按笔画/字母。</div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>排好序后，用筛选只看想要的记录。</div>
+</section>
 
 <section class="mod" id="s4">
   <div class="mod-h">
@@ -367,6 +341,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core"><b>自动筛选</b>：列标题出现下拉箭头，按值/文本/数字/颜色/日期筛选；<b>高级筛选</b>：另建条件区域，指定列表区域与条件区域；筛选只是隐藏不满足的行，并不删除数据。</p>
 
   <table>
     <tr><th style="width:130px">方式</th><th>做法</th><th style="width:34%">能做什么</th></tr>
@@ -387,12 +363,8 @@ body.slim section.mod[data-tier="low"]{display:none}
    1班
              &gt;=90        ← 不同行 = 或</div>
 
-  <div class="warnbox"><b>筛掉的行走哪去了？</b>——只是<b>暂时隐藏</b>，数据仍在表中；取消筛选就回来。<b>筛选不会删除数据，也不会改变数据的存储顺序。</b>题目说"筛选后不满足条件的记录被删除了"——<b>错</b>。</div>
-
-  <div class="okbox"><b>筛选 vs 排序，一句话分清：</b>排序<b>改变行的位置</b>（全都还在）；筛选<b>隐藏不符合的行</b>（位置不变）。题目问"只显示某班学生"，答<b>筛选</b>。</div>
-
-<div class="tip"><b>筛选与合并计算：</b>自动筛选：标题出现下拉按钮，已筛选列显示<b>漏斗</b>标识；多列条件为"<b>与</b>"（同时满足）；只隐藏不删除数据；只能原位显示。<b>高级筛选：</b>先建条件区域，条件区域标题必须与数据清单标题完全一致；<b>同一行为"与"、不同行为"或"</b>；"或"的多条件只能用高级筛选，结果可原区域显示或复制到其他位置。<b>合并计算：</b>数据→数据工具→合并计算，添加各数据区域，勾选首行/最左列标签可按标题匹配后求和等。</div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>分类汇总前必须先按分类字段排序。</div>
+</section>
 
 <section class="mod" id="s5">
   <div class="mod-h">
@@ -404,10 +376,9 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <div class="human"><span class="lb">核心一句话</span>
-  <b>分类汇总 ＝ 按某字段"分组"，对每组做一次统计（求和/计数/平均/最大/最小）。</b><br>
-  前提：<b>必须先按分类字段排序</b>，让同类记录连在一起；否则同一个班会被拆成好几段，汇总结果就错了。
-  </div>
+  <p class="sec-core">分类汇总＝按某字段分组统计；前提是<b>先按分类字段排序</b>；设置分类字段、汇总方式（求和/计数/平均等）、选定汇总项；可以分级显示、取消汇总。</p>
+
+  
 
   <div class="flow">正确顺序
 ① 选中数据区内任一单元格
@@ -429,11 +400,11 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>分级显示</td><td>左侧出现 <b>1/2/3 级</b>按钮，可只显示汇总或明细</td></tr>
   </table>
 
-  <div class="mem"><b>口诀：</b><b>先排序、后汇总；分类字段＝排序字段</b>。分类字段和排序字段不一致，等于没排。</div>
+  
 
-  <div class="tip"><b>与"求和"按钮的区别：</b>状态栏的"自动求和"只是对选中区域加总；<b>分类汇总是"分组小计 + 总计"</b>，一次生成多级结果。题目要求"按班级小计并给出全年级总计"，只能答<b>分类汇总</b>。</div>
+  
 
-  <div class="warnbox"><b>三个"只能/可以"必须背准（统考高频）：</b>①<b>分类字段只能选 1 个</b>；②<b>汇总方式只能选 1 种</b>（求和/计数/平均值/最大值/最小值…）；③<b>选定汇总项可以同时勾选多个</b>（如同时汇总语文、数学、计算机）。前两个"单"、最后一个"多"，判断题就靠这三个字。</div>
+  
 
   <table>
     <tr><th style="width:110px">分级视图</th><th>显示内容</th></tr>
@@ -442,8 +413,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>视图 3</b></td><td>显示<b>明细 + 分类汇总 + 总计</b>（全部展开）</td></tr>
   </table>
 
-  <div class="okbox"><b>统考真题的标准答法：</b>"按所在学院统计各科平均分，成绩保留 0 位小数" → ①选中清单，按<b>所在学院</b>排序；②数据 → 分类汇总，<b>分类字段＝所在学院</b>、<b>汇总方式＝平均值</b>、<b>汇总项勾选成绩</b>；③切到<b>视图 2</b>只看汇总；④选中成绩区域设<b>小数位数 0 位</b>。四步都要写，漏"先排序"直接扣分。</div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>最后是工作表的保护、冻结与打印。</div>
+</section>
 
 <section class="mod" id="s6">
   <div class="mod-h">
@@ -454,6 +425,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core"><b>保护工作表</b>后单元格不能修改，<b>保护工作簿</b>保护结构或窗口；<b>冻结窗格</b>固定表头/首列；打印可设置打印区域、打印标题行（每页重复）、页眉页脚和分页预览。</p>
 
   <table>
     <tr><th style="width:150px">功能</th><th>说明与考点</th></tr>
@@ -468,9 +441,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>打印快捷键</td><td><b>Ctrl + P</b></td></tr>
   </table>
 
-  <div class="okbox"><b>两个高频判断：</b>①"冻结窗格会把数据锁住不能改"——<b>错</b>，冻结只是<b>滚动时不移动</b>显示区域；②"打印时每页都能自动带上表头"——<b>对</b>，但必须先在页面设置里指定<b>顶端标题行</b>，不设置就不会重复。</div>
+  
 
-  <div class="warnbox"><b>"保护工作表"与"设置打开密码"不是一回事：</b>打开密码（文件加密）决定<b>能不能打开文件</b>；保护工作表决定<b>打开后能不能改内容</b>。Excel 的"保护"更偏后者。</div>
+  
 
 <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid #0e6b8a">共享工作簿与打印的三处细节</h3>
   <table>
@@ -482,9 +455,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>打印标题</td><td>可设<b>顶端标题行</b>（每页重复表头）与<b>左端标题列</b>（每页重复左侧列）</td></tr>
   </table>
   
-<div class="tip"><b>打印与保护补漏：</b>审阅→更改→保护工作表（可设密码，勾选允许操作，撤销时输入密码）；<b>打印标题</b>在页面布局→页面设置→工作表设置，让列标题每页重复显示（仅打印生效）；打印顺序可选"先行后列"或"先列后行"；可设打印区域并同时打印多个不连续区域（各自分页）。分页符可在分页预览拖蓝线调整，页面布局→分隔符→重设所有分页符可清除全部手动分页符。</div>
+
   
-  <div class="tip"><b>保护与打印术语：</b>撤销保护：审阅→更改→<b>撤销工作表保护</b>（输入原密码）；冻结：视图→冻结窗格→冻结首行/冻结首列/<b>冻结拆分窗格</b>；打印多个不连续区域会分成多页输出；隐藏行 <b>Ctrl+9</b>、隐藏列 <b>Ctrl+0</b>。</div>
+  
   </section>
 
 <section class="mod" id="s7">
@@ -628,29 +601,5 @@ body.slim section.mod[data-tier="low"]{display:none}
 </footer>
 
 </main>
-<script>
-(function(){
-  var body=document.body;
-  function setFlow(on){
-    body.classList.toggle('flowmode',!!on);
-    var b=document.getElementById('modeBtn');
-    if(b) b.textContent = on ? '展开完整讲义（含表格/真题/自测）' : '回到主线速学';
-  }
-  window.__tyzSetFlow=setFlow;
-  window.__tyzToggleFlow=function(){
-    var on=!body.classList.contains('flowmode');
-    setFlow(on);
-    if(on){ try{ window.scrollTo(0,0); }catch(e){} }
-  };
-  window.__tyzShowDetail=function(id){
-    setFlow(false);
-    var el=document.getElementById(id);
-    if(el){ try{ el.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){ el.scrollIntoView(); } }
-  };
-  window.__tyzReveal=function(){ setFlow(false); };
-  var startFlow = !(location.hash && /^#s\d/.test(location.hash));
-  setFlow(startFlow);
-})();
-</script>
 </body>
 </html>

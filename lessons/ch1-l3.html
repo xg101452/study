@@ -104,23 +104,10 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
-.modebar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:18px 0 0;padding:9px 14px;background:#fff;border:1px solid #efe5e1;border-radius:12px;font-size:12.8px;color:#3b4b59}
-.modebar-t{flex:1 1 220px;min-width:180px}.modebar button{font:inherit;font-weight:700;color:#0b5a75;background:#e9f2f6;border:1px solid #bfdbe6;border-radius:999px;padding:4px 13px;cursor:pointer}
-.flowstudy{margin-top:16px;padding:20px 22px 22px}
-.flowstudy .fs-top{margin-bottom:14px}.flowstudy .fs-k{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:1px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 8px;margin-bottom:7px}
-.flowstudy .fs-top h2{font-family:"Noto Serif SC","Songti SC",serif;font-size:19px;margin:3px 0 0;line-height:1.45}
-.fs-list{display:grid;gap:0}.fs-step{display:flex;gap:13px;position:relative;padding:0 0 17px}
-.fs-step:not(:last-child)::before{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:#d9e8ee}
-.fs-no{flex:0 0 32px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#0e6b8a;color:#fff;font-weight:700;font-size:14px;z-index:1}
-.fs-main{flex:1 1 auto;min-width:0;background:#fbfdfe;border:1px solid #dbeaf0;border-radius:12px;padding:11px 14px 11px}
-.fs-main h3{font-family:"Noto Serif SC","Songti SC",serif;font-size:16.5px;margin:0 0 5px;line-height:1.45;color:#15212c}
-.fs-main p{margin:0;font-size:14px;line-height:1.78;color:#2a3743}.fs-main b{color:#0b5a75}
-.fs-rel{margin-top:7px;font-size:12.8px;line-height:1.65;color:#8a5a00;background:#fbf3dd;border-radius:7px;padding:5px 9px}
-.fs-btn{margin-top:8px;font:inherit;font-size:12px;font-weight:700;color:#0b5a75;background:#fff;border:1px solid #bfdbe6;border-radius:999px;padding:2px 10px;cursor:pointer}
-.fs-btn:hover{background:#e9f2f6}.fs-end{margin-top:2px;font-size:12.8px;color:#3b4b59;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-body:not(.flowmode) .flowstudy{display:none!important}
-body.flowmode .toc,body.flowmode .mainline,body.flowmode main.wrap > section.mod:not(.flowstudy){display:none!important}
-@media(max-width:640px){.flowstudy{padding:16px 13px 17px}.fs-main{padding:10px 11px}.flowstudy .fs-top h2{font-size:17px}}
+.sec-core{margin:0 0 13px;padding:10px 14px;font-size:14.6px;line-height:1.85;color:#20303d;background:#f7fbfc;border-left:4px solid #0e6b8a;border-radius:0 9px 9px 0}
+.sec-core b{color:#0b5a75}
+.sec-next{margin-top:14px;padding-top:9px;border-top:1px dashed #e3d7d2;font-size:12.9px;line-height:1.7;color:#8a5a00}
+.sec-next b{color:#8a5a00}
 
 </style>
 <style id="design-refresh-20261123-lessons">
@@ -235,16 +222,6 @@ body.slim section.mod[data-tier="low"]{display:none}
 </nav>
 
 <main class="wrap">
-<div class="modebar"><span class="modebar-t">默认只显示主线：先按链条理解；要查表格、真题、必背和自测再展开完整讲义。</span><button type="button" id="modeBtn" onclick="__tyzToggleFlow()">展开完整讲义（含表格/真题/自测）</button></div>
-<section class="mod flowstudy" id="flowstudy">
-<div class="fs-top"><span class="fs-k">主线速学</span><h2>按这条链学：每一步都在回答上一步留下的问题</h2></div>
-<div class="fs-list">
-<article class="fs-step"><div class="fs-no">1</div><div class="fs-main"><h3>先统一单位：bit 与 Byte</h3><p><b>bit（位）</b>是最小单位；<b>Byte（字节）＝8 bit</b> 是存储容量基本单位；KB、MB、GB、TB 之间按 <b>1024</b> 进制换算，注意题目问 bit 还是 Byte。</p><div class="fs-rel">↳ 关联：单位统一后，才能比较数值、字符和图像占多大空间。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s1')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">2</div><div class="fs-main"><h3>数值怎么存：原码、反码、补码</h3><p>最高位是符号位（0 正 1 负）；正数三种码相同；负数：<b>反码＝符号位不变其余取反，补码＝反码＋1</b>。n 位补码范围 <b>−2ⁿ⁻¹ ～ 2ⁿ⁻¹−1</b>，0 只有唯一补码。</p><div class="fs-rel">↳ 关联：解决了正负表示，再看小数点的位置怎么影响范围和精度。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s2')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">3</div><div class="fs-main"><h3>小数点放哪：定点与浮点</h3><p><b>定点数</b>小数点固定，简单但范围小；<b>浮点数</b>＝尾数×基数^阶码：<b>阶码决定范围，尾数决定精度</b>。</p><div class="fs-rel">↳ 关联：数值讲完了，接着看文字字符怎么编码。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s3')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">4</div><div class="fs-main"><h3>字符编码：ASCII 与汉字链</h3><p>ASCII 用 7 位编码 128 个字符，存 1 字节；必背 <b>“0”=48、“A”=65、“a”=97</b>（大小写差 32）。汉字：<b>输入码→国标码（区位码+2020H）→机内码（国标码+8080H）→字形码</b>。</p><div class="fs-rel">↳ 关联：最后把这些编码落到图像、音频、点阵的容量计算上。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s4')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">5</div><div class="fs-main"><h3>容量计算：套同一个公式</h3><p>图像＝<b>水平像素×垂直像素×色深÷8</b>；音频＝<b>采样频率×量化位数×声道数×时间÷8</b>；点阵汉字＝<b>字数×点阵行×点阵列÷8</b>。算完统一换成 KB/MB。</p><div class="fs-rel">↳ 到这里，这一课的主线就串起来了；下面用练习检验。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s6')">看这一节详细讲解 →</button></div></article>
-</div><div class="fs-end"><button type="button" class="fs-btn" onclick="__tyzSetFlow(false)">展开完整讲义</button><span>需要查表、真题、易错清单、必背和自测时再展开。</span></div></section>
 
 
 <!-- ============ S0 ============ -->
@@ -259,6 +236,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core"><b>bit（位）</b>是最小单位；<b>Byte（字节）＝8 bit</b> 是存储容量基本单位；KB、MB、GB、TB 之间按 <b>1024</b> 进制换算，注意题目问 bit 还是 Byte。</p>
 
   <table>
     <tr><th style="width:110px">单位</th><th style="width:110px">中文</th><th style="width:150px">换算</th><th>说明</th></tr>
@@ -278,16 +257,14 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>字节</b></td><td>8 个二进制位，编址的基本单位</td><td>说"内存 8GB"指的是<b>字节数</b></td></tr>
   </table>
 
-  <div class="warnbox"><b>高频判断题：</b>"1KB = 1000B"——<b>错</b>，是 1024。但注意硬盘厂商宣传容量时常用 1000 进制，这不是考试口径，考试一律按 1024 算。</div>
+  
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 单选 18（2 分）</b>　16 位二进制可以表示的无符号整数个数是（　）　A. 16　B. 65535　C. 65536　D. 32768<br>
-  <span class="no">答案：C。n 位二进制能表示 2<sup>n</sup> 个不同组合；16 位 → 2<sup>16</sup>=65536 个，取值范围 0~65535。<b>"个数"和"最大值"差 1，这是本题唯一的坑。</b></span></div>
+  
 
   <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid var(--c2)">由地址范围求内存容量（常考计算，两步就能算完）</h3>
-  <div class="tip"><b>内存按字节编址</b>——每个地址对应 1 个字节，所以：<b>存储单元数（字节数）＝末地址 − 首地址 + 1</b>。<br><b>三步走：</b>① 十六进制相减再 +1（借 1 当 <b>16</b>，不是当 10）；② 按位权展开成十进制，或直接写成 2 的幂；③ ÷2<sup>10</sup> 换成 KB。<br><b>【例】</b>地址 1000H～4FFFH：4FFFH − 1000H = 3FFFH，+1 = <b>4000H</b>；4000H = 4×16<sup>3</sup> = 4×2<sup>12</sup> B = 2<sup>14</sup> B = <b>16 KB</b>。</div>
-  <div class="warnbox"><b>两个常见错：</b>①忘了 <b>+1</b>（首末地址都算在内，少加 1 就整题错）；②把十六进制借位当十进制（借 1 当 <b>16</b>）。</div>
-  <div class="tip"><b>单位链再往后：</b>PB → <b>EB</b> → <b>ZB</b>，每一级仍是 1024（2<sup>10</sup>）。四川卷只考到 TB / PB，后面两级认得名字即可。</div>
-  </section>
+
+  <div class="sec-next"><b>往下走：</b>单位统一后，才能比较数值、字符和图像占多大空间。</div>
+</section>
 
 <!-- ============ S2 数值 ============ -->
 <section class="mod" id="s2">
@@ -300,10 +277,9 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <div class="human"><span class="lb">先说清楚一件事：符号位</span>
-  计算机里没有"负号"这个字符，只有 0 和 1。所以规定：<b>最高位当符号位，0 表示正，1 表示负</b>，剩下的 n−1 位表示数值。<br>
-  8 位二进制中：<b>0xxxxxxx</b> 是正数，<b>1xxxxxxx</b> 是负数。这就是一切的原点。
-  </div>
+  <p class="sec-core">最高位是符号位（0 正 1 负）；正数三种码相同；负数：<b>反码＝符号位不变其余取反，补码＝反码＋1</b>。n 位补码范围 <b>−2ⁿ⁻¹ ～ 2ⁿ⁻¹−1</b>，0 只有唯一补码。</p>
+
+  
 
   <table>
     <tr><th style="width:76px">编码</th><th style="width:150px">正数</th><th>负数</th><th style="width:26%">用途</th></tr>
@@ -322,10 +298,7 @@ body.slim section.mod[data-tier="low"]{display:none}
 ② 补码取反加一还原原码：10111010 → 取反 01000101 → 加 1 → 01000110 = 70
 ③ 加上符号 → 真值 = −70</div>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 单选 17（2 分）</b>　某 8 位补码为 (10111010)<sub>2</sub>，其对应的十进制真值是（　）<br>
-  <span class="no">答案：−70。<br>
-  走法：最高位 1 → 是负数；把补码"取反加一"得 01000110 = 70；所以真值 −70。<br>
-  常见的错法：把 10111010 直接当二进制数算出 186，再拿 186 减 256 得 −86。<b>−86 是错的</b>，因为它是"按位权算出来再减"，而补码不是位权表示法。</span></div>
+  
 
   <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:20px 0 8px;padding-left:11px;border-left:4px solid var(--c2)">表示范围（8 位为例，必须记）</h3>
   <table>
@@ -335,9 +308,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>n 位无符号</td><td>0 ~ 2<sup>n</sup>−1</td><td>2<sup>n</sub></td></tr>
     <tr><td>n 位有符号（补码）</td><td>−2<sup>n−1</sup> ~ 2<sup>n−1</sup>−1</td><td>2<sup>n</sup></td></tr>
   </table>
-  <div class="mem"><b>为什么补码比原码多一个 −128？</b>因为补码里 1000 0000 被解释成 −128，而原码里它表示"负零"，是浪费掉的一个编码。所以补码<b>没有负零</b>，能多表示一个数。<br><b>口诀：n 位补码，范围是 −2<sup>n−1</sup> 到 2<sup>n−1</sup>−1。</b></div>
+  
 
-  <div class="tip"><b>先分清两个术语：</b><b>真值</b>＝带正负号的真实数值（如 −70）；<b>机器数</b>＝它在机器里的二进制形式（含符号位，如 10111010）。题目问"−70 在机器内以什么形式存放"，答<b>机器数</b>。</div>
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:110px">编码</th><th style="width:170px">8 位表示范围</th><th>0 的编码</th></tr>
@@ -345,10 +318,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>反码</b></td><td>−127 ~ +127</td><td>同样有 <b>+0、−0 两种</b>（0000 0000 / 1111 1111）</td></tr>
     <tr><td><b>补码</b></td><td><b>−128 ~ +127</b></td><td><b>只有一种</b>；1000 0000 专门用来表示 −128</td></tr>
   </table>
-  <div class="warnbox"><b>判断题两个送分点：</b>①"原码与补码的表示范围相同"——<b>错</b>，补码多一个 −128；②"补码中 0 有两种表示"——<b>错</b>，±0 只出现在原码和反码里。</div>
-  
-<div class="tip"><b>编码补漏：</b>① N 位字长：有符号整数范围 <b>−2<sup>n−1</sup> ~ 2<sup>n−1</sup>−1</b>，无符号整数范围 <b>0 ~ 2<sup>n</sup>−1</b>；8 位补码最小值是 −128（补码 10000000）。② <b>补码求真值</b>：最高位 0 为正数，数值位直接按权展开；最高位 1 为负数，数值位<b>先减 1、再按位取反</b>，按权展开后加负号。</div>
-  </section>
+
+  <div class="sec-next"><b>往下走：</b>解决了正负表示，再看小数点的位置怎么影响范围和精度。</div>
+</section>
 
 <!-- ============ S3 定点浮点 ============ -->
 <section class="mod" id="s3">
@@ -360,6 +332,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core"><b>定点数</b>小数点固定，简单但范围小；<b>浮点数</b>＝尾数×基数^阶码：<b>阶码决定范围，尾数决定精度</b>。</p>
 
   <table>
     <tr><th style="width:96px">类型</th><th>含义</th><th style="width:30%">特点</th></tr>
@@ -373,12 +347,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>尾数</b>（有效数字部分）</td><td><b>决定表示精度</b></td><td>位数越多，<b>有效数字越多、精度越高</b>（小数点后能算得更细）</td></tr>
   </table>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 单选 19（2 分）</b>　浮点数表示中，决定其精度的是（　）<br>
-  <span class="no">答案：尾数的位数。<br>
-  <b>一句话记法：阶码管"能有多大"，尾数管"能有多准"。</b>这两句在判断、选择里反复出现，务必分清。</span></div>
-
-<div class="tip"><b>浮点数要点：</b><b>阶码</b>（用定点整数表示）的位数决定浮点数可表示的<b>数值范围</b>；<b>尾数</b>（用定点小数表示）的位数决定浮点数的<b>精度</b>。单精度浮点数共 32 位＝阶符 1 位＋阶码 7 位＋数符 1 位＋尾数 23 位。</div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>数值讲完了，接着看文字字符怎么编码。</div>
+</section>
 
 <!-- ============ S4 ASCII ============ -->
 <section class="mod" id="s4">
@@ -390,6 +360,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core">ASCII 用 7 位编码 128 个字符，存 1 字节；必背 <b>“0”=48、“A”=65、“a”=97</b>（大小写差 32）。汉字：<b>输入码→国标码（区位码+2020H）→机内码（国标码+8080H）→字形码</b>。</p>
 
   <ul style="margin:0;padding-left:20px;font-size:13.6px;color:var(--ink2)">
     <li><b>用 7 位二进制编码</b>，共 <b>2<sup>7</sup>=128</b> 个字符（0~127）。存的时候一般占 1 个字节（8 位），最高位补 0</li>
@@ -405,9 +377,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>小写字母 a ~ z</td><td class="c"><b>97 ~ 122</b></td><td>'a'=97。大小写同字母差 <b>32</b>（97−65）</td></tr>
   </table>
 
-  <div class="mem"><b>口诀：</b>空 32、零 48、A 65、a 97。<br><b>推论题：</b>'D' = 65+3 = 68；'e' = 97+4 = 101；'A' 与 'a' 差 32。这类"给一个求另一个"的题，答案全靠这四个基准数加减。</div>
-
-  <div class="qz"><span class="lb">真题</span><b>2024 · 判断 1</b>　ASCII 码中的"0"字符在计算机中没有使用。<span class="no">→ <b>错</b>。'0' 的码值是 48，它是数字字符的起点、天天在用；真正"没用满"的是 7 位之外的编码空间。</span></div>
+  <div class="sec-next"><b>往下走：</b>最后把这些编码落到图像、音频、点阵的容量计算上。</div>
 </section>
 
 <!-- ============ S5 汉字编码 ============ -->
@@ -420,6 +390,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core">汉字编码四道关：<b>输入码</b>（拼音、五笔，不唯一）→ <b>国标码</b>（区位码＋<b>2020H</b>，交换码）→ <b>机内码</b>（国标码＋<b>8080H</b>，计算机内部实际存储，唯一）→ <b>字形码</b>（显示打印，点阵字形占用＝<b>n×n÷8 字节</b>）。GB2312 收录 <b>6763 个汉字</b>；ASCII 只能表示西文字符，不能表示汉字。</p>
 
   <div class="flow">输入码（外码） →  国标码 / 区位码  →  机内码（内码）  →  字形码（字型码）
   拼音、五笔        用于交换、存储           计算机内部实际存储      用于显示与打印</div>
@@ -440,7 +412,7 @@ body.slim section.mod[data-tier="low"]{display:none}
 
 【反向题】若某汉字的机内码是 B0A1H，则它的国标码 = B0A1H − 8080H = 3021H</div>
 
-  <div class="warnbox"><b>方向别搞反：</b>加 2020H 得国标码，再加 8080H 得机内码。<b>减</b>的时候顺序相反，先减 8080H 再减 2020H。题目若问"区号是多少"，就是 (10H)=16，即 16 区。</div>
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:110px">字符集</th><th style="width:130px">收录量</th><th>定位与考点</th></tr>
@@ -450,9 +422,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>Unicode / UTF-8</b></td><td>全球统一码</td><td>为<b>全世界所有字符</b>统一编号；<b>UTF-8 是变长编码</b>（1~4 字节，一个汉字通常 3 字节），是网页与跨平台的首选</td></tr>
   </table>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 多选 45（3 分）</b>　下列编码中能表示汉字的是（　）　A. ASCII　B. GB2312　C. GBK　D. UTF-8<br>
-  <span class="no">答案：BCD。ASCII 只管英文字符与控制码（128 个），<b>一个汉字都表示不了</b>——这是唯一的排除项。</span></div>
-  <div class="qz"><span class="lb">真题</span><b>2024 · 判断 2</b>　UTF-8 是变长度编码的 Unicode 字符编码。<span class="no">→ <b>对</b>。UTF-8 用 1~4 个字节表示一个字符，所以叫"变长"；相对地 UTF-16 定长 2 字节（基本平面）。</span></div>
+  
+  
 
   <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid var(--c5)">字形码：点阵占多少字节</h3>
   <div class="flow">16×16 点阵 = 16 行 × 16 列 = 256 个点
@@ -461,16 +432,9 @@ body.slim section.mod[data-tier="low"]{display:none}
 
 通用公式： n×n 点阵的一个汉字字形码 = n² ÷ 8 字节
 （24×24 → 576 bit → 72 B；32×32 → 1024 bit → 128 B）</div>
-  <div class="tip"><b>注意区分：</b>这道题问的是<b>字形码（点阵）</b>占多少，不是机内码。一个汉字在计算机里<b>存储</b>只占 2 字节（GB2312 机内码），但<b>显示</b>用的 16×16 点阵要 32 字节。两个数字差 16 倍，正是考题爱设的陷阱。</div>
 
-  <div class="tip"><b>输入码（外码）按编码依据分三类：</b><b>音码</b>（按读音，如拼音输入法）· <b>形码</b>（按字根字形，如五笔字型）· <b>音形结合码</b>（读音＋字形）。共同特点：<b>不唯一</b>——同一个字可用不同输入码，同一个人也能换输入法。</div>
-
-  <div class="warnbox"><b>三个"唯一 / 分别"必须写准：</b>①<b>机内码唯一</b>（一个字在机器里只有一个内码），输入码不唯一；②<b>国标码就是交换码</b>，2 字节、每字节最高位为 0（21H～7EH）；机内码 2 字节、每字节最高位为 1；③加 2020H / 8080H 时<b>两个字节分别加</b>，4 位十六进制不能当一个整体直接加，否则进位会串到高字节。</div>
-
-  <div class="tip"><b>字形码的两种形式：</b><b>点阵</b>——用黑白光点拼字，点阵越大越清晰，占用按 n²÷8 字节算；<b>矢量</b>——用数学描述笔画，<b>与分辨率无关，放大不失真</b>，字库更省空间。判断"矢量字形放大后会模糊"——<b>错</b>。</div>
-  
-<div class="tip"><b>字形码存储计算：</b>点阵汉字一个字形占用的字节数＝<b>点阵行数 × 点阵列数 ÷ 8</b>（如 32×32 点阵＝32×32÷8＝128 字节）；矢量字形用指令描述笔画轮廓，放大无锯齿。汉字机内码每个汉字占 2 字节，<b>1 KB 最多存 512 个汉字</b>。</div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>最后把这些编码落到图像、音频、点阵的容量计算上。</div>
+</section>
 
 <!-- ============ S6 容量计算 ============ -->
 <section class="mod" id="s6">
@@ -483,6 +447,8 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
+  <p class="sec-core">图像＝<b>水平像素×垂直像素×色深÷8</b>；音频＝<b>采样频率×量化位数×声道数×时间÷8</b>；点阵汉字＝<b>字数×点阵行×点阵列÷8</b>。算完统一换成 KB/MB。</p>
+
   <table>
     <tr><th style="width:88px">类型</th><th style="width:290px">公式</th><th>说明</th></tr>
     <tr><td><b>图像</b></td><td><b>数据量(B) = 水平像素 × 垂直像素 × 颜色深度 ÷ 8</b></td><td>颜色深度（位深）指每个像素用几位表示颜色：24 位＝真彩色（约 1677 万色），8 位＝256 色，1 位＝黑白</td></tr>
@@ -490,10 +456,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>视频</td><td>数据量 ≈ 每帧数据量 × 帧率 × 时长</td><td>未压缩时算法与图像相同，逐帧累加；实际视频都压缩过，考试只考"未压缩"的估算</td></tr>
   </table>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 单选 20（2 分）</b>　一幅 160×160 像素、24 位真彩色的未压缩图像，其数据量约为（　）<br>
-  <span class="no">答案：75 KB。<br>
-  计算：160 × 160 × 24 ÷ 8 = 76 800 B；76 800 ÷ 1024 = <b>75 KB</b>。<br>
-  <b>陷阱就在最后一步：</b>76 800 B 直接当 75KB 是"凑巧对"，因为 76 800÷1024 正好等于 75。但若题目给 320×240×24，得 230 400 B ÷ 1024 ≈ 225 KB，<b>不能写成 230KB</b>。单位换算这一步必须做。</span></div>
+  
 
   <div class="flow">【例】44.1kHz 采样、16 位量化、双声道的立体声，未压缩 1 分钟数据量：
 44100 × 16 × 2 × 60 ÷ 8 = 10 584 000 B
@@ -502,7 +465,7 @@ body.slim section.mod[data-tier="low"]{display:none}
 【例】640×480、24 位色、未压缩图像：
 640 × 480 × 24 ÷ 8 = 921 600 B ÷ 1024 = 900 KB</div>
 
-  <div class="mem"><b>三句话记住：</b>图像乘"像素×色深"，音频乘"采样×位深×声道×时长"，<b>最后都 ÷8 变成字节，再 ÷1024 变成 KB</b>。÷8 是把"位"变"字节"，÷1024 是把"字节"变"KB"——两步都不能漏。</div>
+  
 </section>
 
 <!-- ============ S7 易错 ============ -->
@@ -624,29 +587,5 @@ body.slim section.mod[data-tier="low"]{display:none}
 </footer>
 
 </main>
-<script>
-(function(){
-  var body=document.body;
-  function setFlow(on){
-    body.classList.toggle('flowmode',!!on);
-    var b=document.getElementById('modeBtn');
-    if(b) b.textContent = on ? '展开完整讲义（含表格/真题/自测）' : '回到主线速学';
-  }
-  window.__tyzSetFlow=setFlow;
-  window.__tyzToggleFlow=function(){
-    var on=!body.classList.contains('flowmode');
-    setFlow(on);
-    if(on){ try{ window.scrollTo(0,0); }catch(e){} }
-  };
-  window.__tyzShowDetail=function(id){
-    setFlow(false);
-    var el=document.getElementById(id);
-    if(el){ try{ el.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){ el.scrollIntoView(); } }
-  };
-  window.__tyzReveal=function(){ setFlow(false); };
-  var startFlow = !(location.hash && /^#s\d/.test(location.hash));
-  setFlow(startFlow);
-})();
-</script>
 </body>
 </html>

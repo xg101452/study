@@ -103,23 +103,10 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
-.modebar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:18px 0 0;padding:9px 14px;background:#fff;border:1px solid #efe5e1;border-radius:12px;font-size:12.8px;color:#3b4b59}
-.modebar-t{flex:1 1 220px;min-width:180px}.modebar button{font:inherit;font-weight:700;color:#0b5a75;background:#e9f2f6;border:1px solid #bfdbe6;border-radius:999px;padding:4px 13px;cursor:pointer}
-.flowstudy{margin-top:16px;padding:20px 22px 22px}
-.flowstudy .fs-top{margin-bottom:14px}.flowstudy .fs-k{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:1px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 8px;margin-bottom:7px}
-.flowstudy .fs-top h2{font-family:"Noto Serif SC","Songti SC",serif;font-size:19px;margin:3px 0 0;line-height:1.45}
-.fs-list{display:grid;gap:0}.fs-step{display:flex;gap:13px;position:relative;padding:0 0 17px}
-.fs-step:not(:last-child)::before{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:#d9e8ee}
-.fs-no{flex:0 0 32px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#0e6b8a;color:#fff;font-weight:700;font-size:14px;z-index:1}
-.fs-main{flex:1 1 auto;min-width:0;background:#fbfdfe;border:1px solid #dbeaf0;border-radius:12px;padding:11px 14px 11px}
-.fs-main h3{font-family:"Noto Serif SC","Songti SC",serif;font-size:16.5px;margin:0 0 5px;line-height:1.45;color:#15212c}
-.fs-main p{margin:0;font-size:14px;line-height:1.78;color:#2a3743}.fs-main b{color:#0b5a75}
-.fs-rel{margin-top:7px;font-size:12.8px;line-height:1.65;color:#8a5a00;background:#fbf3dd;border-radius:7px;padding:5px 9px}
-.fs-btn{margin-top:8px;font:inherit;font-size:12px;font-weight:700;color:#0b5a75;background:#fff;border:1px solid #bfdbe6;border-radius:999px;padding:2px 10px;cursor:pointer}
-.fs-btn:hover{background:#e9f2f6}.fs-end{margin-top:2px;font-size:12.8px;color:#3b4b59;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-body:not(.flowmode) .flowstudy{display:none!important}
-body.flowmode .toc,body.flowmode .mainline,body.flowmode main.wrap > section.mod:not(.flowstudy){display:none!important}
-@media(max-width:640px){.flowstudy{padding:16px 13px 17px}.fs-main{padding:10px 11px}.flowstudy .fs-top h2{font-size:17px}}
+.sec-core{margin:0 0 13px;padding:10px 14px;font-size:14.6px;line-height:1.85;color:#20303d;background:#f7fbfc;border-left:4px solid #0e6b8a;border-radius:0 9px 9px 0}
+.sec-core b{color:#0b5a75}
+.sec-next{margin-top:14px;padding-top:9px;border-top:1px dashed #e3d7d2;font-size:12.9px;line-height:1.7;color:#8a5a00}
+.sec-next b{color:#8a5a00}
 
 </style>
 <style id="design-refresh-20261123-lessons">
@@ -234,17 +221,6 @@ body.slim section.mod[data-tier="low"]{display:none}
 </nav>
 
 <main class="wrap">
-<div class="modebar"><span class="modebar-t">默认只显示主线：先按链条理解；要查表格、真题、必背和自测再展开完整讲义。</span><button type="button" id="modeBtn" onclick="__tyzToggleFlow()">展开完整讲义（含表格/真题/自测）</button></div>
-<section class="mod flowstudy" id="flowstudy">
-<div class="fs-top"><span class="fs-k">主线速学</span><h2>按这条链学：每一步都在回答上一步留下的问题</h2></div>
-<div class="fs-list">
-<article class="fs-step"><div class="fs-no">1</div><div class="fs-main"><h3>网络是什么、干什么</h3><p>计算机网络＝地理位置分散、有独立功能的多台计算机，用通信线路和设备连接，在网络协议管理下实现<b>资源共享与数据通信</b>；最主要功能是<b>资源共享</b>，最基本功能是<b>数据通信</b>。</p><div class="fs-rel">↳ 关联：网络可以从覆盖范围、拓扑、体系结构等角度来学。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s1')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">2</div><div class="fs-main"><h3>发展与分类：先按范围分</h3><p>四代：面向终端→计算机-计算机（分组交换）→开放标准化（OSI）→网络互联（Internet）；按覆盖范围分<b>局域网、城域网、广域网</b>，按使用者分公用网/专用网。</p><div class="fs-rel">↳ 关联：覆盖范围是“大小”，拓扑是“怎么连”，接着看五种拓扑。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s2')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">3</div><div class="fs-main"><h3>五种拓扑：把节点怎么连起来说清楚</h3><p><b>星型</b>（中心节点故障全网瘫痪）、<b>总线型</b>（共享总线，易冲突）、<b>环型</b>（首尾相连成环）、<b>树型</b>（分层）、<b>网状</b>（可靠性最高、成本高）。</p><div class="fs-rel">↳ 关联：不管什么拓扑，通信都要遵守同一套分层规则，即体系结构。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s3')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">4</div><div class="fs-main"><h3>体系结构：OSI 七层与 TCP/IP 四层</h3><p>OSI 七层自下而上：<b>物理层、数据链路层、网络层、传输层、会话层、表示层、应用层</b>；TCP/IP 四层：<b>网络接口层、网际层、传输层、应用层</b>；协议三要素语法、语义、时序。</p><div class="fs-rel">↳ 关联：每一层都由对应的网络设备在负责。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s4')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">5</div><div class="fs-main"><h3>网络设备：谁在哪一层</h3><p><b>网卡</b>（MAC 地址，12 位十六进制）在物理层+链路层；<b>中继器/集线器</b>在物理层；<b>交换机</b>在链路层按 MAC 转发；<b>路由器</b>在网络层按 IP 选路；网关在高层互连。</p><div class="fs-rel">↳ 关联：设备之间还要靠传输介质连接，最后看介质与带宽。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s5')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">6</div><div class="fs-main"><h3>传输介质与带宽</h3><p><b>双绞线</b>最常用，单段约 100 米；同轴电缆多用于有线电视；光纤速度快、抗干扰、损耗小；还有无线。带宽是最高速率，注意 <b>bps 与 B/s 差 8 倍</b>。</p><div class="fs-rel">↳ 到这里，这一课的主线就串起来了；下面用练习检验。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s6')">看这一节详细讲解 →</button></div></article>
-</div><div class="fs-end"><button type="button" class="fs-btn" onclick="__tyzSetFlow(false)">展开完整讲义</button><span>需要查表、真题、易错清单、必背和自测时再展开。</span></div></section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -256,9 +232,9 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <div class="human"><span class="lb">定义（一句话）</span>
-  计算机网络是把<b>地理位置分散</b>、具有<b>独立功能</b>的多台计算机，通过<b>通信线路与网络设备</b>连接起来，在<b>网络协议</b>管理下实现<b>资源共享与数据通信</b>的系统。
-  </div>
+  <p class="sec-core">计算机网络＝地理位置分散、有独立功能的多台计算机，用通信线路和设备连接，在网络协议管理下实现<b>资源共享与数据通信</b>；最主要功能是<b>资源共享</b>，最基本功能是<b>数据通信</b>。</p>
+
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:130px">功能</th><th>说明</th><th style="width:26%">地位</th></tr>
@@ -268,14 +244,14 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>提高系统可靠性与可用性</b></td><td>网络内多台设备互为备份，一台故障可由另一台接替</td><td>容错、业务不中断</td></tr>
   </table>
 
-  <div class="warnbox"><b>题干出现"计算机网络最主要的功能"→ 答<b>资源共享</b>，不要答"数据通信"。</b>数据通信是"最基本"的，资源共享是"最主要/最本质"的——<b>"最基本"和"最主要"在四川卷里是两个不同的答案</b>。</div>
+  
 
   <div class="flow">网络的三个组成要素
 ① 多台<b>独立</b>的计算机（各自能独立工作）
 ② 连接它们的<b>通信线路与设备</b>（介质 + 网卡/交换机/路由器）
 ③ 共同遵守的<b>网络协议</b>（没有协议就只是"连着的机器"，不是网络）</div>
 
-  <div class="okbox"><b>为什么强调"独立功能"？</b>因为"一台主机 + 若干终端"（如早期终端连主机）不算真正的网络——终端本身不能独立处理任务。<b>判断题常在这里设陷阱。</b></div>
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:130px">子网</th><th>由什么组成</th><th style="width:34%">负责什么</th></tr>
@@ -283,10 +259,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>资源子网</b></td><td><b>主机、终端控制器、终端</b>（个人电脑、手机、网络打印机）</td><td>负责数据处理，向用户提供<b>资源与服务</b>（内容）</td></tr>
   </table>
 
-  <div class="mem"><b>逻辑功能上只分两个子网（2026 统考填空题原话）：</b><br>
-  问"计算机网络从逻辑功能上分为 ______ 和资源子网"→ 填 <b>通信子网</b>。<br>
-  <b>归属别搞反：</b>路由器、交换机、网线属<b>通信子网</b>；主机、手机、终端属<b>资源子网</b>。<br>通信子网负责计算机之间的<b>连接与数据传输</b>（典型设备：路由器）；资源子网负责<b>数据处理、提供网络服务</b>（典型设备：主机）。</div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>网络可以从覆盖范围、拓扑、体系结构等角度来学。</div>
+</section>
 
 <section class="mod" id="s2">
   <div class="mod-h">
@@ -297,6 +271,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core">四代：面向终端→计算机-计算机（分组交换）→开放标准化（OSI）→网络互联（Internet）；按覆盖范围分<b>局域网、城域网、广域网</b>，按使用者分公用网/专用网。</p>
 
   <table>
     <tr><th style="width:120px">阶段</th><th>特征</th></tr>
@@ -316,8 +292,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>按使用性质</td><td><b>公用网</b>、<b>专用网</b></td><td>公用网面向公众开放（移动/联通/电信）；专用网仅供单位内部使用，与外部公网不互通（政务网、军事网等）</td></tr>
   </table>
 
-  <div class="mem"><b>范围三兄弟的口诀：</b><b>LAN 一个院、MAN 一个城、WAN 一个国家</b>。速度是反过来：<b>LAN 最快，WAN 最慢</b>。<br>
-  考试常问"Internet 属于哪种网络"→ <b>广域网（WAN）</b>，而不是"城域网"。</div>
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:130px">按服务方式</th><th>特点</th><th style="width:32%">典型场景</th></tr>
@@ -326,10 +301,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>B/S 模式</b></td><td>浏览器—服务器，<b>不用装客户端</b>，开浏览器即可</td><td>网银、教务系统、网页游戏</td></tr>
   </table>
 
-  <div class="mem"><b>四个阶段一句话各记一个关键词：</b><br>
-  <b>面向终端</b> → <b>分组交换网为中心</b>（阿帕网＝因特网前身）→ <b>体系结构标准化</b>（OSI 参考模型）→ <b>网络互联为核心</b>（Internet）。<br>
-  考试只提前四代：<b>第一代面向终端 → 第二代分组交换 → 第三代体系结构标准化 → 第四代 Internet 为核心</b>；"下一代网络"不是必答项。</div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>覆盖范围是“大小”，拓扑是“怎么连”，接着看五种拓扑。</div>
+</section>
 
 <section class="mod" id="s3">
   <div class="mod-h">
@@ -340,6 +313,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core"><b>星型</b>（中心节点故障全网瘫痪）、<b>总线型</b>（共享总线，易冲突）、<b>环型</b>（首尾相连成环）、<b>树型</b>（分层）、<b>网状</b>（可靠性最高、成本高）。</p>
 
   <div class="flow">① 星型            ② 总线型            ③ 环型
     ○                ○─○─○─○             ○──○
@@ -362,13 +337,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>网状</b></td><td>节点间<b>多路径互连</b>，可绕道</td><td><b>可靠性最高</b>（有冗余路径）；结构复杂、成本高</td></tr>
   </table>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 简答 57（5 分）</b>　简述计算机网络的拓扑结构（至少列出四种）。<br>
-  <span class="no"><b>参考答案（写全五种）：</b>常见的网络拓扑结构有五种：①<b>星型</b>，所有节点连接到一个中心节点，结构简单但中心节点故障会导致全网瘫痪；②<b>总线型</b>，所有节点共享一条传输总线，布线简单但易发生冲突；③<b>环型</b>，节点首尾相连成环，传输顺序确定但单点故障影响较大；④<b>树型</b>，是分级的星型结构，层次清晰便于管理；⑤<b>网状</b>，节点间有多条路径互连，可靠性最高但结构复杂。<br>
-  <b>答法：</b>5 分题列 5 条，<b>每条"名称 + 一句结构 + 一句优缺点"</b>，正好 5 分。</span></div>
-
-  <div class="mem"><b>三个"最"要记牢：</b>可靠性<b>最高</b>＝<b>网状</b>；结构<b>最简单</b>＝<b>星型</b>；成本<b>最低/最省线</b>＝<b>总线型</b>。</div>
-
-  <div class="tip"><b>拓扑判定补充（随堂检测常考）：</b>① 基本拓扑只有星型、总线型、环型、树型、网状五种，<b>没有"主从型"</b>；② <b>总线型</b>：数据可被总线上所有节点接收，增删设备方便；③ <b>环型</b>：节点只与相邻两个节点连接，传输路径固定、耗时稳定，增删设备复杂；④ <b>树型</b>：星型的延伸，<b>根节点故障则全网瘫痪</b>；⑤ <b>网状</b>：节点两两连接，<b>单个节点故障不影响全网</b>，成本高，主要用于广域网。</div>
+  <div class="sec-next"><b>往下走：</b>不管什么拓扑，通信都要遵守同一套分层规则，即体系结构。</div>
 </section>
 
 <section class="mod" id="s4">
@@ -380,6 +349,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core">OSI 七层自下而上：<b>物理层、数据链路层、网络层、传输层、会话层、表示层、应用层</b>；TCP/IP 四层：<b>网络接口层、网际层、传输层、应用层</b>；协议三要素语法、语义、时序。</p>
 
   <table>
     <tr><th style="width:44px">层</th><th style="width:150px">OSI 七层（理论模型）</th><th style="width:170px">TCP/IP 四层（实际标准）</th><th>这一层管什么</th></tr>
@@ -400,15 +371,13 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>网络接口层</b></td><td>物理层 + 数据链路层</td><td>接收物理帧、传输数据报（本身不规定具体协议）</td></tr>
   </table>
 
-  <div class="mem"><b>TCP/IP 的地位与分层：</b>是 Internet 的<b>国际标准（工业标准）</b>，计算机只要能接入 Internet 就必须遵循；整个协议族包含 <b>100 多个协议</b>，以其中的 TCP 和 IP 命名。<br>
-  <b>OSI 各层关键词：</b>物理层传<b>比特流</b>；数据链路层<b>检错重发</b>；网络层<b>路由选择</b>；传输层<b>报文传输</b>；会话层<b>协调进程交互</b>；表示层<b>加密压缩</b>；应用层<b>语义匹配</b>。</div>
+  
 
-  <div class="qz"><span class="lb">真题</span><b>2024 · 判断</b>　TCP/IP 协议族就是 TCP 和 IP 两个协议。<br>
-  <span class="no">→ <b>错</b>。<b>TCP/IP 是一个"协议族/协议栈"</b>，除 TCP 与 IP 外还包含 <b>UDP、HTTP、FTP、SMTP、DNS、ARP、ICMP</b> 等大量协议。<b>"族"字本身就说明它是一群协议。</b></span></div>
+  
 
-  <div class="okbox"><b>三个层次常识：</b>①OSI 是<b>理论/参考模型</b>（七层），TCP/IP 是<b>事实标准</b>（四层）；②分层的好处是"<b>各层独立、对等通信</b>"，改一层不影响其他层；③<b>数据在发送时逐层封装（加头），接收时逐层解封装（去头）</b>。</div>
+  
 
-  <div class="mem"><b>七层顺序记忆：</b>从下往上——<b>物、数、网、传、会、表、应</b>。取谐音："<b>物数网传会表应</b>"。倒过来背也可以："应用—表示—会话—传输—网络—链路—物理"。</div>
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:120px">协议三要素</th><th>含义</th></tr>
@@ -417,8 +386,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>时序（又称规则）</b></td><td>规定<b>何时说</b>：事件的执行<b>顺序</b>与速度匹配</td></tr>
   </table>
 
-  <div class="tip"><b>什么叫网络协议：</b>通信双方<b>共同遵守的规则</b>——相当于两个国家的人交流前先约定说同一种语言。<b>没有协议，只是"连着的机器"，不是网络。</b></div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>每一层都由对应的网络设备在负责。</div>
+</section>
 
 <section class="mod" id="s5">
   <div class="mod-h">
@@ -429,6 +398,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core"><b>网卡</b>（MAC 地址，12 位十六进制）在物理层+链路层；<b>中继器/集线器</b>在物理层；<b>交换机</b>在链路层按 MAC 转发；<b>路由器</b>在网络层按 IP 选路；网关在高层互连。</p>
 
   <table>
     <tr><th style="width:130px">设备</th><th style="width:130px">工作层次</th><th>作用</th></tr>
@@ -444,21 +415,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>防火墙</td><td>网络层/应用层</td><td>按规则过滤进出流量（下一课细讲）</td></tr>
   </table>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 单选 15（2 分）</b>　实现不同网络之间互联、并根据 IP 地址选择路径的设备是（　）<br>
-  A. 集线器　B. 交换机　C. <b>路由器</b>　D. 中继器<br>
-  <span class="no">答案：<b>C</b>。<br>
-  <b>三个关键词锁定路由器：</b>"<b>不同网络之间</b>"、"<b>IP 地址</b>"、"<b>选择路径</b>"。<br>
-  对照：集线器（物理层，只放大信号）、交换机（链路层，按 MAC 转发）、中继器（物理层，延长距离）——<b>它们都不能连接"不同网络"</b>。</span></div>
-
-  <div class="mem"><b>一句分层口诀：</b><b>集线器在物理层、交换机在链路层、路由器在网络层</b>——"<b>越聪明的设备在越上层</b>"。交换机看 MAC，路由器看 IP。</div>
-
-  <div class="mem"><b>三个细节常被拿来当干扰项：</b><br>
-  ① <b>集线器＝多端口的中继器</b>，两者都在<b>物理层</b>，只搬比特流、<b>不认地址</b>；<br>
-  ② 中继器只用于<b>相同类型的网络</b>，功能是<b>放大整形、延长距离</b>，不改协议、不改网络性质；<br>
-  ③ 网卡（网络适配器）是计算机接入网络的<b>接口设备</b>，有全球唯一的 <b>48 位（12 位十六进制）MAC 地址</b>，用 <b>ipconfig /all</b> 可查看。</div>
-
-  <div class="mem"><b>网关与默认网关：</b>计算机自己找不到出口时，会把数据交给<b>默认网关</b>转发；同一局域网内主机的默认网关，就是所连<b>路由器对应接口的 IP 地址</b>。</div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>设备之间还要靠传输介质连接，最后看介质与带宽。</div>
+</section>
 
 <section class="mod" id="s6">
   <div class="mod-h">
@@ -470,6 +428,8 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
+  <p class="sec-core"><b>双绞线</b>最常用，单段约 100 米；同轴电缆多用于有线电视；光纤速度快、抗干扰、损耗小；还有无线。带宽是最高速率，注意 <b>bps 与 B/s 差 8 倍</b>。</p>
+
   <table>
     <tr><th style="width:120px">介质</th><th>特点</th></tr>
     <tr><td><b>双绞线</b></td><td>最常用（网线），<b>有效距离约 100 米</b>；分屏蔽/非屏蔽；超五类、六类支持千兆；<b>多用于局域网组网</b></td></tr>
@@ -478,12 +438,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>无线</td><td>无线电频率通信、红外通信、微波通信、激光通信；Wi-Fi、蓝牙、蜂窝（4G/5G）；灵活但受干扰、安全性较弱</td></tr>
   </table>
 
-  <div class="mem"><b>带宽与下载速度的换算（每年都可能考）：</b><br>
-  <b>带宽单位是 bps（比特/秒）</b>，<b>下载速度单位常是 B/s（字节/秒）</b>，<b>1 B = 8 bit</b>。<br>
-  所以<b>100 Mbps 的宽带，理论最高下载速度 ≈ 100 ÷ 8 = 12.5 MB/s</b>。<br>
-  <b>看到"100M 宽带下载 100MB/s"——一定是错的。</b></div>
+  
 
-  <div class="okbox"><b>MAC 地址 vs IP 地址：</b><b>MAC</b> 是网卡的<b>物理地址</b>（出厂固定，48 位），用于<b>同一局域网内</b>寻址；<b>IP</b> 是<b>逻辑地址</b>（可配置、可变化），用于<b>跨网络</b>寻址。<b>交换机认 MAC，路由器认 IP。</b></div>
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:120px">指标</th><th>含义</th><th style="width:26%">单位</th></tr>
@@ -492,11 +449,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>吞吐量</b></td><td>单位时间内通过某个网络（或信道）的<b>实际</b>数据量</td><td>bps、B/s 等</td></tr>
   </table>
 
-  <div class="mem"><b>两个例子记住换算：</b><br>
-  100 Mbps 宽带 ≈ 100 ÷ 8 = <b>12.5 MB/s</b>；<b>8 Mbps ≈ 1 MB/s</b>。<br>
-  题干说"速率"是<b>实际速度</b>，说"带宽"是<b>最高速度</b>，说"吞吐量"是单位时间内<b>实际通过</b>的数据量；<b>三者单位都是 bps（或 B/s），注意 b 与 B 的 8 倍关系</b>。<br>
-  <b>速率单位换算：</b>K、M、G 之间是 <b>1000 倍</b>（1 kbps = 1000 bps、1 Mbps = 1000 kbps、1 Gbps = 1000 Mbps）；<b>B/s（字节/秒）与 bit/s（比特/秒）之间是 8 倍</b>。<br>
-  <b>三者关系：</b>速率是这时刻实际传输快慢，带宽是链路能支持的<b>最高</b>速率，吞吐量是单位时间内<b>实际通过</b>的数据量，三者含义不同。</div>
+  
   </section>
 
 <section class="mod" id="s7">
@@ -641,29 +594,5 @@ body.slim section.mod[data-tier="low"]{display:none}
 </footer>
 
 </main>
-<script>
-(function(){
-  var body=document.body;
-  function setFlow(on){
-    body.classList.toggle('flowmode',!!on);
-    var b=document.getElementById('modeBtn');
-    if(b) b.textContent = on ? '展开完整讲义（含表格/真题/自测）' : '回到主线速学';
-  }
-  window.__tyzSetFlow=setFlow;
-  window.__tyzToggleFlow=function(){
-    var on=!body.classList.contains('flowmode');
-    setFlow(on);
-    if(on){ try{ window.scrollTo(0,0); }catch(e){} }
-  };
-  window.__tyzShowDetail=function(id){
-    setFlow(false);
-    var el=document.getElementById(id);
-    if(el){ try{ el.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){ el.scrollIntoView(); } }
-  };
-  window.__tyzReveal=function(){ setFlow(false); };
-  var startFlow = !(location.hash && /^#s\d/.test(location.hash));
-  setFlow(startFlow);
-})();
-</script>
 </body>
 </html>

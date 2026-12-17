@@ -103,23 +103,10 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
-.modebar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:18px 0 0;padding:9px 14px;background:#fff;border:1px solid #efe5e1;border-radius:12px;font-size:12.8px;color:#3b4b59}
-.modebar-t{flex:1 1 220px;min-width:180px}.modebar button{font:inherit;font-weight:700;color:#0b5a75;background:#e9f2f6;border:1px solid #bfdbe6;border-radius:999px;padding:4px 13px;cursor:pointer}
-.flowstudy{margin-top:16px;padding:20px 22px 22px}
-.flowstudy .fs-top{margin-bottom:14px}.flowstudy .fs-k{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:1px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 8px;margin-bottom:7px}
-.flowstudy .fs-top h2{font-family:"Noto Serif SC","Songti SC",serif;font-size:19px;margin:3px 0 0;line-height:1.45}
-.fs-list{display:grid;gap:0}.fs-step{display:flex;gap:13px;position:relative;padding:0 0 17px}
-.fs-step:not(:last-child)::before{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:#d9e8ee}
-.fs-no{flex:0 0 32px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#0e6b8a;color:#fff;font-weight:700;font-size:14px;z-index:1}
-.fs-main{flex:1 1 auto;min-width:0;background:#fbfdfe;border:1px solid #dbeaf0;border-radius:12px;padding:11px 14px 11px}
-.fs-main h3{font-family:"Noto Serif SC","Songti SC",serif;font-size:16.5px;margin:0 0 5px;line-height:1.45;color:#15212c}
-.fs-main p{margin:0;font-size:14px;line-height:1.78;color:#2a3743}.fs-main b{color:#0b5a75}
-.fs-rel{margin-top:7px;font-size:12.8px;line-height:1.65;color:#8a5a00;background:#fbf3dd;border-radius:7px;padding:5px 9px}
-.fs-btn{margin-top:8px;font:inherit;font-size:12px;font-weight:700;color:#0b5a75;background:#fff;border:1px solid #bfdbe6;border-radius:999px;padding:2px 10px;cursor:pointer}
-.fs-btn:hover{background:#e9f2f6}.fs-end{margin-top:2px;font-size:12.8px;color:#3b4b59;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-body:not(.flowmode) .flowstudy{display:none!important}
-body.flowmode .toc,body.flowmode .mainline,body.flowmode main.wrap > section.mod:not(.flowstudy){display:none!important}
-@media(max-width:640px){.flowstudy{padding:16px 13px 17px}.fs-main{padding:10px 11px}.flowstudy .fs-top h2{font-size:17px}}
+.sec-core{margin:0 0 13px;padding:10px 14px;font-size:14.6px;line-height:1.85;color:#20303d;background:#f7fbfc;border-left:4px solid #0e6b8a;border-radius:0 9px 9px 0}
+.sec-core b{color:#0b5a75}
+.sec-next{margin-top:14px;padding-top:9px;border-top:1px dashed #e3d7d2;font-size:12.9px;line-height:1.7;color:#8a5a00}
+.sec-next b{color:#8a5a00}
 
 </style>
 <style id="design-refresh-20261123-lessons">
@@ -233,16 +220,6 @@ body.slim section.mod[data-tier="low"]{display:none}
 </nav>
 
 <main class="wrap">
-<div class="modebar"><span class="modebar-t">默认只显示主线：先按链条理解；要查表格、真题、必背和自测再展开完整讲义。</span><button type="button" id="modeBtn" onclick="__tyzToggleFlow()">展开完整讲义（含表格/真题/自测）</button></div>
-<section class="mod flowstudy" id="flowstudy">
-<div class="fs-top"><span class="fs-k">主线速学</span><h2>按这条链学：每一步都在回答上一步留下的问题</h2></div>
-<div class="fs-list">
-<article class="fs-step"><div class="fs-no">1</div><div class="fs-main"><h3>五种视图：不同任务用不同视图</h3><p><b>普通视图</b>（默认，编辑主要视图）、幻灯片浏览视图（缩略图排序/复制删除/设切换）、备注页视图（写讲稿）、阅读视图（窗口浏览）、幻灯片放映视图（全屏演示）。</p><div class="fs-rel">↳ 关联：做幻灯片前，先懂母版和主题，统一全篇风格。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s1')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">2</div><div class="fs-main"><h3>母版、主题与背景：一次改全篇</h3><p><b>母版</b>是全篇的“模板底稿”，修改母版上的字体、占位符、背景、Logo，所有幻灯片跟着变；分幻灯片母版、讲义母版、备注母版；主题统一配色、字体和效果。</p><div class="fs-rel">↳ 关联：内容排好后，用动画和切换让演示更顺。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s2')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">3</div><div class="fs-main"><h3>动画 vs 切换：对象和整页别混</h3><p><b>动画</b>作用于幻灯片里的某个对象，分进入、强调、退出、动作路径；<b>切换</b>作用于整张幻灯片（页与页之间）；设置位置也不同。</p><div class="fs-rel">↳ 关联：动画设置好后，按不同场合选择放映方式。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s3')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">4</div><div class="fs-main"><h3>放映：F5 从头，Shift+F5 当前页</h3><p><b>演讲者放映</b>全屏最常用，可看备注、控制翻页；<b>观众自行浏览</b>在窗口内；<b>展台浏览</b>自动循环、观众不能手动翻页；Esc 退出放映。</p><div class="fs-rel">↳ 关联：放完还要打包带走，或者打印成讲义。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s4')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">5</div><div class="fs-main"><h3>打包、保护与打印</h3><p><b>打包</b>把演示文稿连同音频视频、字体甚至播放器一起打包，没装 PowerPoint 也能放；可导出 PDF/图片/视频；可加密保护；打印可打幻灯片、讲义（如每页 9 张）、备注页。</p><div class="fs-rel">↳ 到这里，这一课的主线就串起来了；下面用练习检验。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s5')">看这一节详细讲解 →</button></div></article>
-</div><div class="fs-end"><button type="button" class="fs-btn" onclick="__tyzSetFlow(false)">展开完整讲义</button><span>需要查表、真题、易错清单、必背和自测时再展开。</span></div></section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -254,6 +231,8 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
+  <p class="sec-core"><b>普通视图</b>（默认，编辑主要视图）、幻灯片浏览视图（缩略图排序/复制删除/设切换）、备注页视图（写讲稿）、阅读视图（窗口浏览）、幻灯片放映视图（全屏演示）。</p>
+
   <table>
     <tr><th style="width:150px">视图</th><th>用途</th></tr>
     <tr><td><b>普通视图</b></td><td><b>默认视图</b>。左侧是幻灯片缩略图列表，右侧是当前页编辑区，下方是备注区——<b>编辑幻灯片的主要视图</b></td></tr>
@@ -263,11 +242,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>幻灯片放映视图</b></td><td><b>全屏放映</b>，按实际效果呈现</td></tr>
   </table>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 填空 52（3 分）</b>　PowerPoint 的默认视图是 ______，它包含幻灯片缩略图窗格、编辑区和备注窗格。<br>
-  <span class="no">答案：<b>普通视图</b>。<br>
-  注意区分：<b>"幻灯片浏览视图"是缩略图排成一片</b>（没有编辑区和备注区），<b>"普通视图"才是三栏结构</b>。题目只要提到"包含备注窗格"，答案就是普通视图。</span></div>
+  
 
-  <div class="okbox"><b>用途对照记：</b>要<b>改内容</b>→普通视图；要<b>调顺序</b>→浏览视图；要<b>写讲稿</b>→备注页视图；要<b>看效果</b>→放映视图。</div>
+  
 
   <div class="flow">五种视图的"能不能编辑"（判断题就考这一列）
 普通视图      可编辑单页内容        ← 默认视图，三栏结构
@@ -288,19 +265,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>其他</td><td>可导出 <b>PDF、图片、视频</b></td></tr>
   </table>
 
-  <div class="warnbox"><b>两个"新建"千万别混：</b><b>Ctrl + N</b> 新建一个<b>演示文稿（文件）</b>；<b>Ctrl + M</b>（或回车）新建一张<b>幻灯片（页）</b>。题目问"新建幻灯片的快捷键"，答 <b>Ctrl+M</b>，答 Ctrl+N 就错。<br>移动幻灯片：选中缩略图后 <b>Ctrl+Shift+↑/↓</b>；连续多选按 <b>Shift</b>，不连续按 <b>Ctrl</b>；删除用 <b>Delete 或 Backspace</b>。</div>
-  
-<div class="tip tip-list"><b>补充知识点 · 视图与幻灯片操作</b><ul class="tipdots">
-      <li>PPT 共 6 种视图：普通视图（默认，唯一能编辑幻灯片内部对象）、幻灯片浏览视图（缩略图，可移动/复制/删除整张，交互幻灯片左下角有星标并显示播放时长）、备注页视图（上方幻灯片下方备注，可插图片表格）、阅读视图（仅标题栏、幻灯片区、状态栏，ESC 退出）、幻灯片放映视图（全屏播放）、模板视图（幻灯片模板/讲义模板/备注模板）。</li>
-      <li>新建幻灯片：开始→新建幻灯片，或 Ctrl+M / 回车（继承当前版式）</li>
-      <li>复制移动用拖动/Ctrl+C、X/V</li>
-      <li>删除可按 Delete</li>
-      <li>隐藏幻灯片：编辑时可见，放映时跳过，编号带斜杠方框</li>
-      <li><b>页面设置</b>（设计选项卡）可改幻灯片大小方向、编号起始值（可为 0）</li>
-      <li><b>节</b>可把相关幻灯片分组，方便批量设置（开始→节/右键新增节），大小方向不能按节单独设。</li>
-      <li><b>占位符</b>是新建版式后带虚线边框的框（填空常考），在模板视图中编辑（拖边框移动、8 个控制点调大小、Delete 删除）。文件扩展名：默认 .PPTX、97-2003 版 .PPT、模板 .POTX、放映 .PPSX、另存 PDF/WMV/图片。</li>
-    </ul></div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>做幻灯片前，先懂母版和主题，统一全篇风格。</div>
+</section>
 
 <section class="mod" id="s2">
   <div class="mod-h">
@@ -312,9 +278,9 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <div class="human"><span class="lb">母版一句话</span>
-  <b>母版 = 全篇幻灯片的"模板底稿"。</b>在母版上改一次（字体、字号、占位符位置、背景、Logo），<b>所有使用该母版的幻灯片都跟着变</b>。分三种：<b>幻灯片母版、讲义母版、备注母版</b>。
-  </div>
+  <p class="sec-core"><b>母版</b>是全篇的“模板底稿”，修改母版上的字体、占位符、背景、Logo，所有幻灯片跟着变；分幻灯片母版、讲义母版、备注母版；主题统一配色、字体和效果。</p>
+
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:150px">母版类型</th><th>管什么</th></tr>
@@ -323,18 +289,11 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>备注母版</td><td>管<b>备注页</b>打印时的格式</td></tr>
   </table>
 
-  <div class="qz"><span class="lb">2026 真题</span><b>单选 第 13 题（2 分）</b>　要统一设置幻灯片中<b>占位符</b>的字体与位置，应在（　）中操作<br>
-  A. 幻灯片浏览视图　B. <b>幻灯片母版</b>　C. 备注页视图　D. 幻灯片放映视图<br>
-  <span class="no">答案：<b>B</b>。<br>
-  <b>题干里的关键词是"占位符"和"统一"</b>：占位符只存在于母版/版式层面，改它一定在<b>幻灯片母版</b>；而"统一"说明要影响全篇，也只有母版能做到。<br>
-  <b>换个问法也成立：</b>"希望每页右上角都出现公司标志"→ 同样是幻灯片母版。</span></div>
+  
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 多选 40（3 分）</b>　关于 PowerPoint 母版，下列说法正确的是（　）<br>
-  <span class="no">答案：<b>ABD</b>。<br>
-  正确项通常覆盖：①<b>母版可统一设置所有幻灯片的格式</b>（字体、占位符、背景）；②<b>母版可设置占位符的位置与样式</b>；③<b>一个演示文稿可以使用多套母版</b>（不同章节用不同风格）。<br>
-  <b>错误项通常是：</b>"母版可以设置幻灯片之间的<b>切换效果</b>"——<b>切换不是母版的功能</b>，切换在"切换"选项卡里逐页或全部应用。<b>这条是本题唯一的排除点。</b></span></div>
+  
 
-  <div class="mem"><b>一句话分清三个"外观"概念：</b><b>主题</b>＝一整套配色+字体+效果（换主题全篇变样）；<b>背景</b>＝单页或全部幻灯片的底色/图片；<b>母版</b>＝排版规则（占位符位置、统一元素）。<b>要"换配色"用主题，要"换底色"用背景，要"改版式"用母版。</b></div>
+  
 
 <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid var(--c4)">幻灯片的增删移与对象插入（考纲“掌握”）</h3>
 <table style="margin-top:12px">
@@ -356,19 +315,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>音视频</td><td>插入 → 媒体；音频可设<b>跨幻灯片播放</b>做背景音乐、循环播放、淡入淡出；视频可设<b>标牌框架</b>（自定义封面画面）、全屏播放；两者都可裁剪</td></tr>
   </table>
 
-  <div class="tip"><b>三个"外观"概念的层级：</b><b>模板</b>是完整的场景解决方案（含母版＋主题＋示例内容）；<b>主题</b>只管配色字体效果；<b>母版/版式</b>管占位符位置与统一元素。占位符里的提示文字<b>放映时不会显示</b>。</div>
-  
-<div class="tip tip-list"><b>补充知识点 · 模板/主题/背景</b><ul class="tipdots">
-      <li>视图→模板视图：<b>幻灯片模板</b>含 1 个主版式和默认 <b>11 个从属版式</b>，改主版式影响所有从属版式，改单个从属版式不影响其他</li>
-      <li>母版中可统一设置标题/正文格式、背景、日期、页脚、页码、占位符</li>
-      <li><b>讲义模板</b>控制打印讲义的纸张方向与每页幻灯片张数</li>
-      <li><b>备注模板</b>控制备注页样式。</li>
-      <li><b>主题</b>包含主题颜色、主题字体、主题效果</li>
-      <li>右键主题缩略图可"应用于所选幻灯片"（同一 PPT 可同时用多个主题）</li>
-      <li>可保存当前主题供其他文件使用。<b>背景</b>支持纯色、渐变、图片或纹理、图案四种填充，默认只作用当前幻灯片，点"全部应用"才应用到全部</li>
-      <li>可重置背景。内置背景样式直接点会应用到全部幻灯片，右键可选"应用于所选幻灯片"。</li>
-    </ul></div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>内容排好后，用动画和切换让演示更顺。</div>
+</section>
 
 <section class="mod" id="s3">
   <div class="mod-h">
@@ -380,6 +328,8 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
+  <p class="sec-core"><b>动画</b>作用于幻灯片里的某个对象，分进入、强调、退出、动作路径；<b>切换</b>作用于整张幻灯片（页与页之间）；设置位置也不同。</p>
+
   <table>
     <tr><th style="width:130px">对比</th><th>动画（Animation）</th><th>切换（Transition）</th></tr>
     <tr><td><b>作用对象</b></td><td><b>幻灯片里的某个对象</b>（文字、图片、图表）</td><td><b>整张幻灯片</b>（页与页之间）</td></tr>
@@ -389,7 +339,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>能否套用到全部</td><td>可用"动画刷"复制</td><td>可"<b>应用到全部</b>"</td></tr>
   </table>
 
-  <div class="warnbox"><b>一句话判对错：</b>说"给<b>标题文字</b>设置飞入"→ 是<b>动画</b>；说"从第 1 页到第 2 页时出现推入效果"→ 是<b>切换</b>。<b>题干里出现"某张幻灯片进入时"就是切换，出现"某个对象出现时"就是动画。</b></div>
+  
 
   <div class="flow">动画的四种类型（按"生命阶段"记）
 进入   ：对象从无到有（飞入、淡出进入、擦除）
@@ -400,7 +350,7 @@ body.slim section.mod[data-tier="low"]{display:none}
 动画窗格可看：顺序、开始方式、持续时间、延迟
 调整顺序＝在窗格里上下拖动</div>
 
-  <div class="tip"><b>综合应用题写"设置动画"的步骤：</b>①选中对象；②"动画"选项卡选效果；③在动画窗格里设<b>开始方式、持续时间、延迟</b>；④需要多个对象依次出现时，把开始方式设为"<b>上一动画之后</b>"。<b>写这四句就够。</b></div>
+  
 
   <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid #0e6b8a">动画的四个工具与"触发器"</h3>
   <table>
@@ -417,26 +367,9 @@ body.slim section.mod[data-tier="low"]{display:none}
 <b>从上一项开始</b>      与上一个动画<b>同时</b>播
 <b>从上一项之后开始</b>  上一个动画<b>结束后</b>接着播
 设置过动画/切换的对象或页面，会显示<b>小星号标记</b></div>
-  
-<div class="tip tip-list"><b>补充知识点 · 动画/切换/超链接</b><ul class="tipdots">
-      <li>动画四类：进入、强调、退出、动作路径</li>
-      <li>一个对象默认只能设 1 个动画，要叠加多个点"<b>添加动画</b>"</li>
-      <li>动画窗格可设触发方式（单击/与上一动画同时/之后）、添加声音、调计时、前移/后移、删除</li>
-      <li><b>动画刷</b>单击复制一次、双击多次，ESC 退出</li>
-      <li>Delete/Backspace 删除动画。</li>
-      <li><b>切换</b>针对整张幻灯片</li>
-      <li>"换片方式"的"单击鼠标时"和"设置自动换片时间"是两个复选框可同时勾选</li>
-      <li>设置好一张可点"全部应用"</li>
-      <li>动画预览只预览元素动画，切换预览只预览切换效果。</li>
-      <li><b>超链接：</b>插入→链接→超链接</li>
-      <li>目标四类：现有文件或网页、本文档中的位置（幻灯片）、新建文档、电子邮件地址</li>
-      <li><b>最小跳转单位是整张幻灯片</b></li>
-      <li>给文字加超链接默认变<b>文字颜色并加下划线</b>，图片无变化</li>
-      <li>超链接和动作按钮只在<b>放映状态</b>可触发，鼠标悬停变<b>手型</b></li>
-      <li>设计→主题颜色可自定义超链接/已访问超链接颜色</li>
-      <li>动作按钮（插入→形状→动作按钮）可设单击或移过触发，动作为跳转、运行程序、运行宏、播放声音。</li>
-    </ul></div>
-  </section>
+
+  <div class="sec-next"><b>往下走：</b>动画设置好后，按不同场合选择放映方式。</div>
+</section>
 
 <section class="mod" id="s4">
   <div class="mod-h">
@@ -447,6 +380,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core"><b>演讲者放映</b>全屏最常用，可看备注、控制翻页；<b>观众自行浏览</b>在窗口内；<b>展台浏览</b>自动循环、观众不能手动翻页；Esc 退出放映。</p>
 
   <table>
     <tr><th style="width:150px">放映方式</th><th>特点</th></tr>
@@ -467,12 +402,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>自定义放映</td><td>从整套里挑一部分页，按指定顺序放映</td></tr>
   </table>
 
-  <div class="okbox"><b>动作按钮与超链接（2025 多选 41 全对）：</b>动作按钮可以实现<b>跳转到某一张幻灯片、跳转到某个文件/网址、返回上一页、结束放映、运行程序</b>——四个方向都算对。<b>别以为"按钮只能翻页"。</b></div>
-
-  <div class="tip"><b>补充三条放映细节：</b>①<b>在展台浏览</b>是全屏自动循环，观众不能翻页，<b>只能按 Esc 退出</b>；②<b>隐藏幻灯片</b>只是放映时跳过，<b>内容仍保留</b>在文件里，编辑时可见；③<b>自定义放映</b>按<b>勾选</b>挑页并排序，是简答题高频点。另可设"<b>放映时不加动画</b>"快速关掉全部动画，以及"<b>广播幻灯片</b>"生成网页链接供他人在线观看。</div>
-  
-<div class="tip"><b>放映补充：</b>排练计时（幻灯片放映→排练计时）和录制旁白（录制幻灯片演示→从头/当前开始）可记录每页时长与解说，不需要时在录制旁白中清除；<b>自定义放映</b>可挑选不连续幻灯片按新顺序播放（不改变原文稿）；三种放映类型：演讲者放映（默认，全屏）、观众自行浏览（窗口）、在展台浏览（全屏循环，ESC 终止）；放映范围可选全部、连续区间、自定义放映；换片可用鼠标、空格、回车、PageDown、→、↓，上一张用 PageUp、←、↑，ESC 结束；放映中右键可定位、切换画笔做标注。</div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>放完还要打包带走，或者打印成讲义。</div>
+</section>
 
 <section class="mod" id="s5">
   <div class="mod-h">
@@ -483,6 +414,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core"><b>打包</b>把演示文稿连同音频视频、字体甚至播放器一起打包，没装 PowerPoint 也能放；可导出 PDF/图片/视频；可加密保护；打印可打幻灯片、讲义（如每页 9 张）、备注页。</p>
 
   <table>
     <tr><th style="width:140px">功能</th><th>说明</th></tr>
@@ -495,11 +428,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>打印快捷键</td><td><b>Ctrl + P</b></td></tr>
   </table>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 填空 53（3 分）</b>　PowerPoint 打印讲义时，一页最多可以放置 ______ 张幻灯片。<br>
-  <span class="no">答案：<b>9 张</b>。<br>
-  <b>为什么是 9 不是 12？</b>讲义的版式是固定的几种（1、2、3、4、6、9 张/页），<b>9 是上限</b>。别按"3×4＝12"去推，讲义的版式不是随便排的。</span></div>
+  
 
-  <div class="mem"><b>打包 vs 导出，一句话分清：</b><b>打包</b>是为了"<b>在别的电脑上能放</b>"（带上媒体和播放器）；<b>导出</b>是为了"<b>变成别的格式</b>"（PDF、图片、视频）。题目说"拷到没装 PPT 的机器上播放"→ <b>打包</b>。</div>
+  
 
   <div class="flow">打包与共享的准确路径（都在"文件 → 保存并发送"下）
 <b>将演示文稿打包成 CD</b>   对方没装 PPT 也能放；<b>只支持 Windows，苹果系统不兼容</b>
@@ -514,14 +445,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>页面参数</td><td>可自定义幻灯片<b>大小与横纵方向</b></td></tr>
   </table>
   
-<div class="tip tip-list"><b>补充知识点 · 打包、保护、打印与音视频</b><ul class="tipdots">
-      <li><b>打包成 CD</b>（文件→保存并发送→将演示文稿打包成 CD）：把字体、媒体等一起打包，可在未安装 PowerPoint 的电脑上播放</li>
-      <li>共享支持保存到 Web、SharePoint、广播幻灯片、发布幻灯片、电子邮件发送。<b>保护：</b>标记为最终状态（自动只读）、用密码加密（打开密码）。</li>
-      <li><b>打印：</b>文件→打印，可打印整页幻灯片、备注页、大纲、讲义（每页 1/2/3/4/6/9 张）、逐份、彩色/灰度/纯黑白。<b>音频：</b>可插本地/剪贴画/录制音频，播放选项卡可加书签、拖动滑块剪裁、调音量，播放方式有自动/单击/跨幻灯片，可淡入淡出、循环、放映时隐藏</li>
-      <li><b>跨幻灯片播放会播完整原文件，不受剪裁影响</b>。<b>视频：</b>可插本地/联网/剪贴画视频，支持书签、剪裁、全屏播放、未播放时隐藏、循环，不能跨幻灯片播放。文本可通过"开始→段落组→转换为 SmartArt"</li>
-      <li>Word 大纲可导入生成幻灯片（开始→新建幻灯片→从大纲）</li>
-      <li>音频视频的编辑在"播放"选项卡。</li>
-    </ul></div>
+
   </section>
 
 <section class="mod" id="s7">
@@ -664,29 +588,5 @@ body.slim section.mod[data-tier="low"]{display:none}
 </footer>
 
 </main>
-<script>
-(function(){
-  var body=document.body;
-  function setFlow(on){
-    body.classList.toggle('flowmode',!!on);
-    var b=document.getElementById('modeBtn');
-    if(b) b.textContent = on ? '展开完整讲义（含表格/真题/自测）' : '回到主线速学';
-  }
-  window.__tyzSetFlow=setFlow;
-  window.__tyzToggleFlow=function(){
-    var on=!body.classList.contains('flowmode');
-    setFlow(on);
-    if(on){ try{ window.scrollTo(0,0); }catch(e){} }
-  };
-  window.__tyzShowDetail=function(id){
-    setFlow(false);
-    var el=document.getElementById(id);
-    if(el){ try{ el.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){ el.scrollIntoView(); } }
-  };
-  window.__tyzReveal=function(){ setFlow(false); };
-  var startFlow = !(location.hash && /^#s\d/.test(location.hash));
-  setFlow(startFlow);
-})();
-</script>
 </body>
 </html>

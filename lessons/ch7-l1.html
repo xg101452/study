@@ -103,23 +103,10 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
-.modebar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:18px 0 0;padding:9px 14px;background:#fff;border:1px solid #efe5e1;border-radius:12px;font-size:12.8px;color:#3b4b59}
-.modebar-t{flex:1 1 220px;min-width:180px}.modebar button{font:inherit;font-weight:700;color:#0b5a75;background:#e9f2f6;border:1px solid #bfdbe6;border-radius:999px;padding:4px 13px;cursor:pointer}
-.flowstudy{margin-top:16px;padding:20px 22px 22px}
-.flowstudy .fs-top{margin-bottom:14px}.flowstudy .fs-k{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:1px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 8px;margin-bottom:7px}
-.flowstudy .fs-top h2{font-family:"Noto Serif SC","Songti SC",serif;font-size:19px;margin:3px 0 0;line-height:1.45}
-.fs-list{display:grid;gap:0}.fs-step{display:flex;gap:13px;position:relative;padding:0 0 17px}
-.fs-step:not(:last-child)::before{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:#d9e8ee}
-.fs-no{flex:0 0 32px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#0e6b8a;color:#fff;font-weight:700;font-size:14px;z-index:1}
-.fs-main{flex:1 1 auto;min-width:0;background:#fbfdfe;border:1px solid #dbeaf0;border-radius:12px;padding:11px 14px 11px}
-.fs-main h3{font-family:"Noto Serif SC","Songti SC",serif;font-size:16.5px;margin:0 0 5px;line-height:1.45;color:#15212c}
-.fs-main p{margin:0;font-size:14px;line-height:1.78;color:#2a3743}.fs-main b{color:#0b5a75}
-.fs-rel{margin-top:7px;font-size:12.8px;line-height:1.65;color:#8a5a00;background:#fbf3dd;border-radius:7px;padding:5px 9px}
-.fs-btn{margin-top:8px;font:inherit;font-size:12px;font-weight:700;color:#0b5a75;background:#fff;border:1px solid #bfdbe6;border-radius:999px;padding:2px 10px;cursor:pointer}
-.fs-btn:hover{background:#e9f2f6}.fs-end{margin-top:2px;font-size:12.8px;color:#3b4b59;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-body:not(.flowmode) .flowstudy{display:none!important}
-body.flowmode .toc,body.flowmode .mainline,body.flowmode main.wrap > section.mod:not(.flowstudy){display:none!important}
-@media(max-width:640px){.flowstudy{padding:16px 13px 17px}.fs-main{padding:10px 11px}.flowstudy .fs-top h2{font-size:17px}}
+.sec-core{margin:0 0 13px;padding:10px 14px;font-size:14.6px;line-height:1.85;color:#20303d;background:#f7fbfc;border-left:4px solid #0e6b8a;border-radius:0 9px 9px 0}
+.sec-core b{color:#0b5a75}
+.sec-next{margin-top:14px;padding-top:9px;border-top:1px dashed #e3d7d2;font-size:12.9px;line-height:1.7;color:#8a5a00}
+.sec-next b{color:#8a5a00}
 
 </style>
 <style id="design-refresh-20261123-lessons">
@@ -235,18 +222,6 @@ body.slim section.mod[data-tier="low"]{display:none}
 </nav>
 
 <main class="wrap">
-<div class="modebar"><span class="modebar-t">默认只显示主线：先按链条理解；要查表格、真题、必背和自测再展开完整讲义。</span><button type="button" id="modeBtn" onclick="__tyzToggleFlow()">展开完整讲义（含表格/真题/自测）</button></div>
-<section class="mod flowstudy" id="flowstudy">
-<div class="fs-top"><span class="fs-k">主线速学</span><h2>按这条链学：每一步都在回答上一步留下的问题</h2></div>
-<div class="fs-list">
-<article class="fs-step"><div class="fs-no">1</div><div class="fs-main"><h3>云计算：把算力变成水电</h3><p>云计算通过网络<b>按需、按量</b>提供可计量计算资源；五个基本特征：按需自助、广泛网络接入、资源池化、弹性伸缩、可计量；四大核心特征：<b>分布式资源共享、跨地域超大规模、资源抽象（虚拟性）、高可靠性</b>；部署模式：公有云、私有云、混合云（社区云为补充）。</p><div class="fs-rel">↳ 关联：云到底卖什么？按层级分成三种服务模式。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s1')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">2</div><div class="fs-main"><h3>三种服务模式：IaaS→PaaS→SaaS</h3><p><b>IaaS</b> 给服务器、存储、网络等基础设施；<b>PaaS</b> 给开发运行环境；<b>SaaS</b> 给可直接使用的软件；从底到顶 <b>IaaS→PaaS→SaaS</b>，越往上用户管得越少。</p><div class="fs-rel">↳ 关联：云平台里每天产生海量数据，这就是大数据。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s2')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">3</div><div class="fs-main"><h3>大数据：5V 特征与数据类型</h3><p>5V＝<b>Volume 大量、Velocity 高速、Variety 多样、Value 价值密度低、Veracity 真实性</b>，Validity（有效性）不是；结构化约 5%，半结构化＋非结构化超过 90%（JSON/XML 属半结构化）；流程：采集→存储→分析挖掘→可视化应用；思维三转变：全体代替抽样、允许不精确、重相关轻因果。</p><div class="fs-rel">↳ 关联：要采集海量数据，靠的是把物品连上网的物联网。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s3')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">4</div><div class="fs-main"><h3>物联网：感知层→网络层→应用层</h3><p>物联网通过传感器、RFID、GPS 等把物品连入互联网，实现识别、定位、跟踪、监控和管理；本质是<b>物物相连的互联网</b>；三层从下到上：<b>感知层（采集）→网络层（传输）→应用层（处理服务）</b>；关键技术：RFID、传感、嵌入式、位置服务、IPv6（128 位）。</p><div class="fs-rel">↳ 关联：数据传上来之后，让系统“看懂、判断”靠人工智能。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s4')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">5</div><div class="fs-main"><h3>人工智能：概念、里程碑与三要素</h3><p>AI 是研究、开发能模拟、延伸和扩展人类智能的技术；里程碑：<b>1950 图灵测试、1956 达特茅斯会议（AI 诞生）、1997 深蓝、2016 AlphaGo、2022 ChatGPT</b>；三要素：<b>数据＋算法＋算力</b>；四能力：感知、学习、推理、交互。</p><div class="fs-rel">↳ 关联：除了 AI，新技术还包括区块链与虚拟现实。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s5')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">6</div><div class="fs-main"><h3>区块链与虚拟现实：记关键词</h3><p><b>区块链</b>起源于比特币，基础技术：哈希运算、数字签名、P2P 网络、共识算法、智能合约；特点：防篡改、可追溯、去信任。<b>VR</b> 三特征：沉浸性、交互性、想象性；AR 是把虚拟信息叠加到真实世界。</p><div class="fs-rel">↳ 关联：技术越强，越要守住伦理与法律底线。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s5b')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">7</div><div class="fs-main"><h3>新技术的伦理与法律</h3><p>不得利用 AI 造谣、诈骗、侵权；AI 生成内容要核实、标识；待解决问题分三层面：伦理、道德、法律；记住底线：不造谣不传谣、尊重隐私与知识产权。</p><div class="fs-rel">↳ 到这里，这一课的主线就串起来了；下面用练习检验。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s6')">看这一节详细讲解 →</button></div></article>
-</div><div class="fs-end"><button type="button" class="fs-btn" onclick="__tyzSetFlow(false)">展开完整讲义</button><span>需要查表、真题、易错清单、必背和自测时再展开。</span></div></section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -258,9 +233,9 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <div class="human"><span class="lb">定义（一句话）</span>
-  <b>云计算</b>是通过<b>网络按需、按量</b>提供<b>可计量</b>计算资源（算力、存储、软件）的服务模式，像用电一样用多少付多少，不用自己建机房。关键词：<b>动态易扩展、虚拟化、按需付费</b>。
-  </div>
+  <p class="sec-core">云计算通过网络<b>按需、按量</b>提供可计量计算资源；五个基本特征：按需自助、广泛网络接入、资源池化、弹性伸缩、可计量；四大核心特征：<b>分布式资源共享、跨地域超大规模、资源抽象（虚拟性）、高可靠性</b>；部署模式：公有云、私有云、混合云（社区云为补充）。</p>
+
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:140px">五个基本特征</th><th>含义</th></tr>
@@ -271,11 +246,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>可计量服务</b></td><td>使用量可计量、<b>按使用付费</b></td></tr>
   </table>
 
-  <div class="mem"><b>核心特征（四词）：</b><b>分布式资源共享、跨地域超大规模、资源抽象（虚拟性）、高可靠性</b>。<br>
-  <b>常见应用：</b>云存储（百度网盘）、云主机、云安全、云办公（腾讯文档多人协同）、个人云（手机云空间）；<b>阿里云企业邮箱、现成网站服务属于 SaaS</b>。</div>
+  
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 多选 38（3 分）</b>　关于云计算，下列说法正确的是（　）<br>
-  <span class="no">答案：<b>ABCD（四项均正确）</b>。常见正确项：<b>按需付费、资源池化、弹性伸缩、通过网络提供服务</b>；四川卷这道题四项全对，别硬找错项。</span></div>
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:140px">部署模式</th><th>说明</th></tr>
@@ -284,7 +257,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>混合云</b></td><td><b>公有云＋私有云</b>组合，敏感数据放私有、弹性业务放公有</td></tr>
     <tr><td><b>社区云</b><br>（行业云）</td><td>面向<b>两个及以上特定组织</b>（如某市所有医院）提供服务；考纲主记前三种，多选出现社区云一般也算对</td></tr>
   </table>
-  </section>
+
+  <div class="sec-next"><b>往下走：</b>云到底卖什么？按层级分成三种服务模式。</div>
+</section>
 
 <section class="mod" id="s2">
   <div class="mod-h">
@@ -296,6 +271,8 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
+  <p class="sec-core"><b>IaaS</b> 给服务器、存储、网络等基础设施；<b>PaaS</b> 给开发运行环境；<b>SaaS</b> 给可直接使用的软件；从底到顶 <b>IaaS→PaaS→SaaS</b>，越往上用户管得越少。</p>
+
   <table>
     <tr><th style="width:100px">模式</th><th style="width:170px">全称与含义</th><th>用户拿到什么</th><th style="width:28%">例子</th></tr>
     <tr><td><b>IaaS</b></td><td>基础设施即服务</td><td><b>服务器、存储、网络等"硬件资源"</b>（相当于租一块地和建材）</td><td>阿里云 ECS 云主机、云磁盘</td></tr>
@@ -303,10 +280,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>SaaS</b></td><td>软件即服务</td><td><b>直接可用的软件</b>，打开浏览器就能用，<b>不用装、不用维护</b></td><td>在线文档、企业邮箱、在线 CRM</td></tr>
   </table>
 
-  <div class="mem"><b>一句话分辨：</b><b>IaaS 给"地皮"、PaaS 给"装修好的毛坯房+工具"、SaaS 给"拎包入住"。</b><br>
-  用户视角：<b>自己装系统 → IaaS；自己写代码部署 → PaaS；只管用功能 → SaaS。</b></div>
-
-  <div class="warnbox"><b>易错点：</b>三个模式<b>没有高低级之分</b>，只是服务层次不同；层级从底到顶 <b>IaaS → PaaS → SaaS</b>，越往上用户管得越少、越省事。</div>
+  <div class="sec-next"><b>往下走：</b>云平台里每天产生海量数据，这就是大数据。</div>
 </section>
 
 <section class="mod" id="s3">
@@ -319,9 +293,9 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <div class="human"><span class="lb">定义</span>
-  <b>大数据</b>是指<b>规模巨大、类型多样、产生速度快</b>，<b>无法在可接受时间内用常规软件工具</b>进行采集、存储、管理和分析的数据集合；数据量级从 <b>TB 到 PB、EB、ZB</b>。
-  </div>
+  <p class="sec-core">5V＝<b>Volume 大量、Velocity 高速、Variety 多样、Value 价值密度低、Veracity 真实性</b>，Validity（有效性）不是；结构化约 5%，半结构化＋非结构化超过 90%（JSON/XML 属半结构化）；流程：采集→存储→分析挖掘→可视化应用；思维三转变：全体代替抽样、允许不精确、重相关轻因果。</p>
+
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:150px">特征（5V）</th><th>含义</th></tr>
@@ -332,10 +306,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>Veracity</b> 真实性</td><td>数据质量与可信度</td></tr>
   </table>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 单选 8（2 分）</b>　下列不属于大数据特征的是（　）<br>
-  A. Volume　B. Velocity　C. <b>Validity</b>　D. Variety<br>
-  <span class="no">答案：<b>C</b>。<b>5V＝Volume、Velocity、Variety、Value、Veracity</b>；<b>Validity（有效性）不在其中</b>，要按英文原词背。<br>
-  <b>2024 · 判断：</b>大数据的价值密度低，但整体价值高 → <b>正确</b>。</span></div>
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:130px">按结构分类</th><th>特征</th><th style="width:30%">例子</th></tr>
@@ -344,13 +315,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>非结构化数据</b></td><td>无固定结构、无法直接用二维表表示</td><td><b>文本、语音、图片、视频、日志</b>（占比最高）</td></tr>
   </table>
 
-  <div class="mem"><b>处理流程四步：</b><b>数据采集 → 数据存储 → 数据分析挖掘 → 数据可视化与应用</b>。<br>
-  <b>结构占比：</b>结构化约 <b>5%</b>，半结构化＋非结构化<b>超过 90%</b>。<br>
-  <b>大数据思维三个转变：</b>① <b>全体代替抽样</b>（全量样本）；② <b>允许不精确</b>（容错兼容）；③ <b>重相关、轻因果</b>（关联分析）。<br>
-  <b>发展驱动：</b>存储容量提升、CPU 处理能力增强、网络带宽扩容、数据生成方式变革。</div>
-
-  <div class="tip"><b>安全与防护：</b>风险＝数据泄露与滥用、隐私追踪、数据篡改伪造、集中存放的供应链风险；防护＝分类分级、<b>脱敏与加密</b>、最小必要采集、访问控制、备份恢复、安全审计日志；法规＝《网络安全法》《数据安全法》《个人信息保护法》。</div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>要采集海量数据，靠的是把物品连上网的物联网。</div>
+</section>
 
 <section class="mod" id="s4">
   <div class="mod-h">
@@ -362,9 +328,9 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <div class="human"><span class="lb">定义</span>
-  <b>物联网（IoT）</b>是通过<b>射频识别（RFID）、传感器、全球定位系统</b>等信息传感设备，<b>把物品与互联网连接起来</b>，进行信息交换与通信，实现对物品<b>智能化识别、定位、跟踪、监控和管理</b>的网络。本质是<b>物物相连的互联网</b>，是互联网的<b>延伸与扩展</b>，不是独立的新网络，也不是互联网的另一种叫法。
-  </div>
+  <p class="sec-core">物联网通过传感器、RFID、GPS 等把物品连入互联网，实现识别、定位、跟踪、监控和管理；本质是<b>物物相连的互联网</b>；三层从下到上：<b>感知层（采集）→网络层（传输）→应用层（处理服务）</b>；关键技术：RFID、传感、嵌入式、位置服务、IPv6（128 位）。</p>
+
+  
 
   <div class="flow">物联网三层（从下往上）
 ┌─────────────────────────────┐
@@ -375,8 +341,7 @@ body.slim section.mod[data-tier="low"]{display:none}
 │  感知层  → 传感器、RFID、摄像头、GPS（采集数据）    │
 └─────────────────────────────┘</div>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 填空 48（3 分）</b>　物联网体系结构从下往上依次为 ______、网络层、应用层。<br>
-  <span class="no">答案：<b>感知层</b>。<b>记法：</b>最下面"感知"（采集），中间"网络"（传输），最上面"应用"（使用），顺序不能颠倒。</span></div>
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:150px">关键技术</th><th>作用 / 考点</th></tr>
@@ -387,12 +352,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>IPv6</b></td><td>IPv4 只有 <b>32 位</b>不够用，IPv6 是 <b>128 位</b>，地址数是 IPv4 的 <b>2<sup>96</sup></b> 倍</td></tr>
   </table>
 
-  <div class="mem"><b>三层一句话：</b>感知层＝<b>全面感知</b>（采集）、网络层＝<b>可靠传递</b>（传输）、应用层＝<b>智能处理</b>（用数据）。<br>
-  <b>四者关系：</b>物联网解决"物与物"连接；互联网解决"人与人/人与信息"连接；大数据是数据"加工厂"；AI 是让数据"变聪明"的大脑——<b>互相支撑，不是替代关系</b>。<br>
-  <b>发展趋势：</b>智能化、规模化、协同化。<b>AIoT</b>＝物联网（IoT）＋人工智能（AI）。</div>
-
-  <div class="okbox"><b>典型应用：</b>智能家居、智慧城市、车联网与自动驾驶、工业互联网、智能农业、智慧医疗、智能物流，以及敌情侦查、情报搜集等特殊领域。</div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>数据传上来之后，让系统“看懂、判断”靠人工智能。</div>
+</section>
 
 <section class="mod" id="s5">
   <div class="mod-h">
@@ -404,9 +365,9 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <div class="human"><span class="lb">定义</span>
-  <b>人工智能（AI）</b>是研究、开发用于<b>模拟、延伸和扩展人的智能</b>的理论、方法、技术及应用系统的一门技术科学；包括<b>感知、学习、推理、决策、语言理解</b>等能力，实现的根本途径是<b>机器学习</b>。
-  </div>
+  <p class="sec-core">AI 是研究、开发能模拟、延伸和扩展人类智能的技术；里程碑：<b>1950 图灵测试、1956 达特茅斯会议（AI 诞生）、1997 深蓝、2016 AlphaGo、2022 ChatGPT</b>；三要素：<b>数据＋算法＋算力</b>；四能力：感知、学习、推理、交互。</p>
+
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:160px">年份 / 里程碑</th><th>要点</th></tr>
@@ -419,14 +380,11 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>近年大模型</td><td><b>ChatGPT、DeepSeek、通义千问、文心一言、豆包、混元</b>等大语言模型（LLM）</td></tr>
   </table>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 判断 30</b>　DeepSeek R1 是我国自主研发的大语言模型。<br>
-  <span class="no">→ <b>正确</b>。<b>DeepSeek（深度求索）是国产大模型</b>；看到"我国自主研发的大模型"一般判对。</span></div>
+  
 
-  <div class="mem"><b>三要素（三驾马车）：</b><b>数据（燃料）＋算法（引擎）＋算力（马力）</b>；<b>深度学习</b>是主流方法，需要大量标注数据与强大算力。<br>
-  <b>四大能力：</b><b>感知（获取数据）、学习（自主优化）、推理（逻辑分析）、交互（多模态交流）</b>。<br>
-  <b>待解决的三层面：</b>伦理（数据隐私、算法偏见、透明度与可解释性）、道德（统一的机器道德标准、自动驾驶责任边界）、法律（数据权益归属、AI 生成内容知识产权、事故责任主体）。</div>
+  
 
-  <div class="okbox"><b>典型应用：</b>机器人、模式识别系统（人脸 / 语音识别）、自然语言处理程序（机器翻译、ChatGPT）、智能检索系统；以及智能助理、图像处理、机器视觉、安全防护、自动驾驶、服务机器人。</div>
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:160px">AI 发展五阶段</th><th>时间</th></tr>
@@ -437,8 +395,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>崛起期</b></td><td>20 世纪 90 年代至今</td></tr>
   </table>
 
-  <div class="tip"><b>发展趋势：</b>由<b>专用智能</b>向<b>通用智能</b>升级，实现<b>人机混合智能</b>，与物联网等学科交叉渗透。<b>社会价值：</b>推动生产生活、承接重复工作；也可能替代部分岗位、带来安全与伦理风险。</div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>除了 AI，新技术还包括区块链与虚拟现实。</div>
+</section>
 
 <section class="mod" id="s5b">
   <div class="mod-h">
@@ -450,16 +408,16 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
+  <p class="sec-core"><b>区块链</b>起源于比特币，基础技术：哈希运算、数字签名、P2P 网络、共识算法、智能合约；特点：防篡改、可追溯、去信任。<b>VR</b> 三特征：沉浸性、交互性、想象性；AR 是把虚拟信息叠加到真实世界。</p>
+
   <table>
     <tr><th style="width:130px">技术</th><th>要点</th></tr>
     <tr><td><b>区块链</b></td><td>起源于 <b>比特币</b>；<b>基础技术</b>：<b>哈希运算、数字签名、P2P 网络、共识算法、智能合约</b>；<b>特性</b>：<b>透明可信、防篡改可追溯、“去信任”、系统高可靠</b></td></tr>
     <tr><td><b>虚拟现实（VR）</b></td><td>又称<b>虚拟灵境</b>或<b>人工环境</b>，是计算机生成的可交互的虚拟世界；<b>三个突出特征</b>：<b>沉浸性、交互性、想象性</b></td></tr>
   </table>
 
-  <div class="mem"><b>区块链五件套：</b>哈希运算、数字签名、P2P 网络、共识算法、智能合约。<b>VR 三性：</b>沉浸性、交互性、想象性。</div>
-
-  <div class="tip"><b>别混：</b><b>比特币</b>只是区块链的一个应用，区块链不等于比特币；<b>虚拟现实（VR）</b>看到的是计算机生成的虚拟世界，<b>增强现实（AR）</b>是把虚拟信息叠加到真实世界。</div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>技术越强，越要守住伦理与法律底线。</div>
+</section>
 
 <section class="mod" id="s6">
   <div class="mod-h">
@@ -471,9 +429,9 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
-  <div class="qz"><span class="lb">2026 真题</span><b>判断 第 29 题</b>　利用 AI 合成技术制作并传播不实新闻，属于违法违规行为。<br>
-  <span class="no">→ <b>正确</b>。<br>
-  <b>2026 专门设了这一道，说明"技术＋伦理法律"已成固定考点。</b>记住三条底线：<b>①不得用 AI 造谣、诈骗、侵权；②AI 生成内容要标识、要核实；③转发前先查来源。</b></span></div>
+  <p class="sec-core">不得利用 AI 造谣、诈骗、侵权；AI 生成内容要核实、标识；待解决问题分三层面：伦理、道德、法律；记住底线：不造谣不传谣、尊重隐私与知识产权。</p>
+
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:150px">风险</th><th>表现</th></tr>
@@ -484,9 +442,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>就业冲击</td><td>部分岗位被自动化替代</td></tr>
   </table>
 
-  <div class="okbox"><b>相关法规：</b>《<b>网络安全法</b>》《<b>数据安全法</b>》《<b>个人信息保护法</b>》，以及针对生成式 AI 的管理规定。<b>核心原则：合法、正当、必要；以人为本、可控可信。</b></div>
+  
 
-  <div class="mem"><b>一句话总结社会责任：</b><b>技术无罪，使用有界——不造谣、不侵权、不越权采集、不滥用生成内容。</b></div>
+  
 </section>
 
 <section class="mod" id="s7">
@@ -627,29 +585,5 @@ body.slim section.mod[data-tier="low"]{display:none}
 </footer>
 
 </main>
-<script>
-(function(){
-  var body=document.body;
-  function setFlow(on){
-    body.classList.toggle('flowmode',!!on);
-    var b=document.getElementById('modeBtn');
-    if(b) b.textContent = on ? '展开完整讲义（含表格/真题/自测）' : '回到主线速学';
-  }
-  window.__tyzSetFlow=setFlow;
-  window.__tyzToggleFlow=function(){
-    var on=!body.classList.contains('flowmode');
-    setFlow(on);
-    if(on){ try{ window.scrollTo(0,0); }catch(e){} }
-  };
-  window.__tyzShowDetail=function(id){
-    setFlow(false);
-    var el=document.getElementById(id);
-    if(el){ try{ el.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){ el.scrollIntoView(); } }
-  };
-  window.__tyzReveal=function(){ setFlow(false); };
-  var startFlow = !(location.hash && /^#s\d/.test(location.hash));
-  setFlow(startFlow);
-})();
-</script>
 </body>
 </html>

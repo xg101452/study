@@ -103,23 +103,10 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
-.modebar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:18px 0 0;padding:9px 14px;background:#fff;border:1px solid #efe5e1;border-radius:12px;font-size:12.8px;color:#3b4b59}
-.modebar-t{flex:1 1 220px;min-width:180px}.modebar button{font:inherit;font-weight:700;color:#0b5a75;background:#e9f2f6;border:1px solid #bfdbe6;border-radius:999px;padding:4px 13px;cursor:pointer}
-.flowstudy{margin-top:16px;padding:20px 22px 22px}
-.flowstudy .fs-top{margin-bottom:14px}.flowstudy .fs-k{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:1px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 8px;margin-bottom:7px}
-.flowstudy .fs-top h2{font-family:"Noto Serif SC","Songti SC",serif;font-size:19px;margin:3px 0 0;line-height:1.45}
-.fs-list{display:grid;gap:0}.fs-step{display:flex;gap:13px;position:relative;padding:0 0 17px}
-.fs-step:not(:last-child)::before{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:#d9e8ee}
-.fs-no{flex:0 0 32px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#0e6b8a;color:#fff;font-weight:700;font-size:14px;z-index:1}
-.fs-main{flex:1 1 auto;min-width:0;background:#fbfdfe;border:1px solid #dbeaf0;border-radius:12px;padding:11px 14px 11px}
-.fs-main h3{font-family:"Noto Serif SC","Songti SC",serif;font-size:16.5px;margin:0 0 5px;line-height:1.45;color:#15212c}
-.fs-main p{margin:0;font-size:14px;line-height:1.78;color:#2a3743}.fs-main b{color:#0b5a75}
-.fs-rel{margin-top:7px;font-size:12.8px;line-height:1.65;color:#8a5a00;background:#fbf3dd;border-radius:7px;padding:5px 9px}
-.fs-btn{margin-top:8px;font:inherit;font-size:12px;font-weight:700;color:#0b5a75;background:#fff;border:1px solid #bfdbe6;border-radius:999px;padding:2px 10px;cursor:pointer}
-.fs-btn:hover{background:#e9f2f6}.fs-end{margin-top:2px;font-size:12.8px;color:#3b4b59;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-body:not(.flowmode) .flowstudy{display:none!important}
-body.flowmode .toc,body.flowmode .mainline,body.flowmode main.wrap > section.mod:not(.flowstudy){display:none!important}
-@media(max-width:640px){.flowstudy{padding:16px 13px 17px}.fs-main{padding:10px 11px}.flowstudy .fs-top h2{font-size:17px}}
+.sec-core{margin:0 0 13px;padding:10px 14px;font-size:14.6px;line-height:1.85;color:#20303d;background:#f7fbfc;border-left:4px solid #0e6b8a;border-radius:0 9px 9px 0}
+.sec-core b{color:#0b5a75}
+.sec-next{margin-top:14px;padding-top:9px;border-top:1px dashed #e3d7d2;font-size:12.9px;line-height:1.7;color:#8a5a00}
+.sec-next b{color:#8a5a00}
 
 </style>
 <style id="design-refresh-20261123-lessons">
@@ -233,16 +220,6 @@ body.slim section.mod[data-tier="low"]{display:none}
 </nav>
 
 <main class="wrap">
-<div class="modebar"><span class="modebar-t">默认只显示主线：先按链条理解；要查表格、真题、必背和自测再展开完整讲义。</span><button type="button" id="modeBtn" onclick="__tyzToggleFlow()">展开完整讲义（含表格/真题/自测）</button></div>
-<section class="mod flowstudy" id="flowstudy">
-<div class="fs-top"><span class="fs-k">主线速学</span><h2>按这条链学：每一步都在回答上一步留下的问题</h2></div>
-<div class="fs-list">
-<article class="fs-step"><div class="fs-no">1</div><div class="fs-main"><h3>IP 地址：先看首字节判类</h3><p>IPv4 是 32 位地址，分成 4 段十进制（每段 0～255）；按首字节分 A/B/C/D/E 类；IPv6 是 128 位；子网掩码用来区分网络部分和主机部分。</p><div class="fs-rel">↳ 关联：一个网络里能放多少台主机，由主机位数和“去掉两个特殊地址”决定。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s2')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">2</div><div class="fs-main"><h3>C 类网络主机数：2ⁿ−2</h3><p>C 类默认掩码 255.255.255.0，前 24 位是网络号，主机位 8 位，所以可分配主机数＝<b>2⁸−2＝254</b>（去掉网络地址全 0 和广播地址全 1）；同网判断：IP 与掩码按位与，网络号相同即同网。</p><div class="fs-rel">↳ 关联：IP 是数字，给人看太难受，于是有了域名和 DNS。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s3')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">3</div><div class="fs-main"><h3>域名与 DNS：把名字翻译成 IP</h3><p>域名从右往左级别升高，顶级域如 com、edu、gov、cn；<b>一个 IP 可对应多个域名，一个域名只对应一个 IP</b>；URL＝协议://域名:端口/路径；DNS 把<b>域名解析成 IP</b>。</p><div class="fs-rel">↳ 关联：有了地址解析，接下来就是 Internet 上具体有哪些服务。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s4')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">4</div><div class="fs-main"><h3>Internet 主要服务：协议一一对上</h3><p><b>WWW</b> 用 HTTP（80）/HTTPS（443）；<b>电子邮件</b>发用 SMTP、收用 POP3/IMAP；<b>FTP</b> 传文件；<b>Telnet</b> 远程登录、SSH 更安全；ping 测试连通。</p><div class="fs-rel">↳ 关联：信息太多时，用信息检索把搜索变准。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s5')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">5</div><div class="fs-main"><h3>信息检索：五个符号的用法</h3><p>用<b>双引号</b>精确匹配、<b>减号</b>排除、<b>site:</b> 限定站点、<b>filetype:</b> 限定文件类型、<b>OR</b> 扩展同义词。</p><div class="fs-rel">↳ 到这里，这一课的主线就串起来了；下面用练习检验。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s6')">看这一节详细讲解 →</button></div></article>
-</div><div class="fs-end"><button type="button" class="fs-btn" onclick="__tyzSetFlow(false)">展开完整讲义</button><span>需要查表、真题、易错清单、必背和自测时再展开。</span></div></section>
 
 <section data-tier="low" class="mod" id="s1">
   <div class="mod-h">
@@ -254,6 +231,8 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
+  <p class="sec-core">Internet 起源于 <b>1969 年的 ARPANET</b>（最初 4 个节点）；<b>1983 年 TCP/IP</b> 成为正式协议；<b>1994 年我国正式接入</b>国际互联网。Internet 不是单一网络，而是<b>“网络的网络”</b>，用户通过 <b>ISP（互联网服务提供商）</b>接入；发展三阶段：ARPANET → 三级结构骨干网 → 多层次 ISP。我国四大主干网：<b>ChinaNet、CERNET、CSTNET、ChinaGBN</b>。</p>
+
   <table>
     <tr><th style="width:120px">节点</th><th>要点</th></tr>
     <tr><td><b>ARPANET</b></td><td><b>1969 年</b>美国国防部高级研究计划局建立，最初只有 <b>4 个节点</b>——Internet 的<b>前身</b></td></tr>
@@ -262,13 +241,11 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>中国接入</b></td><td><b>1994 年</b>我国正式接入国际互联网（此前 1987 年发出第一封电子邮件）</td></tr>
   </table>
 
-  <div class="mem"><b>三个"第一"别混：</b>1969 <b>ARPANET</b>（前身，4 节点）；1983 <b>TCP/IP</b> 成为标准；1994 中国<b>正式接入</b>。</div>
+  
 
-  <div class="okbox"><b>"Internet 是网络的网络"这句话常在判断里出现，是对的。</b>它由成千上万个局域网、城域网、广域网互联而成，没有一个"总开关"。</div>
+  
 
-  <div class="mem"><b>ISP 与 Internet 的三个阶段（填空题原话）：</b><br>
-  <b>ISP＝Internet Service Provider，互联网服务提供商</b>——电信、移动、联通就是 ISP，我们通过 ISP 才能接入 Internet。<br>
-  三阶段：① <b>ARPANET</b>（阿帕网，1969，因特网前身）→ ② <b>三级结构的骨干网</b>（主干网—地区网—校园/企业网）→ ③ <b>多层次 ISP 结构</b>（今天：骨干 ISP → 地区 ISP → 用户）。</div>
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:250px">我国四大主干网络</th><th style="width:110px">英文简称</th><th>说明</th></tr>
@@ -278,8 +255,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>国家公用经济信息通信网络（中国金桥网）</b></td><td><b>ChinaGBN</b></td><td>经济信息通信</td></tr>
   </table>
 
-  <div class="mem"><b>四大主干网考法：</b>把<b>中文名称与英文简称一一对应</b>——ChinaNet＝公用计算机互联网；CERNET＝中国教育和科研计算机网；CSTNET＝中国科技信息网；ChinaGBN＝国家公用经济信息通信网络（中国金桥网）。</div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>Internet 把全球网络连起来，前提是每台主机都有唯一地址——IP 地址。</div>
+</section>
 
 <section class="mod" id="s2">
   <div class="mod-h">
@@ -291,6 +268,8 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
+  <p class="sec-core">IPv4 是 32 位地址，分成 4 段十进制（每段 0～255）；按首字节分 A/B/C/D/E 类；IPv6 是 128 位；子网掩码用来区分网络部分和主机部分。</p>
+
   <div class="flow">IPv4 地址 = 32 位二进制，写成 4 段十进制（每段 0～255）
 例：192.168.1.100
      └┬─┘ └┬┘ └┬┘ └─┬─┘
@@ -299,8 +278,7 @@ body.slim section.mod[data-tier="low"]{display:none}
 每一段 8 位 → 2⁸ = 256 种取值（0～255）
 IPv6 = 128 位，写成 8 组十六进制，如 2001:0db8::1</div>
 
-  <div class="okbox"><b>IPv4 合法性判定三步：</b>① 必须是 <b>4 段</b>；② 每段数值都在 <b>0～255</b> 之间；③ 段间用<b>点号</b>分隔（逗号、冒号都不合法）。<br>
-  <b>IPv6（冒分十六进制）：</b>总长 <b>128 位</b>，分 <b>8 段</b>，每段 16 位写成 <b>4 位十六进制</b>；每段前导 0 可以省略（至少留 1 位）；连续全 0 的段可用 <b>::</b> 压缩，<b>同一地址中 :: 只能出现一次</b>；地址总数是 IPv4 的 <b>2<sup>96</sup></b> 倍；优势＝地址空间更大、传输速度更快、安全可信、可管理性强。</div>
+  
 
   <table>
     <tr><th style="width:80px">类别</th><th style="width:150px">首字节范围</th><th style="width:130px">默认掩码</th><th>用途</th></tr>
@@ -311,8 +289,7 @@ IPv6 = 128 位，写成 8 组十六进制，如 2001:0db8::1</div>
     <tr><td>E 类</td><td>240 ～ 255</td><td>—</td><td>保留实验用</td></tr>
   </table>
 
-  <div class="mem"><b>判类口诀：</b>看第一段数字落在哪个区间——<b>1～126 是 A，128～191 是 B，192～223 是 C，224 以上是 D/E</b>。<br>
-  例：<b>10.0.0.1</b>→A 类；<b>172.16.5.4</b>→B 类；<b>192.168.3.10</b>→C 类。</div>
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:150px">特殊地址</th><th>含义</th></tr>
@@ -323,14 +300,11 @@ IPv6 = 128 位，写成 8 组十六进制，如 2001:0db8::1</div>
     <tr><td>0.0.0.0</td><td>表示"本网络/任意地址"</td></tr>
   </table>
 
-  <div class="okbox"><b>子网掩码的作用：</b>用一串"1"标出<b>网络号占几位</b>，"0"标出<b>主机号占几位</b>。IP 与掩码<b>按位与</b>得到网络号。<b>255.255.255.0 表示前 24 位是网络号、后 8 位是主机号。</b></div>
+  
 
-  <div class="mem"><b>判断两个 IP 是否在同一子网（考试必考手法）：</b><br>
-  把两个 IP <b>分别与子网掩码按位与</b>（"与"＝遇 0 则 0、全 1 则 1），结果相同即<b>同一子网</b>，不同则需<b>路由器</b>转发。<br>
-  <b>速算技巧：</b>掩码里 <b>255</b> 的字节<b>原样照抄</b>，<b>0</b> 的字节直接<b>清 0</b>。<br>
-  例：<b>192.168.1.10 / 255.255.255.0</b> → 网络号 <b>192.168.1.0</b>；<b>192.168.1.200</b> → 也是 <b>192.168.1.0</b>，两者<b>同网</b>；而 <b>192.168.2.10</b> → <b>192.168.2.0</b>，<b>不同网</b>。</div>
+  
 
-  <div class="tip"><b>顺带记网络数（按分类地址口径）：</b>可分配网络数 ＝ 2<sup>网络位数−2</sup>——A 类 <b>2<sup>7</sup>−2＝126</b>（首字节去掉 0 和 127）、B 类 <b>2<sup>14</sup>−2</b>、C 类 <b>2<sup>21</sup>−2</b>。别和"可用主机数 2<sup>主机位</sup>−2"混：<b>网络数减 2 是去掉 0 和 127（A 类）</b>。</div>
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:150px">IP 地址的获取方式</th><th>要点</th></tr>
@@ -339,11 +313,8 @@ IPv6 = 128 位，写成 8 组十六进制，如 2001:0db8::1</div>
     <tr><td>早期拨号上网</td><td>通过电话拨号接入，需入网认证后才可使用网络（了解）</td></tr>
   </table>
 
-  <div class="mem"><b>子网号怎么算（掩码最后一段不是 255 时）：</b>把该段换成二进制——如 224＝<b>11100000</b>，前导连续有 <b>3 个 1</b>；再取 IP 最后一段的<b>前 3 位</b>二进制转成十进制，就是子网号；网络号＝IP 与掩码按位与的结果。<br>
-  <b>例：</b>192.168.127.209（C 类）配掩码 255.255.255.224 → 209＝11010001，取前 3 位 110＝6（子网位），网络号为 <b>192.168.127.192</b>。</div>
-
-  <div class="tip"><b>DNS 服务器故障的典型表现：</b>计算机能正常联网，用 <b>IP 地址</b>能打开网站（能登 QQ），但输入<b>域名</b>打不开——说明问题出在"域名→IP"的解析环节，即 <b>DNS 服务器故障</b>。</div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>一个网络里能放多少台主机，由主机位数和“去掉两个特殊地址”决定。</div>
+</section>
 
 <section class="mod" id="s3">
   <div class="mod-h">
@@ -355,23 +326,9 @@ IPv6 = 128 位，写成 8 组十六进制，如 2001:0db8::1</div>
   </div>
   <div class="hr"></div>
 
-  <div class="qz"><span class="lb">2026 真题</span><b>单选 第 17 题（2 分）</b>　一个 C 类 IP 地址段最多可以容纳的主机数是（　）<br>
-  A. 256　B. 255　C. <b>254</b>　D. 128<br>
-  <span class="no">答案：<b>C</b>。</span></div>
+  <p class="sec-core">C 类默认掩码 255.255.255.0，前 24 位是网络号，主机位 8 位，所以可分配主机数＝<b>2⁸−2＝254</b>（去掉网络地址全 0 和广播地址全 1）；同网判断：IP 与掩码按位与，网络号相同即同网。</p>
 
-  <div class="human"><span class="lb">为什么是 254 而不是 256</span>
-  C 类默认掩码 <b>255.255.255.0</b>，前 24 位是网络号，<b>后 8 位是主机号</b>。<br>
-  8 位主机号共有 <b>2<sup>8</sup> ＝ 256</b> 种组合，但其中<b>两个不能用</b>：<br>
-  　· 主机号<b>全 0</b> → 代表<b>网络本身</b>（网络地址，如 192.168.1.0）<br>
-  　· 主机号<b>全 1</b> → 代表<b>广播地址</b>（如 192.168.1.255）<br>
-  所以可用主机数 ＝ <b>2<sup>8</sup> − 2 ＝ 254</b>。
-  </div>
-
-  <div class="mem"><b>通用公式：</b><b>可用主机数 ＝ 2<sup>主机位数</sup> − 2</b>。<br>
-  A 类主机位 24 → 2<sup>24</sup>−2 ≈ <b>1677 万</b>；B 类主机位 16 → <b>65 534</b>；C 类主机位 8 → <b>254</b>。<br>
-  <b>看到选项里给"256"，那就是故意留给"忘了减 2"的人。</b></div>
-
-  <div class="warnbox"><b>反过来也要会：</b>题目问"哪个地址不能分配给主机"，答案通常是<b>网络地址（末段为 0）</b>或<b>广播地址（末段为 255）</b>（C 类情况下）。<b>192.168.1.0 与 192.168.1.255 都不能给主机用。</b></div>
+  <div class="sec-next"><b>往下走：</b>IP 是数字，给人看太难受，于是有了域名和 DNS。</div>
 </section>
 
 <section class="mod" id="s4">
@@ -384,6 +341,8 @@ IPv6 = 128 位，写成 8 组十六进制，如 2001:0db8::1</div>
   </div>
   <div class="hr"></div>
 
+  <p class="sec-core">域名从右往左级别升高，顶级域如 com、edu、gov、cn；<b>一个 IP 可对应多个域名，一个域名只对应一个 IP</b>；URL＝协议://域名:端口/路径；DNS 把<b>域名解析成 IP</b>。</p>
+
   <div class="flow">URL 拆解（考试常让"指出各部分"）
 https:// www.scedu.gov.cn :8080 /news/2026.html
  协议     域名（主机名+二级+顶级）  端口   路径与文件名
@@ -395,12 +354,11 @@ www . scedu . gov . cn
  │      └────────────── 二级域（scedu 单位名）
  └───────────────────── 主机名（www 表示网站服务器）</div>
 
-  <div class="okbox"><b>域名是什么：</b>IP 地址是数字、不好记忆，域名就是 <b>IP 地址的字符型表示形式</b>，是面向用户的字符型主机命名机制。<br>
-  <b>对应关系（只记这一条）：</b><b>一个 IP 地址可以对应多个域名，一个域名只能对应一个 IP 地址</b>；所以域名与 IP <b>不是一一对应</b>。</div>
+  
 
-  <div class="tip"><b>域名命名规则：</b>域名总长度不超过 <b>255</b> 个字符；每一层不超过 <b>63</b> 个字符；只能由<b>字母、数字、连字符</b>组成（不能含汉字）；每层以<b>字母</b>开头、以<b>字母或数字</b>结尾；<b>不区分英文字母大小写</b>。</div>
+  
 
-  <div class="tip"><b>中国域名规定：</b><b>cn</b> 是我国顶级域名；其下共 40 个二级域名＝<b>6 个类别域名</b>（ac、com、edu、gov、net、org，其中 <b>ac 特指科研机构</b>）＋<b>34 个行政区域名</b>（用两位字母表示省市，如 bj 北京、sh 上海、tj 天津）。</div>
+  
 
   <table>
     <tr><th style="width:110px">顶级域</th><th>含义</th><th style="width:110px">顶级域</th><th>含义</th></tr>
@@ -410,12 +368,7 @@ www . scedu . gov . cn
     <tr><td>.mil</td><td>军事</td><td>.jp / .uk</td><td>日本 / 英国</td></tr>
   </table>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 判断 26</b>　访问一个网站时，既可以使用域名，也可以直接使用它的 IP 地址。<br>
-  <span class="no">→ <b>正确</b>。<b>域名只是 IP 的"别名"</b>，DNS 把它翻译成 IP；直接输入 IP 同样能打开网站（只是记忆不便、且一个 IP 上可能挂多个网站时会有差异）。<br>
-  <b>记住"域名→IP"的方向：</b>DNS 做的是<b>域名解析</b>，即"<b>把域名翻译成 IP</b>"，不是反过来。</span></div>
-
-    <div class="tip"><b>域名服务器（DNS 服务器）：</b>运行域名服务程序的主机，负责把<b>域名解析成 IP 地址</b>。我国互联网络的域名体系最高级为 <b>cn</b>（.com.cn、.edu.cn、.gov.cn 都归它管）。</div>
-  <div class="tip"><b>HTML 与 URL：</b><b>HTML</b>（超文本标记语言）是制作 <b>WWW 网页</b>的标记语言，网页文件扩展名为 <b>.htm / .html</b>（一个网页是一个文件，多个相关网页组成 <b>Web 站点/网站</b>）；<b>URL（统一资源定位器）</b>的格式＝<b>资源类型://主机名:端口号/文件路径/文件名</b>，主机名可用域名或 IP 地址。<br><b>默认端口：</b>WWW（HTTP）是 <b>80</b>，HTTPS 是 <b>443</b>；资源类型（协议）常见 HTTP、HTTPS、FTP；URL 书写时各段用正斜杠"/"分隔。</div>
+  <div class="sec-next"><b>往下走：</b>有了地址解析，接下来就是 Internet 上具体有哪些服务。</div>
 </section>
 
 <section class="mod" id="s5">
@@ -428,6 +381,8 @@ www . scedu . gov . cn
   </div>
   <div class="hr"></div>
 
+  <p class="sec-core"><b>WWW</b> 用 HTTP（80）/HTTPS（443）；<b>电子邮件</b>发用 SMTP、收用 POP3/IMAP；<b>FTP</b> 传文件；<b>Telnet</b> 远程登录、SSH 更安全；ping 测试连通。</p>
+
   <table>
     <tr><th style="width:120px">服务</th><th style="width:150px">协议</th><th>说明与考点</th></tr>
     <tr><td><b>WWW 万维网</b></td><td><b>HTTP / HTTPS</b></td><td>基于<b>超文本</b>的信息浏览；<b>B/S 结构</b>（浏览器—服务器）；HTTPS 是加密版，默认端口 443</td></tr>
@@ -438,17 +393,13 @@ www . scedu . gov . cn
     <tr><td>网络诊断</td><td><b>ping</b> / ipconfig</td><td><b>ping 测试两台主机是否连通、往返时延</b>；ipconfig 查看本机 IP 配置</td></tr>
   </table>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 单选 14（2 分）</b>　用于测试本地主机与目标主机之间网络是否连通的命令是（　）<br>
-  A. ftp　B. <b>ping</b>　C. telnet　D. http<br>
-  <span class="no">答案：<b>B</b>。<br>
-  <b>四个选项各管一件事：</b>ftp 传文件、ping 测连通、telnet 远程登录、http 传网页。<b>"是否连通/能不能通"这句话只对应 ping。</b></span></div>
+  
 
-  <div class="mem"><b>协议速记：</b><b>HTTP 看网页、SMTP 发邮件、POP3 收邮件、FTP 传文件、DNS 翻域名、ping 试连通、SSH 远程管</b>。<br>
-  邮件那条单独记：<b>"S" 是 Send（发），"POP" 是收到信箱里（收）</b>。</div>
+  
 
-  <div class="tip"><b>B/S 与 C/S 的区别（可能出选择）：</b><b>B/S</b>＝浏览器/服务器（不用装客户端，如网银、教务系统）；<b>C/S</b>＝客户端/服务器（要装软件，如 QQ、微信桌面版）。<b>WWW 属于 B/S（有的讲解按 C/S 讲也对：B/S 就是 C/S 里“客户端换成浏览器”的那一类，两条口径不冲突）。</b></div>
+  
 
-  <div class="tip"><b>WWW 万维网补充：</b>基于<b>超文本</b>、由<b>浏览器</b>访问网页；单个页面叫<b>网页</b>（文件扩展名 .htm / .html），多个相关网页的集合组成 <b>Web 站点（网站）</b>；万维网是面向信息浏览、交互式检索的全球分布式信息系统；访问网页遵循 <b>HTTP</b>，有安全要求的网站用 <b>HTTPS</b>。</div>
+  
 
   <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid var(--c4)">电子邮件系统的使用方法（考纲“掌握”）</h3>
 <table style="margin-top:12px">
@@ -467,7 +418,7 @@ www . scedu . gov . cn
     <tr><td><b>电子商务</b></td><td>网上买卖（淘宝、京东），属 Internet 应用而非"协议"</td></tr>
   </table>
 
-  <div class="mem">Internet 的<b>八大应用</b>：<b>WWW、FTP、电子邮件、即时通信、博客/微博、VPN、远程桌面、电子商务</b>。</div>
+  
   
   <table style="margin-top:12px">
     <tr><th style="width:140px">接入方式</th><th>靠什么</th><th style="width:34%">特点 / 考点</th></tr>
@@ -478,9 +429,8 @@ www . scedu . gov . cn
     <tr><td><b>共享接入</b></td><td>路由器 + 交换机</td><td>路由器 <b>WAN 口是公网 IP</b>，<b>LAN 口下是私有 IP</b>，以 NAT 共享一条线</td></tr>
   </table>
 
-  <div class="mem"><b>"最后一公里"</b>＝从<b>骨干网到用户</b>这一段接入线路，ADSL、光纤、有线电视争的就是这一段。<br>
-  <b>私有地址不能直接上公网</b>，必须经路由器的 <b>NAT</b> 转换才能访问 Internet。</div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>信息太多时，用信息检索把搜索变准。</div>
+</section>
 
 <section class="mod" id="s6">
   <div class="mod-h">
@@ -492,7 +442,9 @@ www . scedu . gov . cn
   </div>
   <div class="hr"></div>
 
-  <div class="tip"><b>信息浏览基础：</b>在浏览器地址栏输入 <b>URL</b>（或域名 / IP 地址）回车即可访问；常用页面可<b>加入收藏夹</b>，下次直接点收藏访问；在网页空白处右键"<b>另存为</b>"，可保存为 <b>.htm、.html、.mht（单个网页文件 .mhtml）</b> 等类型。</div>
+  <p class="sec-core">用<b>双引号</b>精确匹配、<b>减号</b>排除、<b>site:</b> 限定站点、<b>filetype:</b> 限定文件类型、<b>OR</b> 扩展同义词。</p>
+
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:150px">信息检索的分类</th><th>含义</th></tr>
@@ -510,7 +462,7 @@ www . scedu . gov . cn
     <tr><td><b>filetype:</b></td><td>限定<b>文件类型</b></td><td>filetype:pdf 计算机基础 考纲</td></tr>
   </table>
 
-  <div class="okbox"><b>搜索引擎两类：</b><b>全文搜索引擎</b>（按关键词抓取网页全文，如百度、Google）与<b>目录/分类搜索引擎</b>（人工分类目录）。<b>另有元搜索、垂直搜索（学术、图片、视频）。</b></div>
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:110px">搜索引擎</th><th>课程要求掌握的特点</th></tr>
@@ -519,9 +471,9 @@ www . scedu . gov . cn
     <tr><td><b>搜狗</b></td><td><b>全球首个第三代互动式中文搜索引擎</b>，致力于中文互联网信息的深度挖掘</td></tr>
   </table>
 
-  <div class="mem"><b>检索三原则：</b><b>先精确后宽泛</b>（先用引号与 site 缩小）；<b>换词比换页快</b>（同义词、学名、英文名）；<b>看来源辨真伪</b>（优先官网、权威机构、正式出版物）。</div>
+  
 
-<div class="tip"><b>信息检索的基本流程（六步）：</b>①<b>明确检索课题</b>（确定要查找什么）→ ②<b>选定检索工具</b>（搜索引擎、学术库、官网等）→ ③<b>生成检索式</b>（提炼关键词并组合，可用引号精确、减号排除、site 限定站点）→ ④<b>匹配获取结果</b>（系统把检索式与数据库标引相匹配）→ ⑤<b>调整检索策略</b>（结果不符就改关键词再查，循环直至命中）→ ⑥<b>结果留存</b>（显示、打印、下载、邮件发送或导入参考文献管理软件）。</div>
+
 
 </section>
 
@@ -668,29 +620,5 @@ www . scedu . gov . cn
 </footer>
 
 </main>
-<script>
-(function(){
-  var body=document.body;
-  function setFlow(on){
-    body.classList.toggle('flowmode',!!on);
-    var b=document.getElementById('modeBtn');
-    if(b) b.textContent = on ? '展开完整讲义（含表格/真题/自测）' : '回到主线速学';
-  }
-  window.__tyzSetFlow=setFlow;
-  window.__tyzToggleFlow=function(){
-    var on=!body.classList.contains('flowmode');
-    setFlow(on);
-    if(on){ try{ window.scrollTo(0,0); }catch(e){} }
-  };
-  window.__tyzShowDetail=function(id){
-    setFlow(false);
-    var el=document.getElementById(id);
-    if(el){ try{ el.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){ el.scrollIntoView(); } }
-  };
-  window.__tyzReveal=function(){ setFlow(false); };
-  var startFlow = !(location.hash && /^#s\d/.test(location.hash));
-  setFlow(startFlow);
-})();
-</script>
 </body>
 </html>

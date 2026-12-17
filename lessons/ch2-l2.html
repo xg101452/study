@@ -104,23 +104,12 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
-.modebar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:18px 0 0;padding:9px 14px;background:#fff;border:1px solid #efe5e1;border-radius:12px;font-size:12.8px;color:#3b4b59}
-.modebar-t{flex:1 1 220px;min-width:180px}.modebar button{font:inherit;font-weight:700;color:#0b5a75;background:#e9f2f6;border:1px solid #bfdbe6;border-radius:999px;padding:4px 13px;cursor:pointer}
-.flowstudy{margin-top:16px;padding:20px 22px 22px}
-.flowstudy .fs-top{margin-bottom:14px}.flowstudy .fs-k{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:1px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 8px;margin-bottom:7px}
-.flowstudy .fs-top h2{font-family:"Noto Serif SC","Songti SC",serif;font-size:19px;margin:3px 0 0;line-height:1.45}
-.fs-list{display:grid;gap:0}.fs-step{display:flex;gap:13px;position:relative;padding:0 0 17px}
-.fs-step:not(:last-child)::before{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:#d9e8ee}
-.fs-no{flex:0 0 32px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#0e6b8a;color:#fff;font-weight:700;font-size:14px;z-index:1}
-.fs-main{flex:1 1 auto;min-width:0;background:#fbfdfe;border:1px solid #dbeaf0;border-radius:12px;padding:11px 14px 11px}
-.fs-main h3{font-family:"Noto Serif SC","Songti SC",serif;font-size:16.5px;margin:0 0 5px;line-height:1.45;color:#15212c}
-.fs-main p{margin:0;font-size:14px;line-height:1.78;color:#2a3743}.fs-main b{color:#0b5a75}
-.fs-rel{margin-top:7px;font-size:12.8px;line-height:1.65;color:#8a5a00;background:#fbf3dd;border-radius:7px;padding:5px 9px}
-.fs-btn{margin-top:8px;font:inherit;font-size:12px;font-weight:700;color:#0b5a75;background:#fff;border:1px solid #bfdbe6;border-radius:999px;padding:2px 10px;cursor:pointer}
-.fs-btn:hover{background:#e9f2f6}.fs-end{margin-top:2px;font-size:12.8px;color:#3b4b59;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-body:not(.flowmode) .flowstudy{display:none!important}
-body.flowmode .toc,body.flowmode .mainline,body.flowmode main.wrap > section.mod:not(.flowstudy){display:none!important}
-@media(max-width:640px){.flowstudy{padding:16px 13px 17px}.fs-main{padding:10px 11px}.flowstudy .fs-top h2{font-size:17px}}
+.sec-core{margin:0 0 13px;padding:10px 14px;font-size:14.6px;line-height:1.85;color:#20303d;background:#f7fbfc;border-left:4px solid #0e6b8a;border-radius:0 9px 9px 0}
+.sec-core b{color:#0b5a75}
+.sec-next{margin-top:14px;padding-top:9px;border-top:1px dashed #e3d7d2;font-size:12.9px;line-height:1.7;color:#8a5a00}
+.sec-next b{color:#8a5a00}
+
+.sec-note{margin:10px 0 0;font-size:13px;line-height:1.75;color:#4b5c6a;background:none;border:0;padding:0}
 
 </style>
 <style id="design-refresh-20261123-lessons">
@@ -234,16 +223,6 @@ body.slim section.mod[data-tier="low"]{display:none}
 </nav>
 
 <main class="wrap">
-<div class="modebar"><span class="modebar-t">默认只显示主线：先按链条理解；要查表格、真题、必背和自测再展开完整讲义。</span><button type="button" id="modeBtn" onclick="__tyzToggleFlow()">展开完整讲义（含表格/真题/自测）</button></div>
-<section class="mod flowstudy" id="flowstudy">
-<div class="fs-top"><span class="fs-k">主线速学</span><h2>按这条链学：每一步都在回答上一步留下的问题</h2></div>
-<div class="fs-list">
-<article class="fs-step"><div class="fs-no">1</div><div class="fs-main"><h3>CPU：运算、控制、寄存器三件套</h3><p>CPU＝<b>运算器（ALU）＋控制器（CU）＋寄存器组</b>；运算器做算术与逻辑运算，控制器取指、译码、发控制信号，寄存器暂存数据/指令/地址，速度最快。</p><div class="fs-rel">↳ 关联：CPU 再快也要等数据，所以需要一层层的存储器配合。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s1')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">2</div><div class="fs-main"><h3>存储器金字塔：越靠近 CPU 越快越小越贵</h3><p><b>寄存器→Cache→内存→外存</b>：越靠上越快、容量越小、价格越高。<b>Cache 解决 CPU 与内存的速度差，不扩大内存容量</b>。</p><div class="fs-rel">↳ 关联：金字塔里最常考的是内存和外存的区别。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s2')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">3</div><div class="fs-main"><h3>内存与外存：断电丢不丢是关键</h3><p><b>RAM</b> 可读写、断电丢失（DRAM 需刷新，做内存条；SRAM 不需刷新，做 Cache）；<b>ROM</b> 非易失，存 BIOS 等；外存断电保留、容量大、速度慢；<b>虚拟内存是硬盘上划出的空间</b>。</p><div class="fs-rel">↳ 关联：数据要进 CPU 或从 CPU 出来，还要经过输入输出设备。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s3')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">4</div><div class="fs-main"><h3>输入输出：看数据流向</h3><p>输入设备把信息送进计算机（键盘、鼠标、扫描仪、麦克风、摄像头）；输出设备把结果送出来（显示器、打印机、绘图仪、音箱、投影仪）；<b>触摸屏、网卡</b>等既输入又输出。</p><div class="fs-rel">↳ 关联：这些部件谁强谁弱，最后统一看性能指标。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s4')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">5</div><div class="fs-main"><h3>性能指标：主频不等于整机速度</h3><p>常看<b>字长、主频、运算速度（MIPS）、内存容量、外存容量、可靠性</b>；字长越长一次处理位数越多；<b>主频高不等于整机一定快</b>。</p><div class="fs-rel">↳ 到这里，这一课的主线就串起来了；下面用练习检验。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s5')">看这一节详细讲解 →</button></div></article>
-</div><div class="fs-end"><button type="button" class="fs-btn" onclick="__tyzSetFlow(false)">展开完整讲义</button><span>需要查表、真题、易错清单、必背和自测时再展开。</span></div></section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -254,6 +233,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
       </div>
   <div class="hr"></div>
+
+  <p class="sec-core">CPU＝<b>运算器（ALU）＋控制器（CU）＋寄存器组</b>；运算器做算术与逻辑运算，控制器取指、译码、发控制信号，寄存器暂存数据/指令/地址，速度最快。</p>
 
   <div class="flow">CPU（中央处理器）
 ├── 运算器 ALU —— 算术运算（+ − × ÷）+ 逻辑运算（与 或 非 比较）
@@ -271,19 +252,8 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
     <tr><td>指令集</td><td>CPU 能执行的全部指令</td><td>由硬件决定，不同架构不能直接互通</td></tr>
   </table>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 判断 21</b>　CPU 的主频越高，计算机的运行速度越快。<br>
-  <span class="no">→ <b>正确</b>。注意题干没有"唯一""一定"这类字眼，说的是"通常越快"，命题组判对。<br>
-  <b>但如果题干写成"主频是决定计算机性能的唯一指标"，就是错的</b>——字长、缓存、核心数、硬盘速度都影响整体性能。同一句话加不加"唯一"，答案就相反。</span></div>
-
-  <div class="qz"><span class="lb">真题</span><b>2024 · 判断 4</b>　多线程可以减少 CPU 的闲置时间。<br>
-  <span class="no">→ <b>正确</b>。一个线程等 I/O 时，CPU 可以切去执行另一个线程，等待时间被利用起来。</span></div>
-
-  <div class="tip"><b>"主机"在计算机学科里有严格范围（高频易错）：</b><b>主机＝CPU＋内存</b>；<b>外部设备＝外存＋I/O 设备</b>。所以机箱里那块硬盘<b>不属于主机</b>，它属于外存，也就是外设。判断"硬盘装在主机箱内，所以属于主机"→<b>错</b>。<br>CPU 的运算器由<b>算术逻辑单元（ALU）＋寄存器</b>组成，做算术与逻辑运算；控制器负责取指令、分析指令、发控制信号。整机性能主要取决于 <b>CPU</b>。</div>
-  
-<div class="tip"><b>CPU 补充：</b>控制器由<b>程序计数器 PC、指令寄存器 IR、指令译码器 ID</b> 与时序控制电路组成；CPU 性能指标：<b>主频、睿频、QPI 带宽、字长、高速缓存容量、多核多线程</b>。<b>32 位/64 位操作系统</b>中的位数即 CPU 的<b>字长</b>。主流品牌：Intel、AMD；<b>国产 CPU：龙芯、飞腾、麒麟、申威、兆芯、鲲鹏</b>。</div>
-  
-  <div class="tip"><b>总线与接口速记：</b>按传输方式分串行总线与并行总线；<b>总线带宽＝工作频率 × 总线位宽 × 传输次数 ÷ 8</b>；<b>PCI</b> 并行共享带宽，<b>PCI-E</b> 多通道串行独享带宽，<b>USB</b> 通用串行可热插拔，<b>IEEE 1394</b> 高速串行可供电，<b>HDMI</b> 数字音视频同步，<b>VGA</b> 为 15 针模拟视频接口。</div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>CPU 再快也要等数据，所以需要一层层的存储器配合。</div>
+</section>
 
 <section class="mod" id="s2">
   <div class="mod-h">
@@ -294,6 +264,8 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core"><b>寄存器→Cache→内存→外存</b>：越靠上越快、容量越小、价格越高。<b>Cache 解决 CPU 与内存的速度差，不扩大内存容量</b>。</p>
 
   <div class="flow">            容量小、速度快、价格高
     ┌──────────────────────────┐
@@ -315,19 +287,8 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
     <tr><td><b>外存</b>（辅存）</td><td>容量大、单位成本低、<b>断电不丢</b>，但速度慢</td><td>长期存放程序和数据，需先调入内存才能被 CPU 处理</td></tr>
   </table>
 
-  <div class="human"><span class="lb">人话解释 · 为什么必须分层</span>
-  如果全用和 CPU 一样快的存储，电脑会贵到买不起；如果全用硬盘，CPU 每次都要等几百个时钟周期。所以做成"<b>少量极快的 Cache + 适量较快的内存 + 大量便宜的外存</b>"，让常用数据待在快的地方，不常用的躺在慢的地方。<b>这就是"局部性原理"的工程实现</b>。
-  </div>
-
-  <div class="okbox"><b>由此可以一步推出三条判断题的答案：</b><br>
-  ① 外存容量越大，读取速度越快？<b>错</b>——容量和速度是两回事，同代技术下容量大≠速度快。<br>
-  ② Cache 的作用是扩大内存容量？<b>错</b>——它是提速的，不是扩容的。<br>
-  ③ 内存比外存快但容量小？<b>对</b>——这正是金字塔的方向。</div>
-
-  <div class="tip"><b>为什么必须分层：</b>要同时满足"容量大、速度快、成本低"，只能做成多级结构——<b>Cache（最快、最小、最贵）→ 内存 → 外存（最慢、最大、最便宜）</b>。排序题记：<b>Cache ＞ 内存 ＞ 硬盘</b>。<br><b>存取周期</b>＝存储器两次独立读写操作之间的间隔时间，<b>越短越快</b>（它的方向与"主频越高越快"相反，别记反）。内存由<b>半导体</b>材料制成，可被 CPU 直接访问。</div>
-  
-<div class="tip"><b>存储层次与容量计算：</b>存取速度排序：<b>寄存器 ＞ Cache ＞ RAM ＞ 外存</b>；容量变化：寄存器→Cache→主存→外存，容量增大、速度降低、成本下降。存储器按<b>字节（B）</b>编址，容量公式：<b>存储容量＝末地址－首地址＋1</b>（结果单位为字节）；例 00000H～7FFFFH＝80000H 字节＝<b>512 KB</b>；8 KB 内存首地址 0H，则末地址＝2000H－1＝<b>1FFFH</b>。</div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>金字塔里最常考的是内存和外存的区别。</div>
+</section>
 
 <section class="mod" id="s3">
   <div class="mod-h">
@@ -339,6 +300,8 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
   </div>
   <div class="hr"></div>
 
+  <p class="sec-core"><b>RAM</b> 可读写、断电丢失（DRAM 需刷新，做内存条；SRAM 不需刷新，做 Cache）；<b>ROM</b> 非易失，存 BIOS 等；外存断电保留、容量大、速度慢；<b>虚拟内存是硬盘上划出的空间</b>。</p>
+
   <table>
     <tr><th style="width:96px">对比项</th><th>RAM（随机存储器）</th><th>ROM（只读存储器）</th></tr>
     <tr><td>读写</td><td>可读可写</td><td>正常只能读，写入需专用设备/特殊条件</td></tr>
@@ -347,9 +310,7 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
     <tr><td>细分</td><td><b>DRAM</b>（内存条，需定时刷新）、<b>SRAM</b>（Cache，不需刷新）</td><td>PROM / EPROM / EEPROM / Flash</td></tr>
   </table>
 
-  <div class="qz"><span class="lb">2026 真题</span><b>单选 第 3 题（2 分）</b>　下列存储器中，断电后所存数据会丢失的是（　）<br>
-  <span class="no">答案：<b>RAM</b>。U 盘、硬盘（外存）断电不丢，ROM 断电不丢，只有 RAM 断电即失。<br>
-  <b>这题 2025 判断第 22、24 题、2026 单选第 3 题连着考同一个点</b>：只要问"断电"，答案一定指向 RAM。</span></div>
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:130px">考点</th><th>结论</th></tr>
@@ -359,14 +320,11 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
     <tr><td>缓冲区（Buffer）</td><td>内存中临时存放数据的一块区域，用于协调速度差异</td></tr>
   </table>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 判断 24</b>　计算机有了虚拟内存，就不再需要物理内存了。<br>
-  <span class="no">→ <b>错</b>。虚拟内存是物理内存不够时的<b>补充</b>，本身就在硬盘上，速度差一到两个数量级，不能取代物理内存。</span></div>
-  <div class="qz"><span class="lb">真题</span><b>2025 · 判断 25</b>　一个 4KB 的文件保存在硬盘上，占用的空间会大于 4KB。<br>
-  <span class="no">→ <b>正确</b>。硬盘按<b>簇</b>分配，簇通常为 4KB，文件还要占目录项等开销，所以实际占用会略大于 4KB。</span></div>
-  <div class="qz"><span class="lb">真题</span><b>2025 · 判断 22</b>　外存容量越大，读写速度越快。<br>
-  <span class="no">→ <b>错</b>。容量与速度无必然关系；决定速度的是接口、转速/闪存类型、缓存等。</span></div>
+  
+  
+  
 
-  <div class="tip"><b>外存五类（考纲"存储器的分类"直接考归类）：</b>凡是在主机外面、CPU 不能直接访问、<b>断电不丢</b>的，都是外存，也都算<b>外部设备</b>（不属于"主机"）。</div>
+  
   <table style="margin-top:10px">
     <tr><th style="width:150px">外存</th><th>介质与读写方式</th><th>一句话特点</th></tr>
     <tr><td><b>硬盘 HDD</b></td><td>磁性盘片 + 机械磁头寻道</td><td>容量大、单位容量便宜；有机械结构，怕震动、速度受转速限制</td></tr>
@@ -375,7 +333,8 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
     <tr><td><b>光盘 CD / DVD</b></td><td>激光读写盘片</td><td>容量小（CD 约 700MB、DVD 约 4.7GB），适合归档、分发；有只读与可刻录之分</td></tr>
     <tr><td><b>磁带</b></td><td>磁介质，<b>顺序存取</b></td><td>单位容量最便宜，适合海量冷备份；不能像磁盘那样随机定位，查一个文件可能要走完整盘</td></tr>
   </table>
-  <div class="tip"><b>存取时间 vs 存取周期（一字之差，判断题最爱挖）：</b>存取时间＝完成<b>一次</b>读出或写入所需的时间；存取周期＝<b>存取时间 ＋ 恢复时间</b>，是连续两次访问同一存储单元的最小间隔，所以<b>存取周期总是略大于存取时间</b>。看到"存取周期越长，存储器越快"→ 错，越短才越快。</div>
+
+  <div class="sec-next"><b>往下走：</b>数据要进 CPU 或从 CPU 出来，还要经过输入输出设备。</div>
 </section>
 
 <section class="mod" id="s4">
@@ -388,6 +347,8 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
   </div>
   <div class="hr"></div>
 
+  <p class="sec-core">输入设备把信息送进计算机（键盘、鼠标、扫描仪、麦克风、摄像头）；输出设备把结果送出来（显示器、打印机、绘图仪、音箱、投影仪）；<b>触摸屏、网卡</b>等既输入又输出。</p>
+
   <table>
     <tr><th style="width:110px">类别</th><th>典型设备</th><th style="width:32%">易错点</th></tr>
     <tr><td><b>输入设备</b></td><td>键盘、鼠标、扫描仪、麦克风、摄像头、手写板、条形码阅读器</td><td>摄像头是输入，显示器是输出，别对调</td></tr>
@@ -395,9 +356,7 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
     <tr><td><b>既输入又输出</b></td><td><b>触摸屏</b>、网卡、调制解调器、磁盘驱动器（可读可写）</td><td>这是选择题的常客，答案通常就是"触摸屏"</td></tr>
   </table>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 单选 1（2 分）</b>　下列设备中，既是输入设备又是输出设备的是（　）<br>
-  <span class="no">答案：<b>触摸屏</b>。手指点按是输入，屏幕显示是输出。<br>
-  同类可归入"既输入又输出"的还有：网卡（收发数据）、调制解调器、可读写的磁盘驱动器。</span></div>
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:110px">设备</th><th>分类与考点</th></tr>
@@ -415,7 +374,9 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
     <tr><td><b>显示器参数</b></td><td>LCD 三参数：<b>分辨率、颜色质量、响应时间</b>；若每个像素用 N 位描述，可显示 <b>2<sup>N</sup></b> 种颜色；响应时间越短，画面越不闪烁</td></tr>
     <tr><td><b>双向设备</b></td><td><b>磁盘驱动器、磁带机</b>等存储设备既可输入又可输出，兼具输入设备和输出设备双重属性</td></tr>
   </table>
-  </section>
+
+  <div class="sec-next"><b>往下走：</b>这些部件谁强谁弱，最后统一看性能指标。</div>
+</section>
 
 <section class="mod" id="s5">
   <div class="mod-h">
@@ -427,6 +388,8 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
   </div>
   <div class="hr"></div>
 
+  <p class="sec-core">常看<b>字长、主频、运算速度（MIPS）、内存容量、外存容量、可靠性</b>；字长越长一次处理位数越多；<b>主频高不等于整机一定快</b>。</p>
+
   <table>
     <tr><th style="width:110px">指标</th><th>说明</th><th style="width:26%">备注</th></tr>
     <tr><td><b>字长</b></td><td>CPU 一次处理的二进制位数</td><td>越长越好，直接影响精度与能力</td></tr>
@@ -437,9 +400,9 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
     <tr><td>可靠性/可用性</td><td>平均无故障时间等</td><td>服务器尤其看重</td></tr>
   </table>
 
-  <div class="mem"><b>一句话记法：</b>字长看"一次能吃多少"，主频看"每秒咬几口"，MIPS 看"实际吃得多快"，容量看"能吃多久不饿"。<b>四个词分开记，别用一个"性能好"糊过去。</b></div>
+  
 
-  <div class="tip"><b>三个最容易漏的指标：</b>① <b>外频</b>＝系统总线的工作频率，<b>主频＝外频×倍频</b>；② <b>运算速度</b>常用 <b>MIPS</b>（每秒百万条指令），更大单位是 <b>BIPS</b>（每秒十亿条）；③ <b>存取周期</b>越短，读写越快。<b>非核心指标：</b>硬盘容量、输入输出设备配置——对整机核心性能影响有限，多选题常拿它们当"不属于主要性能指标"的选项。<br><b>两条提速主线：</b><b>流水线</b>把多条指令的不同步骤<b>重叠</b>执行（3 条指令串行 9 ms、流水 5 ms）；<b>多核</b>让多个核心并行工作。<b>多线程</b>解决的是"等 I/O 时 CPU 闲着"，三者别混成一句话。</div>
+  
   </section>
 
 <section class="mod" id="s7">
@@ -465,7 +428,7 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
     <tr><td class="c">10</td><td>CPU 就是运算器</td><td>CPU = <b>运算器 + 控制器</b>（+寄存器）</td></tr>
   </table>
 
-  <div class="warnbox"><b>再补三条：</b>① "硬盘在机箱里，属于主机"→<b>错</b>，主机只有 CPU＋内存；② "存取周期越长，存储器越快"→<b>错</b>，越短越快；③ "主频＝外频"→<b>错</b>，<b>主频＝外频×倍频</b>。</div>
+  <div class="sec-note"><b>再补三条：</b>① "硬盘在机箱里，属于主机"→<b>错</b>，主机只有 CPU＋内存；② "存取周期越长，存储器越快"→<b>错</b>，越短越快；③ "主频＝外频"→<b>错</b>，<b>主频＝外频×倍频</b>。</div>
   </section>
 
 <section class="mod" id="s8">
@@ -553,29 +516,5 @@ CPU 与内存之间还有一层：Cache（高速缓冲存储器）</div>
 </footer>
 
 </main>
-<script>
-(function(){
-  var body=document.body;
-  function setFlow(on){
-    body.classList.toggle('flowmode',!!on);
-    var b=document.getElementById('modeBtn');
-    if(b) b.textContent = on ? '展开完整讲义（含表格/真题/自测）' : '回到主线速学';
-  }
-  window.__tyzSetFlow=setFlow;
-  window.__tyzToggleFlow=function(){
-    var on=!body.classList.contains('flowmode');
-    setFlow(on);
-    if(on){ try{ window.scrollTo(0,0); }catch(e){} }
-  };
-  window.__tyzShowDetail=function(id){
-    setFlow(false);
-    var el=document.getElementById(id);
-    if(el){ try{ el.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){ el.scrollIntoView(); } }
-  };
-  window.__tyzReveal=function(){ setFlow(false); };
-  var startFlow = !(location.hash && /^#s\d/.test(location.hash));
-  setFlow(startFlow);
-})();
-</script>
 </body>
 </html>

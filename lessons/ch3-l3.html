@@ -103,23 +103,10 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
-.modebar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:18px 0 0;padding:9px 14px;background:#fff;border:1px solid #efe5e1;border-radius:12px;font-size:12.8px;color:#3b4b59}
-.modebar-t{flex:1 1 220px;min-width:180px}.modebar button{font:inherit;font-weight:700;color:#0b5a75;background:#e9f2f6;border:1px solid #bfdbe6;border-radius:999px;padding:4px 13px;cursor:pointer}
-.flowstudy{margin-top:16px;padding:20px 22px 22px}
-.flowstudy .fs-top{margin-bottom:14px}.flowstudy .fs-k{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:1px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 8px;margin-bottom:7px}
-.flowstudy .fs-top h2{font-family:"Noto Serif SC","Songti SC",serif;font-size:19px;margin:3px 0 0;line-height:1.45}
-.fs-list{display:grid;gap:0}.fs-step{display:flex;gap:13px;position:relative;padding:0 0 17px}
-.fs-step:not(:last-child)::before{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:#d9e8ee}
-.fs-no{flex:0 0 32px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#0e6b8a;color:#fff;font-weight:700;font-size:14px;z-index:1}
-.fs-main{flex:1 1 auto;min-width:0;background:#fbfdfe;border:1px solid #dbeaf0;border-radius:12px;padding:11px 14px 11px}
-.fs-main h3{font-family:"Noto Serif SC","Songti SC",serif;font-size:16.5px;margin:0 0 5px;line-height:1.45;color:#15212c}
-.fs-main p{margin:0;font-size:14px;line-height:1.78;color:#2a3743}.fs-main b{color:#0b5a75}
-.fs-rel{margin-top:7px;font-size:12.8px;line-height:1.65;color:#8a5a00;background:#fbf3dd;border-radius:7px;padding:5px 9px}
-.fs-btn{margin-top:8px;font:inherit;font-size:12px;font-weight:700;color:#0b5a75;background:#fff;border:1px solid #bfdbe6;border-radius:999px;padding:2px 10px;cursor:pointer}
-.fs-btn:hover{background:#e9f2f6}.fs-end{margin-top:2px;font-size:12.8px;color:#3b4b59;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-body:not(.flowmode) .flowstudy{display:none!important}
-body.flowmode .toc,body.flowmode .mainline,body.flowmode main.wrap > section.mod:not(.flowstudy){display:none!important}
-@media(max-width:640px){.flowstudy{padding:16px 13px 17px}.fs-main{padding:10px 11px}.flowstudy .fs-top h2{font-size:17px}}
+.sec-core{margin:0 0 13px;padding:10px 14px;font-size:14.6px;line-height:1.85;color:#20303d;background:#f7fbfc;border-left:4px solid #0e6b8a;border-radius:0 9px 9px 0}
+.sec-core b{color:#0b5a75}
+.sec-next{margin-top:14px;padding-top:9px;border-top:1px dashed #e3d7d2;font-size:12.9px;line-height:1.7;color:#8a5a00}
+.sec-next b{color:#8a5a00}
 
 </style>
 <style id="design-refresh-20261123-lessons">
@@ -233,16 +220,6 @@ body.slim section.mod[data-tier="low"]{display:none}
 </nav>
 
 <main class="wrap">
-<div class="modebar"><span class="modebar-t">默认只显示主线：先按链条理解；要查表格、真题、必背和自测再展开完整讲义。</span><button type="button" id="modeBtn" onclick="__tyzToggleFlow()">展开完整讲义（含表格/真题/自测）</button></div>
-<section class="mod flowstudy" id="flowstudy">
-<div class="fs-top"><span class="fs-k">主线速学</span><h2>按这条链学：每一步都在回答上一步留下的问题</h2></div>
-<div class="fs-list">
-<article class="fs-step"><div class="fs-no">1</div><div class="fs-main"><h3>三个层级：工作簿⊃工作表⊃单元格</h3><p><b>工作簿</b>是一个 .xlsx 文件，里面有多张<b>工作表</b>，每张表由<b>单元格</b>组成；单元格用“列字母＋行号”表示，如 A1、C3。</p><div class="fs-rel">↳ 关联：在单元格里先学会正确输入各种数据。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s1')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">2</div><div class="fs-main"><h3>数据录入：文本、分数、日期各有技巧</h3><p>输入编号 001 这类文本型数字：先输英文单引号（′）；输入分数：先输 <b>0＋空格</b>；输入日期用 “/” 或 “-”；以文本开头的数字按文本处理；填充柄可自动填充序列。</p><div class="fs-rel">↳ 关联：输入完成后，用格式化让表格更清楚。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s2')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">3</div><div class="fs-main"><h3>工作表格式化：只改显示，不改值</h3><p>数值、货币、会计专用、百分比、日期等数字格式只改变<b>显示方式</b>（如 0.25 显示成 25%）；还有条件格式、边框底纹、合并居中、行高列宽、对齐方式。</p><div class="fs-rel">↳ 关联：公式复制时结果会变，关键在单元格地址的引用方式。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s3')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">4</div><div class="fs-main"><h3>三种引用：$ 锁谁谁不变</h3><p><b>相对引用 A1</b>：复制时行列都偏移；<b>绝对引用 $A$1</b>：行列都不变；<b>混合引用 A$1</b>：锁行不锁列，<b>$A1</b>：锁列不锁行；按 F4 可切换。</p><div class="fs-rel">↳ 关联：掌握了引用，复制公式题就只要算“行列各移了几格”。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s4')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">5</div><div class="fs-main"><h3>复制公式题：位移法一次算对</h3><p>把原公式复制到目标单元格时，先看<b>行、列各移动了多少</b>，相对引用按位移一起移，绝对引用不动，混合引用只动没锁定的部分。</p><div class="fs-rel">↳ 到这里，这一课的主线就串起来了；下面用练习检验。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s5')">看这一节详细讲解 →</button></div></article>
-</div><div class="fs-end"><button type="button" class="fs-btn" onclick="__tyzSetFlow(false)">展开完整讲义</button><span>需要查表、真题、易错清单、必背和自测时再展开。</span></div></section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -253,6 +230,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core"><b>工作簿</b>是一个 .xlsx 文件，里面有多张<b>工作表</b>，每张表由<b>单元格</b>组成；单元格用“列字母＋行号”表示，如 A1、C3。</p>
 
   <div class="flow">工作簿（.xlsx 文件）        ← 一个文件
  ├── 工作表1（Sheet1）        ← 一张"页"，下方标签
@@ -272,9 +251,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>多个不连续区域</td><td>用<b>逗号</b>分隔：A1:A3,C1:C3</td></tr>
   </table>
 
-  <div class="warnbox"><b>两句必记：</b>①"工作表就是工作簿"——<b>错</b>，工作簿是文件，工作表是文件里的一页；②"删除工作表就是把内容清空"——<b>错</b>，删除会把<b>整张表连同格式</b>一起去掉，且不可撤销（清空内容才只是 Clear）。</div>
+  
 
-  <div class="mem"><b>区域计数速算：</b>A1:C3 = 3 列 × 3 行 = <b>9 个单元格</b>；B2:D5 = 3 列 × 4 行 = <b>12 个单元格</b>。<b>先数列、再数行、相乘</b>，别一个个点。</div>
+  
 
 <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid #0e6b8a">必须记住的硬数据与快捷键</h3>
   <div class="flow">Excel 2010 的容量与默认值
@@ -295,26 +274,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>数量下限</td><td>工作簿<b>至少保留一张可视工作表</b>，不能全删或全隐藏</td></tr>
     <tr><td>文件快捷键</td><td>新建 <b>Ctrl+N</b>　打开 <b>Ctrl+O</b>　保存 <b>Ctrl+S</b>　关闭工作簿 <b>Ctrl+F4</b></td></tr>
   </table>
-  
-<div class="tip tip-list"><b>补充知识点 · 工作簿/工作表/区域</b><ul class="tipdots">
-      <li>工作表 <b>1048576 行 × 16384 列</b>（最后列标 XFD）</li>
-      <li>活动单元格始终只有一个</li>
-      <li>引用运算符：冒号是区域（连续）、逗号是联合（不连续）、空格是交叉（重叠部分）。</li>
-      <li>工作表：插入（Shift+F11 或标签右侧 + 号）、删除、重命名（双击标签）、移动/复制（Ctrl 拖动＝复制，跨工作簿需同时打开，勾选"建立副本"）</li>
-      <li>隐藏/取消隐藏（至少保留 1 张可见表）</li>
-      <li><b>行列隐藏：Ctrl+9 隐藏行、Ctrl+0 隐藏列</b>，选中两侧再取消隐藏。</li>
-      <li><b>视图：</b>拆分（选中行/列/单元格后视图→拆分，双击拆分线取消）</li>
-      <li>冻结（冻结首行/首列/冻结拆分窗格，取消冻结窗格）</li>
-      <li><b>分页符</b>：页面布局→分隔符→插入分页符，可删除当前分页符或<b>重设所有分页符</b></li>
-      <li>分页预览视图可拖动蓝线调整分页位置</li>
-      <li>系统自动分页符不能删除。</li>
-      <li><b>合并：</b>合并后居中/跨越合并/合并单元格</li>
-      <li>Excel 合并只保留<b>左上角</b>单元格内容（与 Word 不同）</li>
-      <li>再点一次可取消合并。</li>
-      <li><b>区域命名：</b>公式→定义名称，或直接点名称框（地址栏）输入后回车，或"根据所选内容创建"</li>
-      <li>点名称框下拉可选中已命名区域。</li>
-    </ul></div>
-  </section>
+
+  <div class="sec-next"><b>往下走：</b>在单元格里先学会正确输入各种数据。</div>
+</section>
 
 <section class="mod" id="s2">
   <div class="mod-h">
@@ -325,6 +287,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core">输入编号 001 这类文本型数字：先输英文单引号（′）；输入分数：先输 <b>0＋空格</b>；输入日期用 “/” 或 “-”；以文本开头的数字按文本处理；填充柄可自动填充序列。</p>
 
   <table>
     <tr><th style="width:180px">要输入的内容</th><th>正确做法</th><th>直接输入会怎样</th></tr>
@@ -342,9 +306,9 @@ body.slim section.mod[data-tier="low"]{display:none}
 输入前两个再选两个一起拖 → 按"等差"规律填充（1,3,5…）
 日期、星期、月份、甲乙丙 → 内置序列，直接拖就递增</div>
 
-  <div class="mem"><b>一眼判断数据类型：</b><b>文本靠左、数字靠右、逻辑值居中</b>。看到某个"数字"靠左对齐，多半是被当成了文本（这也是输入身份证号、手机号要加 <code>'</code> 的原因）。</div>
+  
 
-  <div class="tip"><b>选择性粘贴（常考小题）：</b>复制后"选择性粘贴"可以只粘<b>数值</b>（去掉公式）、只粘<b>格式</b>、只粘<b>列宽</b>、<b>转置</b>（行列互换）。题目问"只保留计算结果不要公式"，答案＝<b>选择性粘贴→数值</b>。</div>
+  
 
 <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid var(--c4)">导入外部数据（考纲“掌握”）</h3>
 <table style="margin-top:12px">
@@ -352,7 +316,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <tr><td>从文本 / CSV 导入</td><td>“数据→获取外部数据→自文本”：按<b>分隔符</b>（逗号、制表符）或<b>固定宽度</b>分列，再逐列指定格式（文本/日期/常规）</td></tr>
   <tr><td>从数据库 / 网站导入</td><td>“自 Access”“自网站”等；导入后保留连接，源数据变化时点“全部刷新”即可同步</td></tr>
 </table>
-<div class="tip"><b>导入和粘贴的区别：</b>导入是把<b>外部文件/数据源</b>搬进工作表，可保留连接并刷新；粘贴只是把剪贴板内容放进来，是一次性的。</div>
+
 
 
 <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid #0e6b8a">录入提速：四个键与两条"批量"技巧</h3>
@@ -381,7 +345,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>先选中两个单元格再拖</td><td colspan="2">按两者的<b>等差</b>规律继续填充（1,3,5…）</td></tr>
   </table>
 
-  <div class="tip"><b>静态与动态日期：</b><b>Ctrl+;</b> / <b>Ctrl+Shift+;</b> 录入的是<b>固定不变</b>的日期/时间；<b>=TODAY()</b> / <b>=NOW()</b> 是<b>随系统更新</b>的动态值（NOW 同时含日期与时间，中间用空格隔开）。日期分隔符可用 <b>/</b> 或 <b>-</b>，时间用 <b>:</b>；日期本质是数值，<b>可以直接相减算天数</b>。</div>
+  
 
   <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid #0e6b8a">数据有效性与自定义序列</h3>
   <table>
@@ -389,25 +353,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>数据有效性</b><br>（数据验证）</td><td><b>先选中单元格</b> → 数据 → 数据工具 → 数据有效性。用来<b>限制可输入的内容</b>，防止非法数据；选"<b>序列</b>"可做出<b>下拉选择</b>，来源用<b>半角逗号</b>分隔；还可设输入提示与出错警告</td></tr>
     <tr><td><b>自定义序列</b></td><td>文件 → 选项 → 高级 → <b>自定义序列</b>；也可在"开始 → 填充 → 序列"里设<b>等差/等比/日期</b>与<b>终止值</b>（长序列不必手拖）。内置序列已有星期、月份、甲乙丙等</td></tr>
   </table>
-  
-<div class="tip tip-list"><b>补充知识点 · 录入、填充与数据处理</b><ul class="tipdots">
-      <li>文本型默认<b>左对齐</b>，数值型、日期时间型默认<b>右对齐</b></li>
-      <li>以 0 开头的学号/身份证号要先输英文单引号（文本型），超过 15 位数值会变 0</li>
-      <li>超过 11 位自动变科学计数法（仍是数值型）</li>
-      <li>分数先输入 <b>0 加空格</b>再输 1/5</li>
-      <li>负数可直接输负号或用英文括号</li>
-      <li><b>Alt+Enter</b> 单元格内换行，<b>Ctrl+Enter</b> 把同一内容填到所有选中单元格</li>
-      <li><b>Ctrl+;</b> 当前日期、<b>Ctrl+Shift+;</b> 当前时间。</li>
-      <li><b>自动填充（填充柄）：</b>直接拖：纯数字/纯文本为复制，日期、文字+数字混合、预设序列（月份/星期/季度/天干地支）自动增减（向下/右增，向上/左减）</li>
-      <li>按 Ctrl 拖：纯数字按步长 1 递增，其余变复制</li>
-      <li>相邻两格输入两数再拖生成等差数列（只能沿原方向拖）</li>
-      <li>等比序列用开始→编辑→填充→系列（日期单位只有年月日/工作日，没有"周"）。</li>
-      <li><b>数据有效性：</b>数据→数据有效性，可限制整数/小数/序列/日期/时间/文本长度</li>
-      <li>选"序列"时来源用<b>英文逗号</b>分隔，单元格出现下拉箭头</li>
-      <li>输入信息/出错警告可设提示。<b>选择性粘贴：</b>可只粘公式/数值/格式/批注/列宽，还能做加/减/乘/除运算。<b>清除</b>（Delete 或清除内容/格式/批注/全部）只删内容不移位</li>
-      <li><b>删除</b>单元格会移动周围单元格。<b>自文本导入：</b>数据→获取外部数据→自文本，选编码 GB2312、分隔符，0 开头列设为文本。</li>
-    </ul></div>
-  </section>
+
+  <div class="sec-next"><b>往下走：</b>输入完成后，用格式化让表格更清楚。</div>
+</section>
 
 <section class="mod" id="s3">
   <div class="mod-h">
@@ -418,6 +366,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core">数值、货币、会计专用、百分比、日期等数字格式只改变<b>显示方式</b>（如 0.25 显示成 25%）；还有条件格式、边框底纹、合并居中、行高列宽、对齐方式。</p>
 
   <table>
     <tr><th style="width:130px">格式类别</th><th>说明</th></tr>
@@ -431,7 +381,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>自定义</td><td>自己写格式代码（了解即可）</td></tr>
   </table>
 
-  <div class="okbox"><b>关键理解：改格式≠改数值。</b>把 0.25 设成百分比，单元格里存的还是 0.25，只是<b>显示</b>为 25%；把数字设成"两位小数"，实际值也不变，参与计算仍用原值。<b>题目说"设置格式后数值变小了"——一律判错。</b></div>
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:130px">其他格式化</th><th>要点</th></tr>
@@ -443,7 +393,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>套用表格格式 / 单元格样式</td><td>一键套用成套配色与边框</td></tr>
   </table>
 
-  <div class="warnbox"><b>合并居中的副作用要记：</b>合并后的区域<b>只保留左上角单元格的数据</b>，其余被清空；且合并区域无法正常参与排序、筛选、透视，也无法单独复制其中一格。<b>"为了排序方便先合并居中"是错的。</b></div>
+  
 
 <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid var(--c4)">自动套用格式与拆分窗口（考纲“掌握”）</h3>
 <table style="margin-top:12px">
@@ -462,10 +412,8 @@ body.slim section.mod[data-tier="low"]{display:none}
 填充   单元格底纹（背景色、图案）
 保护   <b>"锁定"默认已勾选</b>；只有再执行"保护工作表"后才真正生效</div>
 
-  <div class="tip"><b>行高列宽最快的调法：</b>选中若干行/列后，<b>双击行号或列标的交界线</b>＝按内容<b>自动适配</b>；也可 开始 → 单元格 → 格式 → 行高/列宽/自动调整。<br><b>Ctrl + T</b>（或"套用表格格式"）可把普通区域转成<b>超级表</b>：自动带表头筛选下拉、隔行配色，并出现"表工具-设计"选项卡，可一键加汇总行。</div>
-  
-<div class="tip"><b>课程补漏（格式化）：</b>开始→数字组右下角打开"设置单元格格式"，含数字、对齐（自动换行/缩小字体填充/缩进）、字体、边框、填充选项卡；一个单元格只能用一种字体。行高/列宽：拖动行号下框线或列标右框线；<b>双击</b>框线自动适配内容；开始→格式→行高/列宽可输精确值。"套用表格格式"提供 60 种预设；条件格式可突出显示、项目选取、数据条、色阶、图标集，可清除所选或整个工作表的规则。</div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>公式复制时结果会变，关键在单元格地址的引用方式。</div>
+</section>
 
 <section class="mod" id="s4">
   <div class="mod-h">
@@ -477,6 +425,8 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
+  <p class="sec-core"><b>相对引用 A1</b>：复制时行列都偏移；<b>绝对引用 $A$1</b>：行列都不变；<b>混合引用 A$1</b>：锁行不锁列，<b>$A1</b>：锁列不锁行；按 F4 可切换。</p>
+
   <table>
     <tr><th style="width:150px">引用形式</th><th style="width:130px">名称</th><th>复制到别的单元格时</th></tr>
     <tr><td><b>A1</b></td><td>相对引用</td><td>行、列<b>都跟着变</b>（随位移偏移）</td></tr>
@@ -485,20 +435,13 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>$A1</b></td><td>混合引用（锁列）</td><td><b>列不变、行变</b></td></tr>
   </table>
 
-  <div class="mem"><b>口诀：</b><code>$</code> 在<b>字母</b>前 → 锁<b>列</b>；<code>$</code> 在<b>数字</b>前 → 锁<b>行</b>；两个 <code>$</code> → 行列都锁。<br>
-  <b>复制时"锁住的不动，没锁的跟着走"</b>——往下复制只改行号，往右复制只改列标。</div>
+  
 
   <div class="flow">切换方式：选中地址后反复按 <b>F4</b>
 A1 → $A$1 → A$1 → $A1 → A1  （四种状态循环）
 （注意顺序：先全锁，再锁行，再锁列）</div>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 单选 12（2 分）</b>　公式 <code>=MAX(A1!B1:B9)</code> 中，A1 表示（　）<br>
-  A. 单元格地址　B. <b>工作表名</b>　C. 工作簿名　D. 函数名<br>
-  <span class="no">答案：<b>B</b>。<br>
-  <b>跨工作表引用的写法：<code>工作表名!单元格区域</code></b>，中间的<b>感叹号</b>是"跨表"的标志。若表名含空格或特殊字符，要加单引号，如 <code>'销售 表'!B1</code>。<br>
-  本题里 A1 不是单元格，而是<b>名为 A1 的工作表</b>——这是出题人故意的陷阱，看到 <code>!</code> 就要条件反射"前面是表名"。</span></div>
-
-  <div class="tip"><b>跨工作簿引用</b>还要加文件名：<code>[成绩.xlsx]Sheet1!A1</code>。这个只需认得，不必深究。</div>
+  <div class="sec-next"><b>往下走：</b>掌握了引用，复制公式题就只要算“行列各移了几格”。</div>
 </section>
 
 <section class="mod" id="s5">
@@ -511,22 +454,15 @@ A1 → $A$1 → A$1 → $A1 → A1  （四种状态循环）
   </div>
   <div class="hr"></div>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 单选 11（2 分）</b>　C1 单元格中的公式为 <code>=A$1*SUM($B1:$B3)</code>，将该公式复制到 D3 单元格后，公式变为（　）<br>
-  A. =B$1*SUM($B3:$B5)　B. =B$3*SUM($C1:$C3)　C. =A$3*SUM($B3:$B5)　D. =B$3*SUM($B1:$B3)<br>
-  <span class="no">答案：<b>A</b>。</span></div>
+  <p class="sec-core">把原公式复制到目标单元格时，先看<b>行、列各移动了多少</b>，相对引用按位移一起移，绝对引用不动，混合引用只动没锁定的部分。</p>
 
-  <div class="human"><span class="lb">三步解法（每道引用题都这么做）</span>
-  <b>第 1 步：算位移。</b>C1 → D3：列从 C 到 D，<b>右移 1 列</b>；行从 1 到 3，<b>下移 2 行</b>。<br>
-  <b>第 2 步：逐个地址判断"锁没锁"。</b><br>
-  　<code>A$1</code>：字母 A <b>没锁</b> → 列 +1 变 B；数字 $1 <b>锁了</b> → 行不变。结果 <b>B$1</b>。<br>
-  　<code>$B1</code>：字母 $B <b>锁了</b> → 列不变；数字 1 <b>没锁</b> → 行 +2 变 3。结果 <b>$B3</b>。<br>
-  　<code>$B3</code>（区域右下角）：同理 → <b>$B5</b>。<br>
-  <b>第 3 步：拼回去。</b><code>=B$1*SUM($B3:$B5)</code>，选 <b>A</b>。
-  </div>
+  
 
-  <div class="okbox"><b>三个"看错就错"的地方：</b>①区域 <code>$B1:$B3</code> 的<b>两个端点都要各自换算</b>，不能只改一个；②<b>行号加的是 2 不是 3</b>（1→3 是 +2）；③函数名 <code>SUM</code> <b>不参与变化</b>，别把 SUM 也改了。</div>
+  
 
-  <div class="mem"><b>一句话总结整节：</b>先算"右移几列、下移几行"，再看每个地址的 <code>$</code> 锁在哪，<b>锁住的不动、没锁的加位移</b>，最后原样拼回公式。</div>
+  
+
+  
 
 <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid #0e6b8a">另外两类变化规律：移动、增删行列</h3>
   <table>
@@ -537,7 +473,7 @@ A1 → $A$1 → A$1 → $A1 → A1  （四种状态循环）
     <tr><td>在被引用范围<b>之外</b>增删行列</td><td>引用地址<b>不变</b></td></tr>
   </table>
 
-  <div class="warnbox"><b>答这类题的第一步永远是"先看是什么操作"：</b>复制/填充 → 算位移；移动/剪切 → 地址原样不动；增删行列 → 看有没有落在引用范围里。三类前提完全不同，<b>套错前提必错</b>。另外，被引用的单元格<b>整个删除</b>时，公式会报 <b>#REF!</b>。</div>
+  
   </section>
 
 <section class="mod" id="s6">
@@ -681,29 +617,5 @@ A1 → $A$1 → A$1 → $A1 → A1  （四种状态循环）
 </footer>
 
 </main>
-<script>
-(function(){
-  var body=document.body;
-  function setFlow(on){
-    body.classList.toggle('flowmode',!!on);
-    var b=document.getElementById('modeBtn');
-    if(b) b.textContent = on ? '展开完整讲义（含表格/真题/自测）' : '回到主线速学';
-  }
-  window.__tyzSetFlow=setFlow;
-  window.__tyzToggleFlow=function(){
-    var on=!body.classList.contains('flowmode');
-    setFlow(on);
-    if(on){ try{ window.scrollTo(0,0); }catch(e){} }
-  };
-  window.__tyzShowDetail=function(id){
-    setFlow(false);
-    var el=document.getElementById(id);
-    if(el){ try{ el.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){ el.scrollIntoView(); } }
-  };
-  window.__tyzReveal=function(){ setFlow(false); };
-  var startFlow = !(location.hash && /^#s\d/.test(location.hash));
-  setFlow(startFlow);
-})();
-</script>
 </body>
 </html>

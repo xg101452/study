@@ -103,23 +103,10 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
-.modebar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:18px 0 0;padding:9px 14px;background:#fff;border:1px solid #efe5e1;border-radius:12px;font-size:12.8px;color:#3b4b59}
-.modebar-t{flex:1 1 220px;min-width:180px}.modebar button{font:inherit;font-weight:700;color:#0b5a75;background:#e9f2f6;border:1px solid #bfdbe6;border-radius:999px;padding:4px 13px;cursor:pointer}
-.flowstudy{margin-top:16px;padding:20px 22px 22px}
-.flowstudy .fs-top{margin-bottom:14px}.flowstudy .fs-k{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:1px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 8px;margin-bottom:7px}
-.flowstudy .fs-top h2{font-family:"Noto Serif SC","Songti SC",serif;font-size:19px;margin:3px 0 0;line-height:1.45}
-.fs-list{display:grid;gap:0}.fs-step{display:flex;gap:13px;position:relative;padding:0 0 17px}
-.fs-step:not(:last-child)::before{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:#d9e8ee}
-.fs-no{flex:0 0 32px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#0e6b8a;color:#fff;font-weight:700;font-size:14px;z-index:1}
-.fs-main{flex:1 1 auto;min-width:0;background:#fbfdfe;border:1px solid #dbeaf0;border-radius:12px;padding:11px 14px 11px}
-.fs-main h3{font-family:"Noto Serif SC","Songti SC",serif;font-size:16.5px;margin:0 0 5px;line-height:1.45;color:#15212c}
-.fs-main p{margin:0;font-size:14px;line-height:1.78;color:#2a3743}.fs-main b{color:#0b5a75}
-.fs-rel{margin-top:7px;font-size:12.8px;line-height:1.65;color:#8a5a00;background:#fbf3dd;border-radius:7px;padding:5px 9px}
-.fs-btn{margin-top:8px;font:inherit;font-size:12px;font-weight:700;color:#0b5a75;background:#fff;border:1px solid #bfdbe6;border-radius:999px;padding:2px 10px;cursor:pointer}
-.fs-btn:hover{background:#e9f2f6}.fs-end{margin-top:2px;font-size:12.8px;color:#3b4b59;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-body:not(.flowmode) .flowstudy{display:none!important}
-body.flowmode .toc,body.flowmode .mainline,body.flowmode main.wrap > section.mod:not(.flowstudy){display:none!important}
-@media(max-width:640px){.flowstudy{padding:16px 13px 17px}.fs-main{padding:10px 11px}.flowstudy .fs-top h2{font-size:17px}}
+.sec-core{margin:0 0 13px;padding:10px 14px;font-size:14.6px;line-height:1.85;color:#20303d;background:#f7fbfc;border-left:4px solid #0e6b8a;border-radius:0 9px 9px 0}
+.sec-core b{color:#0b5a75}
+.sec-next{margin-top:14px;padding-top:9px;border-top:1px dashed #e3d7d2;font-size:12.9px;line-height:1.7;color:#8a5a00}
+.sec-next b{color:#8a5a00}
 
 </style>
 <style id="design-refresh-20261123-lessons">
@@ -233,16 +220,6 @@ body.slim section.mod[data-tier="low"]{display:none}
 </nav>
 
 <main class="wrap">
-<div class="modebar"><span class="modebar-t">默认只显示主线：先按链条理解；要查表格、真题、必背和自测再展开完整讲义。</span><button type="button" id="modeBtn" onclick="__tyzToggleFlow()">展开完整讲义（含表格/真题/自测）</button></div>
-<section class="mod flowstudy" id="flowstudy">
-<div class="fs-top"><span class="fs-k">主线速学</span><h2>按这条链学：每一步都在回答上一步留下的问题</h2></div>
-<div class="fs-list">
-<article class="fs-step"><div class="fs-no">1</div><div class="fs-main"><h3>文档基础：新建、打开、保存、另存</h3><p>Ctrl+N 新建、Ctrl+O 打开、Ctrl+S 保存、F12 另存为；Word 默认扩展名 <b>.docx</b>，默认模板 normal.dotm；打印预览、关闭各有对应操作。</p><div class="fs-rel">↳ 关联：文档打开后，第一件事是选中要改的文本。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s1')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">2</div><div class="fs-main"><h3>文本编辑与选定：左侧选定区三击整篇</h3><p>左侧选定区：<b>单击选一行、双击选一段、三击选整篇</b>；Ctrl+A 全选；复制、剪切、粘贴、查找替换（Ctrl+H）都在“开始”选项卡。</p><div class="fs-rel">↳ 关联：选中文字后，先设置“字”的格式，再设置“段”的格式。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s2')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">3</div><div class="fs-main"><h3>字符格式：只管“字”长什么样</h3><p>字体、字号（中文字号与磅值）、字形（常规/加粗/倾斜，可叠加）、下划线、字体颜色、字符间距、格式刷。</p><div class="fs-rel">↳ 关联：字排好了，段落之间的距离和对齐方式又是另一套设置。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s3')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">4</div><div class="fs-main"><h3>段落格式：对齐、缩进、行距</h3><p>对齐（两端对齐正文最常用）、<b>首行缩进</b>（只缩第一行）、<b>悬挂缩进</b>（第一行不缩其余缩）、行距、段前段后、项目符号与编号。</p><div class="fs-rel">↳ 关联：最后把内容放进纸张里：页面设置与视图。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s4')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">5</div><div class="fs-main"><h3>页面设置与视图：纸张、页眉页脚、分栏</h3><p>纸张 A4、方向、页边距；页眉/页脚可放页码（页码可以放在页眉）；分页、分节、分栏；视图有页面、阅读版式、Web 版式、大纲、草稿等，打印前看打印预览。</p><div class="fs-rel">↳ 到这里，这一课的主线就串起来了；下面用练习检验。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s5')">看这一节详细讲解 →</button></div></article>
-</div><div class="fs-end"><button type="button" class="fs-btn" onclick="__tyzSetFlow(false)">展开完整讲义</button><span>需要查表、真题、易错清单、必背和自测时再展开。</span></div></section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -253,6 +230,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core">Ctrl+N 新建、Ctrl+O 打开、Ctrl+S 保存、F12 另存为；Word 默认扩展名 <b>.docx</b>，默认模板 normal.dotm；打印预览、关闭各有对应操作。</p>
 
   <table>
     <tr><th style="width:120px">操作</th><th style="width:150px">常用方式</th><th>要点</th></tr>
@@ -286,21 +265,8 @@ body.slim section.mod[data-tier="low"]{display:none}
 .pdf   固定版式，不易被改动
 .txt   纯文本，丢失所有格式</div>
 
-  <div class="warnbox"><b>三个必踩的坑：</b>①"Word 文档的默认扩展名是 .doc"——<b>错</b>，是 <b>.docx</b>（.doc 是旧版）；②"另存为会覆盖原文件"——<b>错</b>，另存为产生<b>新文件</b>；③"关闭文档等于关闭 Word 程序"——<b>错</b>，Ctrl+F4 / Ctrl+W 只关当前文档，<b>Alt+F4</b> 才退出 Word。</div>
-
-<div class="tip tip-list"><b>补充知识点 · 文档操作与界面</b><ul class="tipdots">
-      <li>启动 Word：开始菜单 / 双击文档 / 开始菜单搜索框输入 <b>WinWord</b></li>
-      <li>新建 Ctrl+N，打开 Ctrl+O 或 <b>Ctrl+F12</b>，保存 Ctrl+S 或 <b>Shift+F12</b>，另存为 <b>F12</b>，关闭当前文档 <b>Ctrl+W</b>，退出程序 Alt+F4</li>
-      <li>Word 2003 及以前扩展名 <b>.DOC</b>，2007 起（含 2010）为 <b>.DOCX</b>。</li>
-      <li>Word 窗口自上而下：标题栏（控制图标、快速访问工具栏、文档名）、文件选项卡、选项卡与功能区（按"<b>选项卡 → 组 → 命令</b>"书写步骤）、水平标尺、文档编辑区（闪烁竖线＝插入点）、滚动条、状态栏（页码/总页数、字数、输入语言、插入/改写状态、视图按钮、显示比例滑块）</li>
-      <li>垂直标尺只在页面视图出现。</li>
-      <li><b>自动保存与恢复：</b>文件→选项→保存，可设置"保存自动恢复信息时间间隔"，两次自动保存之间的编辑断电后无法恢复</li>
-      <li>异常重启后从文件→最近所用文件→"恢复未保存的文档"找回。</li>
-      <li><b>标尺：</b>视图选项卡勾选"标尺"显示</li>
-      <li>水平标尺滑块：首行缩进、悬挂缩进、左缩进在左，右缩进在右</li>
-      <li>拖动标尺灰白交界可调页边距。</li>
-    </ul></div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>文档打开后，第一件事是选中要改的文本。</div>
+</section>
 
 <section class="mod" id="s2">
   <div class="mod-h">
@@ -312,6 +278,8 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
+  <p class="sec-core">左侧选定区：<b>单击选一行、双击选一段、三击选整篇</b>；Ctrl+A 全选；复制、剪切、粘贴、查找替换（Ctrl+H）都在“开始”选项卡。</p>
+
   <table>
     <tr><th style="width:190px">在<b>左侧选定区</b>的操作</th><th>选定的范围</th></tr>
     <tr><td>单击</td><td>选定<b>这一行</b></td></tr>
@@ -319,10 +287,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>三击</b></td><td>选定<b>整篇文档</b></td></tr>
   </table>
 
-  <div class="qz"><span class="lb">2026 真题</span><b>单选 第 6 题（2 分）</b>　在 Word 文档左侧的选定区<b>三击</b>鼠标，将选定（　）<br>
-  A. 一行　B. 一段　C. 一句　D. 整篇文档<br>
-  <span class="no">答案：<b>D</b>。<br>
-  <b>口诀：一击一行、二击一段、三击全篇。</b>这一组是"数次数"的题，把三个数字和三个范围绑在一起背，就不会串。</span></div>
+  
 
   <table style="margin-top:12px">
     <tr><th style="width:180px">其他选定方式</th><th>选定的范围</th></tr>
@@ -368,26 +333,8 @@ body.slim section.mod[data-tier="low"]{display:none}
 两个段落标记 → 一个         （删多余空行，反复替换到无匹配）
 图形 → 留空                （一次删掉全文图片）</div>
 
-  <div class="tip"><b>剪贴板次数：</b>Word 内置剪贴板最多存 <b>24 次</b>复制内容；Win7 系统剪贴板只留<b>最近 1 次</b>。题目问"Word 剪贴板可保存多少次"，答 <b>24</b>。<br><b>Ctrl+Y 的双重身份：</b>刚做过撤销 → 它是<b>恢复</b>；没做过撤销 → 它是<b>重复上一次输入</b>。</div>
-
-  <div class="mem"><b>最容易混的一对：</b>Backspace 删<b>左边</b>（往前删），Delete 删<b>右边</b>（往后删）。题目问"删除光标前一个字符"，答 <b>Backspace</b>。</div>
-
-<div class="tip tip-list"><b>补充知识点 · 编辑与校对</b><ul class="tipdots">
-      <li>选定：左侧选定区单击选一行、双击选一段、三击选整篇</li>
-      <li><b>Ctrl+单击</b>选一句</li>
-      <li><b>Alt+拖动</b>选矩形块</li>
-      <li>Shift 连续、Ctrl 不连续</li>
-      <li>Ctrl+A 全选，单击空白取消。Backspace 左删、Delete 右删。</li>
-      <li><b>剪贴板：</b>Office 剪贴板在内存中，最多保存最近 <b>24 次</b>复制/剪切内容（点开始→剪贴板组右下角角标打开）</li>
-      <li>系统剪贴板只保存最近 1 次。撤销 Ctrl+Z，恢复 Ctrl+Y（只有撤销后才能用），重复 <b>F4</b>。</li>
-      <li><b>查找替换定位：</b>Ctrl+F / Ctrl+H / Ctrl+G</li>
-      <li>通配符 ? 任意单个字符、* 任意多个字符、[] 括号内任一字符、! 排除。拼写错误为<b>红色波浪线</b>，语法错误为<b>绿色波浪线</b></li>
-      <li>自动更正输入时实时替换，替换是输入后批量修改。</li>
-      <li><b>字数统计：</b>未选中统计全文，选中只统计所选</li>
-      <li>包含页数、字数、字符数（计/不计空格）、段落数、行数、中英文单词等。</li>
-      <li><b>首字下沉：</b>在<b>插入</b>选项卡文本组（不在字体组），分"下沉"（占首行位置）和"悬挂"（悬在段落左侧）两种。</li>
-    </ul></div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>选中文字后，先设置“字”的格式，再设置“段”的格式。</div>
+</section>
 
 <section class="mod" id="s3">
   <div class="mod-h">
@@ -398,6 +345,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core">字体、字号（中文字号与磅值）、字形（常规/加粗/倾斜，可叠加）、下划线、字体颜色、字符间距、格式刷。</p>
 
   <table>
     <tr><th style="width:130px">属性</th><th>说明</th></tr>
@@ -411,11 +360,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>首字下沉</b></td><td>段首第一个字放大并下沉；入口在<b>插入 → 文本 → 首字下沉</b>，效果作用于<b>段落</b>（详见第 2 课）</td></tr>
   </table>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 判断 31</b>　在 Word 中设置文字格式时，"倾斜"与"加粗"不能同时使用。<br>
-  <span class="no">→ <b>错</b>。字形有"加粗倾斜"这一组合项，<b>同一个字可以既粗又斜</b>，还可以再加下划线。<br>
-  <b>反过来也要记：</b>字体、字号、字形、颜色可以<b>叠加</b>，但它们都属于"字符格式"，只作用于<b>选中的文字</b>——如果没选中就设置，只影响<b>光标之后新输入的字</b>。</span></div>
+  
 
-  <div class="okbox"><b>"选中 vs 未选中"这个细节能出判断：</b>不选中任何文字而直接改字体，<b>已输入的文字不变</b>，只有后面新打的字用新字体。想改已有的字，必须先选中它。</div>
+  
 
 <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid #0e6b8a">字符格式的三条设置路径（操作题按这个顺序答）</h3>
   <table>
@@ -444,19 +391,8 @@ body.slim section.mod[data-tier="low"]{display:none}
 增大字号 / 减小字号    突出显示文本    字符边框    字符底纹
 带圈字符    拼音指南    更改大小写    文本效果（阴影 / 倒影 / 发光）</div>
 
-  <div class="warnbox"><b>字符格式三个高频陷阱：</b>①同时选中"宋体 + 楷体"两种字体的文字，字体下拉框<b>显示空白</b>，不是显示其中任意一种；②<b>字体对话框里没有"对齐方式"</b>——对齐属于段落格式，问"字体对话框不能设置什么"就答对齐；③字符间距<b>加宽</b>后，每行能容纳的字数<b>变少</b>。</div>
-
-  <div class="okbox"><b>操作题的满分写法（三级结构）：</b>先写<b>选项卡</b>，再写<b>功能组</b>，最后写<b>按钮</b>。例如"选中文字 → <b>开始</b>选项卡 → <b>字体</b>组 → <b>加粗</b>按钮"。只写"点加粗"会被扣分。所有软件操作都遵循<b>先选中、后操作</b>。</div>
-  
-<div class="tip tip-list"><b>课程补漏（字符格式）</b><ul class="tipdots">
-      <li>默认中文<b>宋体</b>、西文 <b>Calibri</b>，默认字号<b>五号</b></li>
-      <li>字号数值越大字越小，磅值越大字越大。字符间距（字体对话框→高级）：标准/加宽/紧缩，单位为磅</li>
-      <li>紧缩较大时字符重叠。带圈字符有"缩小文字"和"增大圈号"两种。突出显示取消：选"无颜色"。</li>
-      <li><b>格式刷：</b>只复制格式不复制内容</li>
-      <li>单击用一次，<b>双击</b>可多次，按 <b>Esc</b> 或再次单击退出。清除格式还原为默认样式。</li>
-      <li><b>对齐快捷键：</b>左对齐 Ctrl+L、居中 Ctrl+E、右对齐 Ctrl+R、两端 Ctrl+J、分散对齐 Ctrl+Shift+J。</li>
-    </ul></div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>字排好了，段落之间的距离和对齐方式又是另一套设置。</div>
+</section>
 
 <section class="mod" id="s4">
   <div class="mod-h">
@@ -467,6 +403,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core">对齐（两端对齐正文最常用）、<b>首行缩进</b>（只缩第一行）、<b>悬挂缩进</b>（第一行不缩其余缩）、行距、段前段后、项目符号与编号。</p>
 
   <table>
     <tr><th style="width:130px">属性</th><th>取值与说明</th></tr>
@@ -479,17 +417,11 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>边框 / 底纹</td><td>可加在文字上，也可加在段落上</td></tr>
   </table>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 填空 49（3 分）</b>　在 Word 中，使段落的第一行向右缩进、其余各行保持不变的段落格式称为 ______。<br>
-  <span class="no">答案：<b>首行缩进</b>。<br>
-  对照：若"第一行不变、其余各行缩进"，那是<b>悬挂缩进</b>。两个名字只差两个字，含义正好相反——<b>"首行"缩的是第一行，"悬挂"缩的是除第一行以外</b>。</span></div>
+  
 
-  <div class="qz"><span class="lb">2026 真题</span><b>单选 第 7 题（2 分）</b>　在 Word 中将段落行距设置为 <b>1.2</b> 倍，行距列表中显示为（　）<br>
-  A. 单倍行距　B. 1.5 倍行距　C. 多倍行距　D. 固定值<br>
-  <span class="no">答案：<b>C</b>。<br>
-  Word 的行距下拉列表只预置"单倍 / 1.5 倍 / 2 倍 / 最小值 / 固定值 / 多倍行距"六项，<b>凡是不等于 1、1.5、2 的倍数，一律归入"多倍行距"</b>，所以 1.2 显示为"多倍行距 1.2"。<br>
-  <b>这条题的思路值得记：</b>它不考你会不会点按钮，而考你知不知道<b>列表里有哪些固定项</b>。记住六个名字，就能反推出任意数值的归类。</span></div>
+  
 
-  <div class="tip"><b>行距三兄弟别混：</b>"单倍/1.5 倍/2 倍"是按<b>行</b>的倍数；"固定值"是按<b>磅</b>写死（如 20 磅），字号变大也不会自动撑开；"最小值"是给一个下限。<b>题目说"行距固定为 20 磅"→ 选固定值。</b></div>
+  
 
 <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid #0e6b8a">段落标记：一段格式的"仓库"</h3>
   <div class="flow">段落标记（¶）的四条必考规则
@@ -504,7 +436,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>软回车</b>（手动换行符）</td><td><b>Shift + Enter</b></td><td><b>^l</b></td><td>只换行，<b>仍属同一段</b></td></tr>
   </table>
 
-  <div class="tip"><b>显示/隐藏段落标记：</b>开始 → 段落 → <b>"显示/隐藏编辑标记"</b>按钮；或 文件 → 选项 → 显示 → 勾选"显示所有格式标记"。<br><b>批量删空行：</b>Ctrl + H，查找 <b>^p^p</b> 替换为 <b>^p</b>，反复点"全部替换"直到提示找不到。</div>
+  
 
   <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid #0e6b8a">补齐：默认对齐、左右缩进与行距细节</h3>
   <table>
@@ -531,18 +463,8 @@ body.slim section.mod[data-tier="low"]{display:none}
 段前分页    本段之前自动分页
 取消行号 / 取消断字</div>
 
-  <div class="warnbox"><b>边框与底纹的边界：</b>入口是 开始 → 段落 → <b>边框下拉 → "边框和底纹"</b>，可设方框/阴影/三维、内外框用不同线型，应用范围默认<b>整个段落</b>。<b>底纹只能给文字和段落，不能给页面</b>；页面要背景色得用"页面颜色"填充。段落还能按<b>拼音</b>升序/降序<b>排序</b>。</div>
-  
-<div class="tip tip-list"><b>课程补漏（段落设置）</b><ul class="tipdots">
-      <li>缩进四种：左缩进（整段右移）、右缩进（整段左移）、首行缩进（仅第一行右移）、悬挂缩进（首行不动其余行右移）</li>
-      <li><b>首行缩进与悬挂缩进互斥</b>，左/右缩进可同时设置。设置方法：段落对话框、标尺滑块、增加/减少缩进量按钮（按固定步长）。</li>
-      <li><b>行距：</b>单倍、1.5 倍、2 倍、最小值、固定值、多倍行距</li>
-      <li>固定值过小时 Word 会自动调整行高。段前/段后间距在段落对话框"间距"区。</li>
-      <li><b>项目符号与编号：</b>开始→段落组</li>
-      <li>可定义新项目符号（符号/图片），编号可设起始编号值</li>
-      <li>设好后回车会自动续下一个符号/编号。</li>
-    </ul></div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>最后把内容放进纸张里：页面设置与视图。</div>
+</section>
 
 <section class="mod" id="s5">
   <div class="mod-h">
@@ -553,6 +475,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core">纸张 A4、方向、页边距；页眉/页脚可放页码（页码可以放在页眉）；分页、分节、分栏；视图有页面、阅读版式、Web 版式、大纲、草稿等，打印前看打印预览。</p>
 
   <table>
     <tr><th style="width:130px">项目</th><th>要点</th></tr>
@@ -567,11 +491,9 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>分节符</b></td><td>把文档分成若干"节"，<b>各节可设不同的页面格式</b>（如封面不编页码）</td></tr>
   </table>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 判断 32</b>　Word 中页码只能插入到页脚，不能插入到页眉。<br>
-  <span class="no">→ <b>错</b>。页码<b>页眉、页脚都能放</b>；"插入页码"命令默认放在页脚中部，但用户可以自己挪到页眉。<br>
-  <b>这个陷阱的套路：</b>"只能/必须/一定"出现在位置类描述里，基本可以判错。</span></div>
+  
 
-  <div class="mem"><b>分页 vs 分节，一句话分清：</b>分页符只<b>换页</b>，页面设置还是同一套；分节符<b>换"章"</b>，可以让前后两节<b>各用各的纸张方向、页边距、页眉页脚</b>。要"封面不要页码、正文从 1 开始"，必须用<b>分节符</b>。</div>
+  
 
 <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid #0e6b8a">页眉页脚与页码：五个易错点</h3>
   <table>
@@ -592,7 +514,7 @@ body.slim section.mod[data-tier="low"]{display:none}
 版式      页眉页脚边距、奇偶页不同、首页不同、行号、边框
 文档网格  指定<b>每行字数</b>和<b>每页行数</b>   ← 最容易被漏掉的考点</div>
 
-  <div class="warnbox"><b>页边距 ≠ 段落缩进（必考辨析）：</b><b>页边距</b>从"<b>纸张边缘</b>"量到"<b>正文编辑区边界</b>"，管整篇文档；<b>段落缩进</b>从"<b>正文编辑区边界</b>"量到"<b>段落首字符</b>"，只管选中的段落。两个起点完全不同，不能混。</div>
+  
 
   <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid #0e6b8a">四种分隔符：分页、分栏、换行、分节</h3>
   <table>
@@ -610,7 +532,7 @@ body.slim section.mod[data-tier="low"]{display:none}
 奇数页    新节从下一个奇数页开始
 新建文档默认只有 <b>1 个节</b>；同一节内所有页<b>共用一套页面设置</b></div>
 
-  <div class="tip"><b>分栏的三条规则：</b>①只对<b>选中的内容</b>生效，不必整篇分栏；②默认<b>等宽</b>，取消"栏宽相等"就能做<b>不等宽</b>分栏；③栏与栏之间可以加<b>分隔线</b>。</div>
+  
 
   <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid #0e6b8a">五大视图、格式刷与样式模板</h3>
   <table>
@@ -634,29 +556,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td>模板</td><td>模板扩展名 <b>.dotx</b>；Word 的默认模板是 <b>normal.dotm</b></td></tr>
   </table>
   
-<div class="tip tip-list"><b>补充知识点 · 页面、页眉页脚与打印</b><ul class="tipdots">
-      <li><b>页面设置</b>（页面布局）：页边距（上/下/左/右）、纸张方向（默认<b>纵向</b>）、纸张大小（默认 <b>A4</b>）、版式（节的起始位置、奇偶页不同/首页不同、垂直对齐）</li>
-      <li><b>分节符</b>四类：下一页、连续、奇数页、偶数页</li>
-      <li><b>分栏</b>最多 11 栏，可加分隔线、不等宽</li>
-      <li><b>行号</b>三种：连续、每页重新编号、每节重新编号。</li>
-      <li><b>页面背景：</b>水印（预设/图片/文字，可调字体字号透明度版式）、页面颜色（纯色/渐变/纹理/图案/图片）、页面边框（方框/阴影/三维/自定义，艺术型边框）。</li>
-      <li><b>视图细节：</b>页面视图是默认视图，唯一显示页眉页脚</li>
-      <li>页面视图、阅读版式、Web 版式显示图片，大纲和草稿不显示</li>
-      <li>草稿视图最省资源</li>
-      <li>大纲视图看层级（加减号、圆点）。</li>
-      <li><b>页眉页脚：</b>插入→页眉和页脚进入，或双击页眉区域</li>
-      <li>进入后正文变灰不能编辑，出现"页眉和页脚工具-设计"选项卡</li>
-      <li>分节不同需先取消<b>链接到前一条页眉</b></li>
-      <li>勾选首页不同/奇偶页不同可同节不同</li>
-      <li>关闭或双击正文退出</li>
-      <li>页眉可插页码、图片、日期。</li>
-      <li><b>页码：</b>插入→页眉和页脚组→页码，可放页面顶端、底端、页边距或当前位置</li>
-      <li>可设编号格式、包含章节号，起始页码最小为 <b>0</b>（≥0 整数）。</li>
-      <li><b>打印：</b>Ctrl+P 预览（预览中不能改正文）</li>
-      <li>打印范围支持全部/所选内容/当前页/自定义页范围，连续用"-"（1-5），不连续用","（1,3,5），混合如 1-5,7,9-12</li>
-      <li>可设逐份打印或逐页打印</li>
-      <li>文件→保存并发送可共享到 Web、邮件、SharePoint。</li>
-    </ul></div>
+
   </section>
 
 <section class="mod" id="s7">
@@ -800,29 +700,5 @@ body.slim section.mod[data-tier="low"]{display:none}
 </footer>
 
 </main>
-<script>
-(function(){
-  var body=document.body;
-  function setFlow(on){
-    body.classList.toggle('flowmode',!!on);
-    var b=document.getElementById('modeBtn');
-    if(b) b.textContent = on ? '展开完整讲义（含表格/真题/自测）' : '回到主线速学';
-  }
-  window.__tyzSetFlow=setFlow;
-  window.__tyzToggleFlow=function(){
-    var on=!body.classList.contains('flowmode');
-    setFlow(on);
-    if(on){ try{ window.scrollTo(0,0); }catch(e){} }
-  };
-  window.__tyzShowDetail=function(id){
-    setFlow(false);
-    var el=document.getElementById(id);
-    if(el){ try{ el.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){ el.scrollIntoView(); } }
-  };
-  window.__tyzReveal=function(){ setFlow(false); };
-  var startFlow = !(location.hash && /^#s\d/.test(location.hash));
-  setFlow(startFlow);
-})();
-</script>
 </body>
 </html>

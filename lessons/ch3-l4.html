@@ -103,23 +103,10 @@ footer b{color:var(--ink2)}
   .mod{box-shadow:none;break-inside:avoid;margin:11px 0;padding:16px 18px}details{break-inside:avoid}}
 .tip ul.tipdots{margin:6px 0 0;padding-left:20px}.tip ul.tipdots li{margin:4px 0;line-height:1.7}
 .mainline{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin:13px 0 0;font-size:12.8px;line-height:1.7;color:#3b4b59}.mainline>b{font-size:11.5px;letter-spacing:.6px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 7px;font-weight:700}.mainline a{color:#0b5a75;text-decoration:none;background:#e9f2f6;border:1px solid #c5e1ea;border-radius:999px;padding:1px 9px}.mainline a:hover{background:#d7eaf2}.mainline .ar{color:#b7aaa5;font-weight:700}
-.modebar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:18px 0 0;padding:9px 14px;background:#fff;border:1px solid #efe5e1;border-radius:12px;font-size:12.8px;color:#3b4b59}
-.modebar-t{flex:1 1 220px;min-width:180px}.modebar button{font:inherit;font-weight:700;color:#0b5a75;background:#e9f2f6;border:1px solid #bfdbe6;border-radius:999px;padding:4px 13px;cursor:pointer}
-.flowstudy{margin-top:16px;padding:20px 22px 22px}
-.flowstudy .fs-top{margin-bottom:14px}.flowstudy .fs-k{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:1px;color:#fff;background:#0e6b8a;border-radius:5px;padding:1px 8px;margin-bottom:7px}
-.flowstudy .fs-top h2{font-family:"Noto Serif SC","Songti SC",serif;font-size:19px;margin:3px 0 0;line-height:1.45}
-.fs-list{display:grid;gap:0}.fs-step{display:flex;gap:13px;position:relative;padding:0 0 17px}
-.fs-step:not(:last-child)::before{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:#d9e8ee}
-.fs-no{flex:0 0 32px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#0e6b8a;color:#fff;font-weight:700;font-size:14px;z-index:1}
-.fs-main{flex:1 1 auto;min-width:0;background:#fbfdfe;border:1px solid #dbeaf0;border-radius:12px;padding:11px 14px 11px}
-.fs-main h3{font-family:"Noto Serif SC","Songti SC",serif;font-size:16.5px;margin:0 0 5px;line-height:1.45;color:#15212c}
-.fs-main p{margin:0;font-size:14px;line-height:1.78;color:#2a3743}.fs-main b{color:#0b5a75}
-.fs-rel{margin-top:7px;font-size:12.8px;line-height:1.65;color:#8a5a00;background:#fbf3dd;border-radius:7px;padding:5px 9px}
-.fs-btn{margin-top:8px;font:inherit;font-size:12px;font-weight:700;color:#0b5a75;background:#fff;border:1px solid #bfdbe6;border-radius:999px;padding:2px 10px;cursor:pointer}
-.fs-btn:hover{background:#e9f2f6}.fs-end{margin-top:2px;font-size:12.8px;color:#3b4b59;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-body:not(.flowmode) .flowstudy{display:none!important}
-body.flowmode .toc,body.flowmode .mainline,body.flowmode main.wrap > section.mod:not(.flowstudy){display:none!important}
-@media(max-width:640px){.flowstudy{padding:16px 13px 17px}.fs-main{padding:10px 11px}.flowstudy .fs-top h2{font-size:17px}}
+.sec-core{margin:0 0 13px;padding:10px 14px;font-size:14.6px;line-height:1.85;color:#20303d;background:#f7fbfc;border-left:4px solid #0e6b8a;border-radius:0 9px 9px 0}
+.sec-core b{color:#0b5a75}
+.sec-next{margin-top:14px;padding-top:9px;border-top:1px dashed #e3d7d2;font-size:12.9px;line-height:1.7;color:#8a5a00}
+.sec-next b{color:#8a5a00}
 
 </style>
 <style id="design-refresh-20261123-lessons">
@@ -233,16 +220,6 @@ body.slim section.mod[data-tier="low"]{display:none}
 </nav>
 
 <main class="wrap">
-<div class="modebar"><span class="modebar-t">默认只显示主线：先按链条理解；要查表格、真题、必背和自测再展开完整讲义。</span><button type="button" id="modeBtn" onclick="__tyzToggleFlow()">展开完整讲义（含表格/真题/自测）</button></div>
-<section class="mod flowstudy" id="flowstudy">
-<div class="fs-top"><span class="fs-k">主线速学</span><h2>按这条链学：每一步都在回答上一步留下的问题</h2></div>
-<div class="fs-list">
-<article class="fs-step"><div class="fs-no">1</div><div class="fs-main"><h3>公式基础：等号开头，运算符分四类</h3><p>所有公式以 <b>=</b> 开头；算术运算符 + − * / ^ %；比较运算符 = &gt; &lt; &gt;= &lt;= &lt;&gt;；文本连接符 <b>&amp;</b>；还有引用运算符（冒号、逗号、空格），括号优先。</p><div class="fs-rel">↳ 关联：公式里最常用的是函数，先记函数的通用写法。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s1')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">2</div><div class="fs-main"><h3>函数通用规律：参数顺序别写反</h3><p><b>=函数名(参数1,参数2,…)</b>；参数之间用英文逗号，文本参数加英文双引号；参数可以是数字、单元格、区域或另一个函数；嵌套时先算最内层。</p><div class="fs-rel">↳ 关联：接下来按类别背常考函数。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s2')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">3</div><div class="fs-main"><h3>常用函数速查：按作用分组记</h3><p>求和/平均：SUM、AVERAGE、MAX、MIN；计数：COUNT、COUNTA、COUNTIF；条件求和平均：SUMIF、AVERAGEIF；判断：IF、AND、OR；查找：VLOOKUP、HLOOKUP；排名：RANK；文本：LEN、MID、LEFT、RIGHT；还有 ABS、INT、MOD、TODAY 等。</p><div class="fs-rel">↳ 关联：其中 SUM、VLOOKUP、RANK、IF 必须会算。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s3')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">4</div><div class="fs-main"><h3>四个必须会算的函数</h3><p><b>SUM</b>（重叠区域会重复计算）；<b>VLOOKUP</b>(查找值,区域,列号,精确匹配 FALSE)；<b>RANK</b>(数值,范围,0 降序)；<b>IF</b>(条件,成立值,不成立值)。</p><div class="fs-rel">↳ 关联：算错时先看返回的是哪种错误值。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s4')">看这一节详细讲解 →</button></div></article>
-<article class="fs-step"><div class="fs-no">5</div><div class="fs-main"><h3>常见错误值：看报错找原因</h3><p><b>#DIV/0!</b> 除数为 0；<b>#VALUE!</b> 数据类型不对；<b>#REF!</b> 引用的单元格被删；<b>#NAME?</b> 名称/函数名写错；<b>#N/A</b> 查找不到；<b>#####</b> 列宽不够显示。</p><div class="fs-rel">↳ 到这里，这一课的主线就串起来了；下面用练习检验。</div><button type="button" class="fs-btn" onclick="__tyzShowDetail('s5')">看这一节详细讲解 →</button></div></article>
-</div><div class="fs-end"><button type="button" class="fs-btn" onclick="__tyzSetFlow(false)">展开完整讲义</button><span>需要查表、真题、易错清单、必背和自测时再展开。</span></div></section>
 
 <section class="mod" id="s1">
   <div class="mod-h">
@@ -254,6 +231,8 @@ body.slim section.mod[data-tier="low"]{display:none}
   </div>
   <div class="hr"></div>
 
+  <p class="sec-core">所有公式以 <b>=</b> 开头；算术运算符 + − * / ^ %；比较运算符 = &gt; &lt; &gt;= &lt;= &lt;&gt;；文本连接符 <b>&amp;</b>；还有引用运算符（冒号、逗号、空格），括号优先。</p>
+
   <table>
     <tr><th style="width:130px">运算符类型</th><th>符号</th><th>例子与结果</th></tr>
     <tr><td><b>算术</b></td><td>+ &nbsp;- &nbsp;* &nbsp;/ &nbsp;^ &nbsp;%</td><td><code>=2^3</code> → 8；<code>=50%</code> → 0.5</td></tr>
@@ -262,9 +241,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>引用</b></td><td><b>:</b> 区域 &nbsp; <b>,</b> 并集 &nbsp; 空格 交集</td><td>A1:A3（连续区域）、A1:A3,C1:C3（两块）</td></tr>
   </table>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 填空 50（3 分）</b>　在 Excel 中，公式 <code>=123&amp;345</code> 的结果是 ______。<br>
-  <span class="no">答案：<b>123345</b>。<br>
-  <b>关键：<code>&amp;</code> 是"连接"不是"相加"</b>，所以 123 和 345 首尾相接成文本"123345"，而不是 468。这是四川卷最爱用的"符号陷阱"，与 <code>+</code> 只差一个字符。</span></div>
+  
 
   <div class="flow">运算优先级（高 → 低）
 引用运算符(: , 空格)  →  负号(-)  →  百分号(%)  →  乘方(^)
@@ -273,7 +250,7 @@ body.slim section.mod[data-tier="low"]{display:none}
 记法：先定位、再乘方、后乘除、再加减、接着连接、最后比较
 括号 ( ) 永远最先算</div>
 
-  <div class="okbox"><b>两个小结论：</b>①比较运算的结果是<b>逻辑值 TRUE/FALSE</b>，不是数字 1/0（虽然参与计算时 TRUE 当 1）；②文本必须加<b>双引号</b>，如 <code>=IF(A1&gt;="及格","通过","不通过")</code> 里的"及格"。</div>
+  
 
   <div class="flow">等号的"双重身份"（判断题爱考）
 公式<b>开头</b>的 =    只是"这是公式"的<b>格式标识</b>，不是运算符
@@ -281,21 +258,8 @@ body.slim section.mod[data-tier="low"]{display:none}
 所有运算符、括号、逗号、引号都必须在<b>英文半角</b>状态下输入
 乘方写 <b>^</b>、乘写 <b>*</b>、除写 <b>/</b>；小于等于写 <b>&lt;=</b>，不能写成一个符号</div>
 
-  <div class="tip"><b>矩形区域的四种等价写法：</b>一个矩形可以用<b>两条对角线的任意两个端点</b>来表示，结果完全相同：<b>A1:B3 = B3:A1 = A3:B1 = B1:A3</b>。题目给"看起来倒着写"的区域，别以为错了。<br><b>给区域起名字：</b>选中区域后在<b>名称框</b>输入名称即可，之后可直接写 <b>=SUM(成绩)</b>。名称必须<b>全局唯一</b>，且<b>不能与单元格地址重名</b>（不能叫 A1）。</div>
-  
-<div class="tip tip-list"><b>补充知识点 · 运算符与引用影响</b><ul class="tipdots">
-      <li>跨类型优先级：算术 &gt; 文字连接符（&amp;） &gt; 关系运算符 &gt; 逻辑运算符（NOT 非 &gt; AND 与 &gt; OR 或）</li>
-      <li>关系运算结果只有 TRUE/FALSE。</li>
-      <li>引用：相对 A1</li>
-      <li>绝对 $A$1</li>
-      <li>混合 $A1 或 A$1</li>
-      <li>按 <b>F4</b> 可循环切换。三维地址：同工作簿跨表 <b>工作表名!单元格</b>（如 Sheet2!A1）</li>
-      <li>跨工作簿 <b>[工作簿名]工作表名!单元格</b>（工作簿名带中括号）。</li>
-      <li>复制/填充：相对部分随行列偏移变化，带 $ 部分不变（列偏移加几、行偏移加几）</li>
-      <li><b>移动</b>公式单元格：所有引用都不变</li>
-      <li>插入/删除行列：位于被引用单元格<b>左上方</b>时对应行列号增减，位于右下方时不变。</li>
-    </ul></div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>公式里最常用的是函数，先记函数的通用写法。</div>
+</section>
 
 <section class="mod" id="s2">
   <div class="mod-h">
@@ -306,6 +270,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core"><b>=函数名(参数1,参数2,…)</b>；参数之间用英文逗号，文本参数加英文双引号；参数可以是数字、单元格、区域或另一个函数；嵌套时先算最内层。</p>
 
   <div class="flow">通用写法：=函数名(参数1, 参数2, …)
   · 参数之间用<b>英文逗号</b>分隔（中文逗号会报错）
@@ -325,9 +291,7 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>数学</b></td><td>ABS、MOD</td><td>ABS 取绝对值；MOD 取余数</td></tr>
   </table>
 
-  <div class="mem"><b>记参数的笨办法但最有效：</b>把每个函数写成"<b>动词 + 宾语</b>"的中文句子。<br>
-  SUMIF＝"<b>按条件</b>求和"→ (在哪个区域找条件, 条件是什么, 对哪个区域求和)；<br>
-  VLOOKUP＝"<b>竖着</b>查"→ (查什么, 在哪片区域查, 返回第几列, 精确还是近似)。<b>中文说顺了，参数顺序就不会反。</b></div>
+  
 
 <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid #0e6b8a">函数的统一运算规则：参数是"引用"还是"常量"，结果不一样</h3>
   <table>
@@ -336,8 +300,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>直接写常量</b><br>如 =SUM("3",TRUE,5)</td><td><b>先转成数值</b>再算</td><td><b>TRUE→1、FALSE→0</b> 再算</td><td>文本无法转换则报错</td></tr>
   </table>
 
-  <div class="warnbox"><b>这是四川卷最爱的陷阱：</b>同样一堆数据，写成<b>区域引用</b>时"只认数值型"，写成<b>常量</b>时"先转换再计算"，两种写法结果<b>可能不同</b>。例如 A1:A10 里有 9 个数值、1 个文本型数字，<b>=AVERAGE(A1:A10) 只按 9 个求平均</b>，不是按 10 个。<br>该规则统一适用于 <b>SUM、AVERAGE、MAX、MIN、COUNT</b> 这 5 个函数，记一条就够，不必逐个背。</div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>接下来按类别背常考函数。</div>
+</section>
 
 <section class="mod" id="s3">
   <div class="mod-h">
@@ -348,6 +312,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core">求和/平均：SUM、AVERAGE、MAX、MIN；计数：COUNT、COUNTA、COUNTIF；条件求和平均：SUMIF、AVERAGEIF；判断：IF、AND、OR；查找：VLOOKUP、HLOOKUP；排名：RANK；文本：LEN、MID、LEFT、RIGHT；还有 ABS、INT、MOD、TODAY 等。</p>
 
   <table>
     <tr><th style="width:96px">函数</th><th style="width:230px">语法（参数顺序）</th><th>作用与例子</th></tr>
@@ -371,23 +337,8 @@ body.slim section.mod[data-tier="low"]{display:none}
   </table>
   <p class="tbl-note">注：考纲共列 18 个函数（ABS、SUM、SUMIF、AVERAGE、COUNT、COUNTIF、VLOOKUP、IF、MAX、MIN、RANK、YEAR、MONTH、DAY、MID、LEFT、RIGHT、MOD）。</p>
 
-  <div class="warnbox"><b>参数顺序三个"反直觉"：</b>①<b>SUMIF</b> 是"条件区域在前、求和区域在后"（不是先求和区域）；②<b>MID</b> 的第二个参数是<b>起始位置</b>、第三个是<b>长度</b>（不是结束位置）；③<b>VLOOKUP</b> 的第三个参数是<b>返回第几列</b>（从查找区域的第一列起算为 1），不是"列号字母"。</div>
-
-  <div class="tip"><b>补充两条省略规则：</b><b>LEFT / RIGHT 的第二个参数可以省略</b>，省略时默认取 <b>1 个</b>字符，如 =LEFT("橘子计算机") → "橘"；<b>MID 的三个参数都不能省</b>。<br><b>课堂拓展（不在考纲 18 个必背函数内，认得即可）：</b>LEN 数字符个数、LENB 数字节数（汉字算 2 字节）、TODAY() 取当前日期、NOW() 取当前日期与时间。MOD 的<b>除数不能为 0</b>，否则报错；余数符号与<b>除数</b>一致。</div>
-  
-<div class="tip tip-list"><b>补充知识点 · 函数细节</b><ul class="tipdots">
-      <li><b>MAX/MIN：</b>直接写在参数里的文本/逻辑值会参与比较（FALSE 当 0），通过单元格引用传入则不参与。<b>AND</b> 全真才真，<b>OR</b> 一真即真，可作 IF 第一参数嵌套（如 IF(AND(…),"通过","不通过")）。</li>
-      <li><b>LEFT(text,n)/RIGHT(text,n)/MID(text,start,n)：</b>从左侧/右侧/指定位置取 n 个字符，MID 从左向右数</li>
-      <li>如 10 位学号前 4 位 LEFT(A1,4)，第 5 位起 3 位 MID(A1,5,3)。<b>VLOOKUP：</b>第一参数查找值必须在查找区域首列，第三参数为返回列序号，第四参数 FALSE 精确/TRUE 近似</li>
-      <li>近似匹配要求首列升序</li>
-      <li>区域按 F4 绝对引用（跨表写 表名!$A$1:$C$9）。</li>
-      <li><b>INT：</b>向下取整，INT(23.6)=23，INT(-0.23)=-1、INT(-23.4)=-24</li>
-      <li><b>ROUND(数,位数)：</b>四舍五入，位数为 0 取整、为负向十位进位（ROUND(48.678,-1)=50）</li>
-      <li><b>MOD(被除数,除数)：</b>取余数，如 MOD(5,2)=1</li>
-      <li><b>YEAR/MONTH/DAY</b> 返回日期的年/月/日，<b>DATE(年,月,日)</b> 组合日期，<b>TODAY()</b> 返回当前日期。<b>SUMIF/COUNTIF</b> 的条件含文本或比较符时必须用英文双引号</li>
-      <li><b>RANK</b> 第三参数 0 或省略为降序、非 0 为升序，排名区域必须绝对引用。</li>
-    </ul></div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>其中 SUM、VLOOKUP、RANK、IF 必须会算。</div>
+</section>
 
 <section class="mod" id="s4">
   <div class="mod-h">
@@ -398,6 +349,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core"><b>SUM</b>（重叠区域会重复计算）；<b>VLOOKUP</b>(查找值,区域,列号,精确匹配 FALSE)；<b>RANK</b>(数值,范围,0 降序)；<b>IF</b>(条件,成立值,不成立值)。</p>
 
   <p style="font-size:13.8px;font-weight:700;margin:6px 0 2px">（1）SUM：重叠区域会算两次</p>
   <div class="flow">若 A1:C3 九个单元格全部为 1
@@ -420,7 +373,7 @@ body.slim section.mod[data-tier="low"]{display:none}
 
 例：=VLOOKUP(A2, 成绩表!A2:D100, 4, 0)
     → 用 A2 的学号，在成绩表 A 列找，返回第 4 列（总分），精确匹配</div>
-  <div class="warnbox"><b>VLOOKUP 三条铁律：</b>①查找值必须在区域<b>第一列</b>，否则必然查不到；②要找"姓名→学号"这种<b>反向</b>关系，VLOOKUP 做不到（需 INDEX/MATCH，考纲不考）；③第 4 参数写 <b>0</b> 才是精确匹配，省略会变近似匹配、可能返回错误结果。</div>
+  
 
   <p style="font-size:13.8px;font-weight:700;margin:16px 0 2px">（3）RANK：第三参数决定"谁第一"</p>
   <div class="flow">=RANK(数值, 引用区域, [排位方式])
@@ -439,7 +392,7 @@ body.slim section.mod[data-tier="low"]{display:none}
 
 文本结果一定要加双引号，否则会报 #NAME?</div>
 
-  <div class="okbox"><b>为什么 RANK 要用绝对引用？</b>因为要往下填充公式时，<b>比较范围不能跟着移动</b>。若写成 <code>C2:C41</code>，填充到第二行就变成 C3:C42，最后一行会缺一格——这是 Excel 综合应用题最常见的扣分点。</div>
+  
 
 <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid #0e6b8a">IF 多层嵌套的"剥洋葱"写法</h3>
   <div class="flow">四步写出不会错的多层 IF（以成绩分等级为例）
@@ -451,7 +404,7 @@ body.slim section.mod[data-tier="low"]{display:none}
 第4步  继续剥到只剩一段，补齐所有<b>右括号</b>
        =IF(A1&lt;60,"不及格",IF(A1&lt;80,"及格",IF(A1&lt;90,"良好","优秀")))</div>
 
-  <div class="okbox"><b>三个检查点：</b>①每层 IF 的<b>括号必须成对</b>，三层 IF 结尾就有三个右括号；②所有文本结果<b>加英文双引号</b>，漏了会报 <b>#NAME?</b>；③参数之间一律<b>英文逗号</b>。写完可选中公式按"公式求值"逐步验算。</div>
+  
 
   <h3 style="font-family:'Noto Serif SC',serif;font-size:16px;margin:22px 0 8px;padding-left:11px;border-left:4px solid #0e6b8a">综合应用设计题范例：从身份证号里提取信息</h3>
   <p style="font-size:13.6px;line-height:1.85;color:var(--ink2);margin:6px 0 10px">题型说明：给一张"身份信息表"（含身份证号）和一张"籍贯表"（籍贯代码 → 地区），要求写出公式完成后四位、年龄、性别、籍贯四项。这是<b>综合应用/设计题</b>的典型样式，把文本、日期、逻辑、查找四类函数串在一起考。</p>
@@ -469,8 +422,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>籍贯</b></td><td><b>=VLOOKUP(LEFT(B2,6),籍贯表!A:B,2,0)</b></td><td>取前 6 位代码 → 跨表精确查找 → 返回第 2 列</td></tr>
   </table>
 
-  <div class="warnbox"><b>四个必踩的坑：</b>①身份证号是 <b>18 位</b>，必须按<b>文本型</b>存放（前置半角单引号），否则会变成科学计数法、后几位丢失；②<b>MID 的第三参数是"取几个"不是"取到第几位"</b>；③嵌套函数<b>从最内层往外算</b>：先 MID 再 MOD 最后 IF；④VLOOKUP 第四参数写 <b>0</b>（精确匹配），跨表引用要写 <b>表名!区域</b>。写完用<b>填充柄向下填充</b>批量生成，注意查找区域要用<b>绝对引用</b>锁定。</div>
-  </section>
+  <div class="sec-next"><b>往下走：</b>算错时先看返回的是哪种错误值。</div>
+</section>
 
 <section class="mod" id="s5">
   <div class="mod-h">
@@ -481,6 +434,8 @@ body.slim section.mod[data-tier="low"]{display:none}
     </div>
   </div>
   <div class="hr"></div>
+
+  <p class="sec-core"><b>#DIV/0!</b> 除数为 0；<b>#VALUE!</b> 数据类型不对；<b>#REF!</b> 引用的单元格被删；<b>#NAME?</b> 名称/函数名写错；<b>#N/A</b> 查找不到；<b>#####</b> 列宽不够显示。</p>
 
   <table>
     <tr><th style="width:120px">错误值</th><th>含义</th><th style="width:34%">典型场景</th></tr>
@@ -494,22 +449,11 @@ body.slim section.mod[data-tier="low"]{display:none}
     <tr><td><b>#NULL!</b></td><td>两个<b>不相交的区域</b>使用了交叉引用（空格运算符）</td><td><code>=SUM(A1:A3 C1:C3)</code>，两区域无交集</td></tr>
   </table>
 
-  <div class="qz"><span class="lb">真题</span><b>2025 · 单选 13（2 分）</b>　Excel 中出现 <code>#VALUE!</code> 错误，最可能的原因是（　）<br>
-  A. 除数为零　B. <b>参与运算的数据类型不正确</b>　C. 引用了已删除的单元格　D. 函数名拼写错误<br>
-  <span class="no">答案：<b>B</b>。<br>
-  <b>四个选项正好对应四种错误：</b>A→#DIV/0!、B→#VALUE!、C→#REF!、D→#NAME?。<b>把这张表背成"错误值—原因"的一一对应，这类题就变成送分题。</b></span></div>
+  
 
-  <div class="qz"><span class="lb">2026 真题</span><b>单选 第 11 题（2 分）</b>　公式 <code>=YEAR(20500502)</code> 的结果是（　）<br>
-  A. 2050　B. 502　C. 2026　D. <b>#NUM!</b><br>
-  <span class="no">答案：<b>D</b>。<br>
-  <b>为什么不是 2050？</b>YEAR 的参数必须能被识别为<b>合法日期</b>。20500502 只是一个普通数字，Excel 会把它当作"日期序列号"，而 Excel 支持的日期上限于 <b>9999-12-31</b>（序列号 2 958 465），20500502 远超上限，于是返回 <b>#NUM!</b>（数值超出范围）。<br>
-  <b>正确写法：</b><code>=YEAR("2050-05-02")</code> 或 <code>=YEAR(DATE(2050,5,2))</code>。<b>年份能取，但必须"喂"给它一个日期，不能喂一串数字。</b></span></div>
+  
 
-  <div class="qz"><span class="lb">2026 真题</span><b>单选 第 12 题（2 分）</b>　若 A1 与 A2 的值相等，公式 <code>=A1=A2</code> 的结果是（　）<br>
-  A. 0　B. 1　C. <b>TRUE</b>　D. 相等<br>
-  <span class="no">答案：<b>C</b>。<br>
-  <b>比较运算的结果是逻辑值 TRUE / FALSE</b>，不是数字 0/1，也不是文字"相等"。<br>
-  <b>但要留个心眼：</b>若把 TRUE 放进算术运算（如 <code>=TRUE+1</code>），它会当 <b>1</b> 参与计算——<b>"显示 TRUE"和"当 1 用"是两件事</b>。</span></div>
+  
 </section>
 
 <section class="mod" id="s7">
@@ -663,29 +607,5 @@ body.slim section.mod[data-tier="low"]{display:none}
 </footer>
 
 </main>
-<script>
-(function(){
-  var body=document.body;
-  function setFlow(on){
-    body.classList.toggle('flowmode',!!on);
-    var b=document.getElementById('modeBtn');
-    if(b) b.textContent = on ? '展开完整讲义（含表格/真题/自测）' : '回到主线速学';
-  }
-  window.__tyzSetFlow=setFlow;
-  window.__tyzToggleFlow=function(){
-    var on=!body.classList.contains('flowmode');
-    setFlow(on);
-    if(on){ try{ window.scrollTo(0,0); }catch(e){} }
-  };
-  window.__tyzShowDetail=function(id){
-    setFlow(false);
-    var el=document.getElementById(id);
-    if(el){ try{ el.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){ el.scrollIntoView(); } }
-  };
-  window.__tyzReveal=function(){ setFlow(false); };
-  var startFlow = !(location.hash && /^#s\d/.test(location.hash));
-  setFlow(startFlow);
-})();
-</script>
 </body>
 </html>
