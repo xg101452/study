@@ -346,7 +346,7 @@ body.slim section.mod[data-tier="low"]{display:none}
   <div class="mod-h">
     <div class="mod-no" style="background:linear-gradient(135deg,#b23a2e,#d1584a)">④</div>
     <div>
-      <h2>总线：三种类型、三个层次</h2>
+      <h2>总线：三种类型、两个层次</h2>
       <span class="tag"><span class="f f3">★★★</span>2025 填空第 46 题就是这里，3 分</span>
     </div>
   </div>
@@ -369,16 +369,15 @@ body.slim section.mod[data-tier="low"]{display:none}
 
   <table style="margin-top:12px">
     <tr><th style="width:110px">层次</th><th>位置</th><th>说明</th></tr>
-    <tr><td>内部总线</td><td>CPU 芯片内部</td><td>连接运算器、寄存器等，速度最快</td></tr>
-    <tr><td><b>系统总线</b></td><td>主机内部</td><td>连接 CPU、内存、I/O 接口，就是上面那三条</td></tr>
-    <tr><td>外部总线</td><td>主机与外部设备之间</td><td>如 USB、串口、并口</td></tr>
+    <tr><td><b>片内总线</b>（内部总线）</td><td>CPU 芯片内部</td><td>连接运算器、寄存器等，速度最快</td></tr>
+    <tr><td><b>系统总线</b></td><td>主机内部</td><td>连接 CPU、内存、I/O 接口，分为上面那三条；平时说“计算机总线”默认指系统总线</td></tr>
   
 <tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">真题</span><b>2024 · 判断 3</b>　总线带宽是指总线在同一时刻能同时传输的二进制位数。<br>
   <span class="no">→ <b>错</b>。"同时传输的二进制位数"是总线<b>宽度</b>；<b>带宽 = 宽度 × 总线频率</b>（单位 B/s），是"单位时间能传多少"。两个概念一宽一快，别混。</span></td></tr>
 
 <tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>三种总线的"方向"规律（判断常考）：</b><b>地址总线单向</b>——只由 CPU 向外发出地址；<b>数据总线、控制总线双向</b>。<br><b>地址位数 → 寻址空间：</b>n 根地址线 → 2<sup>n</sup> 个单元（按字节编址即 2<sup>n</sup> B）。<b>16 位 → 64 KB</b>，<b>20 位 → 1 MB</b>，<b>32 位 → 4 GB</b>；反过来问"内存 4 GB 需要多少根地址线"，答 <b>32 根</b>。<br><b>数据总线位数＝CPU 字长</b>；<b>带宽＝宽度×频率</b>（B/s），别把"宽度"说成"带宽"。</td></tr>
 
-<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>层次名称有两套说法，别被绕住：</b><b>片内总线</b>（＝内部总线，CPU 芯片内部）· <b>系统总线</b>（主机内部，即数据/地址/控制三条）· <b>通信总线</b>（＝外部总线，主机与外设之间，如 USB）。题目写"片内总线"就是在说内部总线。</td></tr>
+<tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">易错</span><b>按连接部件分两类：</b><b>片内总线</b>（也叫内部总线，用于 CPU 芯片内部）和<b>系统总线</b>（主机内部，分为数据总线、地址总线、控制总线三条）。题目写"片内总线"就是在说内部总线。</td></tr>
 
 <tr class="kb-tr"><td colspan="20" class="kb-cell"><span class="kb-lb">补充</span><b>总线补全：</b>按传输方式分<b>串行总线</b>（一条线路逐位传输）与<b>并行总线</b>（多条线路同时传多位）；<b>总线带宽＝工作频率 × 总线位宽 × 传输次数 ÷ 8</b>（位宽＝一次可同时传输的二进制位数）。<br>
   <b>常见标准/接口：</b><b>PCI</b>（并行局部总线，32/64 位，<b>共享带宽</b>）；<b>PCI-E</b>（多通道<b>串行</b>总线，每设备<b>独享带宽</b>，当前主流）；<b>USB</b>（通用串行总线，支持热插拔）；<b>IEEE 1394</b>（高速串行，可供电，多用于多媒体设备）；<b>HDMI</b>（数字音视频同步传输）；<b>VGA</b>（15 针模拟视频接口）。</td></tr>
