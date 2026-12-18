@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>B站99集逐集核对表 · 四川专升本计算机基础</title>
+<style>
+:root{--ink:#2a2530;--ink2:#4a4452;--muted:#746d7c;--paper:#fffafc;--card:#fff;--line:#f0e2e8;--pink:#c46980;--pinkbg:#fbe8ee;--pinkdeep:#8f3c54;--ok:#1f6b4a;--okbg:#e8f2ed;--fix:#8a5a00;--fixbg:#fbf3dd;--skip:#5b6976;--skipbg:#eef1f4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans CJK SC","Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;font-size:15.5px;line-height:1.8;-webkit-font-smoothing:antialiased}
+a{color:var(--pinkdeep);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.hero{background:radial-gradient(900px 320px at 8% -20%,rgba(196,105,128,.14),transparent 62%),radial-gradient(760px 280px at 92% -20%,rgba(178,58,46,.08),transparent 62%),#fff;border-bottom:1px solid var(--line);padding:30px 0 26px}
+.backlink{display:flex;justify-content:space-between;gap:12px;font-size:12.5px;color:var(--muted);margin-bottom:18px;flex-wrap:wrap}
+.backlink a{font-weight:700}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:1.5px;color:var(--pinkdeep);font-weight:800;margin-bottom:8px}
+.kicker:before{content:"";width:20px;height:2px;background:var(--pink)}
+h1{margin:0 0 10px;font-family:"Noto Serif SC","Songti SC",serif;font-size:32px;line-height:1.3}
+.hero p{margin:0;max-width:860px;color:var(--ink2);font-size:14.5px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 14px;font-size:13px;color:var(--ink2)}
+.stat b{color:var(--pinkdeep);font-size:16px;margin-right:4px}
+main{padding:24px 0 48px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:16px;box-shadow:0 2px 12px rgba(40,25,35,.04)}
+.box h2{margin:0 0 8px;font-size:16px;color:var(--pinkdeep)}
+.box ul{margin:0;padding-left:20px;font-size:14px;color:var(--ink2)}
+.box li{margin:3px 0}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.tools input{flex:1;min-width:210px;border:1px solid #e7d4dc;border-radius:9px;padding:9px 12px;font:inherit;font-size:14px;background:#fff;outline:none}
+.tools input:focus{border-color:var(--pink);box-shadow:0 0 0 3px rgba(196,105,128,.14)}
+.tools button{border:1px solid #e7d4dc;background:#fff;color:var(--pinkdeep);border-radius:9px;padding:8px 13px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.tools button.on{background:var(--pinkbg);border-color:#efc4d2}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:0 2px 12px rgba(40,25,35,.04)}
+table{border-collapse:collapse;width:100%;min-width:900px;font-size:13.2px}
+th,td{border-bottom:1px solid #f3e8ed;padding:8px 10px;text-align:left;vertical-align:top;line-height:1.65}
+th{position:sticky;top:0;background:#fbeef2;color:#5f2c3c;font-weight:800;white-space:nowrap;z-index:1}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:#fffafc}
+td.c{text-align:center;white-space:nowrap}
+td.num{color:var(--muted);font-variant-numeric:tabular-nums}
+td.les a{color:#8f3c54}
+td.les a b{color:var(--pinkdeep)}
+.muted{color:var(--muted)}
+.badge{display:inline-block;border-radius:6px;padding:2px 8px;font-size:12.3px;line-height:1.65;font-weight:700}
+.badge.ok{background:var(--okbg);color:var(--ok)}
+.badge.fix{background:var(--fixbg);color:var(--fix)}
+.badge.skip{background:var(--skipbg);color:var(--skip)}
+.note{font-size:12.8px;color:var(--muted);margin:10px 2px 0}
+footer{text-align:center;color:var(--muted);font-size:12.5px;padding:0 20px 44px}
+@media (max-width:640px){h1{font-size:26px}.wrap{padding:0 14px}.hero{padding:22px 0 20px}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<div class="backlink"><a href="map.html">← 返回课程地图</a><span>四川统招专升本 · 计算机基础</span></div>
+<div class="kicker">课程核对 · 逐集对照</div>
+<h1>B站99集逐集核对表</h1>
+<p>课程：BV1G57v6aEgm（2027 四川计算机基础全套网课）。98集音频全部转写，按“逐集转写 → 核心术语/数字/考点提取 → 与站内21课及练习册比对”完成核对。第81集为 Win7 控制面板补充内容，未纳入转写。</p>
+<div class="stats"><span class="stat"><b>99</b>集目录</span><span class="stat"><b>98</b>集转写</span><span class="stat"><b>21</b>课对照</span><span class="stat"><b>5</b>项补入</span></div>
+</div></header>
+<main class="wrap">
+<div class="box"><h2>核对中补入的内容</h2><ul>
+<li>第2集：按规模/性能分类补入“嵌入式系统”，与巨型机、大型机、小型机、微型机、工作站、服务器合为七类（同步 ch1-l1、ch1-book、背诵册、题库）。</li>
+<li>第82集：补入“可计算性”术语。</li>
+<li>第84集：补入“回溯（又称试探法）”。</li>
+<li>第99集：补入人工智能典型应用“专家系统”。</li>
+<li>结合库课摘要同步补入 Word 打印缩放/双面/稿纸/中文版式/表格样式、PPT 页眉页脚/母版/演示者视图等（对应第31–46、66–69集）。</li>
+</ul></div>
+<div class="tools"><input id="q" type="search" placeholder="搜集数、标题、课程或核对结果，例如：嵌入式 / Excel / 84"><button id="fAll" class="on" data-f="all">全部</button><button id="fFix" data-f="fix">只看已补</button></div>
+<div class="tablewrap"><table id="tb"><thead><tr><th style="width:48px">集</th><th style="width:30%">B站标题（节选）</th><th style="width:26%">对应站内课</th><th style="width:76px">转写字数</th><th>核对结果</th></tr></thead><tbody>
+<tr><td class="c num">1</td><td>2027导学课-适用四川省-计算机基础-全套网课-统招专升本-零基础-基础精讲考试大纲历年真题押题卷试卷习题册题库备…</td><td class="les"><span class="muted">—（导学）</span></td><td class="c num">4860</td><td><span class="badge skip">导学：介绍考纲与课程安排，无知识点</span></td></tr>
+<tr><td class="c num">2</td><td>第1章 计算机基础知识-第1节 计算机概述1</td><td class="les"><a href="ch1-l1.html"><b>ch1-l1</b> 计算机概述</a></td><td class="c num">9229</td><td><span class="badge fix">一致；已补：按规模分类补入嵌入式系统（七类机型）</span></td></tr>
+<tr><td class="c num">3</td><td>第1章 计算机基础知识-第1节 计算机概述2</td><td class="les"><a href="ch1-l1.html"><b>ch1-l1</b> 计算机概述</a></td><td class="c num">8362</td><td><span class="badge fix">一致（库课五特点与B站四特点最后两项合并口径）</span></td></tr>
+<tr><td class="c num">4</td><td>第1章 计算机基础知识-第2节 数制及其转换1</td><td class="les"><a href="ch1-l2.html"><b>ch1-l2</b> 数制及其转换</a></td><td class="c num">7474</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">5</td><td>第1章 计算机基础知识-第2节 数制及其转换2</td><td class="les"><a href="ch1-l2.html"><b>ch1-l2</b> 数制及其转换</a></td><td class="c num">7249</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">6</td><td>第1章 计算机基础知识-第2节 数制及其转换3</td><td class="les"><a href="ch1-l2.html"><b>ch1-l2</b> 数制及其转换</a></td><td class="c num">3465</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">7</td><td>第1章 计算机基础知识-第2节 数制及其转换4</td><td class="les"><a href="ch1-l2.html"><b>ch1-l2</b> 数制及其转换</a></td><td class="c num">6103</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">8</td><td>第1章 计算机基础知识-第2节 数制及其转换5</td><td class="les"><a href="ch1-l2.html"><b>ch1-l2</b> 数制及其转换</a></td><td class="c num">7350</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">9</td><td>第1章 计算机基础知识-第3节 数值数据与字符数据的表示1</td><td class="les"><a href="ch1-l3.html"><b>ch1-l3</b> 数值数据与字符数据的表示</a></td><td class="c num">4993</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">10</td><td>第1章 计算机基础知识-第3节 数值数据与字符数据的表示2</td><td class="les"><a href="ch1-l3.html"><b>ch1-l3</b> 数值数据与字符数据的表示</a></td><td class="c num">5809</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">11</td><td>第1章 计算机基础知识-第3节 数值数据与字符数据的表示3</td><td class="les"><a href="ch1-l3.html"><b>ch1-l3</b> 数值数据与字符数据的表示</a></td><td class="c num">8836</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">12</td><td>第1章 计算机基础知识-第3节 数值数据与字符数据的表示4</td><td class="les"><a href="ch1-l3.html"><b>ch1-l3</b> 数值数据与字符数据的表示</a></td><td class="c num">4110</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">13</td><td>第1章 计算机基础知识-第3节 数值数据与字符数据的表示5</td><td class="les"><a href="ch1-l3.html"><b>ch1-l3</b> 数值数据与字符数据的表示</a></td><td class="c num">7432</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">14</td><td>第2章 计算机软硬件基础-第1节 计算机系统组成1</td><td class="les"><a href="ch2-l1.html"><b>ch2-l1</b> 计算机系统组成与体系结构</a></td><td class="c num">5059</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">15</td><td>第2章 计算机软硬件基础-第1节 计算机系统组成2</td><td class="les"><a href="ch2-l1.html"><b>ch2-l1</b> 计算机系统组成与体系结构</a></td><td class="c num">6270</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">16</td><td>第2章 计算机软硬件基础-第2节 计算机硬件系统1</td><td class="les"><a href="ch2-l2.html"><b>ch2-l2</b> 计算机硬件系统</a></td><td class="c num">7629</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">17</td><td>第2章 计算机软硬件基础-第2节 计算机硬件系统2</td><td class="les"><a href="ch2-l2.html"><b>ch2-l2</b> 计算机硬件系统</a></td><td class="c num">6042</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">18</td><td>第2章 计算机软硬件基础-第3节 计算机软件系统1</td><td class="les"><a href="ch2-l3.html"><b>ch2-l3</b> 计算机软件系统与操作系统</a></td><td class="c num">9112</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">19</td><td>第2章 计算机软硬件基础-第3节 计算机软件系统2</td><td class="les"><a href="ch2-l3.html"><b>ch2-l3</b> 计算机软件系统与操作系统</a></td><td class="c num">8312</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">20</td><td>第2章 计算机软硬件基础-第3节 计算机软件系统3（win7 操作系统）</td><td class="les"><a href="ch2-l4.html"><b>ch2-l4</b> Windows 基本操作与常用工具</a></td><td class="c num">5033</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">21</td><td>第2章 计算机软硬件基础-第3节 计算机软件系统4（win7 操作系统）</td><td class="les"><a href="ch2-l4.html"><b>ch2-l4</b> Windows 基本操作与常用工具</a></td><td class="c num">6030</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">22</td><td>第2章 计算机软硬件基础-第3节 计算机软件系统5（win7 操作系统-资源管理器）</td><td class="les"><a href="ch2-l4.html"><b>ch2-l4</b> Windows 基本操作与常用工具</a></td><td class="c num">5551</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">23</td><td>第2章 计算机软硬件基础-第3节 计算机软件系统6（win7 操作系统-资源管理器）</td><td class="les"><a href="ch2-l4.html"><b>ch2-l4</b> Windows 基本操作与常用工具</a></td><td class="c num">6307</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">24</td><td>第2章 计算机软硬件基础-第3节 计算机软件系统7（win7 操作系统）</td><td class="les"><a href="ch2-l4.html"><b>ch2-l4</b> Windows 基本操作与常用工具</a></td><td class="c num">4191</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">25</td><td>第2章 计算机软硬件基础-第3节 计算机软件系统8（win7 操作系统）</td><td class="les"><a href="ch2-l4.html"><b>ch2-l4</b> Windows 基本操作与常用工具</a></td><td class="c num">4724</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">26</td><td>第2章 计算机软硬件基础-第4节 数字媒体技术1（基本概念）</td><td class="les"><a href="ch2-l5.html"><b>ch2-l5</b> 数字媒体技术基础</a></td><td class="c num">4631</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">27</td><td>第2章 计算机软硬件基础-第4节 数字媒体技术2（声音的数字化）</td><td class="les"><a href="ch2-l5.html"><b>ch2-l5</b> 数字媒体技术基础</a></td><td class="c num">5446</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">28</td><td>第2章 计算机软硬件基础-第4节 数字媒体技术3（图像的数字化1）</td><td class="les"><a href="ch2-l5.html"><b>ch2-l5</b> 数字媒体技术基础</a></td><td class="c num">5645</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">29</td><td>第2章 计算机软硬件基础-第4节 数字媒体技术4（图像的数字化2）</td><td class="les"><a href="ch2-l5.html"><b>ch2-l5</b> 数字媒体技术基础</a></td><td class="c num">4016</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">30</td><td>第2章 计算机软硬件基础-第4节 数字媒体技术5（视频的数字化）</td><td class="les"><a href="ch2-l5.html"><b>ch2-l5</b> 数字媒体技术基础</a></td><td class="c num">7543</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">31</td><td>第3章 办公自动化-第1节 Word文字处理软件1（文档的基本操作）</td><td class="les"><a href="ch3-l1.html"><b>ch3-l1</b> Word 基本操作与编辑排版</a></td><td class="c num">7139</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">32</td><td>第3章 办公自动化-第1节 Word文字处理软件2（文本的录入与选定）</td><td class="les"><a href="ch3-l1.html"><b>ch3-l1</b> Word 基本操作与编辑排版</a></td><td class="c num">9183</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">33</td><td>第3章 办公自动化-第1节 Word文字处理软件3（文本的编辑、查找与替换）</td><td class="les"><a href="ch3-l1.html"><b>ch3-l1</b> Word 基本操作与编辑排版</a></td><td class="c num">9777</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">34</td><td>第3章 办公自动化-第1节 Word文字处理软件4（字符的设置）</td><td class="les"><a href="ch3-l1.html"><b>ch3-l1</b> Word 基本操作与编辑排版</a></td><td class="c num">7211</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">35</td><td>第3章 办公自动化-第1节 Word文字处理软件5（段落的设置1）</td><td class="les"><a href="ch3-l1.html"><b>ch3-l1</b> Word 基本操作与编辑排版</a></td><td class="c num">9462</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">36</td><td>第3章 办公自动化-第1节 Word文字处理软件6（段落的设置2）</td><td class="les"><a href="ch3-l1.html"><b>ch3-l1</b> Word 基本操作与编辑排版</a></td><td class="c num">7299</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">37</td><td>第3章 办公自动化-第1节 Word文字处理软件7（文档的设置1）</td><td class="les"><a href="ch3-l1.html"><b>ch3-l1</b> Word 基本操作与编辑排版</a></td><td class="c num">7027</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">38</td><td>第3章 办公自动化-第1节 Word文字处理软件8（文档的设置2）</td><td class="les"><a href="ch3-l1.html"><b>ch3-l1</b> Word 基本操作与编辑排版</a></td><td class="c num">5072</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">39</td><td>第3章 办公自动化-第1节 Word文字处理软件9（文档的设置3）</td><td class="les"><a href="ch3-l1.html"><b>ch3-l1</b> Word 基本操作与编辑排版</a></td><td class="c num">9900</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">40</td><td>第3章 办公自动化-第1节 Word文字处理软件10（表格的创建与编辑1）</td><td class="les"><a href="ch3-l2.html"><b>ch3-l2</b> Word 表格、图文混排、目录与邮件合并</a></td><td class="c num">8869</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">41</td><td>第3章 办公自动化-第1节 Word文字处理软件11（表格的创建与编辑2）</td><td class="les"><a href="ch3-l2.html"><b>ch3-l2</b> Word 表格、图文混排、目录与邮件合并</a></td><td class="c num">7130</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">42</td><td>第3章 办公自动化-第1节 Word文字处理软件12（图文编辑1）</td><td class="les"><a href="ch3-l2.html"><b>ch3-l2</b> Word 表格、图文混排、目录与邮件合并</a></td><td class="c num">7229</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">43</td><td>第3章 办公自动化-第1节 Word文字处理软件13（图文编辑2）</td><td class="les"><a href="ch3-l2.html"><b>ch3-l2</b> Word 表格、图文混排、目录与邮件合并</a></td><td class="c num">5552</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">44</td><td>第3章 办公自动化-第1节 Word文字处理软件14（图、文、表格混排技术）</td><td class="les"><a href="ch3-l2.html"><b>ch3-l2</b> Word 表格、图文混排、目录与邮件合并</a></td><td class="c num">7914</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">45</td><td>第3章 办公自动化-第1节 Word文字处理软件15（目录制作与邮件合并）</td><td class="les"><a href="ch3-l2.html"><b>ch3-l2</b> Word 表格、图文混排、目录与邮件合并</a></td><td class="c num">6302</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">46</td><td>第3章 办公自动化-第1节 Word文字处理软件16（文档的共享、保护和打印）</td><td class="les"><a href="ch3-l2.html"><b>ch3-l2</b> Word 表格、图文混排、目录与邮件合并</a></td><td class="c num">6232</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">47</td><td>第3章 办公自动化-第2节 Excel电子表格软件1（Excel 2010的概念和功能）</td><td class="les"><a href="ch3-l3.html"><b>ch3-l3</b> Excel 基本操作、格式化与单元格地址</a></td><td class="c num">5019</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">48</td><td>第3章 办公自动化-第2节 Excel电子表格软件2（工作簿、工作表和工作窗口的操作）</td><td class="les"><a href="ch3-l3.html"><b>ch3-l3</b> Excel 基本操作、格式化与单元格地址</a></td><td class="c num">7663</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">49</td><td>第3章 办公自动化-第2节 Excel电子表格软件3（单元格的选定与编辑）</td><td class="les"><a href="ch3-l3.html"><b>ch3-l3</b> Excel 基本操作、格式化与单元格地址</a></td><td class="c num">7045</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">50</td><td>第3章 办公自动化-第2节 Excel电子表格软件4（数据类型）</td><td class="les"><a href="ch3-l3.html"><b>ch3-l3</b> Excel 基本操作、格式化与单元格地址</a></td><td class="c num">4627</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">51</td><td>第3章 办公自动化-第2节 Excel电子表格软件5（填充柄填充规律）</td><td class="les"><a href="ch3-l3.html"><b>ch3-l3</b> Excel 基本操作、格式化与单元格地址</a></td><td class="c num">8385</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">52</td><td>第3章 办公自动化-第2节 Excel电子表格软件6（工作表的格式化）</td><td class="les"><a href="ch3-l3.html"><b>ch3-l3</b> Excel 基本操作、格式化与单元格地址</a></td><td class="c num">5659</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">53</td><td>第3章 办公自动化-第2节 Excel电子表格软件7（单元格的引用及类型）</td><td class="les"><a href="ch3-l3.html"><b>ch3-l3</b> Excel 基本操作、格式化与单元格地址</a></td><td class="c num">7448</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">54</td><td>第3章 办公自动化-第2节 Excel电子表格软件8（单元格引用复制、移动、删除的规律）</td><td class="les"><a href="ch3-l3.html"><b>ch3-l3</b> Excel 基本操作、格式化与单元格地址</a></td><td class="c num">6666</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">55</td><td>第3章 办公自动化-第2节 Excel电子表格软件9-sum、average、if、rank函数①</td><td class="les"><a href="ch3-l4.html"><b>ch3-l4</b> Excel 公式与函数</a></td><td class="c num">5749</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">56</td><td>第3章 办公自动化-第2节 Excel电子表格软件10-sum、average、if、rank函数②</td><td class="les"><a href="ch3-l4.html"><b>ch3-l4</b> Excel 公式与函数</a></td><td class="c num">5801</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">57</td><td>第3章 办公自动化-第2节 Excel电子表格软件11-max、min、count、countif</td><td class="les"><a href="ch3-l4.html"><b>ch3-l4</b> Excel 公式与函数</a></td><td class="c num">4854</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">58</td><td>第3章 办公自动化-第2节 Excel电子表格软件12-countif、sumif、abs函数</td><td class="les"><a href="ch3-l4.html"><b>ch3-l4</b> Excel 公式与函数</a></td><td class="c num">3493</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">59</td><td>第3章 办公自动化-第2节 Excel电子表格软件13-文本函数和日期函数（修订后）</td><td class="les"><a href="ch3-l4.html"><b>ch3-l4</b> Excel 公式与函数</a></td><td class="c num">3602</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">60</td><td>第3章 办公自动化-第2节 Excel电子表格软件14-VLOOKUP函数</td><td class="les"><a href="ch3-l4.html"><b>ch3-l4</b> Excel 公式与函数</a></td><td class="c num">3622</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">61</td><td>第3章 办公自动化-第2节 Excel电子表格软件15-身份证中的密码（Excel函数）</td><td class="les"><a href="ch3-l4.html"><b>ch3-l4</b> Excel 公式与函数</a></td><td class="c num">6628</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">62</td><td>第3章 办公自动化-第2节 Excel电子表格软件16-Excel图表</td><td class="les"><a href="ch3-l5.html"><b>ch3-l5</b> Excel 图表与数据清单</a></td><td class="c num">6974</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">63</td><td>第3章 办公自动化-第2节 Excel电子表格软件17-数据清单①（排序、筛选）</td><td class="les"><a href="ch3-l5.html"><b>ch3-l5</b> Excel 图表与数据清单</a></td><td class="c num">5874</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">64</td><td>第3章 办公自动化-第2节 Excel电子表格软件18-数据清单②（分类汇总）</td><td class="les"><a href="ch3-l5.html"><b>ch3-l5</b> Excel 图表与数据清单</a></td><td class="c num">5063</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">65</td><td>第3章 办公自动化-第2节 Excel电子表格软件19-工作表的共享、保护和打印</td><td class="les"><a href="ch3-l5.html"><b>ch3-l5</b> Excel 图表与数据清单</a></td><td class="c num">6687</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">66</td><td>第3章 办公自动化-第3节 演示文稿软件（PowerPoint）①</td><td class="les"><a href="ch3-l6.html"><b>ch3-l6</b> PowerPoint 演示文稿</a></td><td class="c num">6516</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">67</td><td>第3章 办公自动化-第3节 演示文稿软件（PowerPoint）②</td><td class="les"><a href="ch3-l6.html"><b>ch3-l6</b> PowerPoint 演示文稿</a></td><td class="c num">7865</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">68</td><td>第3章 办公自动化-第3节 演示文稿软件（PowerPoint）③</td><td class="les"><a href="ch3-l6.html"><b>ch3-l6</b> PowerPoint 演示文稿</a></td><td class="c num">8994</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">69</td><td>第3章 办公自动化-第3节 演示文稿软件（PowerPoint）④</td><td class="les"><a href="ch3-l6.html"><b>ch3-l6</b> PowerPoint 演示文稿</a></td><td class="c num">7162</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">70</td><td>第4章 网络与信息安全-第1节 计算机网络基础1（计算机网络的概念）</td><td class="les"><a href="ch4-l1.html"><b>ch4-l1</b> 计算机网络基础</a></td><td class="c num">4393</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">71</td><td>第4章 网络与信息安全-第1节 计算机网络基础2（计算机网络的发展和分类）</td><td class="les"><a href="ch4-l1.html"><b>ch4-l1</b> 计算机网络基础</a></td><td class="c num">5309</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">72</td><td>第4章 网络与信息安全-第1节 计算机网络基础3（计算机网络结构）</td><td class="les"><a href="ch4-l1.html"><b>ch4-l1</b> 计算机网络基础</a></td><td class="c num">5388</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">73</td><td>第4章 网络与信息安全-第1节 计算机网络基础4（计算机网络常用设备）</td><td class="les"><a href="ch4-l1.html"><b>ch4-l1</b> 计算机网络基础</a></td><td class="c num">6612</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">74</td><td>第4章 网络与信息安全-第1节 计算机网络基础5（IP地址和域名）</td><td class="les"><a href="ch4-l1.html"><b>ch4-l1</b> 计算机网络基础</a></td><td class="c num">8421</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">75</td><td>第4章 网络与信息安全-第1节 计算机网络基础6（子网掩码）</td><td class="les"><a href="ch4-l1.html"><b>ch4-l1</b> 计算机网络基础</a></td><td class="c num">7612</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">76</td><td>第4章 网络与信息安全-第1节 计算机网络基础7（Internet的接入和应用）</td><td class="les"><a href="ch4-l1.html"><b>ch4-l1</b> 计算机网络基础</a></td><td class="c num">7524</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">77</td><td>第4章 网络与信息安全-第2节 计算机信息安全1（信息安全的概念和技术）</td><td class="les"><a href="ch4-l3.html"><b>ch4-l3</b> 信息安全与信息素养</a></td><td class="c num">5679</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">78</td><td>第4章 网络与信息安全-第2节 计算机信息安全2（计算机病毒及防控）</td><td class="les"><a href="ch4-l3.html"><b>ch4-l3</b> 信息安全与信息素养</a></td><td class="c num">5630</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">79</td><td>第4章 网络与信息安全-第2节 计算机信息安全3（防火墙及个人信息安全防范）</td><td class="les"><a href="ch4-l3.html"><b>ch4-l3</b> 信息安全与信息素养</a></td><td class="c num">4949</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">80</td><td>第4章 网络与信息安全-第3节 信息素养与社会责任</td><td class="les"><a href="ch4-l3.html"><b>ch4-l3</b> 信息安全与信息素养</a></td><td class="c num">7824</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">81</td><td>补充：win7控制面板</td><td class="les"><span class="muted">—（Win7 控制面板补充，未纳入）</span></td><td class="c num">—（无转写）</td><td><span class="badge skip">未纳入：补充的 Win7 控制面板内容，非独立考点</span></td></tr>
+<tr><td class="c num">82</td><td>第5章 算法与程序设计-第1节 计算与计算思维</td><td class="les"><a href="ch5-l1.html"><b>ch5-l1</b> 计算思维与算法基础</a></td><td class="c num">4537</td><td><span class="badge fix">一致；已补：可计算性</span></td></tr>
+<tr><td class="c num">83</td><td>第5章 算法与程序设计-第2节 算法1（算法的概念、特征、复杂度、描述方法）</td><td class="les"><a href="ch5-l1.html"><b>ch5-l1</b> 计算思维与算法基础</a></td><td class="c num">5864</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">84</td><td>第5章 算法与程序设计-第2节 算法2（算法的设计策略）</td><td class="les"><a href="ch5-l1.html"><b>ch5-l1</b> 计算思维与算法基础</a></td><td class="c num">5579</td><td><span class="badge fix">一致；已补：回溯又称试探法</span></td></tr>
+<tr><td class="c num">85</td><td>第5章 算法与程序设计-第3节 程序设计1（程序设计语言及语言处理程序）</td><td class="les"><a href="ch5-l2.html"><b>ch5-l2</b> 三种基本结构与经典算法</a></td><td class="c num">5446</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">86</td><td>第5章 算法与程序设计-第3节 程序设计2（顺序结构、选择结构、循环结构）</td><td class="les"><a href="ch5-l2.html"><b>ch5-l2</b> 三种基本结构与经典算法</a></td><td class="c num">6645</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">87</td><td>第5章 算法与程序设计-第4节 常用算法及流程图1（累加、累积）</td><td class="les"><a href="ch5-l2.html"><b>ch5-l2</b> 三种基本结构与经典算法</a></td><td class="c num">5987</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">88</td><td>第5章 算法与程序设计-第4节 常用算法及流程图2（顺序查找）</td><td class="les"><a href="ch5-l2.html"><b>ch5-l2</b> 三种基本结构与经典算法</a></td><td class="c num">3853</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">89</td><td>第5章 算法与程序设计-第4节 常用算法及流程图3（二分查找）</td><td class="les"><a href="ch5-l2.html"><b>ch5-l2</b> 三种基本结构与经典算法</a></td><td class="c num">6697</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">90</td><td>第5章 算法与程序设计-第4节 常用算法及流程图4（冒泡排序）</td><td class="les"><a href="ch5-l2.html"><b>ch5-l2</b> 三种基本结构与经典算法</a></td><td class="c num">7035</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">91</td><td>第6章 数据库技术-第1节 数据库概念</td><td class="les"><a href="ch6-l1.html"><b>ch6-l1</b> 数据库基础与关系数据库</a></td><td class="c num">5328</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">92</td><td>第6章 数据库技术-第2节 数据模型及E-R图①</td><td class="les"><a href="ch6-l1.html"><b>ch6-l1</b> 数据库基础与关系数据库</a></td><td class="c num">4750</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">93</td><td>第6章 数据库技术-第2节 数据模型及E-R图②</td><td class="les"><a href="ch6-l1.html"><b>ch6-l1</b> 数据库基础与关系数据库</a></td><td class="c num">5101</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">94</td><td>第6章 数据库技术-第3节 关系数据库①</td><td class="les"><a href="ch6-l1.html"><b>ch6-l1</b> 数据库基础与关系数据库</a></td><td class="c num">5628</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">95</td><td>第6章 数据库技术-第3节 关系数据库②</td><td class="les"><a href="ch6-l1.html"><b>ch6-l1</b> 数据库基础与关系数据库</a></td><td class="c num">6948</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">96</td><td>第7章 计算机新技术-第1节 云计算</td><td class="les"><a href="ch7-l1.html"><b>ch7-l1</b> 云计算·大数据·物联网·人工智能</a></td><td class="c num">4902</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">97</td><td>第7章 计算机新技术-第2节 大数据</td><td class="les"><a href="ch7-l1.html"><b>ch7-l1</b> 云计算·大数据·物联网·人工智能</a></td><td class="c num">5680</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">98</td><td>第7章 计算机新技术-第3节 物联网</td><td class="les"><a href="ch7-l1.html"><b>ch7-l1</b> 云计算·大数据·物联网·人工智能</a></td><td class="c num">6078</td><td><span class="badge ok">一致：考点已覆盖，无需新增</span></td></tr>
+<tr><td class="c num">99</td><td>第7章 计算机新技术-第4节 人工智能</td><td class="les"><a href="ch7-l1.html"><b>ch7-l1</b> 云计算·大数据·物联网·人工智能</a></td><td class="c num">5775</td><td><span class="badge fix">一致；已补：专家系统</span></td></tr>
+</tbody></table></div>
+<p class="note">说明：第3集 B站“运算速度快、计算精度高、具有记忆和逻辑判断功能、自动运行并支持人机交互”四点，与库课五点的区别是把后两点拆开；站内按库课五点整理，内容无缺失。</p>
+</main>
+<footer>四川统招专升本 · 计算机基础 · 课程核对表</footer>
+<script>
+(function(){
+var q=document.getElementById('q'),tb=document.getElementById('tb'),btnA=document.getElementById('fAll'),btnF=document.getElementById('fFix'),mode='all';
+function apply(){var kw=q.value.trim().toLowerCase();var rows=tb.tBodies[0].rows;for(var i=0;i<rows.length;i++){var r=rows[i],txt=r.textContent.toLowerCase(),bad=r.lastElementChild.textContent;var ok=(!kw||txt.indexOf(kw)>=0)&&(mode==='all'||bad.indexOf('已补')>=0||bad.indexOf('一致（')>=0);r.style.display=ok?'':'none';}}
+q.addEventListener('input',apply);btnA.addEventListener('click',function(){mode='all';btnA.classList.add('on');btnF.classList.remove('on');apply();});btnF.addEventListener('click',function(){mode='fix';btnF.classList.add('on');btnA.classList.remove('on');apply();});
+})();
+</script>
+</body></html>
