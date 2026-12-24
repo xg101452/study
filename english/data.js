@@ -26313,6 +26313,47 @@ window.ENG_DATA = {
    }
   ]
  },
+ "examVideos": {
+  "title": "【赠品+课程】2027年-历年真题-四川-大学英语",
+  "courseUrl": "https://book-uniapp-cli.kuke99.com/learn-center/live-detail?id=900827736375480320&userBuyUnitGoodsId=994743228160401408&internalSystemId=undefined",
+  "lessons": [
+   {
+    "id": "ev34",
+    "name": "2025年真题",
+    "duration": "4:02:21",
+    "year": "2025",
+    "site": "#/exam2025"
+   },
+   {
+    "id": "ev35",
+    "name": "2022年真题",
+    "duration": "3:41:30",
+    "year": "2022",
+    "site": ""
+   },
+   {
+    "id": "ev36",
+    "name": "2023年真题",
+    "duration": "3:09:15",
+    "year": "2023",
+    "site": ""
+   },
+   {
+    "id": "ev37",
+    "name": "2024年真题",
+    "duration": "2:48:26",
+    "year": "2024",
+    "site": "#/exam2025"
+   },
+   {
+    "id": "ev38",
+    "name": "2026年真题",
+    "duration": "2:06:49",
+    "year": "2026",
+    "site": "#/exam2025"
+   }
+  ]
+ },
  "proofreading": [
   {
    "q": "I am very interesting in learning English.",

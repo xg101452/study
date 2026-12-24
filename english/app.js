@@ -51,7 +51,7 @@
   });
 
   function loadState() {
-    var base = { ans: {}, wrong: {}, plan: {}, vocab: {}, draft: {}, kuke: {}, mocks: {}, kukePlan: {} };
+    var base = { ans: {}, wrong: {}, plan: {}, vocab: {}, draft: {}, kuke: {}, mocks: {}, kukePlan: {}, examVideos: {} };
     try {
       var raw = JSON.parse(localStorage.getItem(LS) || '{}');
       Object.keys(base).forEach(function (k) { if (raw[k] && typeof raw[k] === 'object') base[k] = raw[k]; });
@@ -568,6 +568,20 @@
     var tip = !done ? '做完6题看补课顺序。' : (wrongCats.length ? '优先补：' + wrongCats.join('、') + '。' : '全对，转到下方高频考点表或直接做真题。');
     return '<div class="section"><div class="sec-h"><h2>诊断结果</h2><span class="sub">答错先补对应专题</span></div><div class="tablewrap"><table><thead><tr><th>题号 / 考点</th><th class="c">结果</th><th>对应专题</th></tr></thead><tbody>' + rows + '</tbody></table></div><p class="note">' + esc(tip) + '</p></div>';
   }
+  function renderExamVideos() {
+    var V = D.examVideos || {lessons: [], courseUrl: ''};
+    var done = V.lessons.filter(function (x) { return !!state.examVideos[x.id]; }).length;
+    var total = V.lessons.length;
+    var pct = total ? Math.round(done * 100 / total) : 0;
+    var rows = V.lessons.map(function (x) {
+      var ok = !!state.examVideos[x.id];
+      var site = x.site ? '<a href="' + x.site + '">对应真题 →</a>' : '<span class="muted">—</span>';
+      return '<tr><td><b>' + esc(x.name) + '</b></td><td class="c num">' + esc(x.duration) + '</td><td class="c">' + (ok ? '<b style="color:#2f7a4e">✔ 已听</b>' : '未听') + '</td><td><button type="button" class="btn ghost small ev-know" data-key="' + esc(x.id) + '">' + (ok ? '取消' : '标记已听') + '</button></td><td>' + site + '</td></tr>';
+    }).join('');
+    return hero('历年真题讲解课', '库课 · 5节', '2022–2026真题讲解视频，按年份打勾。', '<a href="#/syllabus">← 返回考纲与课程</a>') +
+      '<div class="wrap"><div class="card"><div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><b style="font-size:22px;color:#b8466f" id="evDone">' + done + ' / ' + total + '</b><span class="small muted">已听视频</span><div style="flex:1;min-width:160px"><div class="bar"><i id="evBar" style="width:' + pct + '%"></i></div></div><a class="btn ghost small" href="' + esc(V.courseUrl) + '" target="_blank" rel="noopener">打开库课课程页</a></div><p class="note" style="margin:8px 0 0">视频在库课课程页播放；本站只做进度清单，不保存视频。</p></div>' +
+      '<div class="tablewrap" style="margin-top:12px"><table><thead><tr><th>视频</th><th class="c">时长</th><th class="c">状态</th><th>进度</th><th>站内对应</th></tr></thead><tbody>' + rows + '</tbody></table></div></div>';
+  }
   function renderSichuan() {
     var quiz = D.sichuanDiag ? quizBlockHTML(GMAP['sichuan_diag']) : '';
     return hero('四川定向学', '四川考向', '先做6题诊断，再按高频考点补课。', '<a href="#/home">← 返回总览</a>') +
@@ -577,7 +591,7 @@
     var g24 = D.exam2024 ? quizBlockHTML(D.exam2024) : '';
     var g26 = D.exam2026 ? quizBlockHTML(D.exam2026) : '';
     return hero('2024–2026 真题 · Part I', '三年共60题', '2024、2025按库课公开页核对；2026为公开回忆版。', '<a href="#/home">← 返回总览</a>') +
-      '<div class="wrap"><div class="callout">2026翻译在 <a href="#/practice/translate">翻译专项</a>；考向诊断与统计在 <a href="#/sichuan">四川定向</a>。</div>' +
+      '<div class="wrap"><div class="callout">2026翻译在 <a href="#/practice/translate">翻译专项</a>；考向诊断在 <a href="#/sichuan">四川定向</a>；真题讲解视频在 <a href="#/examvideos">历年真题讲解课</a>。</div>' +
       '<div class="section"><div class="sec-h"><h2>2024 年真题回忆版 · Part I</h2><span class="sub">题目、答案核对自库课公开真题页；解析为本站补充</span></div>' + g24 + '</div>' +
       '<div class="section"><div class="sec-h"><h2>2025 年真题回忆版 · Part I</h2><span class="sub">题目、答案核对自库课公开真题页；解析为本站补充</span></div>' + quizBlockHTML(D.exam2025) + '</div>' +
       '<div class="section"><div class="sec-h"><h2>2026 年真题回忆版 · Part I</h2><span class="sub">来源为公开回忆版，非官方原卷；答案与解析供练习参考</span></div>' + g26 + '</div>' +
@@ -634,7 +648,7 @@
       '<div class="wrap"><div class="card"><h3>官方考试基本信息</h3><p class="small" style="margin:0;color:var(--ink2)">考试时间 120 分钟，满分 150 分（客观题约70%，主观题约30%）；要求掌握约3500个常用单词及搭配、考纲附录语法项目；题型从下列10类中选择部分题型组卷：</p><div class="subnav" style="margin:9px 0 0">' + officialTypes.map(function (t) { return '<span class="tag gray">' + t + '</span>'; }).join('') + '</div></div>' +
       '<div class="section"><div class="sec-h"><h2>2024–2025 实考组卷结构（7部分 · 150分）</h2><span class="sub">2025真题 Part I/III/IV/V/VI/VII 明确标分；2024同型</span></div><div class="tablewrap"><table><thead><tr><th>部分</th><th>题型</th><th class="c">分值</th><th>说明</th></tr></thead><tbody>' + struct + '</tbody></table></div><p class="note">说明：官方考纲是“从10类题型中选择部分组卷”，所以每年题型可能有微调；2024–2025实考采用以上7部分。选句填空、短文改错、汉译英仍在考纲内，本站“题型技巧/专项训练”已做基础覆盖，但优先级低于实考7类。</p></div>' +
       '<div class="section"><div class="sec-h"><h2>库课《2027年-四川-大学英语》课程结构（145课时）</h2><a href="' + D.sources.kukeUrl + '" target="_blank" rel="noopener" class="small">打开库课课程页 →</a></div><div class="tablewrap"><table><thead><tr><th class="c">序</th><th>课程小节</th><th>内容</th></tr></thead><tbody>' + secs + '</tbody></table></div><p class="note">本站把库课的零基础入门+词法+句法压缩为17个语法专题（含零基础入门），把9类题型拆成解题步骤、专项练习和2024–2026真题Part I；库课视频里逐条展开的例句不可能全文照搬，但考点范围与题型结构一一对应。</p><p style="margin:8px 0 0"><a class="btn ghost small" href="#/kukeplan">打开145课逐课学习进度表 →</a></p></div>' +
-      '<div class="section"><div class="sec-h"><h2>资料来源</h2></div><div class="card srcs"><p style="margin:0 0 6px">① ' + esc(D.sources.official) + '：<a href="' + D.sources.officialUrl + '" target="_blank" rel="noopener">查看官方 PDF</a></p><p style="margin:0 0 6px">② ' + esc(D.sources.kukeTitle) + '：<a href="' + D.sources.kukeUrl + '" target="_blank" rel="noopener">查看课程页</a></p><p style="margin:0">③ ' + esc(D.sources.exam2025Note) + '</p></div></div>' +
+      '<div class="section"><div class="sec-h"><h2>资料来源</h2></div><div class="card srcs"><p style="margin:0 0 6px">① ' + esc(D.sources.official) + '：<a href="' + D.sources.officialUrl + '" target="_blank" rel="noopener">查看官方 PDF</a></p><p style="margin:0 0 6px">② ' + esc(D.sources.kukeTitle) + '：<a href="' + D.sources.kukeUrl + '" target="_blank" rel="noopener">查看课程页</a></p><p style="margin:0 0 6px">③ ' + esc(D.sources.exam2025Note) + '</p><p style="margin:0">④ 库课《历年真题讲解课》（2022–2026 共5节视频）：<a href="#/examvideos">打开进度页 →</a></p></div></div>' +
       '<div class="callout"><b>怎么用本站：</b>先看 <a href="#/plan">16周计划</a> 确定阶段 → 按 <a href="#/grammar">语法17讲</a> 学规则并做随堂题 → 用 <a href="#/vocab">高频词汇</a> 每天滚动背 → 按 <a href="#/skills">题型技巧</a> 去 <a href="#/practice/dialogue">专项训练</a> → 用 <a href="#/exam2025">2024–2026真题Part I</a>、<a href="#/mock">全真模考</a> 和 <a href="#/writing">写作模板</a> 收口。错题会自动进 <a href="#/wrong">错题本</a>。</div></div>';
   }
 
@@ -729,6 +743,7 @@
     else if (page === 'practice') html = renderPractice(arg || 'dialogue');
     else if (page === 'exam2025') html = renderExam2025();
     else if (page === 'sichuan') html = renderSichuan();
+    else if (page === 'examvideos') html = renderExamVideos();
     else if (page === 'mock') html = renderMock(arg);
     else if (page === 'writing') html = renderWriting();
     else if (page === 'wrong') html = renderWrong();
@@ -749,6 +764,7 @@
       practice: '专项训练｜小野寺英语提分站',
       exam2025: '真题 Part I 2024-2026｜小野寺英语提分站',
       sichuan: '四川定向学｜小野寺英语提分站',
+      examvideos: '历年真题讲解课｜小野寺英语提分站',
       mock: '全真模拟卷｜小野寺英语提分站',
       writing: '写作模板｜小野寺英语提分站',
       wrong: '错题本｜小野寺英语提分站',
@@ -808,6 +824,8 @@
       if (state.vocab[term]) delete state.vocab[term]; else state.vocab[term] = true;
       saveState(); updateVocabList(); updateV3400List(); return;
     }
+    var evb = t.closest ? t.closest('.ev-know') : null;
+    if (evb) { var evk = evb.getAttribute('data-key'); if (state.examVideos[evk]) delete state.examVideos[evk]; else state.examVideos[evk] = true; saveState(); render(); return; }
     var vcat = t.getAttribute ? t.getAttribute('data-vcat') : null;
     if (vcat) {
       vocabCat = vcat;
