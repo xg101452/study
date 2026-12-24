@@ -246,36 +246,24 @@
     var targets = D.meta.targetTable.map(function (r) {
       return '<tr><td><b>' + esc(r.module) + '</b></td><td class="c num">' + r.full + '</td><td class="c num">' + r.now + '</td><td class="c num"><b>' + r.goal + '</b></td><td>' + esc(r.action) + '</td></tr>';
     }).join('');
-    var stages = D.plan.map(function (s, i) {
-      return '<div class="qcard-link" style="border-left:4px solid ' + s.color + '"><b>' + esc(s.stage) + '</b><span>' + esc(s.weeks) + ' · ' + esc(s.theme) + '</span><span>' + esc(s.goal) + '</span></div>';
-    }).join('');
-    var daily = D.daily.map(function (d) {
-      return '<tr><td class="num"><b>' + esc(d.time) + '</b></td><td><b>' + esc(d.task) + '</b></td><td>' + esc(d.detail) + '</td></tr>';
-    }).join('');
     return '<header class="hero"><div class="wrap"><div class="homehead"><div>' +
-      '<div class="kicker">2027 四川专升本 · 大学英语 · 为你定制</div>' +
+      '<div class="kicker">2027 四川专升本 · 大学英语</div>' +
       '<h1>高考 90 → 专升本 120</h1>' +
-      '<p>基础不是零，但也不够稳。我们不追求难题，只把四川专升本必考的词汇、语法和七类实考题型练熟：把能拿的分拿稳，目标 150 分制拿 120 分。</p>' +
-      '<div class="statrow"><span class="pill">距离考试 <b>' + daysLeft() + ' 天</b></span><span class="pill">满分 <b>150</b></span><span class="pill">考试时间 <b>120 分钟</b></span><span class="pill">目标 <b>120 分</b></span></div>' +
+      '<p>按四川考纲练词汇、语法和7类实考题型，目标150分制拿120分。</p>' +
+      '<div class="statrow"><span class="pill">距考试 <b>' + daysLeft() + ' 天</b></span><span class="pill">满分 <b>150</b></span><span class="pill">时间 <b>120分钟</b></span><span class="pill">目标 <b>120分</b></span></div>' +
       '</div><div class="scorebox"><div><div class="from">90</div><small>高考英语</small></div><div class="arrow">→</div><div><div class="to">120</div><small>专升本目标</small></div></div></div></div></header>' +
       '<div class="wrap">' +
-      '<div class="statgrid"><div class="stat"><b>' + ansKeys.length + ' / ' + D.quizCount + '</b><span>已练题目</span></div><div class="stat"><b>' + rate + '%</b><span>当前正确率</span></div><div class="stat"><b>' + wrongCount() + '</b><span>错题待复盘</span></div><div class="stat"><b>' + planPct + '%</b><span>16 周计划完成</span><div class="bar"><i style="width:' + planPct + '%"></i></div></div></div>' +
-      '<div class="section"><div class="sec-h"><h2>120 分怎么来：先看提分账本</h2><span class="sub">按 2025 真题题型与分值拆解；90 分为起点估分，不是官方成绩</span></div><div class="tablewrap"><table><thead><tr><th>题型</th><th class="c">满分</th><th class="c">90分起点</th><th class="c">120目标</th><th>怎么提</th></tr></thead><tbody>' + targets + '<tr><td><b>合计</b></td><td class="c num"><b>150</b></td><td class="c num"><b>90</b></td><td class="c num"><b>120</b></td><td>客观题 110 分拿稳 89 分，主观题 40 分拿稳 31 分</td></tr></tbody></table></div><p class="note">客观题＝词汇语法20＋阅读40＋完形30＋补全对话10＋选词填空10；主观题＝翻译15＋写作25。2024–2025 实考按此 7 部分组卷，考纲仍保留选句填空、短文改错、汉译英作为可能题型，本站也做了基础覆盖。</p></div>' +
-      '<div class="section"><div class="sec-h"><h2>你的 16 周提分路线</h2><a href="#/plan" class="small">查看完整每日任务 →</a></div><div class="grid grid-3">' + stages + '</div></div>' +
-      '<div class="section"><div class="sec-h"><h2>先从哪里学</h2><span class="sub">按优先级排序，点开就能用</span></div><div class="grid grid-4">' +
-      '<a class="qcard-link" href="#/grammar"><b>① 语法 17 讲</b><span>零基础 1 讲 + 词法 7 讲 + 句法 9 讲，每讲配随堂题</span><em>先补地基 →</em></a>' +
-      '<a class="qcard-link" href="#/vocab"><b>② 高频词汇</b><span>488条核心词块 + 大纲3400词表（' + (D.vocab3400 || []).length + '条）</span><em>每天滚动背 →</em></a>' +
-      '<a class="qcard-link" href="#/exam2025"><b>③ 2024–2026 真题 Part I</b><span>连续三年各20道真题回忆版，答案核对+逐题解析</span><em>摸清真题难度 →</em></a>' +
-      '<a class="qcard-link" href="#/mock"><b>④ 全真模考</b><span>两套150分/120分钟整卷，独立计时，客观题自动判分</span><em>按考试节奏做一套 →</em></a>' +
-      '<a class="qcard-link" href="#/practice/dialogue"><b>题型专项</b><span>补全对话、阅读、完形、选词填空、翻译</span><em>学一型练一型 →</em></a>' +
-      '<a class="qcard-link" href="#/skills"><b>题型技巧</b><span>10 类考纲题型的步骤、信号词和避坑</span><em>做题前先看 →</em></a>' +
-      '<a class="qcard-link" href="#/writing"><b>写作模板</b><span>9 篇范文（含图表/演讲稿/申请信/概要/续写）+ 3 个万能框架</span><em>背框架，不背整篇 →</em></a>' +
-      '<a class="qcard-link" href="#/kuke/forms"><b>⑤ 库课资料库</b><span>400组变形词、632短语、100写作句型、64条语法公式、30条秘籍</span><em>库课讲义原文 →</em></a>' +
-      '<a class="qcard-link" href="#/wrong"><b>错题本</b><span>做错的题自动收进来，按错因复盘</span><em>反复错的才是重点 →</em></a>' +
-      '<a class="qcard-link" href="#/syllabus"><b>考纲与课程对照</b><span>官方考纲 + 库课145课目录，确认不跑偏</span><em>知道范围再学 →</em></a>' +
+      '<div class="statgrid"><div class="stat"><b>' + ansKeys.length + ' / ' + D.quizCount + '</b><span>已练题目</span></div><div class="stat"><b>' + rate + '%</b><span>正确率</span></div><div class="stat"><b>' + wrongCount() + '</b><span>错题</span></div><div class="stat"><b>' + planPct + '%</b><span>16周计划</span><div class="bar"><i style="width:' + planPct + '%"></i></div></div></div>' +
+      '<div class="section"><div class="sec-h"><h2>直接开始</h2><span class="sub">点开就学</span></div><div class="grid grid-3">' +
+      '<a class="qcard-link" href="#/grammar"><b>语法 17 讲</b><span>规则 + 例题 + 每讲5题以上</span><em>开始学 →</em></a>' +
+      '<a class="qcard-link" href="#/vocab"><b>高频词汇</b><span>488核心词块 + 400组变形词 + 3016条大纲词表</span><em>去背词 →</em></a>' +
+      '<a class="qcard-link" href="#/exam2025"><b>2024–2026 真题 Part I</b><span>三年60题，逐题解析</span><em>做真题 →</em></a>' +
+      '<a class="qcard-link" href="#/mock"><b>全真模考</b><span>两套150分/120分钟，自动判客观题</span><em>去模考 →</em></a>' +
+      '<a class="qcard-link" href="#/practice/dialogue"><b>题型专项</b><span>阅读、完形、对话、选词、翻译、改错</span><em>去刷题 →</em></a>' +
+      '<a class="qcard-link" href="#/writing"><b>写作模板</b><span>9篇范文 + 框架 + 高分句型</span><em>看范文 →</em></a>' +
       '</div></div>' +
-      '<div class="section"><div class="sec-h"><h2>每天 90 分钟怎么安排</h2><span class="sub">时间紧就按 60 分钟压缩：词汇15 + 语法/题型20 + 刷题15 + 错题10</span></div><div class="card"><div class="tablewrap"><table><tbody>' + daily + '</tbody></table></div></div></div>' +
-      '<div class="foot">小野寺 · 英语提分站｜内容依据四川省教育厅大学英语考试要求与库课2027四川大学英语课程目录整理</div></div>';
+      '<div class="section"><div class="sec-h"><h2>120分怎么来</h2><a href="#/plan" class="small">16周计划 →</a></div><div class="tablewrap"><table><thead><tr><th>题型</th><th class="c">满分</th><th class="c">起点</th><th class="c">目标</th><th>怎么提</th></tr></thead><tbody>' + targets + '<tr><td><b>合计</b></td><td class="c num"><b>150</b></td><td class="c num"><b>90</b></td><td class="c num"><b>120</b></td><td>客观题110分拿89，主观题40分拿31</td></tr></tbody></table></div></div>' +
+      '<div class="foot">小野寺 · 英语提分站</div></div>';
   }
 
   function renderPlan() {
@@ -287,7 +275,7 @@
       }).join('');
       return '<div class="stage" style="border-left-color:' + s.color + '"><h3><span>' + esc(s.stage) + '</span><span class="weeks">' + esc(s.weeks) + '</span></h3><div class="small muted">' + esc(s.theme) + '</div><div class="goal">' + esc(s.goal) + '</div>' + stasks + '</div>';
     }).join('');
-    return hero('90→120 的 16 周学习计划', 'PLAN · 现在到 2027 年 4 月', '高考 90 分说明你有基础，但词汇、语法和题型熟练度不够。这份计划不按“学霸进度”排，而按“每天能坚持 60–90 分钟”排：先补词法句法，再攻题型，最后套卷冲刺。', '<a href="#/home">← 返回总览</a>') +
+    return hero('90→120 的 16 周学习计划', 'PLAN · 每天60–90分钟', '先补词法句法，再攻题型，最后套卷冲刺。', '<a href="#/home">← 返回总览</a>') +
       '<div class="wrap"><div class="statgrid"><div class="stat"><b id="planDone">' + done + ' / ' + tasks + '</b><span>已完成任务</span><div class="bar"><i id="planBar" style="width:' + pct + '%"></i></div></div><div class="stat"><b>' + daysLeft() + ' 天</b><span>距离考试（预计4月15日）</span></div><div class="stat"><b>5 阶段</b><span>地基→句法→题型→主观题→套卷</span></div><div class="stat"><b>120 分</b><span>目标总分（满分150）</span></div></div>' +
       '<p class="note" style="margin-top:10px">打勾会保存在本机浏览器；换设备不会同步。进度只是帮助坚持，不是给别人看的。</p>' + stages +
       '<div class="section"><div class="sec-h"><h2>每天 90 分钟模板</h2></div><div class="card"><div class="tablewrap"><table><tbody>' + D.daily.map(function (d) { return '<tr><td class="num"><b>' + esc(d.time) + '</b></td><td><b>' + esc(d.task) + '</b></td><td>' + esc(d.detail) + '</td></tr>'; }).join('') + '</tbody></table></div></div></div>' +
@@ -300,8 +288,8 @@
       var p = s.n ? Math.round(s.correct * 100 / s.n) : 0;
       return '<a class="topic" href="#/grammar/' + g.id + '"><div class="top"><b>' + esc(g.title) + '</b><span class="tag ' + (g.part === '词法' ? 'pink' : 'blue') + '">' + esc(g.part) + '</span></div><div class="meta">' + esc(g.kuke) + '</div><div class="prog">随堂题 ' + s.n + ' 道 · 已答 ' + s.answered + ' · 答对 ' + s.correct + '（' + p + '%）</div></a>';
     }).join('');
-    return hero('语法 17 讲', 'GRAMMAR · 零基础 1 讲 + 词法 7 讲 + 句法 9 讲', '按库课《2027年-四川-大学英语》零基础入门、词法、句法目录整理：每讲只留考试最常考的核心规则、例句、易错点和随堂题。先看规则，马上做题，错题回错题本。', '<a href="#/home">← 返回总览</a>') +
-      '<div class="wrap"><div class="callout">学习顺序建议：零基础入门（g00）→ 词法 7 讲（g01–g07）→ 句法 9 讲（g08–g16）。如果你基础特别弱，一定先看 g00 的词性、句子成分和五大句型，再进入词法；每讲做完随堂题再学下一讲。需要速查公式时，打开 <a href="#/kuke/formulas"><b>库课语法必背公式 →</b></a></div><div class="topic-grid" style="margin-top:14px">' + cards + '</div></div>';
+    return hero('语法 17 讲', '零基础1讲 + 词法7讲 + 句法9讲', '每讲：规则 → 例句 → 易错提醒 → 例题精讲 → 随堂自测。', '<a href="#/home">← 返回总览</a>') +
+      '<div class="wrap"><div class="callout">先看 g00 零基础入门，再按 g01–g16 顺序学；速查公式看 <a href="#/kuke/formulas">库课语法公式</a>。</div><div class="topic-grid" style="margin-top:14px">' + cards + '</div></div>';
   }
   function renderGrammarDetail(id) {
     var idx = -1;
@@ -333,7 +321,7 @@
     var cards = D.skills.map(function (s) {
       return '<a class="topic" href="#/skills/' + s.id + '"><div class="top"><b>' + esc(s.name) + '</b><span class="tag ' + (s.tag === '实考题型' ? 'green' : (s.tag === '备选题型' ? 'gold' : (s.tag === '考纲要求' ? 'blue' : 'pink'))) + '">' + esc(s.tag) + '</span></div><div class="meta">' + esc(s.score) + '</div><div class="prog">' + esc(s.intro) + '</div></a>';
     }).join('');
-    return hero('四川专升本英语题型技巧', 'SKILLS · 9 类考纲题型 + 考纲对比', '2024–2025 年四川专升本《大学英语》实考组卷为 7 部分：词汇与语法结构、阅读理解、完形填空、补全对话、选词填空、翻译（英译汉）、短文写作。官方考纲另外列有选句填空、短文改错、汉译英，本站按“实考优先、备选覆盖”整理。考前急救可看 <a href="#/kuke/tips">库课30条提分秘籍 →</a>。', '<a href="#/home">← 返回总览</a>') +
+    return hero('四川专升本英语题型技巧', '题型技巧', '实考7类优先，选句填空、改错、汉译英基础覆盖。考前可看 <a href="#/kuke/tips">30条提分秘籍</a>。', '<a href="#/home">← 返回总览</a>') +
       '<div class="wrap"><div class="topic-grid">' + cards + '</div></div>';
   }
   function renderSkillsDetail(id) {
@@ -381,7 +369,7 @@
     var cats = vocabCats().map(function (c) {
       return '<button type="button" data-vcat="' + esc(c) + '" class="' + (c === vocabCat ? 'on' : '') + '">' + esc(c) + '</button>';
     }).join('');
-    return hero('高频词汇与词块', 'VOCAB · 88 条核心词块 + 400 组库课变形词', '高考 90 分最常见的缺口是“认识但用不对、看到短语反应慢”。这里收 88 条最常考的动词短语、易混词、形容词副词辨析和写作词块，已把库课400组高频易错变形词并入词库，共 ' + D.vocab.length + ' 条；每天背 20 个，滚动复习。', '<a href="#/home">← 返回总览</a>') +
+    return hero('高频词汇与词块', '核心词块 + 库课变形词', '共 ' + D.vocab.length + ' 条；每天背20个，遮住释义自测。', '<a href="#/home">← 返回总览</a>') +
       '<div class="wrap"><div class="vocab-tools"><input id="vocabSearch" type="search" placeholder="搜词、释义或例句，例如：look / affect / 影响"><label class="small muted" style="display:flex;align-items:center;gap:4px"><input type="checkbox" id="vocabHide"> 遮住释义自测</label><span id="vocabCount" class="small muted"></span></div>' +
       '<div class="subnav" id="vocabCats">' + cats + '</div><div id="vocabList" class="vocab-list' + (vocabHide ? ' hidemean' : '') + '">' + vocabListHTML() + '</div>' +
       '<p class="note" style="margin-top:12px">背法：先看英文想中文 → 点“遮住释义”自测 → 能说出中文和例句里的用法才算掌握。标记状态保存在本机浏览器。库课变形词已并入上方词库，可按“库课400组变形词”分类筛着背；需要按字母系统过完整词表，打开 <a href="#/vocab3400"><b>大纲3400词表 →</b></a>；短语去 <a href="#/kuke/phrases">632个高频短语</a>。</p></div>';
@@ -420,8 +408,8 @@
     var tabs = letters.map(function (c) {
       return '<button type="button" data-vletter="' + c + '" class="' + (c === v3400Letter ? 'on' : '') + '">' + c + '</button>';
     }).join('');
-    return hero('大纲3400词表', 'VOCAB 3400 · 库课《3400个专升本英语大纲词汇》', '按库课3400词汇扫描讲义整理，站内共 ' + (D.vocab3400 || []).length + ' 条，可按首字母筛选、搜索中文释义或英文单词，并标记掌握。扫描版经OCR整理，个别字符可能有识别误差；发现异常请对照课程原PDF或官方考纲词表核实。', '<a href="#/vocab">← 返回核心词汇</a>') +
-      '<div class="wrap"><div class="callout"><b>怎么背：</b>先按字母过一遍，遮住释义自测；把不认识的词标出来；核心高频词和词块仍以 <a href="#/vocab">高频词汇（488条）</a> 为主，本页用于查漏补缺和按字母系统过词。</div>' +
+    return hero('大纲3400词表', '库课3400词汇', '共 ' + (D.vocab3400 || []).length + ' 条；按字母筛选、搜索、标记掌握。OCR整理，个别字符可能有误差。', '<a href="#/vocab">← 返回核心词汇</a>') +
+      '<div class="wrap"><div class="callout">先按字母过一遍，遮释义自测；核心词块看 <a href="#/vocab">高频词汇</a>。</div>' +
       '<div class="vocab-tools"><input id="v3400Search" type="search" placeholder="搜单词或中文释义，例如：abandon / 放弃"><span id="v3400Count" class="small muted"></span></div>' +
       '<div class="subnav" id="v3400Letters" style="flex-wrap:wrap">' + tabs + '</div><div id="v3400List" class="vocab-list">' + v3400ListHTML() + '</div></div>';
   }
@@ -449,7 +437,7 @@
       if (tab === 'cloze') content += '<p class="note">实考完形20空、30分；本站用10空短篇帮你练“先读首句—找上下文复现—看逻辑”。</p>';
       if (tab === 'banked') content += '<p class="note">实考选词填空10空、10分；做题顺序：标词性 → 看空格成分 → 固定搭配 → 排除已用。</p>';
     }
-    return hero('专项训练', 'PRACTICE · 学完一个题型，马上练一个题型', '所有选择题做完立即判分并显示解析，做错的题自动收进错题本。翻译和备选题型用“先自己写，再看参考答案”的方式。', '<a href="#/home">← 返回总览</a>') +
+    return hero('专项训练', '按题型刷题', '选择题做完立即判分，错题自动进错题本。', '<a href="#/home">← 返回总览</a>') +
       '<div class="wrap">' + sub + content + '</div>';
   }
 
@@ -529,7 +517,7 @@
     }).join('');
     var w = M.writing, dk = mockDraftKey(M), draft = state.draft[dk] || '';
     var writing = '<div class="prompt"><div><span class="tag pink">短文写作</span> <span class="small muted">25分 · 约 ' + w.words + ' 词</span></div><h3 style="margin-top:6px">' + esc(w.title) + '</h3><div class="req">' + esc(w.requirement) + '</div><ul class="notes" style="color:var(--ink2);font-size:13px">' + w.outline.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul><textarea class="draft" data-draft="' + dk + '" placeholder="限时 25 分钟，先列提纲再写 100 词左右；草稿自动保存…">' + esc(draft) + '</textarea><div class="draft-meta"><span>草稿自动保存在本机</span><span id="wc-' + dk + '">' + wordCount(draft) + ' 词</span></div><div class="note">自评标准：内容覆盖三个要点 9 分；结构清晰、衔接自然 8 分；语法与词汇准确 6 分；字数与卷面 2 分。写完后对照 <a href="#/writing">写作模板</a> 修改。</div></div>';
-    return hero(esc(M.title), 'FULL MOCK · 150分 · 120分钟', esc(M.intro), '<a href="#/home">← 返回总览</a>') +
+    return hero(esc(M.title), '150分 · 120分钟', '客观题110分自动判分，翻译15分+写作25分对照参考答案自评。', '<a href="#/home">← 返回总览</a>') +
       '<div class="wrap"><div class="subnav">' + tabs + '</div><div class="card"><div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><div style="font-size:26px;font-weight:800;color:#b8466f" id="mockTimer">' + timer + '</div><div class="small muted">剩余时间（分:秒）</div><div style="margin-left:auto;display:flex;gap:8px;flex-wrap:wrap">' + btns + '</div></div><div id="mockScore" class="small" style="margin-top:8px">' + mockScoreHTML(M) + '</div>' + status + '</div>' +
       sections +
       '<div class="section"><div class="sec-h"><h2>Part VI 翻译</h2><span class="sub">5句×3分 · 共15分 · 自评</span></div>' + trans + '</div>' +
@@ -540,8 +528,8 @@
   function renderExam2025() {
     var g24 = D.exam2024 ? quizBlockHTML(D.exam2024) : '';
     var g26 = D.exam2026 ? quizBlockHTML(D.exam2026) : '';
-    return hero('2024–2026 真题 · Part I 词汇与语法结构', 'REAL EXAM · 三年各20题 · 共60分', '按年份从近到远做或从2024做到2026。2024、2025真题按库课公开真题页核对；2026真题按公开回忆版整理。做完重点看：错的是时态、从句、非谓语、虚拟，还是固定搭配？', '<a href="#/home">← 返回总览</a>') +
-      '<div class="wrap"><div class="callout"><b>使用方式：</b>这一页收2024–2026年真题的 Part I（词汇与语法结构），其他题型公开回忆版不完整的不编造。2026的翻译题在 <a href="#/practice/translate">翻译专项</a>，写作在 <a href="#/writing">写作模板</a>；专项训练里的阅读、完形等是原创练习，不冒充真题。</div>' +
+    return hero('2024–2026 真题 · Part I', '三年共60题', '2024、2025按库课公开页核对；2026为公开回忆版。', '<a href="#/home">← 返回总览</a>') +
+      '<div class="wrap"><div class="callout">2026翻译在 <a href="#/practice/translate">翻译专项</a>；专项训练里的阅读、完形为原创/回忆版练习。</div>' +
       '<div class="section"><div class="sec-h"><h2>2024 年真题回忆版 · Part I</h2><span class="sub">题目、答案核对自库课公开真题页；解析为本站补充</span></div>' + g24 + '</div>' +
       '<div class="section"><div class="sec-h"><h2>2025 年真题回忆版 · Part I</h2><span class="sub">题目、答案核对自库课公开真题页；解析为本站补充</span></div>' + quizBlockHTML(D.exam2025) + '</div>' +
       '<div class="section"><div class="sec-h"><h2>2026 年真题回忆版 · Part I</h2><span class="sub">来源为公开回忆版，非官方原卷；答案与解析供练习参考</span></div>' + g26 + '</div>' +
@@ -562,7 +550,7 @@
         '<textarea class="draft" data-draft="' + p.id + '" placeholder="先自己写 100 词左右，再展开参考范文对照…">' + esc(draft) + '</textarea><div class="draft-meta"><span>草稿自动保存在本机</span><span id="wc-' + p.id + '">' + wordCount(draft) + ' 词</span></div>' +
         '<details class="model"><summary>查看参考范文与亮点解析</summary><div class="model-essay">' + esc(p.model) + '</div><ul class="notes">' + p.notes.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('') + '</ul></details></div>';
     }).join('');
-    return hero('短文写作模板与范文', 'WRITING · 25 分 · 100 词以上', '作文不需要华丽词藻，先做到“不跑题、结构清、语法对、字数够”。看结构 → 背句型 → 自己写 → 对照范文改。下面共 ' + D.writing.prompts.length + ' 个题目，含2025真题、图表作文、演讲稿、申请信及考纲备选的概要/读后续写，范文为本站原创参考。', '<a href="#/home">← 返回总览</a>') +
+    return hero('短文写作', '25分 · 100词以上', '共 ' + D.writing.prompts.length + ' 篇：2025真题、建议信、通知、议论文、图表、演讲稿、申请信、概要、续写。', '<a href="#/home">← 返回总览</a>') +
       '<div class="wrap"><div class="grid grid-2"><div class="card"><h3>评分自查清单</h3><ul class="notes" style="color:var(--ink2);font-size:13.2px">' + grading + '</ul></div><div class="card"><h3>30 分钟时间分配</h3><p class="small muted" style="margin:0">审题 3 分钟 → 列提纲 4 分钟 → 写作 18 分钟 → 检查 5 分钟。先保证写完，再求句式变化；不确定的高级句型不要硬塞。</p></div></div>' +
       '<div class="section"><div class="sec-h"><h2>三个万能框架</h2><a class="small" href="#/kuke/sentences">库课100个写作高分句型 →</a></div><div class="grid grid-3">' + tmpl + '</div></div>' +
       '<div class="section"><div class="sec-h"><h2>高分句型（用对才加分）</h2></div><div class="tablewrap"><table><thead><tr><th>句型</th><th>例句</th></tr></thead><tbody>' + patterns + '</tbody></table></div></div>' +
@@ -583,7 +571,7 @@
         return '<div class="wrongcard"><div class="wq"><span class="qno">' + esc(g.title) + '</span> ' + esc(stem) + '</div><div class="small muted" style="margin-top:5px;display:grid;gap:2px">' + opts + '</div><div class="wa">你的答案：<b style="color:var(--red)">' + esc(saved && saved.picked ? saved.picked : '未答') + '</b> · 正确答案：<b style="color:var(--green)">' + esc(q.ans) + '</b></div><div class="note" style="margin-top:4px">' + esc(q.exp || '') + '</div><div style="margin-top:7px"><button type="button" class="btn ghost small wrong-remove" data-qid="' + qid + '">移出错题本</button> <a class="btn ghost small" href="' + backLink(g) + '">回到练习</a></div></div>';
       }).join('');
     }
-    return hero('错题本', 'WRONG BOOK · 反复错的才是重点', '这里只保存你做错的题，做对后会自动移出。复盘不是抄题，而是写清“我为什么错、下次看什么信号”。', '<a href="#/home">← 返回总览</a>') + '<div class="wrap">' + content + '</div>';
+    return hero('错题本', '错题复盘', '做错的题自动收进来，做对后移出。', '<a href="#/home">← 返回总览</a>') + '<div class="wrap">' + content + '</div>';
   }
 
   function renderSyllabus() {
@@ -594,7 +582,7 @@
     var secs = D.sources.kukeSections.map(function (s, i) {
       return '<tr><td class="c num">' + (i === 0 ? '赠' : i) + '</td><td><b>' + esc(s.name) + '</b></td><td>' + esc(s.desc) + '</td></tr>';
     }).join('');
-    return hero('考纲与课程对照', 'SYLLABUS · 只学四川专升本范围', '本站严格按四川省普通高校专升本《大学英语》考试要求（2024年起统一命题依据）和库课《2027年-四川-大学英语》145课目录组织内容；不混入外省题型、不编造考点。', '<a href="#/home">← 返回总览</a>') +
+    return hero('考纲与课程', '四川专升本考纲', '按四川省大学英语考试要求和库课145课目录组织。', '<a href="#/home">← 返回总览</a>') +
       '<div class="wrap"><div class="card"><h3>官方考试基本信息</h3><p class="small" style="margin:0;color:var(--ink2)">考试时间 120 分钟，满分 150 分（客观题约70%，主观题约30%）；要求掌握约3500个常用单词及搭配、考纲附录语法项目；题型从下列10类中选择部分题型组卷：</p><div class="subnav" style="margin:9px 0 0">' + officialTypes.map(function (t) { return '<span class="tag gray">' + t + '</span>'; }).join('') + '</div></div>' +
       '<div class="section"><div class="sec-h"><h2>2024–2025 实考组卷结构（7部分 · 150分）</h2><span class="sub">2025真题 Part I/III/IV/V/VI/VII 明确标分；2024同型</span></div><div class="tablewrap"><table><thead><tr><th>部分</th><th>题型</th><th class="c">分值</th><th>说明</th></tr></thead><tbody>' + struct + '</tbody></table></div><p class="note">说明：官方考纲是“从10类题型中选择部分组卷”，所以每年题型可能有微调；2024–2025实考采用以上7部分。选句填空、短文改错、汉译英仍在考纲内，本站“题型技巧/专项训练”已做基础覆盖，但优先级低于实考7类。</p></div>' +
       '<div class="section"><div class="sec-h"><h2>库课《2027年-四川-大学英语》课程结构（145课时）</h2><a href="' + D.sources.kukeUrl + '" target="_blank" rel="noopener" class="small">打开库课课程页 →</a></div><div class="tablewrap"><table><thead><tr><th class="c">序</th><th>课程小节</th><th>内容</th></tr></thead><tbody>' + secs + '</tbody></table></div><p class="note">本站把库课的零基础入门+词法+句法压缩为17个语法专题（含零基础入门），把9类题型拆成解题步骤、专项练习和2024–2026真题Part I；库课视频里逐条展开的例句不可能全文照搬，但考点范围与题型结构一一对应。</p><p style="margin:8px 0 0"><a class="btn ghost small" href="#/kukeplan">打开145课逐课学习进度表 →</a></p></div>' +
@@ -674,7 +662,7 @@
       }).join('');
       return '<div class="section"><div class="sec-h"><h2>' + esc(sec.title) + ' <span class="small muted">' + esc(sec.range) + '</span></h2><a class="small" href="' + sec.link + '">' + esc(sec.linkName) + ' →</a></div><div class="card"><div class="grid grid-2" style="gap:4px 14px">' + rows + '</div></div></div>';
     }).join('');
-    return hero('库课145课学习进度表', 'KUKE 145 LESSONS · 逐课打勾 + 对应站内页', '按库课《2027年-四川-大学英语》145课时目录逐课列出，每一节都给出对应的站内语法专题、题型技巧或专项练习。看视频前先定位站点页，看完打勾；进度保存在本机浏览器。', '<a href="#/syllabus">← 返回考纲与课程</a>') +
+    return hero('库课145课进度表', '145课时', '逐课打勾，每节附对应站内学习页。', '<a href="#/syllabus">← 返回考纲与课程</a>') +
       '<div class="wrap"><div class="card"><div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><b style="font-size:22px;color:#b8466f" id="kplanDone">' + c.done + ' / ' + c.total + '</b><span class="small muted">已看完课时</span><div style="flex:1;min-width:160px"><div class="bar"><i id="kplanBar" style="width:' + pct + '%"></i></div></div><a class="btn ghost small" href="' + D.sources.kukeUrl + '" target="_blank" rel="noopener">打开库课课程页</a></div><p class="note" style="margin:8px 0 0">说明：本页是145课目录与学习进度表，具体知识点已整理进对应语法专题/题型页；视频主讲内容没有逐句转写，不把进度表冒充成视频字幕。</p></div>' + secs + '</div>';
   }
 
