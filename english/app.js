@@ -6,6 +6,7 @@
   var vocabCat = '全部';
   var vocabQuery = '';
   var vocabHide = false;
+  var v3400Query = '', v3400Letter = '全部', v3400Limit = 100;
   var K = window.KUKE_DATA || { forms: [], phrases: [], w100: [], formulas: [], tips: [] };
   var kukeTab = 'forms';
   var kukeQuery = '';
@@ -263,7 +264,7 @@
       '<div class="section"><div class="sec-h"><h2>你的 16 周提分路线</h2><a href="#/plan" class="small">查看完整每日任务 →</a></div><div class="grid grid-3">' + stages + '</div></div>' +
       '<div class="section"><div class="sec-h"><h2>先从哪里学</h2><span class="sub">按优先级排序，点开就能用</span></div><div class="grid grid-4">' +
       '<a class="qcard-link" href="#/grammar"><b>① 语法 17 讲</b><span>零基础 1 讲 + 词法 7 讲 + 句法 9 讲，每讲配随堂题</span><em>先补地基 →</em></a>' +
-      '<a class="qcard-link" href="#/vocab"><b>② 高频词汇</b><span>动词短语、易混词、形容词副词辨析、写作词块</span><em>每天滚动背 →</em></a>' +
+      '<a class="qcard-link" href="#/vocab"><b>② 高频词汇</b><span>488条核心词块 + 大纲3400词表（3017条）</span><em>每天滚动背 →</em></a>' +
       '<a class="qcard-link" href="#/exam2025"><b>③ 2024–2026 真题 Part I</b><span>连续三年各20道真题回忆版，答案核对+逐题解析</span><em>摸清真题难度 →</em></a>' +
       '<a class="qcard-link" href="#/mock"><b>④ 全真模考</b><span>两套150分/120分钟整卷，独立计时，客观题自动判分</span><em>按考试节奏做一套 →</em></a>' +
       '<a class="qcard-link" href="#/practice/dialogue"><b>题型专项</b><span>补全对话、阅读、完形、选词填空、翻译</span><em>学一型练一型 →</em></a>' +
@@ -381,7 +382,46 @@
     return hero('高频词汇与词块', 'VOCAB · 88 条核心词块 + 400 组库课变形词', '高考 90 分最常见的缺口是“认识但用不对、看到短语反应慢”。这里收 88 条最常考的动词短语、易混词、形容词副词辨析和写作词块，已把库课400组高频易错变形词并入词库，共 ' + D.vocab.length + ' 条；每天背 20 个，滚动复习。', '<a href="#/home">← 返回总览</a>') +
       '<div class="wrap"><div class="vocab-tools"><input id="vocabSearch" type="search" placeholder="搜词、释义或例句，例如：look / affect / 影响"><label class="small muted" style="display:flex;align-items:center;gap:4px"><input type="checkbox" id="vocabHide"> 遮住释义自测</label><span id="vocabCount" class="small muted"></span></div>' +
       '<div class="subnav" id="vocabCats">' + cats + '</div><div id="vocabList" class="vocab-list' + (vocabHide ? ' hidemean' : '') + '">' + vocabListHTML() + '</div>' +
-      '<p class="note" style="margin-top:12px">背法：先看英文想中文 → 点“遮住释义”自测 → 能说出中文和例句里的用法才算掌握。标记状态保存在本机浏览器。库课变形词已并入上方词库，可按“库课400组变形词”分类筛着背；短语去 <a href="#/kuke/phrases">632个高频短语</a>。</p></div>';
+      '<p class="note" style="margin-top:12px">背法：先看英文想中文 → 点“遮住释义”自测 → 能说出中文和例句里的用法才算掌握。标记状态保存在本机浏览器。库课变形词已并入上方词库，可按“库课400组变形词”分类筛着背；需要按字母系统过完整词表，打开 <a href="#/vocab3400"><b>大纲3400词表 →</b></a>；短语去 <a href="#/kuke/phrases">632个高频短语</a>。</p></div>';
+  }
+
+  function v3400Filtered() {
+    var q = v3400Query.trim().toLowerCase();
+    return (D.vocab3400 || []).filter(function (v) {
+      if (v3400Letter !== '全部') {
+        var ch = (v.term[0] || '').toUpperCase();
+        if (!/[A-Z]/.test(ch) || ch !== v3400Letter) return false;
+      }
+      if (!q) return true;
+      return (v.term + ' ' + v.meaning).toLowerCase().indexOf(q) >= 0;
+    });
+  }
+  function v3400ListHTML() {
+    var list = v3400Filtered();
+    if (!list.length) return '<div class="empty">没有找到匹配的词条，换个关键词或字母试试。</div>';
+    var shown = list.slice(0, v3400Limit);
+    var cards = shown.map(function (v) {
+      var known = !!state.vocab[v.term];
+      return '<div class="vcard"><div class="vtop"><div><div class="vterm">' + esc(v.term) + '</div><div class="small muted">大纲3400词</div></div><button type="button" class="vbtn' + (known ? ' on' : '') + '" data-term="' + esc(v.term) + '">' + (known ? '已掌握 ✓' : '标记掌握') + '</button></div><div class="vmean">' + esc(v.meaning) + '</div></div>';
+    }).join('');
+    var more = list.length > shown.length ? '<div style="text-align:center;margin:12px 0"><button type="button" class="btn ghost" id="v3400More">加载更多（已显示 ' + shown.length + ' / ' + list.length + '）</button></div>' : '';
+    return cards + more;
+  }
+  function updateV3400List() {
+    var el = document.getElementById('v3400List');
+    if (el) el.innerHTML = v3400ListHTML();
+    var c = document.getElementById('v3400Count');
+    if (c) c.textContent = '当前 ' + v3400Filtered().length + ' 条 · 全部 ' + (D.vocab3400 || []).length + ' 条 · 已掌握 ' + Object.keys(state.vocab).filter(function (k) { return state.vocab[k]; }).length + ' 条';
+  }
+  function renderVocab3400() {
+    var letters = ['全部'].concat('ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split(''));
+    var tabs = letters.map(function (c) {
+      return '<button type="button" data-vletter="' + c + '" class="' + (c === v3400Letter ? 'on' : '') + '">' + c + '</button>';
+    }).join('');
+    return hero('大纲3400词表', 'VOCAB 3400 · 库课《3400个专升本英语大纲词汇》', '按库课3400词汇扫描讲义整理，站内共 ' + (D.vocab3400 || []).length + ' 条，可按首字母筛选、搜索中文释义或英文单词，并标记掌握。扫描版经OCR整理，个别字符可能有识别误差；发现异常请对照课程原PDF或官方考纲词表核实。', '<a href="#/vocab">← 返回核心词汇</a>') +
+      '<div class="wrap"><div class="callout"><b>怎么背：</b>先按字母过一遍，遮住释义自测；把不认识的词标出来；核心高频词和词块仍以 <a href="#/vocab">高频词汇（488条）</a> 为主，本页用于查漏补缺和按字母系统过词。</div>' +
+      '<div class="vocab-tools"><input id="v3400Search" type="search" placeholder="搜单词或中文释义，例如：abandon / 放弃"><span id="v3400Count" class="small muted"></span></div>' +
+      '<div class="subnav" id="v3400Letters" style="flex-wrap:wrap">' + tabs + '</div><div id="v3400List" class="vocab-list">' + v3400ListHTML() + '</div></div>';
   }
 
   function renderPractice(tab) {
@@ -628,6 +668,7 @@
     else if (page === 'grammar') html = arg ? renderGrammarDetail(arg) : renderGrammarList();
     else if (page === 'skills') html = arg ? renderSkillsDetail(arg) : renderSkillsList();
     else if (page === 'vocab') html = renderVocab();
+    else if (page === 'vocab3400') html = renderVocab3400();
     else if (page === 'practice') html = renderPractice(arg || 'dialogue');
     else if (page === 'exam2025') html = renderExam2025();
     else if (page === 'mock') html = renderMock(arg);
@@ -645,6 +686,7 @@
       grammar: '语法17讲｜小野寺英语提分站',
       skills: '题型技巧｜小野寺英语提分站',
       vocab: '高频词汇｜小野寺英语提分站',
+      vocab3400: '大纲3400词表｜小野寺英语提分站',
       practice: '专项训练｜小野寺英语提分站',
       exam2025: '真题 Part I 2024-2026｜小野寺英语提分站',
       mock: '全真模拟卷｜小野寺英语提分站',
@@ -655,6 +697,7 @@
     })[page] || '小野寺 · 英语提分站';
     if (page === 'mock') document.title = (arg === 'mock2' ? '全真模拟卷（二）' : '全真模拟卷（一）') + '｜小野寺英语提分站';
     if (page === 'vocab') updateVocabList();
+    if (page === 'vocab3400') updateV3400List();
     window.scrollTo(0, 0);
   }
 
@@ -702,7 +745,7 @@
     if (vk) {
       var term = vk.getAttribute('data-term');
       if (state.vocab[term]) delete state.vocab[term]; else state.vocab[term] = true;
-      saveState(); updateVocabList(); return;
+      saveState(); updateVocabList(); updateV3400List(); return;
     }
     var vcat = t.getAttribute ? t.getAttribute('data-vcat') : null;
     if (vcat) {
@@ -716,6 +759,9 @@
       if (state.kuke[key]) delete state.kuke[key]; else state.kuke[key] = true;
       saveState(); updateKukeList(); return;
     }
+    var vl = t.getAttribute ? t.getAttribute('data-vletter') : null;
+    if (vl) { v3400Letter = vl; v3400Limit = 100; Array.prototype.forEach.call(document.querySelectorAll('#v3400Letters button'), function (b) { b.classList.toggle('on', b.getAttribute('data-vletter') === v3400Letter); }); updateV3400List(); return; }
+    if (t.id === 'v3400More') { v3400Limit += 200; updateV3400List(); return; }
     if (t.id === 'kukeMore') {
       kukeLimit += kukeTab === 'forms' ? 80 : 40;
       updateKukeList(); return;
@@ -725,6 +771,7 @@
     var t = e.target;
     if (t.id === 'vocabSearch') { vocabQuery = t.value; updateVocabList(); return; }
     if (t.id === 'kukeSearch') { kukeQuery = t.value; kukeLimit = 999; updateKukeList(); return; }
+    if (t.id === 'v3400Search') { v3400Query = t.value; v3400Limit = 100; updateV3400List(); return; }
     if (t.classList && t.classList.contains('draft')) {
       var id = t.getAttribute('data-draft');
       state.draft[id] = t.value; saveState();

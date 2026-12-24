@@ -5869,6 +5869,15093 @@ window.ENG_DATA = {
    "eg": ""
   }
  ],
+ "vocab3400": [
+  {
+   "term": "a/an",
+   "meaning": "art.1.（非特指的）一（个） 2.（同类事物中 的）任何一（个）[相当于any]3，每一（个）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "abandon",
+   "meaning": "v.放弃",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ability",
+   "meaning": "n.l.能力2.能耐，本领",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "able",
+   "meaning": "a1.有能力的2.有才干的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "aboard",
+   "meaning": "prep.在船（或飞机、车）上，上船（或飞机、车",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "about",
+   "meaning": "prep.1.关于2.在……周围 ad1.大约2.周围，附近，到处",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "above",
+   "meaning": "prep.在……之上，高于 ad.在上面，以上 a上面的，上述的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "abroad",
+   "meaning": "ad到国外，在国外",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "absent",
+   "meaning": "a.缺席，不在",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "absolute",
+   "meaning": "a.绝对的，完全的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "absorb",
+   "meaning": "v.1.吸收2.吸引…的注意，使全神贯注",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "abstract",
+   "meaning": "a.抽象的 n.摘要，梗概",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "abundant",
+   "meaning": "a.丰富的，充裕的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "accent",
+   "meaning": "n.口音，腔调",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "accept",
+   "meaning": "v.1.接受，领受2，同意，认可",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "access",
+   "meaning": "n.1.接近，进入2.通道",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "accident",
+   "meaning": "n.l.意外的事，偶然的事2.事故",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "accommodation",
+   "meaning": "n.膳宿，住宿",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "accompany",
+   "meaning": "v.1.陪伴，陪同2.伴随，和…一起发生 3.为···.·伴奏 accomplish.完成.实现",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "according",
+   "meaning": "ad.（to）按照，根据",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "account",
+   "meaning": "n.1.叙述，说明2.账，账户 v.（for）说明 accumulatec，积累，积聚",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "accurate",
+   "meaning": "a.准确的，精确的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "accuse",
+   "meaning": "v.1.指责2.指控",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "accustomed",
+   "meaning": "a.（to）习惯的，惯常的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "che",
+   "meaning": "n/u.痛.疼痛 achieve2.1.完成.实现2.达到，得到",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "achievement",
+   "meaning": "n.成就，成绩",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "acknowledge",
+   "meaning": "v.1.承认2.致谢 acquirei.取得，获得，学到",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "across",
+   "meaning": "prep.1.横过，穿过2.在…的对面 d.1.横过，穿过2.宽，魔 ct.l.行动.做，2.起作用、3.表注 n.1.行为，动作，2.法令，条例3.（一）幕",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "action",
+   "meaning": "n，1.行动，行动过程2.（on）作用",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "active",
+   "meaning": "a.1.活跃的，敏捷的，积极的2，在活动中的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "activity",
+   "meaning": "n.活动，活跃",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "actor",
+   "meaning": "n.男演员",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "actress",
+   "meaning": "n.女演员",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "actual",
+   "meaning": "a.实际的，事实上的，真实的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "actually",
+   "meaning": "ad.实际工 adapt1.使适应，使适合2.改编，改写 add1.加.添加2，进一步说（或写）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "addition",
+   "meaning": "n，1.加.加法2.附加物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "additional",
+   "meaning": "a，附加的，另外的 address. 五1，地址.住址，2、演说.讲话 1.写姓名地址2，向......讲话，发表演说",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "adequate",
+   "meaning": "a.1.充足的，足够的2.适当的，胜任的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "adjective",
+   "meaning": "n.形容词",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "adjust",
+   "meaning": "n.1.调节，改变......以适应2.校正，调整",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "admire",
+   "meaning": "v.钦佩，赞赏.羡慕",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "admission",
+   "meaning": "n.1.准许进入2.承认，供认 admit2.1.承认，供认2.准许…进入/加入",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "adopt",
+   "meaning": "v.1.收养2.采取，采纳，采用",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "adult",
+   "meaning": "n.成年人 a.成年的，成熟的 advancey.1.前进，向前移动2.取得进展 n1.前进.进展，2.预付，预支",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "advanced",
+   "meaning": "a，先进的，高级的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "advantage",
+   "meaning": "n.1.优点，优势2.利益，好处",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "advenlure",
+   "meaning": "n.1.冒险，冒险活动2.奇遇 advertisey.1.登广告2.宣扬",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "advertisement/ad",
+   "meaning": "n广告",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "advice",
+   "meaning": "n.劝告，忠告，意见 advise3.劝告，建议",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "affair",
+   "meaning": "n.事情.事件",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "affect",
+   "meaning": "v.1,影响2.（在感情方面）打动 afford u.1，买得起，担负得起，2.提供，给子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "afraid",
+   "meaning": "a.1.害怕的，恐惧的，2.担心的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Africa",
+   "meaning": "n，非洲",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "African",
+   "meaning": "a，非洲的，非洲人的 n，非洲人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "after",
+   "meaning": "prep.在……以后，在……后面 conj.在….以后 ad.以后，后来",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "afternoon",
+   "meaning": "n，下午，午后",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "afterward",
+   "meaning": "ad.后来，以后",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "again",
+   "meaning": "ad.再一次，又一次",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "against",
+   "meaning": "prep，1.倚在，紧靠着2.逆，反（对），违反 3.和··对比",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "age",
+   "meaning": "n.1.年龄2.时代，时期 .变老",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "agency",
+   "meaning": "n.代理（处）.代办（处）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "agenda",
+   "meaning": "n.1.会议事项2.议事日程",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "agent",
+   "meaning": "n.代理人，代理商",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ago",
+   "meaning": "ad以前",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "agree",
+   "meaning": "v.同意，应允",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "agreement",
+   "meaning": "n.1.同意，一致2.协定，协议",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "agriculture",
+   "meaning": "n.农业",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "aid",
+   "meaning": "n.1.帮助，援助2.助手，辅助手段 D.帮助，援取",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "aim",
+   "meaning": "v.1.把...··瞄准，把...···对准2.致力，旨在 n.1.瞄准，对准2.目标，目的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "air",
+   "meaning": "n，空气天空 .使通风",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "aircraft",
+   "meaning": "n.飞机.飞行器",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "airline",
+   "meaning": "n.1.航空公司2.（飞机的）航线",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "airport",
+   "meaning": "n.机场，航空港",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "alarm",
+   "meaning": "n.1.惊恐2.报警器 v.1.使惊恐2，向…·报警",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "alcohol",
+   "meaning": "n.酒精.乙醇",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "alike",
+   "meaning": "a.同样的，相像的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ive",
+   "meaning": "a.1.活着的2.有活力的，活跌的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "all",
+   "meaning": "det.1.一切，所有2.全部",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "allow",
+   "meaning": "v.1.允许，准许 2.允给",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "allowance",
+   "meaning": "n.津贴，补助",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "almost",
+   "meaning": "ad几乎，差不多",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "alone",
+   "meaning": "a单独的，孤独的 ad.仅仅，只",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "along",
+   "meaning": "prep.沿着 ad向前",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "alphabct",
+   "meaning": "n，字母表",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "already",
+   "meaning": "ad.早已。已（经）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "also",
+   "meaning": "ad1.同样地2.而且（也）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "alter",
+   "meaning": "v.改变，变更",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "alternative",
+   "meaning": "n.1.选择之事物2.选择余地 a二者选择其一的 although conj：虽然，尽管",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "altogether",
+   "meaning": "ad1.完全，全部2.总而言之，总之 3.总共",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "always",
+   "meaning": "ad.总是，始终 am/AM（缩）午前，上午",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "amaze",
+   "meaning": "v.使大为惊奇，使惊憶",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ambassador",
+   "meaning": "n.大使",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ambition",
+   "meaning": "n.1.雄心。野心2.热望3.远大目标",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ambitious",
+   "meaning": "a，有雄心的，野心勃勃的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "amend",
+   "meaning": "v.修正，修订",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "America",
+   "meaning": "n.美洲，美国",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "American",
+   "meaning": "a.1.美洲的，美国的2.美国人的 n，美国人，美洲人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "among",
+   "meaning": "prep.在……之中，在……中间",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "amount",
+   "meaning": "n.数量 v.（to）合计，共计",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "amusc",
+   "meaning": "v.1.逗乐，逗笑2.给.....提供娱乐",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "analysis",
+   "meaning": "n.分析，分解",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "analyze",
+   "meaning": "v.分析，分解",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ancestor",
+   "meaning": "n.1.祖先2.先驱者",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ancient",
+   "meaning": "a.古代的，古老的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "and",
+   "meaning": "conj.1.和，与，及，并且2．那么，则",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "anger",
+   "meaning": "n.怒，愤怒 .使发怒，激怒",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "angry",
+   "meaning": "a，愤怒的，生气的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "animal",
+   "meaning": "n.动物，兽，性畜 a.动物的.野兽的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "anniversary",
+   "meaning": "n.1.周年 2.周年纪念",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "announce",
+   "meaning": "v.宜布，宜告",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "annoy",
+   "meaning": "v.使恼怒，使烦恼",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "annual",
+   "meaning": "a.每年的，年度的 n，年刊，年鉴",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "another",
+   "meaning": "a.再一个的，另一个的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "anxiety",
+   "meaning": "n.1.忧虑，焦虑2.渴望，热望",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "anxious",
+   "meaning": "a.1.焦虑的，发愁的2.渴望的，急切的 del.任何，任一（个，些） pron（无论）哪一个（无论）哪些",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "anybody",
+   "meaning": "n.任何人，随便哪一个人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "anyone",
+   "meaning": "pron，任何人 anythingpron。任何事物，任何东西",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "anyway",
+   "meaning": "ad不管怎么说，无论如何",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "anywhere",
+   "meaning": "ad任何地方，随便什么地方",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "apart",
+   "meaning": "ad.1.相间隔2.分离，分开",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "apartment",
+   "meaning": "n.[美]公寓",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "apologise/apologize",
+   "meaning": "v.（to，for）道款，认错",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "apology",
+   "meaning": "n.道款，认错",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "apparent",
+   "meaning": "a.1，表面上的，2.显然的，明显的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "appealn./",
+   "meaning": "v.（to）1.息请，呼呼2．吸引3.上诉 appear 1.出现.显露，2.看来好像，似习",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "appearance",
+   "meaning": "n.1.出现，露面2.外观，外貌",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "appendix",
+   "meaning": "n.1.附录2.附属物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "appetite",
+   "meaning": "n.1.食欲，胃口2.欲望.爱好",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "appelizing",
+   "meaning": "a.1.并胃的2.刺激欲望的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "applause",
+   "meaning": "v.l.鼓掌2.欢呼",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "apple",
+   "meaning": "n.苹果",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "appliance",
+   "meaning": "n.1.电器用具2.装备",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "applicant",
+   "meaning": "n.请求者，申请者",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "application",
+   "meaning": "n.1.申请，申请表2.应用.实施",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "apply",
+   "meaning": "v.1.申请，请求2.应用，运用3.适用于",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "appoint",
+   "meaning": "v.1.任命，委派2．约定/指定（时间、地点）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "appointment",
+   "meaning": "n.约定/指定（时间、地点）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "appreciate",
+   "meaning": "v.1.重视，欣赏2.领会，充分意识到 3.为…··表示感激",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "approach",
+   "meaning": "v.靠近，接近 n.1.接近2.途径，人门3.方式，方法",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "appropriate",
+   "meaning": "a.适当的，恰当的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "approval",
+   "meaning": "n.1.赞成，同意2.认可，批准 approve 1.赞成，同意，2.批准，核准",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "April",
+   "meaning": "n.四月",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "arbitration",
+   "meaning": "n.仲裁，公断",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "area",
+   "meaning": "n,1，面积2.地区.地域3.领域.范围 argue.争论，争辩",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "argument",
+   "meaning": "n.1.争论，争辩2．理由，论据",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "arise",
+   "meaning": "v.1.出现，发生2.由......引起，起源于 n.1.臂，臂状物“2.[pl]武器，军火 D.1.以武器装备2.配备",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "army",
+   "meaning": "n.l.军队.军2.大群，大批",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "around",
+   "meaning": "ad1.在周围，在附近2.大约 prep.在……四周，在…….附近",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "arouse",
+   "meaning": "v.1.引起，激起，唤起2.唤醒",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "arrange/",
+   "meaning": "v.l.安排，筹划2.整理，排列，布置",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "arrestn./",
+   "meaning": "v逮捕，拘留",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "arrival",
+   "meaning": "n，到达，到来 arriveD.1.到来，到达2.（at）达到，得出",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "arrow",
+   "meaning": "n.1.箭2.箭头符号",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "article",
+   "meaning": "n.1.文章，论文2.条款，条文3.件 4.冠词",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "artificial",
+   "meaning": "a.1.人工的，人造的，人为的2.假的，矫揉 造作的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "artist",
+   "meaning": "n.艺术家，美术家",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "as",
+   "meaning": "conj.1.当…时，在...的同时2。如同......那样 3.因为，由于 prep.作为，当作 ad同样地，一样地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ash",
+   "meaning": "n.灰.灰爆",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Asia",
+   "meaning": "n.亚洲",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Asian",
+   "meaning": "a.亚洲的，亚洲人的 n.亚洲人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "aside",
+   "meaning": "ad在旁边，到（或向）一边 ask1.问询问2.请求，要求",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "asleep",
+   "meaning": "a，睡着的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "aspect",
+   "meaning": "n.方面 assess.对·...··进行评估，评价",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "assign",
+   "meaning": "v.1.（to）指派，选派，2.分配，布置（作业 3.指定（时间、地点等）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "assignment",
+   "meaning": "n.1.（分派的）任务2.分配，指派 assist帮助，协助",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "assistant",
+   "meaning": "n.1.助手.助理2.助敦 a.助理的，辅助的，副的 associate 9.1.把......联系在一起，联想2.交往 n.伙伴，合伙人 a副的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "association",
+   "meaning": "n，1，协会，社团，2.联合，结合，交往 3.联想",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "assume",
+   "meaning": "v.1.假定，假设2.承担 assure .1.说服，使......相信2.向....保证",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "astonish",
+   "meaning": "v.使惊讶",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "athlete",
+   "meaning": "n.运动员",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Atlantic",
+   "meaning": "a.大西洋的 n.[the~]大西洋",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "atmosphere",
+   "meaning": "n.1.大气，大气层2.气氛 attach .1.系，贴，装，连接，2，使成为一部分，使附居 3.使依恋 attack 攻击，进攻 n，1.攻击，进攻2.（疾病的）突然发作",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "attempt V./",
+   "meaning": "n，企图，试图 attend 1.出席.参加2.照料，护理3.（to）专心 于，致力于",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "attendant",
+   "meaning": "n.服务员 a.伴随的，陪同的 attentionn：注意，留心",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "attitude",
+   "meaning": "n，1.态度，看法2.姿势 attractc.吸引.引起......的注意",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "atlractive",
+   "meaning": "a.有吸引力的，引起注意的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "audience",
+   "meaning": "n.听众，观众，读者",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "August",
+   "meaning": "n八月",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "aunt",
+   "meaning": "n.伯母，母，姑母，姨母，勇母",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Australia",
+   "meaning": "n.澳大利亚，澳洲",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Australian",
+   "meaning": "a.1.澳大利亚（人）的2.澳洲的 n.澳大利亚人 author 作者",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "authority",
+   "meaning": "n.1.[pl.]官方，当局 2.当权者3.权 力，权威 authorize V.授权.委任",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "auto",
+   "meaning": "n.汽车",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "automatic",
+   "meaning": "a，自动的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "automobile/auto",
+   "meaning": "n.汽车",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "autum",
+   "meaning": "n秋天，秋季",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "available",
+   "meaning": "a.1.可利用的，可获得的 2.（人）有空 的，可取得联系的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "avenue",
+   "meaning": "n.林荫道,大街",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "average",
+   "meaning": "n.平均数，平均水平 a.1.平均的2.平常的，通常的 .平均 avoid .避免，避开",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "await",
+   "meaning": "v.（人）等候，期待，事件等）等待（处理）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "awake",
+   "meaning": "a.醒着的 唤醒，使觉醒",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "award",
+   "meaning": "n.奖.奖品，奖状 授予，给予",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "aware",
+   "meaning": "a.意识到的.知道的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "away",
+   "meaning": "ad.远离，离开",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wful",
+   "meaning": "a.1.令人敬畏的，可怕的2.极度的，极坏的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wkward",
+   "meaning": "a.l.粗笨的，笨拙的2.尴尬的，棘手的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "baby",
+   "meaning": "n.婴儿",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bachelor",
+   "meaning": "n.1.单身汉2.学士",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "back",
+   "meaning": "ad,1.向后72.回原处，恢复原状3．还，回 n。背，背面，后面 a.背后的，后面的，过期的 D.1.使后退，使倒退2.支持",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hackground",
+   "meaning": "n.背景",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "backward",
+   "meaning": "ad向后，朝反方向 g.1.向后的，倒的 2.落后的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bad",
+   "meaning": "a，坏的，不好的 badly（ ad.1.坏，差，拙劣地 2.严重地，厉害地 3.非常",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bag",
+   "meaning": "n.袋，包",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "baggage",
+   "meaning": "n.行李",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "balance",
+   "meaning": "v.l.使平衡2.称（重量） n.1.天平称2.平衡，均衡3.结存，结欠",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ball",
+   "meaning": "n.l.球2.舞会",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "banang",
+   "meaning": "n.香蕉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bank",
+   "meaning": "n.1.银行，库2.岸，堤",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "banquet",
+   "meaning": "n.宴会，酒会",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bar",
+   "meaning": "n.1.酒吧间2.条，块，杆 .阻止，拦阳",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bare",
+   "meaning": "a1.赤裸的，不穿衣服的，不戴帽子的2．光秀 充的，无遮盖的3.仅仅的，勉强的 v.露出.暴露",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bargain",
+   "meaning": "n.1.交易2.特价商品 .讨价还价",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "barrier",
+   "meaning": "n.1.栅栏，屏障2.障碍，障碍物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "base",
+   "meaning": "n.1.基，底2.基础 （on)把....··建立在……····基础上",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "basic",
+   "meaning": "a，基本的，基础的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "basin",
+   "meaning": "n.1.盆脸盆2.盆地 basis n。基础，根据",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "basket",
+   "meaning": "n.篮，答",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "basketball",
+   "meaning": "n.篮球",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bath",
+   "meaning": "n.l.浴，洗澡2.浴缸 v.给......洗澡",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bathe",
+   "meaning": "v.1.[美]给.....·洗澡2.游泳",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bathroom",
+   "meaning": "n.1.浴室2.盟洗室",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "battery",
+   "meaning": "n.电池（组）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "battle",
+   "meaning": "n.战役，战斗，斗争 .作战，搏斗",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bay",
+   "meaning": "n.1.（海或湖泊的）湾2.山脉的低凹处 B.C.（缩）公元前",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "be",
+   "meaning": "v.1.是2.表示，意味是3.等于，值 4.成为，变成5.在，存在 aux..1.[与动词的现在分词连用构成各种进行 时态]2.[与及物动词的过去分词连用，构成被动 语态]",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "beach",
+   "meaning": "n，海滩，湖滩，河湖",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bear",
+   "meaning": "n.熊 1.忍受，容忍，2.负担.承担3.结（果实），生 （孩子 beast n。鲁，野兽，性备",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "beat",
+   "meaning": "v.1.（接连地）打，击2.（心脏等）跳动3.打败 战胜 n.1.（心脏等的）跳（声）2.有节奏地敲击（声）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "beautiful",
+   "meaning": "a.美的，美丽的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "beauty",
+   "meaning": "n.1.美，美丽2.美人，美的东西",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "because",
+   "meaning": "conj因为 become变成，成为",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bed",
+   "meaning": "n.1.床，床位2.（苗）床，（花）坛3.（河）床， （湖、海的）底",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bedroom",
+   "meaning": "n.卧室 bee 蜜蜂",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "beef",
+   "meaning": "n.牛肉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "beer",
+   "meaning": "n.啤酒",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "before",
+   "meaning": "prep.1.（指时间）在…以前2.（指位置）在… 前面3.（指顺序、重要性等）在.之前，先于 cony.在…···以前 ad.以前，以往",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "beg",
+   "meaning": "v.1.求，讨2.悬求，请求",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "begin",
+   "meaning": "v.开始",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "behalf",
+   "meaning": "n.利益 behave 1.举止，表现2.（机器等）运转 behavio（u）rn.1.行为，举止2.（机器等）运转情况",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "behind",
+   "meaning": "prep.在……的背后，在……后面，落后于 ad.在背后，向后，落在后面",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "being",
+   "meaning": "n.1.存在，生存，2.生物，人 belief r，1，相信，2.信念.信似",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "believe",
+   "meaning": "v.1.相信，笃信2.认为",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bell",
+   "meaning": "n钟，铃 belong .1.（在分类上）属，划归人2.（to）（在所有 权、关系等方面）属于",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "below",
+   "meaning": "prep.1.[指位置]在……下面 2.[指数量、 程度等]在…以下 ad在下面，到下面",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "belt",
+   "meaning": "n.带，腰带，皮带",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bench",
+   "meaning": "n.长凳，长椅 bend 动，使弯曲 n.弯曲，弯曲处",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "beneath",
+   "meaning": "prep.在……下面，在……..底下 nd.在下方，在底下",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "benefit",
+   "meaning": "n.益处，好处 v.（from）有益于，得益",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "berth",
+   "meaning": "n.卧铺",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "beside",
+   "meaning": "prep.1.在…旁边，在…····附近2.和…·相比",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "besides",
+   "meaning": "ad而且，此外 prep.除.....之外（还）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "best",
+   "meaning": "a.最好的 ad.最好地，最 bct ，打赌，以.....打赌，与.....打赌 n.1.打赌2.赌注",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "better",
+   "meaning": "a，较好的，更好的 ad更好地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "beyond",
+   "meaning": "prep.1.在…的外边，远于 2.超出 ad在更远处",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Bible",
+   "meaning": "n圣经",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bicycle/bike",
+   "meaning": "n.自行车",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bid",
+   "meaning": "n/U.出价.投标",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "big",
+   "meaning": "a.1.天的巨大的 2.重要的，重大的 bill 7.1.账单，2.法案 billionnuum.1.[美、法]十亿（的）2.[英、德]万亿（的）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bind",
+   "meaning": "v.捆绑.捆扎",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "biology",
+   "meaning": "n.生物学",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bird",
+   "meaning": "n.鸟，禽",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "birth",
+   "meaning": "n.出生",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "birthday",
+   "meaning": "n.生日",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bit",
+   "meaning": "n.一点，一些，一片 bite 0./n，咬，叮",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bitter",
+   "meaning": "a.1.痛苦的2．有苦味的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "black",
+   "meaning": "a.1.黑色的2.黑暗的 n.1.黑色2.黑人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "blackboard",
+   "meaning": "n.黑板 blame 1.指责责备，责怪2.（on，onto）责怪， 把......归替于 n.1.（过错、事故等的）责任2.指责，责备",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "blank",
+   "meaning": "a.1.空白的，空着的，2.获然的，无表情的 n.1.空白2.空白表格，空白处",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "blend",
+   "meaning": "v.混合 n.混合物，掺合物 blind 9.1.晴的，失明的，2.首目的 D.使失明",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "block",
+   "meaning": "n，1.街区，街段2.大块（材料或石料、金属、 冰）3.障碍物，阻塞物 .堵塞，阻塞",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "blood",
+   "meaning": "n.1.血，血液2．血统，门第",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "blouse",
+   "meaning": "n.（妇女穿的）短上衣，女衬衫",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "blow",
+   "meaning": "v.1.吹，吹动2.吹气，充气3.吹响4.爆炸 一击，打击，捶打",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "blue",
+   "meaning": "a.1.蓝色的2.泪丧的，忧郁的 n.蓝色",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "board",
+   "meaning": "n.1.板，木板，纸板2.委员会，董事会 3.（指包饭的）伙食 V.上（船、车、飞机）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "boat",
+   "meaning": "n.船，小船",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bodv",
+   "meaning": "n.1.身体2.户体3.物体 4.大量 boil 沸腾，煮沸",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bold",
+   "meaning": "a.l.勇敢的，无畏的 2冒失的 3.粗体的，黑体的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bomb",
+   "meaning": "n.炸弹 v.轰炸，投弹",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bond",
+   "meaning": "n.1.联结，联系 2.公债债券",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bone",
+   "meaning": "n.骨，骨骼",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bonus",
+   "meaning": "n，奖金，额外副金",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "book",
+   "meaning": "n.书，本 .预订（戏票、车票、房间等）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bookshop",
+   "meaning": "n.书店",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "border",
+   "meaning": "n.1.边.边缘界线2.边界，边境 与......接，既邻 bore m.1.使厌烦，使厌倦2.钻（孔）凿（井），挖（通道 n，令人讨厌的人（或事）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "boring",
+   "meaning": "a.枯燥的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bor",
+   "meaning": "n 2.1.出生的，产生的 2.天生的 borrow .借，借人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "boss",
+   "meaning": "n，老板，上司，头儿 v.指挥.发号施令",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "both",
+   "meaning": "pron.两者（都），双方（都） det.两……（都），两个…（都） bother 1.打扰，麻烦2.担心，烦恼 n.烦恼",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bottle",
+   "meaning": "n.瓶",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bottom",
+   "meaning": "n，底，底部",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bound",
+   "meaning": "a.1.一定的，必然的2.受约束的，有义务的 3.（for，to）开往（或驶往）……的 v.跳跃，弹回",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "boundary",
+   "meaning": "n.1.分界线2.边界",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bowl",
+   "meaning": "n.碗，钵",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bowling",
+   "meaning": "n.保龄球",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "box",
+   "meaning": "n.1.箱盒2.包厢 .拳击",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "boy",
+   "meaning": "n.男孩",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "brain",
+   "meaning": "n.1.脑，pl.脑髓，脑浆 2.头脑，智力，常作pl智票",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "branch",
+   "meaning": "n.1.树枝，分枝2.（机构的）分部，分号 3.（学科的）分科，分支",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "brand",
+   "meaning": "n.商标，（商品的）牌子 。1.打烙印手，以烙铁打（标记 2.把......铭刻.铭刻于",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "brave",
+   "meaning": "a.勇敢的 bread h面包 break 1.打破，使碎裂 2.损坏，弄环 3.破坏，违反 4.中止.中断 n.（课间、工作）休息时间",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "breakfast",
+   "meaning": "n.早餐 v。进早餐",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "breath",
+   "meaning": "n.气息，呼吸",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "breathe",
+   "meaning": "v.呼吸",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "brick",
+   "meaning": "n.砖",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bridge",
+   "meaning": "n.桥.桥梁",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "brief",
+   "meaning": "a，简短的 向....作简要的介绍",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bright",
+   "meaning": "a.1.明亮的，晴朗的2.聪敏的，机灵的 3.欢快的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "brilliant",
+   "meaning": "a1.光辉的，灿烂的2.卓越的，杰出的 bring 1.带来，拿来2.引起，导致",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Britain",
+   "meaning": "n，不列颠，英国",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "British",
+   "meaning": "a.不列颠（人）的，英国（人）的 n.[the~]英国人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "broad",
+   "meaning": "a.1.宽的，阔的.广阔的2.广泛的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "broadcastn./",
+   "meaning": "v.广播，播放",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "brochure",
+   "meaning": "n.小册子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "broker",
+   "meaning": "n.经纪人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "broom",
+   "meaning": "n，扫带",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "brother",
+   "meaning": "n.兄弟",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "brownn./",
+   "meaning": "a.棕色（的）.褐色（的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "brush",
+   "meaning": "n.1.刷子，毛刷2.画笔 v.刷，写，画，掉，挑，擦",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "budget",
+   "meaning": "n.预算（表） .编列预算 build D.1.建筑，建造，2，建立",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "building",
+   "meaning": "n.1.建筑物，大楼2．建筑",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bulletin",
+   "meaning": "n.公告，告示",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "burden",
+   "meaning": "n.负担",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bureau",
+   "meaning": "n.局",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "burn",
+   "meaning": "v.1.燃烧2.烧毁3.灼伤 n，烧伤，灼伤",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "burst",
+   "meaning": "n./u.爆炸，爆裂 bury .埋葬，掩埋",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bus",
+   "meaning": "n.公共汽车",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "business",
+   "meaning": "n.1.商业，生意2.事务",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "busy",
+   "meaning": "a.忙的，忙碌的，繁忙的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "but",
+   "meaning": "conj.但是，可是，然而 prep.[常用于nobody，all，who等词后面]除…… 以外 ad.只，才，仅仅",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "butter",
+   "meaning": "n.黄油，奶油 .涂黄油于······上",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "button",
+   "meaning": "n.纽扣，按钮 2.扣上，扣紧 buyy.买，购买",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "by",
+   "meaning": "prep.1.在..旁边，靠近 2.到（某时）之前，不识子 3.被，由，4.靠，通过，以 5.根据.按照 ad在近旁，经过",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "bye-bye",
+   "meaning": "int.再会.回头见",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cable",
+   "meaning": "n.1.索，缆2.电缆 3.电报 v.发电报",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cafe",
+   "meaning": "n.咖啡馆",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cake",
+   "meaning": "n.饼，糕，蛋糕 calculate.1.计算，核算2.计划，打算",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ealendar",
+   "meaning": "n.日历，月历",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "call",
+   "meaning": "v.1.叫做，称为2．叫,喊3.打电话给 n.1.呼叫，喊叫。 2.访问3.（一次）电话，通 电话",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "calm",
+   "meaning": "a.1.平静的，无风的2.镇静的，镇定的 使平静，使镇定",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "eamera",
+   "meaning": "n.照相机，摄像机",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "camp",
+   "meaning": "n.野营，营地，帐篷 .设营.宿营",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "campaign",
+   "meaning": "n.战役，运动",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "eampus",
+   "meaning": "n.校园",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "can",
+   "meaning": "aux.v.1.能，会2.可以 3.可能 n.罐头",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Canada",
+   "meaning": "n.加拿大",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Canadian",
+   "meaning": "a1，加拿大的2.加拿大人的 n.加拿大人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "canal",
+   "meaning": "n，运河.沟渠",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cancel",
+   "meaning": "v.1.取消，撤销，2.别去，划掉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cancer",
+   "meaning": "n，癌",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "eandidate",
+   "meaning": "n.1.候选人，申请者 2.报考者，申请求职者 cap B。1，帽子，便帽，2.帽状物，盖，套，罩",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "capable",
+   "meaning": "a，1.有能力的，有才能的 2.能..··..的，可··....的 capacity p.1.容量，容积，2.能于",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "capital",
+   "meaning": "n.1.资本，资金2.大写字母 a.主要的，基本的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "captain",
+   "meaning": "n，1.上厨，队长2.船长，舰长",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "capture",
+   "meaning": "n./v,捕获，俘获",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "car",
+   "meaning": "n.汽车，轿车",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "carbon",
+   "meaning": "n.碳 card 卡.卡片，名片 Care D.1.关心，介意2.喜欢，愿意 n.1.小心，注意2．照顾，关怀",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Carcer",
+   "meaning": "n.生涯，职业",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "careful",
+   "meaning": "a.小心的，仔细的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "eareless",
+   "meaning": "a.粗心的，疏忽的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cargo",
+   "meaning": "n.货物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "carpet",
+   "meaning": "n，地毯 carry .1.运载2.携带",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cart",
+   "meaning": "n大车.手推车",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cartoon",
+   "meaning": "n.1.卡通 2.草图",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "case",
+   "meaning": "n，1，情况2.病例3.案件4.箱，盒",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cash",
+   "meaning": "n.钱.现款",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cashier",
+   "meaning": "n.出纳员",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cassette",
+   "meaning": "n.盒式录音带 cast2.1.投，扔，抛2.浇铸，铸造",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "casual",
+   "meaning": "a.1.随便的，非正式的2．偶然的，碰巧的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cat",
+   "meaning": "n.猫",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "catalogue",
+   "meaning": "n.目录，目录薄（册） .1.将......编入目录，2.将（书籍、资料 等）编目分类 catch 机1，提住，康住，抓住 2.赶上，追上 3.听清楚，领会4.染上，感染 cattle n。牛",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Cause",
+   "meaning": "n.1.原因，起因，理由2.事业，（奋斗的）目标 .使产生，引起",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cave",
+   "meaning": "n.洞穴，山洞",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "CD/CompactDisc",
+   "meaning": "n光盘",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cease",
+   "meaning": "n./v，停止，终止",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ceiling",
+   "meaning": "n1.天花板2.上限",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "celebrate",
+   "meaning": "v.庆祝",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cell",
+   "meaning": "n.1.细胞2.小房间3.电池",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cent",
+   "meaning": "n.分，分币",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "centre/center",
+   "meaning": "n，中心.中央 v.集中",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "centigrade",
+   "meaning": "a1.百分度的2.摄氏的 n.摄氏（温度计量）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "centimetre/centimeter",
+   "meaning": "n.厘米",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "eentral",
+   "meaning": "a.1.中央的，中心的2.主要的，起支配作用的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "century",
+   "meaning": "n，世纪.百年",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ceremony",
+   "meaning": "n.1.典礼.仪式2.礼节，礼仪",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cerlain",
+   "meaning": "a1.确实的，无疑的2.肯定的，必然的 3.某，某一",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "certainly",
+   "meaning": "ad.1.一定，无疑地2.是的，当然，好",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "certificate",
+   "meaning": "n.证（明)书，执照",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "chain",
+   "meaning": "n.1.链，链条2.一连甲.连锁 1用链条控任",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "chair",
+   "meaning": "n.椅子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "chairman",
+   "meaning": "n.主席，议长，会长",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "challenge",
+   "meaning": "n，挑战，困难 .向......挑战",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "champagne",
+   "meaning": "n.香槟酒",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "champion",
+   "meaning": "n.冠军",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "chance",
+   "meaning": "n.1.机会，机遇2.可能性3.机缘，幸运 碰巧，偶然发生",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "change",
+   "meaning": "n1.改变，变化2.零钱 D1改变，变化2.换，兑换",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "channel",
+   "meaning": "n.1.海峡.水道.航道2.渠道3.频道",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "chapter",
+   "meaning": "n.章，回，篇",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "character",
+   "meaning": "n.1.性格，品质2，特性，特征3.人物， 角色4.（书写或印刷）符号，（汉）字符",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "characteristic",
+   "meaning": "a，特有的，典型的 r特性特征 charge 。1，索价，要......支付2.控告，指控3.充电 n.1.价钱，收费2.控告，指控3.电荷 充电",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "chart",
+   "meaning": "n，图，图表",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "chase",
+   "meaning": "n./u.追逐",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "chat",
+   "meaning": "v.1.闲谈2.畅谈",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cheap",
+   "meaning": "a.1.廉价的，便宜的 2.劣质的，低劣的 cheal 新，欺骗，骗取作略 n.1.欺碧，欺诈行为，2.骗子 check 1.检查，核对2.制止 n.1.检查，复核2.支票 cheer 。1.使振奋，使高兴2.欢呼，喝彩 n.1.振奋，欢呼，喝彩2.[pl干杯",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cheerful",
+   "meaning": "a.愉快的.高兴的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cheese",
+   "meaning": "n.乳酪，干酪",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "chemical",
+   "meaning": "a，化学的 n，化学制品",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "chemist",
+   "meaning": "n药剂师",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "chemistry",
+   "meaning": "n.化学",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cheque",
+   "meaning": "n.支票",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "chest",
+   "meaning": "n.1.胸，胸腔2.柜子.框",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "chicken",
+   "meaning": "n小鸡，鸡肉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "chief",
+   "meaning": "n.首领，领袖 a.主要的，首要的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "child",
+   "meaning": "n.小孩，儿童",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "childhood",
+   "meaning": "n童年，幼年",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "China",
+   "meaning": "n.1.中国2.[china]瓷器",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Chinese",
+   "meaning": "a，1.中国的，中国人的2.中国话的，汉语的 n.1.中国人2.中国话，汉语",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "chocolate",
+   "meaning": "n.巧克力",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "choice",
+   "meaning": "n.1.选择.快择2.供选择的品科 a.上等的，精选的 choose .选择，挑选",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Christian",
+   "meaning": "n.基督教徒 a.基督教的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Christmas",
+   "meaning": "n.圣诞节",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "church",
+   "meaning": "n.1.教堂2.[C-]教会 cigaret（te）n.香烟 cincma r.1.电影2.电影院 circle] n.1.圆，圆周2.圈子，阶层 环绕，旋转",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "circumstance",
+   "meaning": "n，l.环境，条件，情况2.[pl.]境遇， 状况",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "circuit",
+   "meaning": "n.1.电路线路2.环行，巡回",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cilizen",
+   "meaning": "n.1.公民2.市民。城镇居民",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "city",
+   "meaning": "n，城市，都市",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "civilizatio",
+   "meaning": "n/civilisationZ.文明，文化",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "claim",
+   "meaning": "v.l.宣称2.对·.····提出要求，索取 1.宜称2.索赔 clarify.澄清，闸明",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "class",
+   "meaning": "n.1.班级2.课3.阶级，社会等级4.等级 classic.[pl]杰作，名著 a，模范的，一流的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "classical",
+   "meaning": "a.古典的，经典的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "classif",
+   "meaning": "v.把......分类.把..... 分级",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "classmate",
+   "meaning": "n同班同学",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "classroom",
+   "meaning": "n.教室，课堂",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "clause",
+   "meaning": "n.条款",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "clean",
+   "meaning": "a.清洁的，干净的 .清理，清扫",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "clear",
+   "meaning": "a.1.清晰的，清楚的 2.晴朗的 3.清澈的，明亮的 d.清晰地，清禁地 .1.使清楚，使明白2.清除 3.结清",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "clerk",
+   "meaning": "n.职员",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "clever",
+   "meaning": "a.聪明的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "client",
+   "meaning": "n.1.委托人2.顾客",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "climate",
+   "meaning": "n.气候 climb ./n，攀登，爬",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "clock",
+   "meaning": "n.钟",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "clockwise",
+   "meaning": "a，顺时针方向的 ad.顺时针方向地 closew.1.关.关闭2.结束，终止 n.1.密切的，亲密的2.近的，接近的3.严密的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cloth",
+   "meaning": "n.1.布，织物.衣料，2.（一块）抹布 clothe .给·.....穿表服，给·.....提供衣服",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "clothes",
+   "meaning": "n衣服",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cloud",
+   "meaning": "n.1.云2.阴影3.一大",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cloudy",
+   "meaning": "a.1.多云的2.模糊的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "club",
+   "meaning": "n.1.俱乐部，夜总会2.棍棒，球棒",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "coach",
+   "meaning": "n.1.长途公共汽车2.（铁路）旅客车厢 3.教练 .训练，指导",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "coal",
+   "meaning": "n，煤，煤块",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "coarse",
+   "meaning": "a.1粗的粗糙的 2.粗劣的3.粗俗的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "coast",
+   "meaning": "n.海岸，海滨",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "coat",
+   "meaning": "n.1.上衣外套2.表层，覆盖物 涂上责上",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cock",
+   "meaning": "n.公鸡",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "eode",
+   "meaning": "n1.准则，法则2，密码.电码，代码",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "coffee",
+   "meaning": "n,咖啡",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "coin",
+   "meaning": "n.硬币，钱币 D.铸币",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "coke",
+   "meaning": "n.1.可口可乐，2.焦炭",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cold",
+   "meaning": "a，1.冷的，寒冷的2.冷淡的 n.1.冷，寒冷2.伤风，感冒",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "collar",
+   "meaning": "n.l.衣领，领子2.（狗等的）项圈",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "colleague",
+   "meaning": "n.同事，同像",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "collect",
+   "meaning": "v.1.收集，聚集2.取，接3.收（账、税等",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "collection",
+   "meaning": "n1，收集采集2.收藏品",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "collective",
+   "meaning": "a.集体的，共同的 刀。团体，集体",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "college",
+   "meaning": "n大学，学院 colo(u）rn.l.颜色，色彩2.颜料3.肤色 给......着色.染色",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "column",
+   "meaning": "n.1.柱，圆柱，柱形物 2.栏，（报刊中的）专栏",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "comb",
+   "meaning": "n.梳子 .梳理",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "combination",
+   "meaning": "n.1.结合，联合2.化合，化合物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "combine",
+   "meaning": "v.结合，联合，化合 come V.1.来，来到，来临2.出现",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "comfort",
+   "meaning": "n.安慰，舒适 .安慰，慰问，使舒适",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "comfortable",
+   "meaning": "a舒适的，舒服的，舒坦的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "command",
+   "meaning": "n/v。命令，指挥 n掌握，运用能力",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "comment",
+   "meaning": "n./v，注解，评论",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "commerce",
+   "meaning": "n.商业，贸易",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "commercial",
+   "meaning": "a.商业的.商务的 n.电视广告",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "commission",
+   "meaning": "n.1.授权.委托2.佣金，回扣3.委员会 commit.犯（罪）.干（坏事）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "committee",
+   "meaning": "n.委员会",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "commodity",
+   "meaning": "n.商品",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "common",
+   "meaning": "a.1.平常的，普通的2，共同的 communicateV.1.传达.传送2.交流，通讯，交际",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "communication",
+   "meaning": "n.1.传达，通讯，交流 2.[pl.]通信系统，交通（工具）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "community",
+   "meaning": "n.社区.社会 commute .1.每天往返上下班2.定期往返 3.变换",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "compact",
+   "meaning": "a.1紧密的2.坚定的3.简洁的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "companion",
+   "meaning": "n.同伴，伴侣",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "company",
+   "meaning": "n.1.公司，商号2.同伴，陪伴",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "comparable",
+   "meaning": "a.可与··相比的，敌得上．..．的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "compare",
+   "meaning": "v.比较，对照 compatibleq.1.相容的，2.协调的3.一致的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "compensate",
+   "meaning": "v.1.赔偿2.报酬、3，抵补",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "compete",
+   "meaning": "v.竞争，比赛 competentg.有能力的，胜任的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "competition",
+   "meaning": "n.竞争，比赛",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "compctitive",
+   "meaning": "a，竞争的 complainc.1.抱怨.发牢骚2.投诉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "complaint",
+   "meaning": "n.l.抱怨，诉苦，怨言2，控告，控诉 completeq.完整的.完全的，圆满的 v.完成，使完整",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "complex",
+   "meaning": "a.1.综合的2.复杂的 n.综合体",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "complicated",
+   "meaning": "a复杂的，难懂的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "component",
+   "meaning": "n.（组）成（部）分，部件，元件",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "compose",
+   "meaning": "v.1.组成，构成2.创作（音乐、文学作品）， 为……·谱曲",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "composition",
+   "meaning": "n.1.构成，组成，成分2.作文，作品，乐曲 3.写作，作曲",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "compound",
+   "meaning": "a.复合的，化合的 n，化合物，复合物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "comprehension",
+   "meaning": "n.理解（力） comprisew.1.包含，包括，由......组成 2.构成，形成",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "compromise",
+   "meaning": "n.妥协，折中办法",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "computer",
+   "meaning": "n.计算机，电脑 concentratec.1.集中，专心2.集合，聚集3.浓缩",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "concept",
+   "meaning": "n.概念，观念，思想",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "concetn",
+   "meaning": "n.l.关心，挂念2.关系，关联 1.涉及，有关2.关心，挂念",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "concerning",
+   "meaning": "prep.关于",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "concerl",
+   "meaning": "n.音乐会，演奏会",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "conclude",
+   "meaning": "v.1.推断出，推论出2.做出（最后）决定 3.结束，终止",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "conclusion",
+   "meaning": "n.1.结论，推论、2.结束，终结",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "eondition",
+   "meaning": "n.1.状况.状态2.[pl.]环境3.条件",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "conduct",
+   "meaning": "n.举止，行为 v.1.处理管理2.指挥 3.传导，传（热、电",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "conductor",
+   "meaning": "n.l.（汽、电车上的）售票员，（火车上的）列车 员2.（乐队、合唱队）指挥3.（电）导体",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "conference",
+   "meaning": "n.（正式）会议",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "confess",
+   "meaning": "v.坦白，供认，承认",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "confidence",
+   "meaning": "n.信任，信心，自信",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "confident",
+   "meaning": "a，确信的，自信的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "confidential",
+   "meaning": "a.秘密的，不公开的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "confinc",
+   "meaning": "v.限制，使局限",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "confirm",
+   "meaning": "v.1.证实，肯定2.进一步确定3.批准，确认",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "conflictn./",
+   "meaning": "v.冲突，抵触，战斗",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "conform",
+   "meaning": "v.（to）与·.··.·一致，符合",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "confront",
+   "meaning": "v.1.面对/2.遭遇3.对抗",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "eonfuse",
+   "meaning": "v.使混乱，混滑",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "congratulate",
+   "meaning": "v.祝贺，向......道喜",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "congress",
+   "meaning": "n.1.代表大会2.国会，议会",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "connect",
+   "meaning": "v.连接.联结，联系",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "conscious",
+   "meaning": "a.1.（of）有意识的，自觉的2.神志清醒的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "consequence",
+   "meaning": "n.结果，后果",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "consequently",
+   "meaning": "ad所以，因此",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "conservative",
+   "meaning": "a保守的，守旧的，传统的 ，保守的人，反对进步的人 conserveu.保持",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "consider",
+   "meaning": "v.1.认为，把.....看作2.考虑，细想 3.关心，考虑到",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "considerable",
+   "meaning": "a.1.相当天的2.值得考虑的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "considerate",
+   "meaning": "a，考虑周到的，体谅的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "eonsideration",
+   "meaning": "n.1.考虑2.要考虑的事 consist 1.（of）组成，构成2.（in）在于，存在于",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "constant",
+   "meaning": "a.1.不断的.连续发生的，2.始蔡如一的 恒定的，3.忠实的，坚定的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "constraint",
+   "meaning": "n.1.强制2.拘束3.压迫感",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "construction",
+   "meaning": "n.l，建造，构筑2，建造物，建筑物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "consul",
+   "meaning": "n.领事",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "eonsulate",
+   "meaning": "n,领事馆 consult.1.请教，问····.·咨询，找......商量 2.查阅，查看",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "consultant",
+   "meaning": "n.1.咨询者，求教者2.顾问，专家",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "consume",
+   "meaning": "v.消耗，花费",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "consumer",
+   "meaning": "n.消费者，用户",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "consumption",
+   "meaning": "n.1.消耗量，消费量2.消耗，消费",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "contact",
+   "meaning": "n./c.接触.联系.交往",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "contain",
+   "meaning": "v.包含，容纳",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "container",
+   "meaning": "n.1.容器2.集装箱",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "content",
+   "meaning": "n.1.[pl.]内容，（书刊的）目录2.容量，含量 a，满意的，甘愿的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "contest",
+   "meaning": "n.竞争，竞赛，比赛 v.竞赛，比赛，争论",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "context",
+   "meaning": "n，1.上下文 2.某事之前后关系",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "continent",
+   "meaning": "n.大陆，洲",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "continual",
+   "meaning": "a.不停的.莲续的 continueF.延伸，继续，连续",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "continuous",
+   "meaning": "a.连续不断的，不断延伸的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "contract",
+   "meaning": "n.合同 D.1.订合同.订契约2.使缩小，使收缩 contradicty，同....·矛盾，同......抵触",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "contrary",
+   "meaning": "a.相反的，对抗的 n相反，相反事物，对立面 contrast.1.对比，对照2.形成对比 n.对比，对照 contribute .1.（to）捐献，捐助，贡献2.投稿",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "controln./",
+   "meaning": "v.1，控制，支配2.克制，抑制",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "convenient",
+   "meaning": "a.方便的，省力的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "conversation",
+   "meaning": "n.谈话，会话 convert.转变，转化",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "conversion",
+   "meaning": "n,转变.转化，转换 conveyw.1.运送，输送，搬运2.传送，传达，表达",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "convince",
+   "meaning": "v.使确信，使信服",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cook",
+   "meaning": "v.意调，煮，烧 n.厨师，欢事员",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cool",
+   "meaning": "a.1.凉的，凉快的2.冷静的，冷淡的 3.很帅的，酷的 v.使变凉，使冷静下来 cooperate.合作，协作，配合",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "coordinate",
+   "meaning": "v.调节，协调",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cope",
+   "meaning": "v.（with）对付，应付",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "copper",
+   "meaning": "n.铜",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "copy",
+   "meaning": "n.1.抄件.副本2.（一）本（一）份 .抄写，复印，临拿",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "copyright",
+   "meaning": "n.版权，著作权 a，有版权的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "core",
+   "meaning": "n.1.果心2.核心，要点",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "corn",
+   "meaning": "n，谷物，小麦，玉米",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "corner",
+   "meaning": "n.1.角，墙角2.街角，转弯处",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "corporation",
+   "meaning": "n.公司",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "correct",
+   "meaning": "a正确的 .改正，纠正",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "correspond",
+   "meaning": "v.1.（to，with）与….· 一致2.（to）相当 相类似",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "correspondence",
+   "meaning": "n1.通信，函电2.相当",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "correspondent",
+   "meaning": "n1.通信者，2.通讯记者3.有业 务往来者 corresponding g，1.相应的，相当的，对等的 2.符合 的，一致的，相同的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "corridor",
+   "meaning": "n.走廊，长廊，通道",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cost",
+   "meaning": "n.成本，费用 V.1.价值…2.花费3.估价",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "costly",
+   "meaning": "a.昂贵的，代价高的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cotton",
+   "meaning": "n.1.棉，棉花2.棉线，棉纱",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "coughv./",
+   "meaning": "n.咳嗽",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "could",
+   "meaning": "aux..1.can的过去式2.含有不确定或 转、谦逊的意味]可以，能，可能",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "council",
+   "meaning": "n.委员会，理事会 count .1.数数，点…的数目2.计算，把.... 算人 n.计数，计算，总数",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "counter",
+   "meaning": "n.1.柜台2.计数器 V.反对，对抗 ad反方向地，对立地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "country",
+   "meaning": "n.1.国家2，乡下，农村",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "countryside",
+   "meaning": "n.农村，乡下",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "couple",
+   "meaning": "n.1.夫妻2.一对，一双，假 v.连接，结合，偶合",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "courage",
+   "meaning": "n.勇气，胆识",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "course",
+   "meaning": "n.1.课程，教程2，过程，进程3.（一）道（菜",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "court",
+   "meaning": "n.1.法庭，法院2.球场3.院子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "courteous",
+   "meaning": "a.有礼貌的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cousin",
+   "meaning": "n.堂（或表）兄弟，堂（或表）姐妹",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "eover",
+   "meaning": "v.1.盖，覆盖2.包括，涉及 （书的）封面，盖子，套子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "COW",
+   "meaning": "n,母牛，奶牛",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "craft",
+   "meaning": "n.1.手艺，技艺”2.船，航空器，航天器",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "crash",
+   "meaning": "n./D.碰，撞，坠落，坐题 n.破裂声，撞击声",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "crazy",
+   "meaning": "a.1.发疯的，荒唐的 2.（about）狂热爱好的，着迷的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cream",
+   "meaning": "n.奶油.（含）奶油食品，奶油状物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "create",
+   "meaning": "v.1.创造，创作2.引起，产生",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "creature",
+   "meaning": "n.生物，动物，人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "credit",
+   "meaning": "n.1.信用贷款2.信用.信誉3，荣誉，赞 扬，功劳4.学分 .记人贷方",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "crew",
+   "meaning": "n，全体船员，全体机组人员，一队（或一班、一 组）工作人员 crime n。罪，罪行，犯罪",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "criminal",
+   "meaning": "n罪犯，犯人 q，犯罪的，刑事的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "crisis",
+   "meaning": "n，危机，危急关头，决定性时刻",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "critical",
+   "meaning": "a1.批评的，批判的2.决定性的，关键性的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Crop",
+   "meaning": "n.1.作物，庄橡2.容物、蔬菜、水果等一年 或一李的）收成，产量3，一批，一君 CTO55.1.穿过，越过，2.（使）交变，（使）相交 n.十字形",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "crowd",
+   "meaning": "n.群，人群，群众 .群集，拥挤，挤满",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "crucial",
+   "meaning": "a.1.极重要的2．严重的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "crude",
+   "meaning": "a.1.简陋的，粗糙的2.天然的，未加工的 3.粗鲁的，粗俗的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cruel",
+   "meaning": "a.残酷的，残忍的 cry 2.1.哭.哭泣2.叫喊 n.1.哭，哭声2.叫喊,喊声",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "crystal",
+   "meaning": "n.1.水晶，石英晶体2.晶粒",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cube",
+   "meaning": "n.1.立方形，立方体2.立方，三次幕",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "culture",
+   "meaning": "n1.文化.文明2.教养，修养",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cup",
+   "meaning": "n.1．杯子2.（一）杯（的容量）3.优胜杯 奖杯",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cupboard",
+   "meaning": "n.碗橱，小橱，柜 cureD.1.治愈，治好2.消除，改正 n.1.治愈，治疗，疗法2．药物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "curious",
+   "meaning": "a.好奇的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "currency",
+   "meaning": "n.1.通货，货币2.流通，通用",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "current",
+   "meaning": "n.1.（空气、水等的）流，潮流，流速2.电流 a1.现时的，当前的2.通行的，流行的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "curse",
+   "meaning": "n./谊兜，觅骂",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cursor",
+   "meaning": "n.光标",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "curlain",
+   "meaning": "n.窗帘，幕布",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "curve",
+   "meaning": "n.曲线，弧线，弯曲 .（使）弯曲，（使）成曲线",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cushion",
+   "meaning": "n.垫子坐垫",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "custom",
+   "meaning": "n.1.习惯，风俗，惯例2.p.]海关.关税 customerh.顾客，主顾 cut 2)./n.1.切，割，剪，削2.减少，削减 n.伤口，切口",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cycle",
+   "meaning": "n.1.自行车，摩托车2.循环，周期 .1.骑自行车，骑摩托车2.循环，作循环运动",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dad/daddy",
+   "meaning": "n.（口语）爸爸，参多",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "daily",
+   "meaning": "a.日常的 ad每日，天天 n.日报",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "damagen./",
+   "meaning": "v.毁坏，损害",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "damp",
+   "meaning": "a.潮湿的 n.潮湿，湿气 danceD.跳舞 n.1.舞，舞蹈2.舞曲，舞会",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "danger",
+   "meaning": "n.1.危险2.危险事物，威胁",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dangerous",
+   "meaning": "a.危险的，不安全的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "are.",
+   "meaning": "aux.t.主要用于疑问否定或条件句敢，竞重 .1.敢，竞敢，2.敢做，敢尝试，敢冒….的险 3.向·.....挑战，激（某人）做（某事",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dark",
+   "meaning": "a.1.暗的，黑暗的，2.深色的，黑色的 n.黑暗，暗处",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dash",
+   "meaning": "v.1.猛冲.飞奔2.猛携 n.l.猛冲，突进2.破折号",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "data",
+   "meaning": "n.「datum的复数]数据，资料",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "database",
+   "meaning": "n.数据库",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "date",
+   "meaning": "n.1.日期，年代.时期2：约会 .1.注明..的日期2，约会",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "daughter",
+   "meaning": "n.女儿",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dawn",
+   "meaning": "n.1.黎明2.开始 1.破晓2.开始发展，出现",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "day",
+   "meaning": "n.1.（一）天2.白昼，白天",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dead",
+   "meaning": "a.1.死的2，无活力的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "deadline",
+   "meaning": "n.1.截止时间2.界线",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "deaf",
+   "meaning": "a.1.聋的2.不愿听的，装聋的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "deal",
+   "meaning": "n.交易 2.1.给予，分给2.（with）处理，对待，论述 3.（in）经营",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dealer",
+   "meaning": "n.商人，贩子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dear",
+   "meaning": "a1.亲爱的.心爱的2.宝贵的，珍贵的，昆 贵的 inl.啊，哎呀",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "death",
+   "meaning": "n死，死亡",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "debaten./",
+   "meaning": "v.辩论，争论，讨论",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "debt",
+   "meaning": "n.债务，欠债",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "decade",
+   "meaning": "n.十年，十年期 decayc.1.腐烂，腐朽2．衰败，衰退，衰落 n.1.腐烂，腐朽2.衰败（或衰退）状态",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "deceive",
+   "meaning": "v.欺骗，蒙骗",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "December",
+   "meaning": "n.十二月",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "decide",
+   "meaning": "v.1.决定.拿定主意2，裁决，解决",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "decision",
+   "meaning": "n.1.决定2.坚定，果断，决断",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "declare",
+   "meaning": "v.1.断言，宣称2.声明，宣布，宜告 decorate机.装饰，布置",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "decreasen./",
+   "meaning": "v.减小，减少",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "deed",
+   "meaning": "n.1.行为，行动2.功绩3.契药",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "deep",
+   "meaning": "a1.深的，深切的2.纵深的，位于深处的 ad深深地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "deer",
+   "meaning": "n.鹿",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "defeat",
+   "meaning": "v.1.击败战胜2.失败，使落空 n.1.击败战胜，2.战败，失败",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "defence/defense",
+   "meaning": "n.1.防御，保卫2.防御物 3.辩护，答辩4.[pl.]防务.防御工事 defend 1.保卫.防守2.为·.....辩护 define 11.界定，定义2.限定规定",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "definite",
+   "meaning": "a.1，明确的，确切的2.肯定的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "definition",
+   "meaning": "n.定义，释义",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "degree",
+   "meaning": "n.1.程度，度数2.学位",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "delayn./",
+   "meaning": "v.1.推迟、2.耽拥，延误",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "delegate",
+   "meaning": "n.1.代表2.委员 v.l.授权2.委托3.委派 delete.取消，删除 deliberatelyadl.深思熟虑地2.有目的地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "delicate",
+   "meaning": "a.1.纤细的，清秀的，鲜美的，柔和的.优美的 2.易碎的，纤弱的3.微妙的，棘手的 4.灵敏的，精密的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "delicious",
+   "meaning": "a.1.美味的2.怡人的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "delight",
+   "meaning": "n.1.快乐.高兴2.使人高兴的东西（或人 v.使高兴，使欣喜",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "deliver",
+   "meaning": "v.1.投递，送交2.发表",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "delivery",
+   "meaning": "n.交付，递送 demand，1.要求2.需要3.询问，查问 n.1.要求，请求，2.需要，需求（量）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "democracy",
+   "meaning": "n.1.民主2.民主国家 demonstrate2.1.论证，证明2.演示，显示，说明 3.示威",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "densc",
+   "meaning": "a，密集的，稠密的，浓密的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "density",
+   "meaning": "n.l.密集，稠密，2．密度",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dentist",
+   "meaning": "n.牙科医生",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "deny",
+   "meaning": "v.1.否认，不承认2.拒绝给予，拒绝（某人）的 要求 deparl 0，离开，起程，出发",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "deparlment",
+   "meaning": "n.部门，系科",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "departure",
+   "meaning": "n，离开，起程，出发",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "depend",
+   "meaning": "v.（on/upon）1.依靠，依赖，2.依赖，相信 3.取决于.视......而定 dependentq.(on/upon)依靠的，依赖的 deposit.l.使沉淀，使沉积2.存放，寄存 3.储蓄4.交押金 n.1.沉积，沉积物2.定钱，押金",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "depress",
+   "meaning": "v.l.使泪丧，使消沉，2．按下，降低",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "depth",
+   "meaning": "n.1.深度2.（感情的）深厚，深切",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "derive",
+   "meaning": "v.1.取得，得到2.追期......的起源（或来由 describe.形容，描写",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "description",
+   "meaning": "n.1.描写，形容 2.种类",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "desert",
+   "meaning": "n沙漠，不毛之地 1.离弃.抛弃2.从......开小差，擅离（职守等）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "deserve",
+   "meaning": "v.应受，值得",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "design",
+   "meaning": "v.设计 n.1.设计2.图样，图案",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "desirable",
+   "meaning": "a1.值得向往的，值得拥有的 2.称心的，合意的 desire .渴望，想望，期望 n愿望，欲望，要求",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "desk",
+   "meaning": "n.书桌，办公桌",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "despair",
+   "meaning": "n.绝望 （of）绝望",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "despite",
+   "meaning": "prep.不管，尽管",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dessert",
+   "meaning": "n.甜食，甜点",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "destination",
+   "meaning": "n.1.目的地，终点2.目标，目的 destroy.1.破坏，毁灭2.消灭",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "destruction",
+   "meaning": "n.1，破坏，毁灭，2.消",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "detail",
+   "meaning": "n.1.细节，详情2.枝节，锁事 v.详述，详细说明",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "delect",
+   "meaning": "v.1.察觉.发现2.侦察",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "determination",
+   "meaning": "n.决心，决定",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "determine",
+   "meaning": "v.1.决定2.查明，确定3.决心",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "develop",
+   "meaning": "v.1.发展，开发，研制2.（逐渐）显现出 3.成长，发育",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "development",
+   "meaning": "n.1.发展，形成，进展，开发，研制 2.生长，进化3.事态发展，新成就",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "device",
+   "meaning": "n.装置，设备，器具，仪器",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "devote",
+   "meaning": "v.（to）将.....奉献（给)，把.....专用于",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "diagnose",
+   "meaning": "v.诊断",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "diagram",
+   "meaning": "n.图解，简图，图表",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dial",
+   "meaning": "n.钟（表）面，标度盘，拨号盘 。拨（电话号码）.打电话（给···...1",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dialect",
+   "meaning": "n.方言，土语，地方话 dialog（ue）n，对话，对白",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "diameter",
+   "meaning": "n.直径 diamond.l.钻石，金刚石 2.菱形 diary ，日记簿，日记",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dictation",
+   "meaning": "n，口授，听写",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dictionary",
+   "meaning": "n.词典，字典",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "die",
+   "meaning": "v.死，死亡 differ V.1.（from，in）不同，相异2.（from，with） 与·意见不同",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "difference",
+   "meaning": "n1.差别，差异2.差额3.（意见的）分歧",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "different",
+   "meaning": "a1差异的，不同的2.各种的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "difficult",
+   "meaning": "a,1.困难的，艰难的2.难对付的，很难满 足的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "difficulty",
+   "meaning": "n.1.困难，难事2.困境",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dig",
+   "meaning": "v.掘，挖 digest.消化 n，摘要，文摇",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "digital",
+   "meaning": "a.数字的，数字显示的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dim",
+   "meaning": "a.1.昏暗的2.拢的，模糊不清的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "imension",
+   "meaning": "n1.尺寸，长（宽厚、漆）用 2.（常作[pl.]）面积，大小，规模 dine 就餐",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dinner",
+   "meaning": "n.1.正餐，主餐2.宴会",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "diplomat",
+   "meaning": "n.外交官 directQ.笔真的，直接的，率真的 ad,直接地，坦率地 0.1.（to，at）把.....·对准，针对2．指示 3.管理，指导",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "direction",
+   "meaning": "n.1.方向，方位2.常pl.]用法说明",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "directly",
+   "meaning": "ad1.直接地，径直地2.立即，马上",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "director",
+   "meaning": "n.l.指导者.主管2.董事3.导演",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dirt",
+   "meaning": "n.尘.土，污垢",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dirty",
+   "meaning": "a.1.航脏的2.下流的，黄色的 v.弄脏，污",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "disadvantage",
+   "meaning": "n.不利地位，不利条件，缺点 disagree .1.（with）意见不合，有分歧，不同意 2.不一致，不符 disappearc.不见，消失",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "disappoint",
+   "meaning": "v.使失望",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "disaster",
+   "meaning": "n.灾难，大祸",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "disc/disk",
+   "meaning": "n.圆盘，唱片，磁盘 dischargec.1.允许………离开，释放2．排除，放出 3.卸货 n1.获准离开，释放2.排除",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "discipline",
+   "meaning": "n.1.纪律2.训练.训导 .1.训练.训导2.惩罚 disclosc.1，揭开2.揭发3.露出 disconnect 0.1.断绝（开）2.使脱离",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "discount",
+   "meaning": "n.1.折扣2.贴现",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "discourage",
+   "meaning": "v.使泄气，使灰心",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "discover",
+   "meaning": "v.发现",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "discovery",
+   "meaning": "n.发现",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "discuss.",
+   "meaning": "v讨论",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "discussion",
+   "meaning": "n，讨论，谈论",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "disease",
+   "meaning": "n.疾病",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "disgust",
+   "meaning": "n.厌恶 .使庆恶",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "disgusting",
+   "meaning": "a.令人庆恶的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dish",
+   "meaning": "n.1.碟，盘2.菜肴，一盘菜",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "disliken./",
+   "meaning": "v不喜爱，厌恶",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dismiss",
+   "meaning": "v.1.免职，解雇，开除2.解散，遗散",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "disorder",
+   "meaning": "n.1.杂乱，凌乱，混乱2.骚乱，动乱 3.（身心、机能的）失调",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "isplayn./",
+   "meaning": "v.1.陈列，展览2，显示",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dispose",
+   "meaning": "v.1.（of）去掉，丢掉，消除，销毁2，排列，布 置3.安排（事情），处理（事务）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dispute",
+   "meaning": "v.争论，争吵 n.争论，争端，争吵",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "distance",
+   "meaning": "n.距离，间距",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "distant",
+   "meaning": "a.在远处的，远隔的，久远的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "distinct",
+   "meaning": "a.1.（from）截然不同的2.清楚的，明显的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "distinction",
+   "meaning": "n.1.差别，不同.对比2.区分，辩别",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "distinguish",
+   "meaning": "v.（from）区别，辨别，分清",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "distort",
+   "meaning": "v.1.曲，扭曲2.使变形",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "distribute",
+   "meaning": "v.1.分发，分送，分配2.分布，散布",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "district",
+   "meaning": "n.区.地区，行政区 disturbw.1.打扰，使不安2.扰乱3.弄乱",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "divide",
+   "meaning": "v.1.分.划分2.分配3.隔开4.（by）除 divorce TL./u.离婚，分离",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "doaux.",
+   "meaning": "v.「构成疑问句和否定句11.做，干，办，从事 2.引起，产生3.学习，研究4.算出，解答 5.适合，对……足够",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "doctor",
+   "meaning": "n.1.医生、2.博士[缩写为Dr.]",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "document",
+   "meaning": "n.公文，文件，文献",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dog",
+   "meaning": "n.狗",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dollar",
+   "meaning": "n.美元，元[加拿大澳大利亚等国的货币单位】",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "domestic",
+   "meaning": "a.1.本国的，国内的2.家（庭）的，家用的 3.训养的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dominate",
+   "meaning": "v.1.支配2.统治3.管辖",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "donkey",
+   "meaning": "n.驴",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "door",
+   "meaning": "n.门 dorm（itory）n.（集体）宿舍",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dose",
+   "meaning": "n.（一次）剂量，一剂，一服",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dot",
+   "meaning": "n.点，圆点 v.1.加点2.点缀，散布",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "double",
+   "meaning": "a，1.两倍的2，双的，双重的3.双人的 .使加倍，把..···增加一倍",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "doubt",
+   "meaning": "n.疑惑，疑问 。怀疑，不相信",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "doubtful..",
+   "meaning": "a.1，难以预料的，2，怀疑的，可疑的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "down",
+   "meaning": "ad1.向下，在下面2.（数量等）由大到小，由 多到少3.往南，向下游，往农村4.处于低落 状态 prep.沿着·····而下",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "downstairs",
+   "meaning": "ad在楼下，往楼下",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "downtown",
+   "meaning": "a.在商业区的，属于商业区的 ad到（在）商业区",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dozen",
+   "meaning": "n./del.（一）打，十二个 draft.草稿，草案，草图 v.起草，草拟",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "drag",
+   "meaning": "v.拖，拉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dramatic",
+   "meaning": "a.1.引人注目的，给人深刻印象的2.戏 剧性的 hD表演.演戏 draw D.1.画2.向....移动，来临3.拖，拉 4.拔出，抽出.取出5.提取，级取6.推断出 7.吸引 n，平局，和局",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "drawer",
+   "meaning": "n.抽屁",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "drawing",
+   "meaning": "n.图画，素描（画）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dream",
+   "meaning": "n.梦，梦想，幻想 .做梦，梦想",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dress",
+   "meaning": "n.女服，服装 v.给......穿衣",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "drift",
+   "meaning": "v.（使）漂流 n.漂流",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "drill",
+   "meaning": "n.1.钻头，钻床2.操练，演习 v.1.钻（孔）2.操练",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "drink",
+   "meaning": "v.饮，喝，饮酒 n.饮料，酒",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "drive",
+   "meaning": "v.1.驾驶，开2.把（钉、柱等）打入 3.驱，赶4.迫使，驱使 n.驾驶，驱车旅行",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "driver",
+   "meaning": "n.驾驶员.司机",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "drop",
+   "meaning": "v.1.投下，落下2.下降 n.1.下降2.（一）滴，[~s]滴剂3.（液体 的）微量，一点点",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "drown",
+   "meaning": "v.1.死，溺死2.没",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "drug",
+   "meaning": "n.1.药，药物2.[pl.]麻醉药品，成瘾性毒品 .用药麻醉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "drum",
+   "meaning": "n.鼓，圆桶",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "runk",
+   "meaning": "a.（酒）醉的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dry",
+   "meaning": "a.干的，干旱的 0擦干晒十，干燥的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "duck",
+   "meaning": "n.鸭，鸭肉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "due",
+   "meaning": "a.1.预定的，应到的2.应给的，应得的 3.应有的，适当的，4.应付的，到期的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dull",
+   "meaning": "a.1.枯燥的2.（色彩等）不鲜明的，嗨暗的 3.阴沉的，（声音）低沉的，沉闷的 4.愚钝的，笨的5.钝的，不锋利的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dumb",
+   "meaning": "a.1.亚的2.无言的，沉默的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dumpling",
+   "meaning": "n.饺子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "duplicate",
+   "meaning": "a.1.完全相同的2.副本的 加倍，复制 n.1.副本2.相同的东西",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "durable",
+   "meaning": "a.持久的，耐用的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "duration",
+   "meaning": "n.持续，持久",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "during",
+   "meaning": "prep.在…期间，在……时候",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dusk",
+   "meaning": "n.薄暮，黄昏",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "dust",
+   "meaning": "n.尘土，灰尘 D，掉掉·.....的灰尘",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "duty",
+   "meaning": "n.1.职务，职责2.责任。义务 3.税 dynamic(al）a.1.动力的，动态的 2.力学的，动力 学的3.充满活力的 each pron。每个，各，各自",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "eager",
+   "meaning": "a.热切的，渴望的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ear",
+   "meaning": "n.耳朵，耳状物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "early",
+   "meaning": "ad在初期，阜 a.早的，早期的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "earnest",
+   "meaning": "a.认真的，诚悬的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "earth",
+   "meaning": "n.1.地球2.陆地，地面 3.王，泥",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "earthquake",
+   "meaning": "n地震",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ease",
+   "meaning": "n.1.容易2.舒适，安逸 .缓和.减轻",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "east",
+   "meaning": "n东，东方，东部 ad.在东方，向东方",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "easlern",
+   "meaning": "a.东方的，东部的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "easy",
+   "meaning": "a.1.容易的，不费力的2.安逸的，舒适的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "eat",
+   "meaning": "v.吃，吃饭",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "echo",
+   "meaning": "n.回声，反响 B.发出回声，共鸣",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "economic",
+   "meaning": "a.经济（学）的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "economical",
+   "meaning": "a，节约的，节俭的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "economy",
+   "meaning": "n.1.经济2.节约，节省",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "edge",
+   "meaning": "n.1.边，棱，边缘2.刀口，刃 V.徐徐移动，侧着移动",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "edition",
+   "meaning": "n.版，版本",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "editor",
+   "meaning": "n.编辑，编著",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "educate",
+   "meaning": "v.教育，培养，训练",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "education",
+   "meaning": "n.教育，培养",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cffect",
+   "meaning": "n.1.结果2.效果，作用，影响",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "effective",
+   "meaning": "a，有效的，生效的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "efficient",
+   "meaning": "a，效率高的，有能力的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "effort",
+   "meaning": "n，努力",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "egg",
+   "meaning": "n.蛋，卵，鸡蛋",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "eight",
+   "meaning": "num八",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "eightee",
+   "meaning": "n 我um，十八",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "eighth",
+   "meaning": "num.第八（个）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "eighty",
+   "meaning": "num.八十 either del.（两者之中的）一个 pron。（两者之中）任何一个 conj.[与or连用]或者，要么 ad.（用于否定句）也",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "elaborate",
+   "meaning": "a1.复杂的2.精心制作的，详尽的 .1.（on）详尽菌述，发挥2.变得复杂",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "elder",
+   "meaning": "a，年龄较大的，年长的 n.[pl.]长者，长辈",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "elderly",
+   "meaning": "a，年长的，近老年的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "elect",
+   "meaning": "v.1.选举，推选2.选择",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "election",
+   "meaning": "n.选举",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "electric",
+   "meaning": "a.电动的，电的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "electricity",
+   "meaning": "n.电",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "electronic",
+   "meaning": "a，电子的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "element",
+   "meaning": "n.1.成分2.要素3.元素",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "elementary",
+   "meaning": "a.1，基本的2.初级的，基础的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "elephant",
+   "meaning": "n.象",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "elevator",
+   "meaning": "n.电梯",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "eleven",
+   "meaning": "num.十=",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "eleventh",
+   "meaning": "num.第十一",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "eliminate",
+   "meaning": "v.1.消除，根除2.排除，淘汰",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "else",
+   "meaning": "ad.其他，另外",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "elsewhere",
+   "meaning": "ad在别处，到别处",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "e-mail",
+   "meaning": "n.电子邮件",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "embarrass",
+   "meaning": "v.使筹迫，使为难",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "embassy",
+   "meaning": "n.大使馆 emerge 。1.（from）浮现，出现，出来2.（问题、困难 等）发生，显露，（事实、意见等）暴露，被知晓",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "emergency",
+   "meaning": "n.紧急情况，不测事件，非常时刻",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "emotion",
+   "meaning": "n，情感，情绪",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "emperor",
+   "meaning": "n.皇帝",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "emphasis",
+   "meaning": "n.强调，重点",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "emphasize/emphasise",
+   "meaning": "v.强调，着重",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "empire",
+   "meaning": "n帝国 employ1.届用，2.用，使用",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "employee",
+   "meaning": "n.受雇者，雇工，雇员",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "employer",
+   "meaning": "n.雇用者，雇主",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "empty",
+   "meaning": "a.1.空的2．无意义的，缺乏力量（或效果） 的，空虚的 .使空，倒出",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "enable",
+   "meaning": "v.使能够，使可能",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "enclose",
+   "meaning": "v.1.围住，围起2.把..装入信封（或包裹 等）、封入，附上 encourage.鼓励,支持.助长",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "end",
+   "meaning": "n.1.最后部分，末尾2.终止，结束3.端，稍， 尽头4.目标，目的5.死亡，毁灭 终止，结束",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "endless",
+   "meaning": "a无止境的，没完没了的 endurevl.忍受，忍耐2，持久，持续",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "enemy",
+   "meaning": "n.敌人，仇敌，敌军，敌兵",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "energy",
+   "meaning": "n1.能，能量2.精力，活力",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "engage",
+   "meaning": "v.1.（使）从事于，（使）忙于 2.吸引，占用 （时间、精力等）3.雇用，聘用4.使订婚",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "engine",
+   "meaning": "n.1.发动机，引擎2.机车，火车头",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "engineer",
+   "meaning": "n.工程师.技师，机械师",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "engineering",
+   "meaning": "n.工程（学）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "England",
+   "meaning": "n.英格兰，英国",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "English",
+   "meaning": "a.1.英国的2.英国人的3.英语的 n，英语",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Englishman",
+   "meaning": "n.（pl.Englishmen）英国人，英国男人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "enhance",
+   "meaning": "v.1.增加2.提高",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "enjoy",
+   "meaning": "v.1.享受（......的乐趣），喜爱2.享有",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "enlarge",
+   "meaning": "v.扩大，扩展，放大",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "enormous",
+   "meaning": "a.巨大的，庞大的 enoughdel.足够的，充足的 ad.l.足够地，充分地 2.很，十分 3.相当，尚 ensureD.保证，担保",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "enter",
+   "meaning": "v.1.进入2.参加，加入3.登录，写人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "enterprise",
+   "meaning": "n.企业",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "entertai",
+   "meaning": "n.1.使欢乐，使娱乐2.招待，款待 3.考虑",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "enthusiasm",
+   "meaning": "n.热情，热心",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "entire",
+   "meaning": "a全部的，整个的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "entrance",
+   "meaning": "n.1.入口，门口2.进人人会，人学",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "entry",
+   "meaning": "n.1.进入.人场2.人口，大门 3.（参加比赛的）人（物）（词典、账目等的）条目",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "envelope",
+   "meaning": "n.信封 environment环境，周围状况.自然环境 equa]a.（to）1.相等的，同样的2.平等的3.胜任的 ，同等的人，选敌者 V.1.等于2，比得上 equip pD.（with）装备.配备",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "equipment",
+   "meaning": "n,装备，设备，器材",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "equivalent",
+   "meaning": "a.1.相等的，相当的2.等量的，等值的 n.相等物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "era",
+   "meaning": "n.时代，纪元",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "error",
+   "meaning": "n，错误，渗误，差错 escape .1.逃跑.逃脱，逃避2.（液体或气体）漏出 ，逃跑，逃脱，逃避",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "especially",
+   "meaning": "ad特别，尤其，格外",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "essay",
+   "meaning": "n，小品文，文章，随笔",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "essential",
+   "meaning": "a.1.（to）必要的，必不可少的2.本质的 实质的，基本的 n.[常pl.]本质，要素，要点",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "establish",
+   "meaning": "v.1.建立，创办，设立，2.确立，使确认",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "estate",
+   "meaning": "n.1.财产2.地产",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "estimate",
+   "meaning": "v.1.估计.估价2.评价，判断 n.1.估计，估价2.评价，着法",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Europc",
+   "meaning": "n.欧洲",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "European",
+   "meaning": "a.欧洲的 n.欧洲人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "evaluate",
+   "meaning": "v.1.估量，定价2.评价，鉴定",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "eve",
+   "meaning": "n.前夜，前夕",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "even",
+   "meaning": "ad1.甚至.即使 2.接比较级|甚至 a1均匀的2.平的，平坦的3.相等的 4.双数的，偶数的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "evening",
+   "meaning": "n.傍晚，晚上",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "event",
+   "meaning": "n1.事件，大事2.比赛项目",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "eventually",
+   "meaning": "ad终于，最后",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ever",
+   "meaning": "ad.1.[常用于否定句、疑问句及表示条件的从 句]在任何时候，从来，有时，在某时2.总是，不 断地，永远，始终",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "every",
+   "meaning": "det每，每个，每隔......的 everybodypron。每人，人人各人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "evervday",
+   "meaning": "a.每天的，日常的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "everyone",
+   "meaning": "n.每人，人人，各人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "everything",
+   "meaning": "n，每件事，一切，所有事物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "everywhere",
+   "meaning": "ad到处，处处，各处",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "evidence",
+   "meaning": "n，根据，证据",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "evident",
+   "meaning": "a明显的，明白的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "evil",
+   "meaning": "n.1.邪恶，罪恶2．祸害 a，邪恶的，坏的，罪恶的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "evolution",
+   "meaning": "n.1.演变，演化.进化2，进展.发展",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "exact",
+   "meaning": "a,确切的，精确的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "examination/exam",
+   "meaning": "n1.考试2.检查 examine_机.1.检查.调查，仔细观察，2.对·····进行 考查",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "example",
+   "meaning": "n.1.例，实例2.范例.榜样",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "exceed",
+   "meaning": "v.超过，胜过",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "excellent",
+   "meaning": "a.优秀的，卓越的，杰出的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "except",
+   "meaning": "prep.除....外",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "exception",
+   "meaning": "n.例外",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "excess",
+   "meaning": "n.1.超越，超过2.过量，过剩，过度 a，过量的，额外的，附加的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "excessive",
+   "meaning": "a.过量的，过度的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "exchangen./",
+   "meaning": "v.1.交换，调换2.（简短）交谈",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "excited",
+   "meaning": "a.激动的，兴奋的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "exciting",
+   "meaning": "a.令人兴奋的令人激动的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "exclude",
+   "meaning": "v.把·...··排斤在外，排除（可能性）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "excuse.",
+   "meaning": "n.借口，理由 1.原谅，宽想2.免除",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "execute",
+   "meaning": "v.1.处死，处决2.实施，执行",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "executive",
+   "meaning": "n.执行者.行政官 a.执行的，行政的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "exercise",
+   "meaning": "n.1.锻炼，训练2.练习习题 D.1.锻炼，训练2.运用，行使",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "xert",
+   "meaning": "v.1.运用.行使.发挥，施加 2.用（力），尽（力） exhaust.1.使精疲力尽 2.用尽，耗尽 n.1.排气装置 2.废气",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "exhibit",
+   "meaning": "v.展出 n.展品",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "exhibition",
+   "meaning": "n.展览（会）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "exist",
+   "meaning": "v.存在",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "existence",
+   "meaning": "n.1.存在2.生存，生活",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "exit",
+   "meaning": "n.1.出口，通道，安全门，太平门2.退场，退出 退出，离去",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "expand",
+   "meaning": "v.l.扩大2.膨胀，扩张",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "expect",
+   "meaning": "v.1.预料2.等待，期待",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "expcctation",
+   "meaning": "n.期待，预料",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "expenditure",
+   "meaning": "n.1.消费2.费用",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "expense",
+   "meaning": "n.费用，花费",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "expensive",
+   "meaning": "a.昂贵的，花钱多的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "experience",
+   "meaning": "n.1.经验，感受，体验2.经历 经历，体验",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cxpcriment",
+   "meaning": "n.实验，试验 v.（on,with）进行试验",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "expert",
+   "meaning": "n.专家，能手 a.熟练的，内行的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "cxplai",
+   "meaning": "n .解释，说明",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "explanation",
+   "meaning": "n，解释，说明",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "explode",
+   "meaning": "v.（使）爆炸，（使）爆发",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "exploit",
+   "meaning": "v.1.剥削，2.利用3.开拓，开发，开采",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "explore",
+   "meaning": "v.1.探险，勘探2，探索，探究 export D.出出口 n.出口（物）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "expose",
+   "meaning": "v.（使）暴露于",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "exposure",
+   "meaning": "n.暴露，揭露，曝光 express V.1.（用言词）表达2.（用符号等）表示 n.快车",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "expression",
+   "meaning": "n.1.词句，措辞2.表达，表示，表现 3.表情",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "exlend",
+   "meaning": "v.1.延长，延伸2.扩大，伸展3.致，给子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "extensive",
+   "meaning": "a广阔的，广泛的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "extent",
+   "meaning": "n.程度.范围",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "external",
+   "meaning": "a外部的，外面的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "extra",
+   "meaning": "a.1.额外的，外加的2，特别的 n.额外的事物，另外的收费",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "extraordinary",
+   "meaning": "a.非常的，特别的，非凡的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "reme",
+   "meaning": "a.1.极度的，极端的2.尽头的，末端的 n.极端",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "face",
+   "meaning": "n.l.脸，面孔2.（表）面，外表盘 .面向，面临，面对",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "facility",
+   "meaning": "n.1.pl.设备 2.便利，容易",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fact",
+   "meaning": "n.事实，实际",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "factor",
+   "meaning": "n.因素，要素",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "factory",
+   "meaning": "n.工厂",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "faculty",
+   "meaning": "n.1.才能，能力2.（大学的）系，科，院 3.（某=专门职业的）全体从业人品 fade ,1.（使）褪色2.衰退：（声音、光线等）变微串 fail 1.失败，2.不未能3.评定（学生或考试 不及格，考试不及格4.失灵",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "failure",
+   "meaning": "n.1.失败2.失败的人（或事） 3.没做到，不履行4.失灵，故障",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "faint",
+   "meaning": "a.微弱的，微小的 .昏顾，晕倒",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fair",
+   "meaning": "a.1.公平的，公正的2.相当大的，尚可的 3.金发的，白皙的4.晴朗的 n.1.定期集市2.交易会，博览会",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fairly",
+   "meaning": "ad1.相当2.公正地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "faith",
+   "meaning": "n.1.信任，信心2.信仰",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "faithful",
+   "meaning": "a.1.忠诚的，忠实的2.如实的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "faithfully",
+   "meaning": "ad1.忠诚地，忠实地2.如实地 fall .1.落下.降落2.跌倒，陷落3.下降.减聚 1.落下2.跌倒，陷落3.下降.减弱4.秋季",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "false",
+   "meaning": "a,1.不真实的，错误的2，人造的，假的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fame",
+   "meaning": "n.名声，名望",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "familiar",
+   "meaning": "a.1.熟悉的，通晓的2.日常用的，常见的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "family",
+   "meaning": "n.1.家，家庭（成员）2.家庭，氏族 3.族，科",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "famous",
+   "meaning": "a.著名的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fan",
+   "meaning": "n1.狂热爱好者，迷、2.扇子.风扇 .（用扇子等）尿",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fancy",
+   "meaning": "n.1.想象力，幻想力2.设想，幻想 3.爱好，迷恋 a.1.根据想象的，空想出来的2．花式的，花 哨的3.奇特的，异样的 .1.想象，设想2.相信，猜想 3.喜爱，爱好",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fara./",
+   "meaning": "ad远，遮远，久远 ad到...程度.......得多",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fare",
+   "meaning": "n.（车、船等）费 farewellinl.再会 n，离别，告别",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "farm",
+   "meaning": "n.农场，饲养场 耕作，经营农牧业",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "farmer",
+   "meaning": "n.农夫，农场主",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "farther",
+   "meaning": "ad1更远地2.进一步 a，更远的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fashion",
+   "meaning": "n.1.方式，样子2.流行式样",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fast",
+   "meaning": "a.1.快的，迅速的2.牢的，紧的 ad.1.快，迅速地2.紧紧地，牢固地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "faste",
+   "meaning": "n.扎牢，使固定",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fatal",
+   "meaning": "a，1.命运的，命中注定的，宿命的 2.致命的，毁灭性的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fate",
+   "meaning": "n命运",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "father",
+   "meaning": "n.1.父亲2.创始人，发明者3.神父",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fatigue",
+   "meaning": "n.疲劳，劳累",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fault",
+   "meaning": "n.1.过失，过错2.缺点.毛病3.故障 favo（u)rn.1.好感，喜爱，2.恩惠，善意的行为，好事 。赞同，偏爱，祖 favo（u）rable a.1.有利的，顺利的 2.赞成的，称 赞的 avo（u）ritea,特别受喜爱的 n，特别喜爱的人（或物）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fax/facsimile",
+   "meaning": "n.传真",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fear",
+   "meaning": "n.害怕，恐惧 .畏惧，害怕，担心 feasibleG.可行的，可能的，可用的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "feather",
+   "meaning": "n.羽毛",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "feature",
+   "meaning": "n.1.特征，特色2.[p.]面貌，相貌",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "February",
+   "meaning": "n.二月",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fee",
+   "meaning": "n费酬金",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "feed",
+   "meaning": "v.1.喂（养），饲（养）2.吃饲粒 3.（with）向·····提供",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "feedback",
+   "meaning": "n.反馈，反应",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "feel",
+   "meaning": "v.1.感觉，觉得2.以为，认为 3.给人以......感觉4.触，摸 5.（for）摸索，摸索着寻我",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "feeling",
+   "meaning": "n.1.感情2，感觉，知觉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fellow",
+   "meaning": "n1.人2.家伙，小伙子 a.同伴的，同事的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "female",
+   "meaning": "n.1.雌性的动物 2.女子 a，雕的，女（性）的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fence",
+   "meaning": "n，栅栏，围栏，篇爸",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "festival",
+   "meaning": "n.1.节日，喜庆日2.音乐节，戏剧节",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "festive",
+   "meaning": "a.节日的，欢乐的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fetch",
+   "meaning": "n.1.（去）拿来2.请来",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fever",
+   "meaning": "n.1.发烧2.一时的狂表",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "few",
+   "meaning": "n1.[a~][表示肯定]有些，几个 2.[表示否定]很少的，几乎没有的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fiber/fibre",
+   "meaning": "n.纤维",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "field",
+   "meaning": "n.l．田野2.运动场3.（电或磁）场 4.领域.范围",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ierce",
+   "meaning": "a.1.凶猛的，残酷的2.狂热的，极度的 3.猛烈的.激烈的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fifteen",
+   "meaning": "num.十五",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fifth",
+   "meaning": "num.第五（个） fifty Tuum，五十",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fightv./",
+   "meaning": "n.战斗，搏斗，斗争，打架",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "figure",
+   "meaning": "n.1.数字2.外形，轮廓3.人物 4.体型，风姿5.插图",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "file",
+   "meaning": "n.1.档案，卷宗2，文件，文档 1.1.把......归档2.提出（申请等） 3.排成纵队行进 Gll 装满，使充薄 flm h.1，影片，电影2.胶卷 v.把....··摄成电影 filter .过滤 n.过滤器",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "final",
+   "meaning": "a1.最后的，最终的2.决定性的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "finance",
+   "meaning": "n，财政，金融",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "financial",
+   "meaning": "a.财政的，金融的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "find",
+   "meaning": "v.1.找到.发现2.发觉，感到",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "finding",
+   "meaning": "n.1.发现（物）2.[pl.]调查（或研究）的结果",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fine",
+   "meaning": "a.1.美好的，优秀的2.纤细的.尖细的 3.精制的，颗粒微小的4.晴朗的 n.罚金，罚款 v.处…....以罚金",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "finger",
+   "meaning": "n.手指",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "finish",
+   "meaning": "v.完成，结束 n，结束，最后阶段（或部分",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fire",
+   "meaning": "n.1.火2.火灾，失火3.炉火 v.开火.开枪",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "firm",
+   "meaning": "n.商行，公司 a.1.结实的，坚固的2.坚定的，坚决的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "first",
+   "meaning": "num.第一（个） ad首先，最初",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fish",
+   "meaning": "n鱼 D钓鱼，捕鱼 D.1.（使）适合，合身，合适2.（使）配合3.安装 a.1.适合的，恰当的2.健康的，强健的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "five",
+   "meaning": "num.五",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fix",
+   "meaning": "v.1.固定，安装2.决定，确定3.修理 4.安排",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "flag",
+   "meaning": "n.旗（帜）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "flash",
+   "meaning": "n.闪光，闪烁 .1.闪光，闪烁2.飞驰，掠过3.闪现，闪耀 fIat 几、公寓.公寓套房 a.1.平的，平坦的2.扁平的，平展的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "flavour",
+   "meaning": "n.风味",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "flexible",
+   "meaning": "a，1.易弯曲的，柔韧的2．灵活的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "flight",
+   "meaning": "n.1.空中旅行2.航班，班机3.飞行，飞翔",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "flood",
+   "meaning": "n.洪水.水灾 .没，使泛",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "floor",
+   "meaning": "n.1.地板2.楼层",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "flow",
+   "meaning": "v.l.流（动）2.垂，飘排 n，流（动）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "flowet",
+   "meaning": "n.花 .开花",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fuent",
+   "meaning": "a，流利的，流畅的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fly",
+   "meaning": "n.苍蝇 V.1.飞，飞行2.驾驶（飞机），空运3.飘扬 4.飞跑，飞逝 focus （on）使聚集，使集中 n.1.焦点2.（注意、活动、兴趣等的）中心 集中点",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fog",
+   "meaning": "n雾",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fold",
+   "meaning": "v.折叠 n.裙（痕)",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "folk",
+   "meaning": "n.人们 a.民间的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ollow",
+   "meaning": "v.l.跟随2.接着3.结果是 4.沿着...··行进5.遵照，采用，仿效",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "following",
+   "meaning": "a.接着的，下列的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fond",
+   "meaning": "a，1.（of）喜爱的，喜欢的2，溺爱的，痴情的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "food",
+   "meaning": "n.食物，食品",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fool",
+   "meaning": "n.套人 .欺骗，患弄",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "foolish",
+   "meaning": "a.愚态的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "foot",
+   "meaning": "n.1.脚，足2.最下部，底部3.英尺",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "football",
+   "meaning": "n，足球",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "for",
+   "meaning": "prep.1.为，为了2.「表示对象、用途等]给，对， 供，适合于3.代替，代表4.因为，由于 5.就......而言，6.[表示时间、距离、数量] 达，计 7.[表示目标、去向]往，向8.赞成，支持 conj因为，由于…的缘故",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "forbid",
+   "meaning": "v.不许，禁止 force .强道，迫使 n，1.暴力，武力2.力（量），力气 3.常pl.军队，部队",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "foreign",
+   "meaning": "a，1.外国的，在外国的2.对外的，涉外的 3.外来的，异质的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "foreigner",
+   "meaning": "n.外国人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "forest",
+   "meaning": "n.森林",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "forever",
+   "meaning": "ad，永远.老是",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "forget",
+   "meaning": "v.忘记，遗忘",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "forgive",
+   "meaning": "v.原谅，饶想，宽想",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fork",
+   "meaning": "n.1.餐叉2.把3.分叉.盆口",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "form",
+   "meaning": "n，1.形式，形状2.表格 .形成，构成，组成",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "formal",
+   "meaning": "a.1.正式的2，礼仪上的 3.形式的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "format",
+   "meaning": "n.（常）版式 .格式化",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "former",
+   "meaning": "a.在前的，以前的 n.前者",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "formula",
+   "meaning": "n，公式",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "forth",
+   "meaning": "ad向前，往外",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "forlnight",
+   "meaning": "n.两星期",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fortunate",
+   "meaning": "a.幸运的，悠幸的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fortunately",
+   "meaning": "ad.幸运地，幸亏 fortunep.1.命运.运气2.财产",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "forty",
+   "meaning": "num.四十",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "forward",
+   "meaning": "ad1.向前2.向将来，往后 a.1.向前的，前进的2.前部的 v.转交，转运 found.创立.创办，创建",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "foundation",
+   "meaning": "n.1.基础2.[]地基3.建立，设 立，创办4.基金会、5.根据",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fountain",
+   "meaning": "n.喷泉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "four",
+   "meaning": "num.四",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fourteen",
+   "meaning": "num.十园",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fourth",
+   "meaning": "num.第四",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fox",
+   "meaning": "n.1.狐狸2.较猎的人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "frame",
+   "meaning": "n.1.框子，框架、2.构架 .框住",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "framework",
+   "meaning": "n.1.框架，构架，结构 2.体系",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "France",
+   "meaning": "n.法兰西，法国 frank.q.坦白的，真率的，真诚的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "free",
+   "meaning": "a，1.自由的，无约束的2.（of，from）无……的 3.空闲的，未被占用的4.免费的 .使自由，解放",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "freedom",
+   "meaning": "n.自由 freeze D.冻结，结冰",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "French",
+   "meaning": "a.1.法国的2.法国人的3.法语的 n.法语",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Frenchman",
+   "meaning": "n.（pl.Frenchmen）法国（男）人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "frequency",
+   "meaning": "n.1.度次.频累2.频率，出现率",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "frequent",
+   "meaning": "a.时带发生的，频繁的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fresh",
+   "meaning": "a.1.新的，新近的2.新鲜的，新颖的，有独创 性的3.有生气的，清新的4.（水等）淡的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "freshman",
+   "meaning": "n.新手，新生",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Friday",
+   "meaning": "n.星期五",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fridge",
+   "meaning": "n.（refrigerator的略语）冰箱",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "friend",
+   "meaning": "n.朋友，友人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "friendly",
+   "meaning": "a.友好的，友谊的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "friendship",
+   "meaning": "n.友谊，友好",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "frighten",
+   "meaning": "v.使惊恐，吓琥",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "from",
+   "meaning": "prep.1.[表示来源]从.....来，出自 2.表示 离开、脱离]离3.表示观察方位、根据]从，据 4.「表示原料]由5.「表示原因、动机]因为，由 于，出于 ront.前面的，前部的 n.1.前面，前部2.前线，战线 面向",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fruit",
+   "meaning": "n.1.水果，果实2.成果，结果",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "frustrate",
+   "meaning": "v.1.使受挫，2.破坏 3.使挫败 fry D.油煎.油炸",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fuel",
+   "meaning": "n.燃料 .给......加燃料（油） fulfil（l）v.1.履行.实现2.满足.使满意",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "full",
+   "meaning": "a.1.（充）满的2.完全的，充分的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fun",
+   "meaning": "n.1.乐趣，娱乐2.有趣的人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "function",
+   "meaning": "n.1.功能.机能，作用2.职务，职责 1.运行，起作用、2.行使职责",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fund",
+   "meaning": "n.1.[p.]资金2.基金，专款3.储备，贮存",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fundamental",
+   "meaning": "a，基本的，根本的，基础的 n.[pl.]基本原则，基本原理",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "funeral",
+   "meaning": "n.葬礼，丧礼",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "funny",
+   "meaning": "a.1.滑稽的，可笑的2.[日]反常出格的，古 怪的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "fur",
+   "meaning": "n.1.柔毛，软毛2.毛皮3.聚皮衣",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "furniture",
+   "meaning": "n，家具",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "further",
+   "meaning": "ad1，在更大程度上，进一步地2.而且，此 外3.更远，再往前地 a.1.更多的，另外的2．更远的 .促进，推进",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "furthermore",
+   "meaning": "ad而且，此外",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "future",
+   "meaning": "n.1.将来，未来2.前途，前景 a.将来的，未来的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "gai",
+   "meaning": "n .1.获得2.增加3.受益，得益4.（钟、表 等）走快 n，1.增进，增加2.收益",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "game",
+   "meaning": "n.1.游戏2.比赛（项目）3.猎物，野味 4.运动会",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "gap",
+   "meaning": "n.1.缺口，裂口2.间隔，间隙3.差距",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "garage",
+   "meaning": "n.1.车库2.（常兼汽车修理、销售业务的） 加油站",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "garden",
+   "meaning": "n.花园.菜园 .从事园艺活动",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "gas",
+   "meaning": "n.1.煤气2.气体 3.汽油",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "gate",
+   "meaning": "n，大门 gatherw.1.聚集，集合2.收集，采集3.逐渐增 加.逐渐获得4.猜想，推测",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "gay",
+   "meaning": "a1.快乐的2.色彩鲜艳的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "genc",
+   "meaning": "n.遗传基因",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "general",
+   "meaning": "a.1.总的，普遍的 2.一般的，普通的 3、通用的 n，将军",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "generally",
+   "meaning": "ad一般地，通常，大体上 generate .1.使产生，使发生2.引起",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "generation",
+   "meaning": "n.1.一代（人、产品）2.产生，发生",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "generous",
+   "meaning": "a.l，慷概的，大方的2．宽厚的，宽宏大 量的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "genius",
+   "meaning": "n，1.天才，天赋2.天才人物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "gentle",
+   "meaning": "a.1.和葛的，温和的2.轻柔的，徐缓的 3.不陡的，坡度小的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "gentleman",
+   "meaning": "n.l.阁下，先生2.有身份的人，绅士",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "genuine",
+   "meaning": "a.1.真心的2.坦诚的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Beography",
+   "meaning": "n.地理（学）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "geometry",
+   "meaning": "n.几何（学）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "German",
+   "meaning": "a.1.德国（人）的，2.德语的 .1.德国人2.德语",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Germany",
+   "meaning": "n.德意志，德国",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "gesture",
+   "meaning": "n.1.姿势，手势2.（外交等方面的）姿态 表示 get 。1.变得，2.使得.把......光得3.到达 4.（去）拿来5.获得，弄到，得到6.感染上， 得（病）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ghost",
+   "meaning": "n，鬼魂，幽灵",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "giant",
+   "meaning": "n.巨人 a.巨大的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "gift",
+   "meaning": "n.1.礼物，赠品2.天赋，才能",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "girl",
+   "meaning": "n，女孩子，姑娘",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "give",
+   "meaning": "v.1.做（一个动作）作2.给（予），授子 3.传授（知识）、传递（消息）4.发布（命令） 5.赠送、6.交给，托付、7、举行",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "glad",
+   "meaning": "a.1.高兴的.快活的2.乐意的，情愿的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "glance",
+   "meaning": "v.看一眼，扫视 n.一警，扫视",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "glass",
+   "meaning": "n.1.玻璃，玻璃杯，2.[pl]眼镜",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "global",
+   "meaning": "a.全球的，世界的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "globe",
+   "meaning": "n.1.地球，世界2.地球仪3.球体",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "glorious",
+   "meaning": "a.1.壮丽的，辉煌的2．光荣的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "glory",
+   "meaning": "n光荣，荣誉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "glove",
+   "meaning": "n.手套",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "glow",
+   "meaning": "n.光亮，光辉 D.发光.发热 go 1.去走，离开，2.变得，成为，3.（时间）过 去，（事情）进行4.运转.运行5，装人，放置",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "goal",
+   "meaning": "n..球门2.得分进球3.目标，目的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "goat",
+   "meaning": "n山羊",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "god",
+   "meaning": "n.神,[G-]上帝",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "gold",
+   "meaning": "n.金，黄金 a，金（制）的，金色的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "golden",
+   "meaning": "a1.金的，金制的2.金色的，闪金光的，发 亮的3.极好的，兴盛的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "good",
+   "meaning": "a好的 n，1.善，好事2.好处，利益",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "goodbyei",
+   "meaning": "n再见",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "goods",
+   "meaning": "n.货物，商品",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "goose",
+   "meaning": "n.鹅",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "govern",
+   "meaning": "v.1.统治，治理，管理2.支配，影响",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "government",
+   "meaning": "n.1.政府 2.治理，管理，支配",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "graceful",
+   "meaning": "a，优美的，优雅的，得体的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "grade",
+   "meaning": "v.分等，分级 n.1.等级，级别2.成绩，分数 3.（学校的）年级",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "gradual",
+   "meaning": "a.逐渐的，逐步的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "gradually",
+   "meaning": "ad逐渐地，逐步地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "graduate",
+   "meaning": "n.（大学）毕业生，研究生 毕业",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "grain",
+   "meaning": "n.1.谷粒，谷物 2.颗粒.细粒 gram（me）n.克",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "grammar",
+   "meaning": "n.语法（书）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "grand",
+   "meaning": "a.1.宏伟的，壮丽的2.重大的，主要的 3.豪华的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "grandfather",
+   "meaning": "n.（外）祖父 grandmother n（外）租母",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "grant",
+   "meaning": "n.拨款 授予，同意，准予",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "graph",
+   "meaning": "n.图表，曲线图",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "graphic",
+   "meaning": "a.1.图的2.生动的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "graspn./",
+   "meaning": "v.1．抓紧，抓牢2.理解，领会 grass.草",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "grateful",
+   "meaning": "a，感激的，感谢的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "gratitude",
+   "meaning": "n.感激，感谢",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "grave",
+   "meaning": "n.这墓 a.1.严重的2.严肃的，庄重的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "great",
+   "meaning": "a.1.大的，极大的2.伟大的3.美妙的，好 极的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "greedy",
+   "meaning": "a.1.贪食的，嘴馋的2.贪的3.渴望的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Greek",
+   "meaning": "a，1.希腊的2.希腊人的 n.1.希腊语2.希腊人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "green",
+   "meaning": "a.1.绿色的2.缺乏经验的，幼稚的 n.1.绿色2.[pl]绿叶菜类",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "greenhouse",
+   "meaning": "n.温室，玻璃暖房 greet 廿1问候迎接，招呼2.（以特定方式）接受 对…做出反应3.呈现在·前",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "grey/gray",
+   "meaning": "a.灰色的 n.灰色",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "grocer",
+   "meaning": "n食品杂货商",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "gTOSS",
+   "meaning": "a.1.总的，毛的2.严重的，显著的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ground",
+   "meaning": "n.1.地，地面，土地2.场地，场所 3.理由 根据",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "group",
+   "meaning": "n.组，群 2.1.分组2.聚集 grOW .1.生长，成长2.种植，栽种3.变得，成为 4增长.发展",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "growth",
+   "meaning": "n.l.增长，增加2.增长量3.生长，发展",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "guarantee./",
+   "meaning": "n.保证，担保",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "guard",
+   "meaning": "v.1.守卫，保卫2.（against）防止，防范 n.警卫员，看守，卫兵",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "guessv./",
+   "meaning": "n.猜（测），推测",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "guest",
+   "meaning": "n.客人.旅客",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "guidance",
+   "meaning": "n.指引，指导，领导",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "guide",
+   "meaning": "n.1.导游，向导2.指南，手册 .1.给......导游，给······领路2.指导",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "guilty",
+   "meaning": "a.1.内疚的2.有罪的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "gun",
+   "meaning": "n.枪，炮 gym（nasium）n.体育馆，健身房",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "habit",
+   "meaning": "n.习惯习性",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hair",
+   "meaning": "n.头发，毛发",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "half",
+   "meaning": "n.半，一半 G.一半的，半个的 ad一半",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hall",
+   "meaning": "n.l.门厅2．礼堂，会堂3.办公大楼",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "halt",
+   "meaning": "n./v，停住，停止",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hammer",
+   "meaning": "n.锤，椰头 锤击.敲打",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hand",
+   "meaning": "n.1.手2.人手.雇员[指工人、船员等] 3.指针 交递，给",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "handkerchief",
+   "meaning": "n.手帕",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "handle",
+   "meaning": "n.柄，把手 1.处理，应付，对待2，操作",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "handsome",
+   "meaning": "a.1.（男子）漂亮的，英俊的 2.（女子 端庄健美的，好看的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "handwriting",
+   "meaning": "n.笔迹，笔法",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hang",
+   "meaning": "v.1.悬挂，吊2.吊死，绞死",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "happe",
+   "meaning": "n 初1.（偶然）发生，2.上后接不定式了碰巧 恰好",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "happy",
+   "meaning": "a.1.快乐的，愉快的，幸福的2.满意的，乐意的 harbo（u）rn.海港，港口",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hard",
+   "meaning": "a1.坚硬的，2.困难的，辛苦的3.冷醋无情的 ad,1.努力地2.猛烈地3.严厉地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hardly",
+   "meaning": "ad几乎不，简直不",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hardship",
+   "meaning": "n.艰难，困苦",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hardware",
+   "meaning": "n.1.[总称]金属器件（或构件）.五金制品 2.（计算机的）硬件",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "harm",
+   "meaning": "n./c，伤害，损害，危害",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "harmful",
+   "meaning": "a.有害的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "harvest",
+   "meaning": "n.收获，收割，收成 收割，收获",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "haste",
+   "meaning": "n.急速，急忙",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hat",
+   "meaning": "n.帽子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hate",
+   "meaning": "v.1.增恨，增恶2.不愿，不喜欢",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hatred",
+   "meaning": "n.增恶，增恨，伍恨 have au..[加过去分词构成完成时态]已经，曾经 ，1.有2，心存，怀有3.取得，收到，接受 4.做（动作）。进行，从事5.经受，遭受 6.吃，喝，吸（烟）7.使.让 8.[后接不定式]必须，不得不",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "he",
+   "meaning": "n他",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "headache",
+   "meaning": "n.头痛",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "heading",
+   "meaning": "n.标题",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "headlinc",
+   "meaning": "n.1.大字标题2.[pl.]新闻提要",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "headmaster",
+   "meaning": "n.校长",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "headquarlets",
+   "meaning": "n.1.司令部，指挥部2.总部",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "health",
+   "meaning": "n.健康（状况）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "healthy",
+   "meaning": "a.1.健康的，健壮的2.有益健康的 hearw1.听见2.审讯.听证，3.（from）收到·.. 的信（或电话）4.听说，听到，得知",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "heart",
+   "meaning": "n.1.心心脏2.内心，心肠3.中心，要点",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "heat",
+   "meaning": "v.加热，使变热 n.1.热，炎热，暑热2.体温，热度3.激动， 热烈，激烈",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "heaven",
+   "meaning": "n天堂，天国",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "heavy",
+   "meaning": "a.1.重的2.大量的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "heel",
+   "meaning": "n.脚后跟，睡",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "height",
+   "meaning": "n.1.高.高度，身高2.[pl.]高处，高地 hello/hullo inl.一唤起注意，回答电话喂 ，问候",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "helpv./",
+   "meaning": "n，帮助，援助，资助",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "helpful",
+   "meaning": "a1.给予帮助的，肯帮忙的2，有益的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hence",
+   "meaning": "ad1.因此，所以2.今后，从此",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "her",
+   "meaning": "pron.[she的宾格]她 det.[she的所有格]她的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "here",
+   "meaning": "ad1.在这里，向这里，到这里2．这时 3.在这一点上",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hero",
+   "meaning": "n，1.男主角，男主人公2.英雄",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "heroic",
+   "meaning": "a，英雄的，英勇的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hers",
+   "meaning": "n.[she的物主代词]她的（所有物）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "herself",
+   "meaning": "n.1.[反身代词]她自己2，她亲自，她本人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hesitate",
+   "meaning": "v.犹豫，跨踏，迟疑不决 hiinl.嗨！喂（唤起注意，表示惊讶或询问）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hide",
+   "meaning": "v.1.把.....·藏起来，被）隐藏2.隐满，遮掩",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "high",
+   "meaning": "a1.高的2.高级的，重要的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "highlight",
+   "meaning": "v.1.以强烈光线照射2，强调 n.1.最明亮的部分，2.最重要的部分",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "highly",
+   "meaning": "ad.高度，极，非常",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "highway",
+   "meaning": "n.公路",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hill",
+   "meaning": "n.小山，山冈.高地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "him",
+   "meaning": "pron.[he的宾格]他",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "himself",
+   "meaning": "n.1.[反身代词]他自己2，他亲自，他 本人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hint",
+   "meaning": "n，1.暗示，示意，2.p建议，提示 D.暗示",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hire",
+   "meaning": "n./v租用，雇用",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "his",
+   "meaning": "pron.[he的所有格和物主代词]他的，他的（所 有物） history 1.历史2.个人经历，履历3.病历，病史 1.1.打击击中，2.碰撞 n.1击中，2.成功而风行一时的事物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hi-tech",
+   "meaning": "n.高新技术",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hobby",
+   "meaning": "n.业余爱好 hold%.1.拿着，握住，托住，2.使保持某种状态 3.抑制，约束，控制4.容纳，装得下，包含 5.举行（会议、会谈等）主持.庆祝（节日 6.拥有，持有，保持7.认为，想，相信 n。掌握.控制，约束",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hole",
+   "meaning": "n.洞，孔眼",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "holiday",
+   "meaning": "n，假期，假日，节日",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "home",
+   "meaning": "n.1.家2.家乡，本国 a1.家庭的2.家乡的，本国的 ad回家，在家",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "homeworkn",
+   "meaning": "a课外应预习或练习的功课，家庭作业",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "honest",
+   "meaning": "a.诚实的，正直的，老实的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "honey",
+   "meaning": "n.1.蜂蜜2.亲爱（的）人，宝贝 hono（u）rn，光荣，荣誉 1.给......以荣誉，2.问......表示敬意 尊敬 hono（u)rablea.诚实的，正直的，尊敬的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hopen./",
+   "meaning": "v.希望，期望",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hopcful",
+   "meaning": "a.有希望的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "horizon",
+   "meaning": "n1.地平线2.pl眼界，见识",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "horror",
+   "meaning": "n.l.恐怖2.槽恶",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "horse",
+   "meaning": "n.马",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "horsepower",
+   "meaning": "n.马力",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hospitable",
+   "meaning": "a，好客的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hospital",
+   "meaning": "n.医院",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "host",
+   "meaning": "n.1.主人，东道主2.节目主持人 3.一大群，许多",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hostile",
+   "meaning": "a.敌对的，敌意的，不友善的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hot",
+   "meaning": "a.1.热的2.辣的3.热衰的4.激动的，急躁的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hotel",
+   "meaning": "n.旅馆",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hour",
+   "meaning": "n.1.小时2.时间，时刻",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "house",
+   "meaning": "n.1.房屋，住宅2.商业机构，公司，商号 3.（H-）议院 .给.....房子住",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "household",
+   "meaning": "n.家庭，户 a.家庭的，家常的，普通的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "housewife",
+   "meaning": "n.家庭主妇",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "how",
+   "meaning": "ad1.怎么，怎样 2.多么，多少",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "however",
+   "meaning": "conj.然而，可是 ad,不管怎样",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "huge",
+   "meaning": "a 庞大的，巨大的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "human",
+   "meaning": "a.人的，人类的 n.人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "humble",
+   "meaning": "a.1.谦避的，谦虚的2.地位（或身份）低下 的3.恭顺的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "humorous",
+   "meaning": "a，幽默的，该谐的 humo（u）rn.幽默，该谐",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hundred",
+   "meaning": "num.1.百，一百2.[pl.]许多",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hunger",
+   "meaning": "n.l.饿.肌饿2.（for）渴望",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hungry",
+   "meaning": "a.饿饿的，感到饿的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "huntn./",
+   "meaning": "v.1.打猎，猎取2.搜寻，寻找 hurrym.匆忙，赶紧，催促 n.急忙，匆忙",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "hurt",
+   "meaning": "v.1.使受伤，弄痛，伤害2.伤……的感情 3.危害，损害 n，伤害，伤痛 husband .丈夫",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ice",
+   "meaning": "n.冰，冰块 .（使）结冰",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ice-cream",
+   "meaning": "n.冰激凌",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "idea",
+   "meaning": "n.1.思想，概念2.想法，主意",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ideal",
+   "meaning": "a理想的，完美的 n。理想",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "identical",
+   "meaning": "a.相同的；相等的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "identification",
+   "meaning": "n.1.识别，鉴别2.身份",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "identify",
+   "meaning": "v.1.认出，鉴定2.（with）认为...等同于",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "idle",
+   "meaning": "a.1.空闲的，闲着的/2.懒散的，无所事事的 D.虚度.懒散，无所事事",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "if",
+   "meaning": "conj1.假如，如果2.是否",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ignore",
+   "meaning": "v.不顾，不理，忽视",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ill",
+   "meaning": "a.1.有病的2.坏的 ad.坏，不利地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "illegal",
+   "meaning": "a.违规的，非法的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "illness",
+   "meaning": "n.病，疾病",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "illustrate",
+   "meaning": "v.1.说明，闸明2．给.....作插图说明",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "illustration",
+   "meaning": "n.1.说明，图解 2.例证，插图",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "image",
+   "meaning": "n.1.像，形象2.映像，图像 imagine2.1.想象，设想、2.料想，猜想 imitatec.1.模仿.仿效2.仿制，仿造",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "imitation",
+   "meaning": "n.模仿，仿效",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "immediate",
+   "meaning": "a.1.立即的，即刻的2.直接的，最接近的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "immigrant",
+   "meaning": "n.移民，侨民 immigrate.（从国外）移人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "impatient",
+   "meaning": "a.不耐烦的，急躁的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "implication",
+   "meaning": "n.含义，暗示，暗指",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "imply",
+   "meaning": "v暗示：意味着 import %进口，输入 n.1.进口，输入2.[常pl.]进口商品",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "imporlancen",
+   "meaning": "a重要（性）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "important",
+   "meaning": "a1.重要的，重大的2.有势力的，有地位的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "impose",
+   "meaning": "v.l.把...··强加于2.征（税等） impossiblc（，不可能的，办不到的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "impress",
+   "meaning": "v.1.给......深刻的印象，使铭记2.印，压印",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "impression",
+   "meaning": "n.1.印象，感想",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "improve",
+   "meaning": "v.改进，改善，提高",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mprovement",
+   "meaning": "n1.改进，增进2.改进之处",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "inch",
+   "meaning": "n.英寸",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "incident",
+   "meaning": "n.1.发生的事2.事件，事变",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "incline",
+   "meaning": "v.1.（使）倾斜2.（使）倾向于 .斜坡，斜面",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "include",
+   "meaning": "v.包括，包含",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "inclusive",
+   "meaning": "a.包括的.包括一切的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "income",
+   "meaning": "n，收入，所得，收益",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "increasen./",
+   "meaning": "v.增加，增长，增强",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "indeed",
+   "meaning": "ad1.实际上，的确2，确实，实在",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "independence",
+   "meaning": "n.独立，自主，自立",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "independent",
+   "meaning": "a.独立的.自主的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "index",
+   "meaning": "n.1.索引2.指数，指标 .为·.·编索引，把......编入索引",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "India",
+   "meaning": "n.印度",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Indian",
+   "meaning": "a1.印度的，印度人的2.印第安人的 n.1.印度人2.印第安人3.印第安语 indicatec.1.标示，指示，指出2.表明，暗示",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "individual",
+   "meaning": "a.1.个别的，单独的2.独特的 n.个人，个体 inducem.1.说服2.劝诱",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "industrial",
+   "meaning": "a，工业的，产业的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "industry",
+   "meaning": "n.1.工业，产业2.勤劳，勤奋",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "inevitable",
+   "meaning": "a不可避免的，必然（发生）的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "infect",
+   "meaning": "v.传染，感染",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "infeclious",
+   "meaning": "a感染的，传染的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "infer",
+   "meaning": "v.推论，推断",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "inference",
+   "meaning": "n.推论，推断",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "inferior",
+   "meaning": "a.（等级、身份等）低下的.下级的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "infinite",
+   "meaning": "a.无限的，无穷的，无边无际的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "influence",
+   "meaning": "n.1，影响2.感化力3，势力，权势 O，影响·感化",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "inform",
+   "meaning": "v.1.通知，报告 2.（against.on）告发.检举",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "information",
+   "meaning": "n.1.消息，情报，资料2.通知，告知 3.信息",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "initial",
+   "meaning": "a.开始的，最初的 n，首字母",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "initiative",
+   "meaning": "n.1.主动性2.首创精神",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "injection",
+   "meaning": "n.注射，注人 injure 。伤害，损害.损伤",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "injury",
+   "meaning": "n.1.伤害，损害2.受伤处",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ink",
+   "meaning": "n.墨水，油墨",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "inn",
+   "meaning": "n小旅馆，客栈",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "inner",
+   "meaning": "a1.内部的，里面的，2.内心的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "innocent",
+   "meaning": "a.1.（of）清白的，无罪的2.幼稚的，无知 的3.无害的，没有恶意的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "input",
+   "meaning": "n.1.输入2.投人的资金（或物资）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "inquiry/enquiry",
+   "meaning": "n.1.打听，询问2.调查，查问",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "insect",
+   "meaning": "n.昆虫，虫",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "insert",
+   "meaning": "v.1.插入，嵌人2.刊登 n.嵌人物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "inside",
+   "meaning": "prep.在……里面，在…····内部 a里面的，内部的 ad在里面，在内部 n，里面，内部",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "insight",
+   "meaning": "n.洞察力，观点 insist 1.（on,upon）坚持，坚决认为，强调2，坚决 主张，坚决要求 inspect.检查，视察",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "inspection",
+   "meaning": "n.检查，调查 inspirey.1.鼓舞2.激起3.给......以灵感",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "install",
+   "meaning": "v.安装（机器、设备等）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "installment",
+   "meaning": "n.（分期付款的）一期付款",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "instance",
+   "meaning": "n.例子，实例，事例",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "instant",
+   "meaning": "n.瞬间，质刻 a.1.立即的，即刻的2.紧急的，急迫的 3.（食品）速溶的，方便的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "instead",
+   "meaning": "ad.1.作为替代2.反而，去",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "instinct",
+   "meaning": "n.1.本能.关性2.真觉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "institute",
+   "meaning": "n.1.学会2.研究所，学院",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "institution",
+   "meaning": "n.1.设立，制定2.（学校、医院等）公共 （社会福利）机构：学会，协会",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "instruct",
+   "meaning": "v.1.教，指导2．指示，命令，3.通知",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "instruction",
+   "meaning": "n.1.教学.教导2.[常pl.]命令，指示 用法说明",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "instrument",
+   "meaning": "n.1.仪器，器械.工具2．乐器 insultc.海辱.辱骂 n.梅唇，凌唇",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "insurance",
+   "meaning": "n.保险.保险金，保险费",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "insure",
+   "meaning": "v.1.给.....保险2，保证，确保 integrate c.1.合而为一，使一体化2.（使）综合",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "intellectual",
+   "meaning": "n.知识分子 a，智力的，理智的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "intelligence",
+   "meaning": "n1.智力，智慧2.情报，消息",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "intelligent",
+   "meaning": "a.聪明的，明智的 intend .想要，打算，计划",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "intense",
+   "meaning": "a.1.强烈的，剧烈的，2.认真的，热情的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "intention",
+   "meaning": "n.意图，目的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "interact",
+   "meaning": "v.相互作用，相互影响",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "interaction",
+   "meaning": "n.相互作用，相互影响",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "interest",
+   "meaning": "n.1.兴趣，关注，趣味 2.常pl.]利益，利 害关系3利息，利率 v.使感兴趣，引起.....关注",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "interesting",
+   "meaning": "a.有趣的，令人关注的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "interesled",
+   "meaning": "a.感兴趣的 interfere.（with，in）1.干涉，介人2.妨碍，干扰",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "interference",
+   "meaning": "n1.+涉，介人，2.阻碍，干抗",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "interior",
+   "meaning": "a.1.内部的2.内地的，国内的 n.1.内部，2.内地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "intermediate",
+   "meaning": "a.中间的，居中的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "inlernal",
+   "meaning": "a.1.内的，内部的2.国内的3.内政的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "international",
+   "meaning": "a，国际的，世界（性）的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "internet",
+   "meaning": "n国际互联网 interpret1.解释.说明2，口译，翻译",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "interpretation",
+   "meaning": "n.1.解释，说明2.口译，翻译",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "interrupt",
+   "meaning": "n.1.打断，打扰2.中止，阻碍",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "interval",
+   "meaning": "n,1.间隔，间距2.幕间（或中场）休息",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "inlerview",
+   "meaning": "n.1.接见，会见2.面谈，面试，采访 v.接见，会见，采访",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "into",
+   "meaning": "prep.1.进，入,到··里2．成为，转为 introduce动.1.介绍2.引进，传人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "introduction",
+   "meaning": "n.1.介绍2.引进，传人 3.引言，导论",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "invade",
+   "meaning": "v.1.侵人，侵略2.侵犯3.侵袭",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "invent",
+   "meaning": "v.1.发明.创造2.捏造，虚构",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "invest",
+   "meaning": "v.投资，投入 investigatex.调查，调查研究",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "investigation",
+   "meaning": "n.调查",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "investment",
+   "meaning": "n.投资，投资额",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "invisible",
+   "meaning": "a，看不见的，无形的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "invitation",
+   "meaning": "n.1.邀请，招待2.邀请书，请束 invite.邀请，聘请",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "invoice",
+   "meaning": "n.发票，发货单",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "involve",
+   "meaning": "v.1.使陷人，使卷人，牵涉2.包含，含有",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "iron",
+   "meaning": "n.1.铁2.烙铁，熨斗 .发、烫",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "irrevocable",
+   "meaning": "a.1.无法挽回的2.不能撤销的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "island",
+   "meaning": "n.岛，岛屿 isolateV.使隔离，使孤立",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "issue",
+   "meaning": "n1.问题，争论点2，发行，（书刊的）期号 .发行，颁布.出版",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "it",
+   "meaning": "pron.1.它，这，那2.作无人称动词的主语，指 天气时间距离等）3.作先行代词，引导从句 或短语等4.作先行代词，用以构成强调句型",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Italian",
+   "meaning": "a.意大利的 n，意大利人意大利语",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Italy",
+   "meaning": "n.意大利",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "item",
+   "meaning": "n.1.条，条款，项目2.（新闻等的）一条，一则",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "itinerary",
+   "meaning": "n.旅行指南 itsdel.「it的所有格]它的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "itself",
+   "meaning": "n.1.[反身代词]它自己.它本身 2.表示强调自身，本身",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "jacket",
+   "meaning": "n.短上衣，夹克（衫",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "jam",
+   "meaning": "n.1.果酱2.拥挤，堵塞，卡住 .堵塞，（使）卡住，挤满",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "January",
+   "meaning": "n.一月",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Japan",
+   "meaning": "n.日本；日本国",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Japanese",
+   "meaning": "a.1.日本（人）的2.日语的 .1.日本人2.日语",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "jazz",
+   "meaning": "n.爵士乐",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "jealous",
+   "meaning": "a.1.妒忌的.羡慕的2.猜忌的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "jeans",
+   "meaning": "n.牛仔裤，紧身裤",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "jet",
+   "meaning": "n.1.喷气式飞机2.喷射口3.喷射，喷流 .喷出，射出",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "job",
+   "meaning": "n.1.职业，职位2.（一件）工作，活儿",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "join",
+   "meaning": "v.l.参加.加入2.连接，接合",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "joint",
+   "meaning": "n.1.接头，接合处2.关节 a.联合的，连接的，合资的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "joke",
+   "meaning": "n.笑话，玩笑",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "journal",
+   "meaning": "n.1.日报，杂志，期刊2.日志，日记",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "journalist",
+   "meaning": "n.新闻记者",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "journey",
+   "meaning": "n.旅行，行程",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "joy",
+   "meaning": "n.1.欢欣，喜悦2．乐事，乐趣",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "judge",
+   "meaning": "n.1.法官，审判员2.裁判员，评判员 v.1，审判，判决2.裁决，评定3.断定，判断 judg（e)mentn.1.审判，判决2.判断3.判断力 4看法，意见评价",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "juice",
+   "meaning": "n.（水果、蔬菜、肉等的）汁，果汁",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "July",
+   "meaning": "n.七月",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "jumpv./",
+   "meaning": "n.1.跳跃2.猛长，激增",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "June",
+   "meaning": "n.六月",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "junior",
+   "meaning": "a.1，年少的2.资历较浅的，等级较低的 n，1.年少者，2.等级较低者，晚辈",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "just",
+   "meaning": "ad1.刚才，方才2.只是，仅仅 3正好.恰怡正是4.强地 a.1.正义的，公正的2.恰当的，应得的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "justice",
+   "meaning": "n.1.正义，公正2.司法，法律制裁 justifyV.证明......正当（或有理、正确）.为·....·辩护",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "karaoke",
+   "meaning": "n.卡拉OK",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "keen",
+   "meaning": "a1.锋利的，刺人的2.激烈的，强烈的 3.敏锐的，敏捷的4.热心的，渴望的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "keep",
+   "meaning": "v.1.（使）保持，使继续2.（from）阻止，防止 3.履行，遵循4.保留，保存5.供养，饲养 6经营.管理",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "key",
+   "meaning": "n.1.钥匙2.答案3.关键4.键 n.主要的，关键的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "keyboard",
+   "meaning": "n.键盘",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "kickn./",
+   "meaning": "v.踢",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "kid",
+   "meaning": "n.l.小孩2.小伙子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "kill",
+   "meaning": "v.1.杀死2．拒杀，毁灭 kilogram（me）/kilon.千克，公斤",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "kilometre/kilometer",
+   "meaning": "n.千米，公里",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "kind",
+   "meaning": "n.种类 a.1.友好的，亲切的2.和的，仁慈的 kindness 1.仁慈，好意2.友好的行为",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "king",
+   "meaning": "n.君主，国王",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "kingdom",
+   "meaning": "n.1.王国2.领域，界",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "kissv./",
+   "meaning": "n吻",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "kitchen",
+   "meaning": "n.厨房",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "kite",
+   "meaning": "n.风筝",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "knee",
+   "meaning": "n.膝，膝盖",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "knife",
+   "meaning": "n,刀餐刀",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "knock",
+   "meaning": "v.1.敲，打2．碰撞，撞击 n.敲击 know D.1.熟悉，会2.了解，懂3.认识，熟悉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "knowledge",
+   "meaning": "n.1.知识，学问2.知道，了解",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "label",
+   "meaning": "n.标签，标记 v.1.贴标签于2.把.....称为 labo（u）rn，1，劳动，努力2．劳工，工人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "laboratory/lab",
+   "meaning": "n.实验室",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lack",
+   "meaning": "v.／n缺乏，不足，没有",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ladder",
+   "meaning": "n.梯子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lady",
+   "meaning": "n.女士，夫人，小姐",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lag",
+   "meaning": "v.走得慢，落后 n，落后，滞后",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lake",
+   "meaning": "n.湖",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lamp",
+   "meaning": "n.灯",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "land",
+   "meaning": "n.1.陆地，地面2.土地，田地3.国家，国土 .（使）靠岸，（使）登陆，（使）着陆",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "landlord",
+   "meaning": "n.地主，房东 laneI.1.（都市的）胡同2，车道",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "language",
+   "meaning": "n.语言",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "large",
+   "meaning": "a.大的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "last",
+   "meaning": "a1.最后的，最后剩下的2.最近（一次）的 ad1.最后地，（列举时）最后2.上次，最近一次 。持续，持久，维持",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ate",
+   "meaning": "a1.迟到，晚的2.末期的3.已故的 d.迟.晚",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "laster",
+   "meaning": "ad1.后来2，过一会儿",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Latin",
+   "meaning": "n.拉丁语，拉丁人 a.拉丁的，拉丁语的，拉丁人的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "latter",
+   "meaning": "a1.后者的2.末了的，较后的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "laugh",
+   "meaning": "v.笑 n.笑，笑声",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "laughter",
+   "meaning": "n.笑.笑声",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "launch",
+   "meaning": "v.1.发射，投射2.使（船）下水3.发动，发起 n.发射，（船）下水",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "laundry",
+   "meaning": "n.1.洗衣店2.已洗衣物，待洗衣物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "law",
+   "meaning": "n.1.法律2.法制3.规律，法则，定律",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lawyer",
+   "meaning": "n.律师",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lay",
+   "meaning": "n.1.放置2.铺3.设置，布置",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "layout",
+   "meaning": "n.安排，设计，布局，陈设",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "azy",
+   "meaning": "a懒悟的，懒散的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lead",
+   "meaning": "v.1.为（…）带路领导2，领导，引导，指引 3.（to）导致.通向4.领先 n.1.指导.领导，领先2.铅",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "leader",
+   "meaning": "n，领袖，领导者",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "leadership",
+   "meaning": "n.领导",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "leaf",
+   "meaning": "n.1.叶，叶子2.（书刊的）张，页3.薄金属片",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "league",
+   "meaning": "n.1.同盟，联盟，2．协会，社团",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "leak k",
+   "meaning": "v.l.漏，渗2．泄露，走漏 n.1.漏洞，裂缝2.泄漏，漏出量",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lean",
+   "meaning": "v.1.斜，倾斜2.靠，屈身3.依靠，倚",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "leap",
+   "meaning": "v.跳，跃 n.1.跳跃2.飞跃，跃进 learnco.1.学习，学会2.获悉，得知3.记住",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "learner",
+   "meaning": "n.学习者",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "learning",
+   "meaning": "n.1.知识，学问2.学习",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "least",
+   "meaning": "a，最少的，最小的 ad，最少，最小",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "leave",
+   "meaning": "v.1.离开，出发2.留下3.听任4.交托 n.1.许可，准许 2.准假，假期",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lecturen./",
+   "meaning": "v.演讲，讲课",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "left",
+   "meaning": "a.左边的，左侧的 ad.往左，向左 左边，左部",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "leg",
+   "meaning": "n.腿.腿部",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "legal",
+   "meaning": "a1.法律（上）的2，合法的，法定的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "leisure",
+   "meaning": "n.1.空闲时间，闲暇2.悠闲，安逸 lendx.把..····借给，出借，贷",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "length",
+   "meaning": "n.1.长，长度，距离 2.一段，一节",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "less",
+   "meaning": "a.更少的，更小的 ad更少的，更小地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lesson",
+   "meaning": "n.1.功课2.一堂课3.[常pl.]课程 4.教训",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lest",
+   "meaning": "conj唯恐，免得",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "let",
+   "meaning": "v.1.允许，让2.使.设3.出租",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "letter",
+   "meaning": "n.1.信，函件2.字母",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "level",
+   "meaning": "n.l.水平面，水平线2.水平，等级 a平的，水平的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "liable",
+   "meaning": "a.1.易于……的，有……倾向的2.可能的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "liberate",
+   "meaning": "v.1.解放.使获自由2．释出，放出",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "liberation",
+   "meaning": "n，解放",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "liberty",
+   "meaning": "n.1.自由2.许可，准许3.冒味",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "library",
+   "meaning": "n.1.图书馆，藏书室2.藏书",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "license/licence",
+   "meaning": "n1.许可,特许2.许可证，执照 .发许可证给......，批准，许可",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lie",
+   "meaning": "v.1.躺2.平放3.位于4.说谎 n.谎话.假话",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Iife",
+   "meaning": "n.l.生命2.一生，寿命3.生活4.生物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lifetime",
+   "meaning": "n.一生，终身 liftw.1.提，抬，举，吊，（尤指向上)移动2.提高，提 起3.（off）（飞机、火简等）起飞，发射 n.1.提，拾，举，吊，上升2.[英]电梯： [美]elevator",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "light",
+   "meaning": "n.1.光，光线，光亮2.光源，灯 D.1.点，点燃2．照亮，使发光 a.1.轻的2.愉快的，轻快的 3.淡色的，浅色的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lightning",
+   "meaning": "n，闪电 like.喜欢，愿意，希望，要，想 conj仿佛，像...··那样 prep.像，如，像……一样 a.相像的，相同的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "likely",
+   "meaning": "a.可能的，有希望的 ad.很可能",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "likewise",
+   "meaning": "ad1.同样地，照样地2.也，又",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "limit",
+   "meaning": "n.1.限度，限制2.[pl.]范围 ，限制，限定",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "limited",
+   "meaning": "a有限的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "line",
+   "meaning": "n.1.线（条）2.行3.路线4.电线，线路 .（使）排成行",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "link",
+   "meaning": "v.连接，联系 n.1.环，节2.联系，纽带",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lion",
+   "meaning": "n.狮子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lip",
+   "meaning": "n.嘴唇 liquid液体 a，液体的，液态的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "list",
+   "meaning": "n表，目录，名单 0.把......编列成表，列举",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "listen",
+   "meaning": "v.1.听2.听从，听信",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "literature",
+   "meaning": "n.1文学，文学作品2.文献，图书资料",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "litre/liter",
+   "meaning": "n.升",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "liule",
+   "meaning": "a1.矮小的2.幼小的3.不多的 n，表示否定微小，几平没有的 ad.1.表示否定微少，几乎没有，2.多用在 know，think，imagine，realize等动词之前或用在 句首]毫不 livew1.居住2.活，生存（过）生活 a.1.活的，有生命的2.现场直播的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lively",
+   "meaning": "a.l.充满活力的，活泼的2.逼真的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "living",
+   "meaning": "a.活（着）的，有生命的 n.生计，生活 loady）.装，装载，装货 n.负荷，负担，装载量",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "loaf",
+   "meaning": "n.一个（面包）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "loan",
+   "meaning": "n.1.贷款2.暂借 D。借出，贷予",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "local",
+   "meaning": "a.1.地方性的，当地的2.局部的 locate .1.找出.查明，探明2，设置.设立，建立",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "location",
+   "meaning": "n.位置，场所",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lock",
+   "meaning": "n.锁 v.（被）锁上",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "log",
+   "meaning": "n.原木.木料",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "logic",
+   "meaning": "n.逻辑（学).逻辑性",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "logical",
+   "meaning": "a.逻辑的：符合逻辑的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lonely",
+   "meaning": "a.1.孤独的，寂寞的2.荒凉的，偏解的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "long",
+   "meaning": "a.1.长的2.长时间的，长期的 ad长久，长期地 .渴望",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "look",
+   "meaning": "v.1.看，2.显得，看上去 n.1.看，（一）警2.脸色，外表",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "loose",
+   "meaning": "a.松的，宽松的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lord",
+   "meaning": "n，贵族，领主",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lorry",
+   "meaning": "n.[英]运货汽车卡车",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lose",
+   "meaning": "v.1.失去，丢失2.迷失3.输掉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "loss",
+   "meaning": "n.1.遗失，丧失2.损失3.输掉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lot",
+   "meaning": "n.1.许多.大量2.签，抽签",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "loud",
+   "meaning": "a.响亮的，大声的 ad.响亮地，大声地 love.1.爱，热爱2.喜欢，爱好 n.爱，爱情，喜爱",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lovely",
+   "meaning": "a.1.可爱的2.令人愉快的，美好的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "low",
+   "meaning": "a.1.低的，矮的2．低下的，低等的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lower",
+   "meaning": "a.1.较低的，低等的2.下游的 .1.放下，降下2.放低，减弱",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "loyal",
+   "meaning": "a.忠诚的，忠心的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "luck",
+   "meaning": "n.1.运气2.好运，幸运",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lucky",
+   "meaning": "a幸运的，幸的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "luggage",
+   "meaning": "n.行李",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lunch",
+   "meaning": "n.午餐",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lung",
+   "meaning": "n.肺",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "machine",
+   "meaning": "n.机器，机械 .机械加工",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mad",
+   "meaning": "a.1.发疯的，疯狂的2.着迷的3.恼怒的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "madam",
+   "meaning": "n.夫人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "magazine",
+   "meaning": "n.杂志，期刊",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "magic",
+   "meaning": "n.魔法，魔术 a.有魔力的，魔术的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "magnificent",
+   "meaning": "a壮丽的，宏伟的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mail",
+   "meaning": "n1.邮件2.邮递 C、邮寄",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "main",
+   "meaning": "a.主要的，最重要的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mainland",
+   "meaning": "n.大陆",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "maintain",
+   "meaning": "v.1.维持.保持、2.维修保养",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "maintenancc",
+   "meaning": "n.1.维持.保持、2.维修，保养",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "major",
+   "meaning": "a.较大的，主要的 丰修科目，专业学生 v.（in）主修，专攻",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "majority",
+   "meaning": "n.多数.大多数 make2.1.做，制造，建造2.做出3.使，迫使 4.整理，准备5.获得，挣得6.总计，等于 7.构成.组成8.使......成为",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "male",
+   "meaning": "a.男（性）的，雄的 n，男子，雄性动物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mall",
+   "meaning": "n.购物中心.商场",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "man",
+   "meaning": "n.1.男人2.人，人类 manage .1.管理，经营，处理2.设法对付，设法做 到，勉力完成",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "management",
+   "meaning": "n.管理",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "manager",
+   "meaning": "n.经理，管理人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mankind",
+   "meaning": "n.人类",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "manner",
+   "meaning": "n1.方式，方法2.态度，举止3.[pl.]礼 貌，规矩",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "manual",
+   "meaning": "a，手工的，体力的 n.手册.指南",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "manufacture",
+   "meaning": "v.制造，加工 n.1.制造2.制造业3.制造品，产品",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "many",
+   "meaning": "a，许多的.多的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "map",
+   "meaning": "n，地图.图",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "march",
+   "meaning": "v.（使）前进，（使）行进 n.1.行进.行军2.[M-]三月",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "margin",
+   "meaning": "n.1.页边空白，边缘2.余地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mark",
+   "meaning": "n.1.痕迹，斑点2.符号，记号3.标签，商标 4.（考试等的）分数 2.1.做记号于，标明2.给（试卷等）打分",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "market",
+   "meaning": "n.1.市场，集市2.销路，需求",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "marriage",
+   "meaning": "n.结婚，婚姻",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "marry",
+   "meaning": "v.娶，嫁，（和…....）结婚 marvel(l）ousa，奇迹般的，惊人的，了不起的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mask",
+   "meaning": "n.1.面具.面罩，口罩2.假面具，伪装 1.戴面具，化装2.掩饰，伪装",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mass",
+   "meaning": "n.1.众多，大量2.团，块，堆 3.pl群众.民众4.质量",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "master",
+   "meaning": "n.1.（男）主人，雇主2.能手，名家，大师 3.「M-]硕士 .精通，掌握",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "match",
+   "meaning": "n.1.比赛，竞赛2.对手，敌手 3.火柴 .（和····..）相配（和···.··）相称",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "material",
+   "meaning": "n.1.材料，原料2.素材，资料 a.物质的，实体的 mathematics/math（s）n.数学",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "matter",
+   "meaning": "n.1.事情.问题2.麻烦毛病 3.物质 D要紧，有关系",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mature",
+   "meaning": "a.1.成熟的2.成年人的 v.（使）成熟 maximize .1.使达最大或最高限度2.充分重视",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "maximum",
+   "meaning": "n.最大限度，最大量，顶点 a.最高的，最大的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "may",
+   "meaning": "aux.v.1.可能，也许2.可以3.祝愿 n.「M-]五月",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "maybe",
+   "meaning": "ad大概，也许",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "me",
+   "meaning": "pron.[I的宾格]我",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "meal",
+   "meaning": "n.膳食，一餐，一顿（饭）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mea",
+   "meaning": "n .1.表示…....的意思2.意指，意味着 3.意欲，打算 a.1.自私的，客斋的2.卑廊的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "meaning",
+   "meaning": "n.意义，意思",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "means",
+   "meaning": "n.方法，手段",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "meantime",
+   "meaning": "n.其时，其间",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "meanwhile",
+   "meaning": "ad与此同时 n其时，其间",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mcasure",
+   "meaning": "v.量，测量 n，1，分量，尺寸2.「常l1措施，办法",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "meat",
+   "meaning": "n肉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mechanical",
+   "meaning": "a.1.机械的2.机械学的，力学的 3.（行为）机械的，呆板的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mechanism",
+   "meaning": "n.1.机械装置2.机制",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "medal",
+   "meaning": "n.奖章，励章，纪念章",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "medical",
+   "meaning": "a1.医学的，医疗的 2.内科的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "medicine",
+   "meaning": "n.1.内服药2，医学，内科学",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "medium",
+   "meaning": "a.中等的，适中的 T1.媒介物，传导体2.中间.适中 meet1.相遇，遇见，遇到2.集合.开会，和·····会 见3.（迎）接4.满足，符合（标准等） n，集会，会议，会",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "meeting",
+   "meaning": "n.1.会议，集会2.会合，相会",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "member",
+   "meaning": "n.成员，会员",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "memo/memorandum",
+   "meaning": "n.备忘录",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "memorial",
+   "meaning": "a纪念的，追掉的 .纪念碑，纪念堂，纪念仪式 memory 1.记忆（力）2.回忆3.纪念 4.存储（器） mend修理，修补",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mental",
+   "meaning": "a.1.精神的，思想上的2.智力的，脑力的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mentionv./",
+   "meaning": "n提及，说起",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "menu",
+   "meaning": "n，菜单",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "merchant",
+   "meaning": "n.商人，零售商",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mercy",
+   "meaning": "n.慈悲，仁慈，宽容",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mere",
+   "meaning": "a.1.仅仅的，只不过的2.纯粹的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "merely",
+   "meaning": "ad仅仅，只不过",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "merit",
+   "meaning": "n.优点",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "merry",
+   "meaning": "a.欢乐的，愉快的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "message",
+   "meaning": "n.1.信息2.要旨",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "metal",
+   "meaning": "n.金属",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "meter",
+   "meaning": "n.计量仪，计量表 。用仪表计量",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "method",
+   "meaning": "n.方法，办法",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "metre/meter",
+   "meaning": "n.米",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "microphone",
+   "meaning": "n.扩音器，话筒",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "microscope",
+   "meaning": "n显微镜",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "middle",
+   "meaning": "n.中部，中间 a.中部的，中间的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "midnight",
+   "meaning": "n.午夜",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mild",
+   "meaning": "a1.和缓的2.温和的 3.温暖的，暖和的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mile",
+   "meaning": "n，英里",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "militay",
+   "meaning": "a.军事的，军用的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "milk",
+   "meaning": "n.乳，牛奶 .挤......的奶",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mill",
+   "meaning": "n.l.磨坊，碾磨机2．制造厂,工厂",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "millimetre/millimeter",
+   "meaning": "n.毫米",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "million",
+   "meaning": "num.百万.百万个（人或物） n.[pl.]许多，无数",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mind",
+   "meaning": "n.1.实脑，精神理知2.注意力心思 D.1.介意，反对2.注意，留心 mine pron。[I的物主代词]我的 n1.矿.矿山2.地雷，水雷 v.开采（矿物）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "minimum",
+   "meaning": "n.最低限度，最少量 a，最低的，最小的 ministerr.部长.天臣",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "minor",
+   "meaning": "a，1，较小的，较少的，2.较次要的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "minority",
+   "meaning": "n.1.少数2.少数派3.少数民族",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "minus",
+   "meaning": "a.负的.负面的 prep.减（去）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "minute",
+   "meaning": "n.1.分，分钟2．一会儿，片刻 a，微小的，详细的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "miracle",
+   "meaning": "n，奇迹，令人惊奇的人（或事）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mirror",
+   "meaning": "n.镜 反映，反射",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "miserable",
+   "meaning": "a.痛苦的，悲惨的，可怜的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "misle",
+   "meaning": "ad答，使误人歧途",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "miss",
+   "meaning": "n.[M-]小姐 .未着到，未赶上，未击中",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "missing",
+   "meaning": "a.丢失的，缺少的，失踪的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mission",
+   "meaning": "n.1.使命，任务2.代表团，使团",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mistake",
+   "meaning": "n.错误，过失 w.1.误解，弄错，2.（for）把....·错认为",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mister/Mr.",
+   "meaning": "n.先生",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mistress/Mrs.",
+   "meaning": "n.1.女主人，主妇2.夫人 misunderstandV.误解，误会",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mix",
+   "meaning": "v.1.（使）混合，掺和2.混淆，搞混",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mixture",
+   "meaning": "n1.混合，2.混合物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mobile",
+   "meaning": "a.1.移动式的，活动的2，流动的，机动的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mode",
+   "meaning": "n.方式，样式",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "model",
+   "meaning": "n.1.模型2.模范，典型3.样式，模式 4.模特儿",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "moderate",
+   "meaning": "a.1.温和的，稳健的2.中等的，适度的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "modern",
+   "meaning": "a.现代的，新式的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "modest",
+   "meaning": "a，1.适中的，不过分的，2.谦虚的，谦恭的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "modification",
+   "meaning": "n.1，修改2.修饰3.减少，缓和",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "modify",
+   "meaning": "n.l.缓和，减轻2.修改更正3.（语法 上）修饰",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "moisture",
+   "meaning": "n潮湿，水汽",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "moment",
+   "meaning": "n.片刻，瞬间，时刻",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Monday",
+   "meaning": "n.星期一",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "money",
+   "meaning": "n.货币，金钱",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "monitor",
+   "meaning": "n.1.（学校的）班长2．监听器，监视器，监 测器 v.监听，监视，监控",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "monkey",
+   "meaning": "n，猴子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "month",
+   "meaning": "n，月，一个月的时间",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "monthly",
+   "meaning": "a每月的，每月一次的 ad,每个月，每月一次 n.月刊",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "monument",
+   "meaning": "n.纪念碑",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mood",
+   "meaning": "n.1.心情，情绪2.语气",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "moon",
+   "meaning": "n，1.月球，月亮2.卫星",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "moral",
+   "meaning": "a.1.道德（上）的2.有道德的 n，寓意",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "more",
+   "meaning": "a更多的，更大的 ad更，更多 n.较多量，更多的人（或物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "moreover",
+   "meaning": "ad而且，此外",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "morning",
+   "meaning": "n.早晨，上午",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "morlgage",
+   "meaning": "n，抵押贷款",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "most",
+   "meaning": "n.1.最多，最天，2.天多数，儿平所有 ad.1.最2.极其，十分",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mother",
+   "meaning": "n母亲",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "motion",
+   "meaning": "n.l.运动2.手势，动作3.提议，议案 ）.向......打手势，示意 motivate1.（光指情绪）激发，激励，驱",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "motive",
+   "meaning": "n.动机，目的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "motor",
+   "meaning": "n.发动机，电动机",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mount",
+   "meaning": "v.1.登上2.安放，安装 n。[M-]（用于山名前）山，峰",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mountain",
+   "meaning": "n.山,pl.]山脉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mouse",
+   "meaning": "n.1.鼠2.鼠标",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mouth",
+   "meaning": "n嘴，",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "move",
+   "meaning": "v.1.走动，移动，搬运，2，感动，激起 3.搬家，迁移 n.行动，动作，移动",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "movement",
+   "meaning": "n1.活动，运动，2.移动，迁程",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "movie",
+   "meaning": "n.电影",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "much",
+   "meaning": "n，许多，大量 ad.十分，非常：常常",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "multile",
+   "meaning": "a.复合的，多样的，多重的，多部的 n.倍数 multiply 1.1.增加.繁殖、2.乘，使相乘",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mum",
+   "meaning": "n.妈妈",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "municipal",
+   "meaning": "a.市政的，地方政府的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "murder./",
+   "meaning": "n谋杀.区杀",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "muscle",
+   "meaning": "n.肌肉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "museum",
+   "meaning": "n博物馆",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "music",
+   "meaning": "n.音乐.乐曲",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "musician",
+   "meaning": "n音乐家，乐师",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mustaux.",
+   "meaning": "v.1.必须，应该，务必2.必定，一定 n.必须做、看、听等的事",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mutual",
+   "meaning": "a.1.相互的，彼此的2.共同的，共有的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "my",
+   "meaning": "n.[I的所有格]我的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "myself",
+   "meaning": "n.1.[反身代词1我自己2.我亲自，我本人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mysterious",
+   "meaning": "a.1.神秘的，2.难以理解的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "mystery",
+   "meaning": "n.1.神秘2.神秘的事物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nail",
+   "meaning": "n.1.钉子.钉状物2.指甲，爪 .钉，钉牢",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "naked",
+   "meaning": "a.1.赤身裸体的，裸露的 2.不掩饰的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "name",
+   "meaning": "n.1.名字，名称2.名声，名誉 2.1.给......取名2.说出.的名字",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "namely",
+   "meaning": "ad即，就是",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "narrow",
+   "meaning": "a.狭窄的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nation",
+   "meaning": "n.国家，民族",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "national",
+   "meaning": "a.1.国家的，全国的2.民族的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nationality",
+   "meaning": "n.国籍，民族",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "native",
+   "meaning": "a.本地的，本国的 n.本地人.本国人 natura] a,1.自然的，天然的，天生的 2.自然如此 的，正常的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "naturally",
+   "meaning": "ad.1当然.自然地2.天然地，天生地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nature",
+   "meaning": "n.1.大自然，自然界2.性质，天性",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "navigation",
+   "meaning": "n.导航，航行，领航",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "navy",
+   "meaning": "n.海军，海军部队",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "near",
+   "meaning": "prep.靠近，接近，在…附近 a.1.近的，接近的2.亲近的 ad.近，在近处",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nearby",
+   "meaning": "a，附近的 ad.在附近，不远",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nearly",
+   "meaning": "ad几乎，差不多",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "neat",
+   "meaning": "a.1.整洁的，爱整洁的2．利索的，简洁的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "necessarily",
+   "meaning": "ad必定，必然地，当然",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "necessary",
+   "meaning": "a.1.必要的，必需的2，必然的，势必的 n.[常pl.]必需品",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "necessity",
+   "meaning": "n1.必要（性），（道切）需要2.必需品",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "neck",
+   "meaning": "n.颈，脖子 need.1.需要2.缺少.欠缺 aux..需要，必须 n，1.需要（物）必要2.缺少，贫困",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "needle",
+   "meaning": "n.针.针状物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "negative",
+   "meaning": "a.1.否定的2.反面的，消极的3.负的 阴性的 n.1.底片2.负数 neglect.1.忽视，忽略2.疏忽，玩忽 negotiate9.1.商定，2.谈判 neighbo(u）rn.1.邻居2，邻近的人（或物），邻国 neighbo(u）rhood n.1.地段，居住区，街坊2.周边 地区",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "neitherconj./",
+   "meaning": "ad也不 a，两者不",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nephew",
+   "meaning": "n，至子.外现",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nerve",
+   "meaning": "n.1.神经2.勇气，胆量",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nervous",
+   "meaning": "a，1.紧张的，焦虑的2.神经性的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nest",
+   "meaning": "n.巢，窝",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "net",
+   "meaning": "n，网.网状系统 a.净的，纯的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "network",
+   "meaning": "n.1.网，网状物2.网络.网状系统 3.广播网.电视网",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "neutral",
+   "meaning": "a.1.中立的2.中性的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "never",
+   "meaning": "ad,1.从不，永不，2.决不，千万不",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nevertheless",
+   "meaning": "ad仍然，不过，尽管如此",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "new",
+   "meaning": "a.1.新的，2.生疏的，新接触的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "news",
+   "meaning": "n新闻，消息",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "newsletter",
+   "meaning": "n.通讯",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "newspaper",
+   "meaning": "n.报纸",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "next",
+   "meaning": "a1.紧接在后的，次于的2.贴近的，紧邻的 ad.1.接下去，然后，下次2.居后地，次于",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nice",
+   "meaning": "a.好的，可爱的，令人愉快的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "niece",
+   "meaning": "n.侄女.女",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "night",
+   "meaning": "n.夜，夜晚",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nine",
+   "meaning": "num.九.九个",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nineteen",
+   "meaning": "num.十九，十九个",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ninety",
+   "meaning": "num.九十.九十个",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ninth",
+   "meaning": "num.第九（个） 0 exc.[用于否定回答或陈述]不，不是，毫不 det.1.没有，无2.不许，禁止3.不是，并不 ad.[与not同义]不",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "noble",
+   "meaning": "a，1.高尚的，宏伟的2．贵族的，高贵的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nobody",
+   "meaning": "n，没有人，无人 n.小人物，无足轻重的人 nod.1.点（头）.点头示意，点头答应2.打腊睡 n1.点头，点实同意，2.睡睡，打胖",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "noise",
+   "meaning": "n1.声音，响声2.喧哗声，噪声",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "noisy",
+   "meaning": "a.噜杂的，喧闹的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nonsense",
+   "meaning": "n.胡说，废话",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "noon",
+   "meaning": "n.正午，中午",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "norconj./",
+   "meaning": "ad也不，也没有",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "normal",
+   "meaning": "a.1.正常的，平常的2，正规的，标准的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "normally",
+   "meaning": "ad.通常地，正常地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "north",
+   "meaning": "n.北(方）北 ad向北方",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "northern",
+   "meaning": "a北方的，北部的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nose",
+   "meaning": "n.1.鼻子，鼻状物2.突出部分",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "not",
+   "meaning": "ad不，没，不是",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "note",
+   "meaning": "n.1.短笔，便条2.记录，笔记3.注解，按语 4.票据，钞票 1.记录，记下2.注意，留意",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "notebook",
+   "meaning": "n.笔记本",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nothing",
+   "meaning": "n.没有东西，没有事情，没有一点儿 n无关紧要的人（或事物） notice1.注意到，察觉到 n.1.注意，察觉2.通知，布告",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "noun",
+   "meaning": "n.名词",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "novel",
+   "meaning": "n.（长篇）小说 a.新颖的，新奇的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "November",
+   "meaning": "n.十一月",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "now",
+   "meaning": "ad.1.现在，如今2.这时候3.现在，马上",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nowadays",
+   "meaning": "ad现今，现在",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nowhere",
+   "meaning": "ad任何地方都不",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nuclear",
+   "meaning": "a.1.核子的，核能的，核武器的2.核心的 中心的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "number",
+   "meaning": "n1.数目.数学,数额2.号码，编号，用于 数字前，略作No.或no.]",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "numerous",
+   "meaning": "a.众多的，许多的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nurse",
+   "meaning": "n.1.护士2.保姆.保育员",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nursery",
+   "meaning": "n.1.托儿所，保育室2.苗圃",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "nut",
+   "meaning": "n.1.干果，果仁，坚果2.螺母，螺帽",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "obey",
+   "meaning": "v.服从，听从",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "object",
+   "meaning": "n.1.物体，实物2.目的，目标3.对象 4宾语 v.（to）反对，不赞成",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "objection.",
+   "meaning": "n.反对，异议",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "objective",
+   "meaning": "n.目标，目的 客观的，基于事实的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "obligation",
+   "meaning": "n.义务，职责 oblige 1.迫使2.施恩惠于，帮...的忙3.使感激",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "observe",
+   "meaning": "v.1.注意到，察觉到2，观察，观测3.说， 评论4.遵守，奉行",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "obtain",
+   "meaning": "v.获得，得到",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "obvious.",
+   "meaning": "a.显然的，明显的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "occasion",
+   "meaning": "n.1.时刻.时候，场合，2.重大（或特殊）活 动，盛会、3.时机.机会",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "occasional",
+   "meaning": "a.偶尔的，间或发生的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "occupation",
+   "meaning": "n.1.工作.职业，2.占领占",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "occupy",
+   "meaning": "v.1.点，占用，占领2.使忙碌，使从事",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "occur",
+   "meaning": "v.1.发生2.存在，出现3.被想起，被想到",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ocean",
+   "meaning": "n.洋.海洋 0'clockad..·点钟",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "October",
+   "meaning": "n.十月",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "odd",
+   "meaning": "a1.奇特的，古怪的 2.单只的，不成对的 3.奇数的，单数的4.少量的，不重要的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "of",
+   "meaning": "prep.1.（属于）……...的2.由......制成（或组成）的 3.含有.的，装有.....的4.[表示具有某种性 质状况5，表示人或物的时空位置在，当 6.关于7.表示同位18.表示数量和种类] 9.「表示部分或全部]10.由于.关于11.表示 免除、剥夺112.表示动作的对象或主体」",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "off",
+   "meaning": "prep.l.从..离开2，离.....不远，在……·附近 3.避开 ad.1.（脱）掉（衣服）取）下（首饰）2.（离）开 3.切断，停止，中止4．光，完，尽5.（减）掉， （扣）掉，（消）除6.不工作，休息",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "offence",
+   "meaning": "n.冒犯，得罪，违反",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "offend",
+   "meaning": "v.1.冒犯，得罪，违反2.使厌恶，使不舒服",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "offer",
+   "meaning": "v.给予.提供，提出 n，提供（物），提议",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "office",
+   "meaning": "n,1.办公室，办事处，营业所2.处，所，局 3.公职，官职",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "officer",
+   "meaning": "n.1.军官，警官2.官员.高级职员",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "official",
+   "meaning": "n.官员，行政人员 a.管员的，官方的，正式的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "oflen",
+   "meaning": "ad.常常，经常 ohinl.哦：哎呀",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "oil",
+   "meaning": "n.1.油2.石油.燃料油 v.给......加润滑油，使涂满油 okay/0.K./0Ka./ad可以，不错，很好 int，行，好 n，批准，认可",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "old",
+   "meaning": "a.1.老的，年老的2.古老的，陈旧的3.......岁 的.......久的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "omit",
+   "meaning": "v.1.省略，删节2.遗漏，疏忽",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "on",
+   "meaning": "prep.1.在……上2.靠近，在……..旁3．关于， 论及4.在.的时候，在......后立即5.向， 朝，针对6.凭…靠·····根据，以……*.为基础 7.处于......情况中，在从事….....中.8.是…的成员 dd1.（放穿连接）上2.回前3.（继续）下去",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ince",
+   "meaning": "ad1.一次，一回2.曾经，一度 conj一且......（就......） n.一次.一回",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "OnP",
+   "meaning": "num. （数字）一，一个",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "oneself",
+   "meaning": "n.1.自己，自身2.亲自，本人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "online",
+   "meaning": "a.（网络）在线的，网上的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "only",
+   "meaning": "ad.只，仅仅，才 a，唯一的，仅有的 conj.可是，只不过",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "onto",
+   "meaning": "prep.到·.....上，向......之上",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "open",
+   "meaning": "v.1.开，打开，张开，展开2.开始，开门，开幕 开业，开办，开设 a.1.开着的2.开放的，公开的3.空旷的 开阔的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "opera",
+   "meaning": "n.歌剧 operalew.1.作业，工作，运转，运行2.操作.操纵，控 制使用（机器等）3.经营，管理4.（对······ 动手术",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "operation",
+   "meaning": "n..操作，运转2.经营，业务3.运算 4手术",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "operator",
+   "meaning": "n.1.操作员2.经营者，电话接线员",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "opinion",
+   "meaning": "n.意见，看法，主张",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "opponent",
+   "meaning": "n，敌手，对手，反对者",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "opportunity",
+   "meaning": "n.机会，时机",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "oppose",
+   "meaning": "v.反对，反抗",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "oppositeprep./",
+   "meaning": "ad在对面 a.1.对面的2.相反的，对立的 n.对立面，对立物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "optimal",
+   "meaning": "a.1.最佳的2.最理想的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "or",
+   "meaning": "conj.1.或，或者，还是2.即，或者说3.否则 要不然",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "oral",
+   "meaning": "a.1.口头的2.口的，用口的，口腔的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "orange",
+   "meaning": "n.橙，柑，橘",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "order",
+   "meaning": "n.1.命令，嘱时2，定购，订货3.次序、顺序 4.整齐.有条理5，治安有秩序 .1.命令，骗时2，定购点（菜饭等",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ordinary",
+   "meaning": "a.1.通常的，普通的2.平庙的，平淡的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "organization/organisation",
+   "meaning": "n.1.团体，机构2.组织",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "organize/organise",
+   "meaning": "v.组织",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "orient",
+   "meaning": "n，东方 a1，东方的2.珍贵的 .定方位",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "orientation",
+   "meaning": "n.1.东方2.方位",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "origin",
+   "meaning": "n，1.起源，来源，起因2.[常pl.]出身，血统",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "original",
+   "meaning": "a.1.起初的，原来的2.独创的，新颖的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "other",
+   "meaning": "a，1.别的，其他的，另外的2，另一的，其余的 pron。另一个人（或物） otherwiseconi，否则，不然 adl.否则.不然，2.除此之外，在其他方 面3.别样，以另外方式",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ought",
+   "meaning": "aux.c.应当，应该",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "our",
+   "meaning": "det.[we的所有格]我们的 OUTS pron。we的物主代词我们的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ourselves",
+   "meaning": "n.[反身代词]我们自己“myself”的复数",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "out",
+   "meaning": "ad.1.出.向外2.在外，不在（家或办公室） 3.出现，问世4.始尽，完",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "outcome",
+   "meaning": "n.结果",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "outlet",
+   "meaning": "n.1.出路，出口2.电源插座",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "outline",
+   "meaning": "n.1.外形，轮廓，略图，2.天纲，概要 V.1.描......外形2.概述",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "outlook",
+   "meaning": "n.1.观点，见解2，展望，前景",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "output",
+   "meaning": "n.1，产量2，输出，输出功率",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "outside",
+   "meaning": "n.外面，外部.外表 ad在外面，向外面 a，外面的.外部的 prep，在…的外面，向.....的外面",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "outstanding",
+   "meaning": "a.突出的，杰出的，显著的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "over",
+   "meaning": "prep.1.在…的上方，在…的上面 2.在·.....方面，关于3.高于，超过，在......之 4.遍布在…的上面5.在…期间 ad.1.在（这，那）一边2.倒下，翻转过来 3.遍及地，全部地4.再一次，重复地 5.过分地，太6.从头至尾，自始至终",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "overcoat",
+   "meaning": "n外套，大衣 overcome新.战胜，克脆",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "overload",
+   "meaning": "n.超载，过载 使超载",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "overlook",
+   "meaning": "v.1.俯瞰，跳望2．看漏，忽略3.宽容 oversea（s）ad.在（或向）海外，在（或向）国外 a.（在）海外的，（在）国外的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "overweight",
+   "meaning": "n.超重",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "owe",
+   "meaning": "v.1.欠2.应该把.....·归功于，应感激 a.自己的 v.有，拥有",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wner",
+   "meaning": "n，物主，所有人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ownership",
+   "meaning": "n.所有（权），所有制",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ox",
+   "meaning": "n.牛",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pace",
+   "meaning": "n.（一）步，步速",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Pacific",
+   "meaning": "a.「P-1太平洋的 n.[theP-]太平洋",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pack",
+   "meaning": "v.l.捆扎，把·....打包2.使挤在一起，包装 n.包，小盒",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "package",
+   "meaning": "n.包裹，包装",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "packet",
+   "meaning": "v.打包；打行李 n.包；捆：行李",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "page",
+   "meaning": "n.页，张",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pain",
+   "meaning": "n.1.疼痛2.痛苦，悲痛3.[pl.]辛苦，苦心",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "paint",
+   "meaning": "n.油漆，颜料 D.1.油漆2.绘画",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "painter",
+   "meaning": "n1.画家2.油漆匠",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "painting",
+   "meaning": "n.1.（一幅）画2.绘画，绘画艺术",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pair",
+   "meaning": "n.l.一双，一对，副2.一对夫妇，一对情侣 1.（使）成对，（使）配对",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "palace",
+   "meaning": "n.主营，宫",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pale",
+   "meaning": "a.1.苍白的，灰白的2.浅色的，淡的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "palm",
+   "meaning": "n.手掌，掌状物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pamphlet",
+   "meaning": "n.小册子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "panel",
+   "meaning": "n.l.专门小组2.面，板3.控制板，仪表盘",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "paper",
+   "meaning": "n.1.纸2．报纸3.文件4.文章，论文 5.书面作业，试卷 .给.....·贴墙纸",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "paragraph",
+   "meaning": "n.（文章的）段落，节",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "parallel",
+   "meaning": "n.1，可相比拟的事物，相似处2，平行线， 平行面",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "paramcter",
+   "meaning": "n.参数",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "parcel",
+   "meaning": "n.包裹",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pardon",
+   "meaning": "n，饶怨，原谅 饶想，原谅，熬免",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "parent",
+   "meaning": "n.父亲，母亲，家长",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "park",
+   "meaning": "n.公园 D.停放（车辆等）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "parliament",
+   "meaning": "n.议会，国会",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "part",
+   "meaning": "n.1.一部分，部分 2.（机器等的）部件，零件 3.角色.份儿，作用 4.（争论、交易等中的） 一方 v.（使）分开",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "participant",
+   "meaning": "n.参考者，参加者",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "participate",
+   "meaning": "v.参与，参加",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "particular",
+   "meaning": "a.1，特定的，某一的 2.特殊的，特别的 特有的3.（过分）讲究的，挑剔的 n.[常pl.]详情，细目",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "particularly",
+   "meaning": "ad,特别，尤其",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "partly",
+   "meaning": "ad在一定程度上，部分地，不完全地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "partner",
+   "meaning": "n.1.伙伴，同伙2.合伙人，股东3.搭档， 同伴、4.配件",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "party",
+   "meaning": "n.1.党，政党2.晚会，茶话会3.一方，当事人 passm.1.经过，超过，穿过2.传递，传送3.度过 4.通过（考试、检查等），批准 n.1.通行证2.通道，山口",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "passage",
+   "meaning": "n.1.通道，过道2.（文章、讲话等的）一段 一节3.经过，通过，消逝",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "passenger",
+   "meaning": "n.乘客.旅客 passion TL.1.激情，热情2.酷,",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "passive",
+   "meaning": "a.被动的，消极的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "passport",
+   "meaning": "n.护照",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "past",
+   "meaning": "n.过去，昔时，往事 a.以前的，过去的 prep.经过，超过，过",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "paste",
+   "meaning": "n.糊，糯糊 v.粘，贴",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "patv./",
+   "meaning": "n.轻拍，轻打",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "path",
+   "meaning": "n.道路：路程；小道",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "patience",
+   "meaning": "n.忍耐，耐心",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "patient",
+   "meaning": "a.忍耐的，有耐心的 n.病人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pattern",
+   "meaning": "n1.模式，样式2．花样，图案",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pause",
+   "meaning": "n./.暂停，中止 payc.1.付款，支付，交纳2.付出代价3.给子 （注意等），致以（问候等），进行（访问等） n.工资.薪金",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "payment",
+   "meaning": "n.1.支付，付款2.支付的款项",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "peace",
+   "meaning": "n.1.平静.安宁2.和平，和睦",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pear",
+   "meaning": "n.梨",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "peculiar",
+   "meaning": "a1.奇怪的，古怪的2．特殊的，独特的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pen",
+   "meaning": "n.钢笔，圆珠笔",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pencil",
+   "meaning": "n.铅笔",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "penny",
+   "meaning": "n.便士，分",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "people",
+   "meaning": "n.1.人，人们—2.[the～]人民，民众",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "per",
+   "meaning": "prep.每，每一",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "petceive",
+   "meaning": "v.1.察觉，感知2.认识到，意识到，理解",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "percent",
+   "meaning": "n.百分之………",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "perfect",
+   "meaning": "a1.完美的，完好的2.完全的，十足的 ：使完美，改善",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "perform",
+   "meaning": "v.1.做，履行2.演出，表演",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "performance",
+   "meaning": "n.1.演出，表演2.履行，执行3.工 作情况，表现",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "perhaps",
+   "meaning": "ad或许，大概，可能",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "period",
+   "meaning": "n1.（一段）时间，时期，时代2.学时，课时 3.句号",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "permanent",
+   "meaning": "a永久（性）的，固定（性）的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "permissible",
+   "meaning": "a可允许的，可原谅的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "permission",
+   "meaning": "n.允许，许可,准许",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "permit",
+   "meaning": "v.允许，许可，准许 n.许可证，执照",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "persist",
+   "meaning": "v.1.（in）坚持不，执意2.持续，存留",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "person",
+   "meaning": "n.人，身体",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "personal",
+   "meaning": "a1.个人的，私人的 2.亲自的3.针对 个人的，有关私人的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "personnel",
+   "meaning": "n.[总称]人员，员工",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "persuade",
+   "meaning": "v.1.说服，劝服2.使相信",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pet",
+   "meaning": "n.宠物，宠儿 a，很喜欢的，钟爱的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "petrol",
+   "meaning": "n.[英]汽油",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "phase",
+   "meaning": "n.1.阶段，时期2．面，方面",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "phenomenon",
+   "meaning": "n.现象，迹象",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "philosopher",
+   "meaning": "n.哲学家",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "philosophy",
+   "meaning": "n.1.哲学，人生哲学2．主旨",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "phone",
+   "meaning": "n.电话.电话机：耳机",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "photograph/photo",
+   "meaning": "n，照片，相片",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "phrase",
+   "meaning": "n.短语，词组，用语",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "physical",
+   "meaning": "a.1.身体的，肉体的2.物理（学）的 3.物质的，有形的4.自然的，按自然规律的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "physics",
+   "meaning": "n.物理，物理学",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "piano",
+   "meaning": "n.钢琴",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pick",
+   "meaning": "v.1.挑选，选择2.采据",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "picnic",
+   "meaning": "n，郊游野餐，户外用餐",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "picture",
+   "meaning": "n.1.画.图片，照片2．影片，电影 3.美 景，景色 v.描绘，想象",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pie",
+   "meaning": "n.馅饼",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "piece",
+   "meaning": "n.1.片.块，段，件2.断片，碎块 v.拼合，缝合",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pig",
+   "meaning": "n.猪",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pigeon",
+   "meaning": "n.鸽子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pile",
+   "meaning": "n一堆，一叠 .（把.....）堆积",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pill",
+   "meaning": "n.药丸",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pilot",
+   "meaning": "n.1.飞行员2.引航员，舱手 D1.驾驶（飞机等）2.为（船舶）引航",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pioneer",
+   "meaning": "n1.先驱者2.开拓者",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pipcn",
+   "meaning": "n1.管子，导管2.烟斗",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pity",
+   "meaning": "n1.同情，怜2．可惜，遗憾 v.同情，怜",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "place",
+   "meaning": "n.1.地方，地点，场所2．住所 3.职位，职务 4.地位.等级.名次 .1，放置，安排，2.发出（订单等",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "plain",
+   "meaning": "n.平原 a.1.朴素的，简单的 2.清晰的，明白的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "plan",
+   "meaning": "n.1.计划，打算2.平面图，示意图 D.计划，给....··制定计划",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "plane",
+   "meaning": "n.1.飞机2.平面",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "planet",
+   "meaning": "n行星",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "plant",
+   "meaning": "n.1.植物2.工厂 D.种，植，播种",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "plastic",
+   "meaning": "n.[常pl.]塑料，塑料制品 a.塑料（制）的，可塑的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "plate",
+   "meaning": "n.l.盆子，盘子2.平板，薄板 ）覆盖，电钱",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "platform",
+   "meaning": "n.1.台，平台，讲台2.站台，月台",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "play",
+   "meaning": "v.1.玩，参加（比赛）2.演奏3.扮演，演出 4.起.....作用 n.1.游戏.比赛2.剧本.戏剧",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "player",
+   "meaning": "n.1.（球类）运动员，玩游戏的人2.（戏剧 演员，演奏者",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "playground",
+   "meaning": "n.（学校的）操场，游乐场",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pleasant",
+   "meaning": "a.令人愉快的，讨人喜欢的 pleaseexc.1.请2.请千万，请务必3.太感谢了 .使高兴，使满意",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pleased",
+   "meaning": "a.高兴的，愉快的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pleasure",
+   "meaning": "n.1.愉快，满足2．乐事，乐趣",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "plentiful",
+   "meaning": "a.丰富的，多的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "plenty",
+   "meaning": "pron.众多，大量 n，富裕，充裕",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "plot",
+   "meaning": "n.1.（秘密)计划，密谋2，情节” 3.小块地皮 小块土地 D.1.密谋，计划 2.绘制，标绘",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "plus",
+   "meaning": "a加号的，正的 prep，加，加上",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "p.m./P.M.",
+   "meaning": "n，下午，午后",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pocket",
+   "meaning": "n衣袋，小袋 a.袖珍的，小型的 .把....装入袋内",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "poem",
+   "meaning": "n诗",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "poct",
+   "meaning": "n诗人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "point",
+   "meaning": "n.1.尖.尖端2.点，小数点3.条款，细目 4.分数，得分5，要点，论点，观点 .（at,to）指，指回，表明",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "poison",
+   "meaning": "n.毒物，毒药 ,下毒，毒害",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pole",
+   "meaning": "n.l.柱，杆2.地极，磁极，电极",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "police",
+   "meaning": "n.警察局，警察",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "policeman",
+   "meaning": "n.警察",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "policy",
+   "meaning": "n.1.政策，方针 2.保险单",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "polish",
+   "meaning": "v.l.磨光，擦亮2.使优美，润饰 ，擦光剂.上光蜡",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "polite",
+   "meaning": "a1.有礼貌的，客气的2.有教养的，文雅的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "political",
+   "meaning": "a.政治的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "politics",
+   "meaning": "n.1.政治，政治学2.政治事务，政治主张",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "poll",
+   "meaning": "n.1.民意测验2.投票3.（选票）计数",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pollute",
+   "meaning": "v.弄脏，污染",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pollution",
+   "meaning": "n.污染",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pond",
+   "meaning": "n池塘",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pool",
+   "meaning": "n.1.水池2.合资经营，联营 .合伙经营联营",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "poor",
+   "meaning": "a.1.贫困的，穷的2.可怜的3.贫乏的 4.贫痔的，低劣的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pop",
+   "meaning": "n.1.流行音乐2.的一声 突然出现，发生",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "popular",
+   "meaning": "a.1.流行的，通俗的，大众的2.广受欢迎 的，有名的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "population",
+   "meaning": "n.人口",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "porcelain",
+   "meaning": "n.瓷器",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "port",
+   "meaning": "n.港口",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "portable",
+   "meaning": "a.便于携带的，手提式的，轻便的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "portion",
+   "meaning": "n.一部分，一份",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pose",
+   "meaning": "n.姿势 D.摆姿势",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "position",
+   "meaning": "n.1.位置2．职位，职务3.姿势，姿态 4.见解，立场",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "positive",
+   "meaning": "a.1.确实的，有事实根据的2.确信的，有 把握的3.明确的，断然的4.肯定的，表示 赞成的5.正（极）的，阳性的 possess .占有，拥有",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "possibility",
+   "meaning": "n.可能性",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "possible",
+   "meaning": "a.1.可能的，做得到的2.合理的，可接受的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "possibly",
+   "meaning": "ad尽可能地，也许",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "post",
+   "meaning": "v.1.贴出2.宜布，公告3.投寄，邮寄 n.1.（支）柱，标杆2.邮政 3.职位，岗位",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "poslage",
+   "meaning": "n.邮资",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "posteard",
+   "meaning": "n.明信片",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "poster",
+   "meaning": "n.海报，标语",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "postman",
+   "meaning": "n.邮递员",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "postponc",
+   "meaning": "v.推迟，延期",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pot",
+   "meaning": "n.罐.壶",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "potato",
+   "meaning": "n.土豆，马铃薯",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "potential",
+   "meaning": "a.潜在的，可能的 n，潜力，潜能",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pound",
+   "meaning": "n.1.磅2.英 v.1.（连续）猛击，（猛烈）敲打/2.捣碎",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pour",
+   "meaning": "v.l.灌，倒，注2.倾泻，流出",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "poverty",
+   "meaning": "n.贫穷.贫困",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "power",
+   "meaning": "n.1.权力，政权2.力量，能力3.功率 4.动力，电力5.[数学]幕，乘方",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "powerful",
+   "meaning": "a.强大的，有力的，有权的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "practical",
+   "meaning": "a实际的，实用的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "practice",
+   "meaning": "n.1.练习，实习2.实践，实行3.业务 practise.1.练习，实习2.实践，实行3.开业，从事 praise2）,赞扬，歌颂，表扬，称赞 n.1.称赞，赞美2，赞美的话",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pray",
+   "meaning": "v.1.请求，息求2.祈裤，祈求",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "precaution",
+   "meaning": "n.预防，防备，警惕",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "preceding",
+   "meaning": "a.在先的，在前的，前面的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "precious",
+   "meaning": "a.珍贵的，贵重的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "precise",
+   "meaning": "a.精确的，准确的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "predetermine",
+   "meaning": "v，预先决定",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "predict",
+   "meaning": "v.预言，预测",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "prefer",
+   "meaning": "v.更喜欢，宁愿 preference p.（for,to） 1.更加喜爱，偏爱2.优先 （权）优待",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "prejudice",
+   "meaning": "n.偏见，成见",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "preliminary",
+   "meaning": "a，预备的.初步的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "prepare",
+   "meaning": "v.准备，预备",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "preposition",
+   "meaning": "n.介词",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "prescribe",
+   "meaning": "v.指示：处方",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "prescription",
+   "meaning": "n.1.指示2.处方",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "presence",
+   "meaning": "n.1.出席，在场2.（某物的）存在",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "present",
+   "meaning": "a.1.出席的，到场的2.现在的，目前的 n1.现在：目前2.礼物，赠品 以。1.婚（送），呈献、2.介绍，陈述3.提出 呈交",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "preserve",
+   "meaning": "v.1.保护，维持2.保存，保藏3.保鲜",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "president",
+   "meaning": "n.总统，校长，会长，主席",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "press",
+   "meaning": "v.l.压，按2．压榨，压道3.催促，逼追 n.1.报刊，出版社，通讯社2．压榨机，压力机 3.压，按",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pretend",
+   "meaning": "v.假装，装扮",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pretty",
+   "meaning": "a漂亮的.秀丽的 ad.相当地，频",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "prevail",
+   "meaning": "v.1.流行，盛行2.（over）获胜，占优势",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "prevent",
+   "meaning": "v.预防，防止",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "previous",
+   "meaning": "a.1.先，前，以前的2.（to）在……之前",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "price",
+   "meaning": "n.1.价格.价钱2.代价 D.标价，定价",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pride",
+   "meaning": "n.1.自豪，得意2.引以为自豪的人或物 3.自满，骄做做慢 v.使自豪，使自夸",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "primary",
+   "meaning": "a1.最初的，初级的 2.首要的，主要的，基本的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "prime",
+   "meaning": "a.1.首要的，主要的2.最好的，第一流的 n.1.青春，壮年2.全盛时期",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "primitive",
+   "meaning": "a.1.原始的，早期的2.简单的，粗糙的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "prince",
+   "meaning": "n.王子，亲王",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "princess",
+   "meaning": "n.公主，王妃",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "principal",
+   "meaning": "a.最重要的，主要的 n.1.负责人，校长2.资本，本金",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "principle",
+   "meaning": "n.原理，原则",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "print",
+   "meaning": "v.1.印刷,出版2.用印刷体写 n，1.印刷，印刷品2.印刷字体",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "prior",
+   "meaning": "a.1.（时间、顺序）在前的，在先的，2.比... 車要的/优先的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "priority",
+   "meaning": "n.1.优先2，在前",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "prison",
+   "meaning": "n.监狱",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "prisoncr",
+   "meaning": "n.因徒",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "private",
+   "meaning": "a，1.私人的，个人的2.秘密的，私下的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "prize",
+   "meaning": "n.奖赏，资金，奖品 D珍视，珍惜",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "probably",
+   "meaning": "ad大概，或许，很可能",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "problem",
+   "meaning": "n.1.问题，疑难问题2.思考题，讨论题",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "procedure",
+   "meaning": "n.程序，手续，步骤",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "proceed",
+   "meaning": "v.进行，继续下去 process y.1.过程，进程2，工序，制作法3，工艺 .加工.处理",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "procession",
+   "meaning": "n，队伍，行列",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "produce",
+   "meaning": "v.1.生产，制造，产生2．显示，出示 n.产品，农产品",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "product",
+   "meaning": "n.1.产品.产物2.乘积",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "production",
+   "meaning": "n.1.生产，产量2.产品，作品",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "profession",
+   "meaning": "n.职业",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "professional",
+   "meaning": "a.职业的，专业的 n.自由职业者，专业人员",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "professor",
+   "meaning": "n.教授",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "proficient",
+   "meaning": "a.1.精通的2.熟练的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "profit",
+   "meaning": "n.利润，收益，益处 1.有益于，有利于2.（by.from）得到.获益",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "profitable",
+   "meaning": "a，1.可赚钱的2.有好处的，有益的 program（me）n.1.节目，节目单2.计划，规划，大 纲3.程序 .编制程片",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "progressv./",
+   "meaning": "n前进，进步，进展",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "progressive",
+   "meaning": "a，1，进步的，先进的2.前进的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "prohibit",
+   "meaning": "v.禁止，不准",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "project",
+   "meaning": "n.1.方案，计划2.工程3.项目 1.投射，放映2.（使）伸出3.设计， 规划",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "promise",
+   "meaning": "v.1.允许，允诺，答应2.有可能，有希望 n.1.承诺，诺言2.希望，出息 promote 1.促进，发扬2.提升，提拔3.增进，助长",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "prompt",
+   "meaning": "v.促使，推动 a.敏捷的，及时的，迅速的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pronoun",
+   "meaning": "n.代（名）词",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pronounce",
+   "meaning": "v.1.发音2.宣布，宣判",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pronunciation",
+   "meaning": "n.发音.发音方法",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "proof",
+   "meaning": "n.1.证据，证明2.校样，样张",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "proper",
+   "meaning": "a1.适合的，恰当的 2.合平体统的，正当的 3.固有的，特有的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "property",
+   "meaning": "n.1.财产，资产，所有物2、性质，特性",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "proportion",
+   "meaning": "n.1.比例2.部分份儿3.均衡，相称",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "proposal",
+   "meaning": "n.提议，建议 proposec.1.提议，建议2.提名，推荐",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "prospect",
+   "meaning": "n.前景，展望，前途",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "prospectus",
+   "meaning": "n.1.（学校、公司等的）章程，简章2.说明书",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "prosperity",
+   "meaning": "n.兴旺。繁荣",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "prosperous",
+   "meaning": "a.繁荣的，昌盛的 protectc.保护，保卫",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "protestv./",
+   "meaning": "n抗议，反对",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "proud",
+   "meaning": "a1.骄做的，妄自尊大的 2.（of）自豪的，得 意的 prove 2.1.证明.证实 2.检验，鉴定 3.结果是，原 来是",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "provide",
+   "meaning": "v.（with，for）供给，提供",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "provided",
+   "meaning": "conj假如，若是",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "province",
+   "meaning": "n.1.省2.领域.范围",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "provision",
+   "meaning": "n.1.供应2.（for，against）准备，预备 3.条款，规定4.「pl.]给养，口粮",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "psychological",
+   "meaning": "a.心理的，心理学的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "public",
+   "meaning": "n.公众，民众 a.1.公共的，公用的，2.公众（事务）的 3.公开的，公然的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "publication",
+   "meaning": "n.1.出版物2.出版，发行3.公布，发表",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "publish",
+   "meaning": "v.1.出版，刊印2.公布，发表",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pull",
+   "meaning": "v.／n，拉，拖 n.拉力，牵引力",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "punctual",
+   "meaning": "a.准时的，正点的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "punish",
+   "meaning": "v.惩罚，处罚",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "puil",
+   "meaning": "n.1.学生，小学生2.瞳孔",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "purchase",
+   "meaning": "v.买，购买 n.购买的物品",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pure",
+   "meaning": "a.1.纯的，纯洁的 2.完全的，十足的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "purpose",
+   "meaning": "n.1.目的，意图2.用途，效果",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "purse",
+   "meaning": "n.钱包",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "pursue",
+   "meaning": "v.1.追赶，追踪2.追求，从事",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "push",
+   "meaning": "v.1.推2.催逼，通迫 n.1.推，推力，2.促进，推进",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "put",
+   "meaning": "v.1.放，摆2.记下，写下3.叙述4.使…… 处于（某种状态）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "puzzle",
+   "meaning": "v.（使）迷惑，（使）为难 n.1.难题，谜2．迷惑",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "qualified",
+   "meaning": "a.合格的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "qualify",
+   "meaning": "v.1.（使）具有资格，证明合格2．限制，限定",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "quality",
+   "meaning": "n.质量，品质，特性",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "quantity",
+   "meaning": "n.1.量，数量2.大量",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "quarantine",
+   "meaning": "n.检疫",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "quarrel",
+   "meaning": "v.争吵，争论 n.争吵，口角",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "quarter",
+   "meaning": "n.1.四分之一 2.季.季度3.一刻针 4.[p.]居住区",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "queen",
+   "meaning": "n，女王，王后",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "question",
+   "meaning": "n.1.问题，议题，2.发问.询问 .1.询问，审问2.怀疑，对…...表示疑问",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "quick",
+   "meaning": "a.1.快的，迅速的2．灵敏的，敏捷的 ad.快速地，迅速地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "quit",
+   "meaning": "a.安静的，平静的 n.安静，平静 .使安静，平定",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "quite",
+   "meaning": "ad.1.十分，完全2.相当，频3.的确，真正地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rabbit",
+   "meaning": "n.兔子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "race",
+   "meaning": "n.1.（速度上的）比赛2.人种，种族 .1.（使）全速行进2.参赛，与·.....比赛",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "radar",
+   "meaning": "n.雷达",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "radio",
+   "meaning": "n.1.无线电，广播收音机2.无线电报，无线 电话 .用无线电通讯",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "railway/railroad",
+   "meaning": "n.铁路",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rain",
+   "meaning": "n.雨 .下雨 raisey.1.举起，提高，提升2.增加3.饲养，养育 4.引起，意起5.提出，发起",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "random",
+   "meaning": "a，1.随使的2.无目的的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "range",
+   "meaning": "n.1.幅度，范围2.距离3.一系列 4.（山）脉 v.1.排列成行2.延伸，绵豆3.（在某范围 内）变动，变化",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rank",
+   "meaning": "n.1.军2.地位，社会阶层、3.排，横列 .1.分等级，把......分类2.列人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rapid",
+   "meaning": "a.快的，迅速的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rare",
+   "meaning": "a.1.稀有的，珍奇的2.稀薄的，稀疏的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rarely",
+   "meaning": "ad.很少，难得，非常地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rat",
+   "meaning": "n.鼠",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rate",
+   "meaning": "n.1.率，速度，比率2.等级3.价格，费 1.估价2.评级评价",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rather",
+   "meaning": "ad1.相当，有一点儿2.宁愿，宁可",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ratio",
+   "meaning": "n.比，比率",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "raw",
+   "meaning": "a.1.未煮过的，生的 、2.未加工过的3.生疏 无知的未经训练的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ray",
+   "meaning": "n光线，射线",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "reach",
+   "meaning": "v.1.抵达，达到2.伸手够到，触到 n，能达到的范围",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "react",
+   "meaning": "v.1.反应，起作用2.（against）反动，起反作用",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "read",
+   "meaning": "v.1.朗读，阅读2.看懂，理解3.指明，标明",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "readily",
+   "meaning": "ad容易地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ready",
+   "meaning": "a.1.准备好的现成的2.乐意的，情愿的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "real",
+   "meaning": "a.1.真的，真实的2.实际的，现实的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "realistic",
+   "meaning": "a.现实（主义）的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "reality",
+   "meaning": "n.1.现实.实际2.真实",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "realize/realise",
+   "meaning": "n.1.认识到，体会到2.实现",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "really",
+   "meaning": "ad真正地，确实地，实际上，事实上",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "reason",
+   "meaning": "n.1.理由，原因2.理性，理智 .1.推论，推理2.说服，评理",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "reasonable",
+   "meaning": "a.1.合理的，正当的2.通情达理的，讲 道理的3.公道的，公平的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "recall",
+   "meaning": "v.1.回忆。回想2．撤销，收回",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "receipt",
+   "meaning": "n.1.收据，收条2.收到，接到",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "receive",
+   "meaning": "v.1.收到，接到2.遭受.受到3.接待，接见",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "recent",
+   "meaning": "a.新近的，近来的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "recently",
+   "meaning": "ad最近，新近",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "reception",
+   "meaning": "n.1.（旅游的）接待处2.接待3.招待 会4.接收，接受，接收效果",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "receptionistn",
+   "meaning": "a招待员",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "recognition",
+   "meaning": "n.1.认出，识别2.承认",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "recognize/recognise",
+   "meaning": "v.1.认出，识别2.承认 recommend5.1.推荐，介绍，2.劝告，建议",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ecommendation",
+   "meaning": "n.1.推荐2.建议，劝告",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tecord",
+   "meaning": "n.1.记录，记载，2.最高纪录，最佳成绩 3.履历，经历，4.唱片 .1.记录.登记“2.录音",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "recorder",
+   "meaning": "n，1，记录员2.录音机",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "recover",
+   "meaning": "v.1.收回，挽回2.重新获得，重新找到 3.恢复，痘愈 edd红色的 n，红色.红颜料",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "reduce",
+   "meaning": "v.1.减少.缩小2.简化，还原",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "refer",
+   "meaning": "v.参考.查阅，查询",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "referencea",
+   "meaning": "n.1.提及，涉及 2.参考参考书 3.证明书（或人），推荐信（或人 refiney.精练，精制，提纯",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "reflect",
+   "meaning": "v.1.反射2.反映，表现3.反省，考虑",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "reflection",
+   "meaning": "n.1.映像，倒影2.反省，沉思",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "reformn./",
+   "meaning": "v，改革，改造，改良 refresh.（使）精神振作，（使）精力恢复",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tefreshment",
+   "meaning": "n.[pl.]点心，饮料",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "refrigerator/fridge",
+   "meaning": "n.冰箱，冷藏库，冷冻机",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "refundablc",
+   "meaning": "a.可归还的，可偿还的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "refuse",
+   "meaning": "v.拒绝，谢绝",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "regard",
+   "meaning": "v.1.(as）把...···看作.认为2.尊重 3.考虑，注重，留意 n.[pl.]敬意，致意，问候",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "regardless",
+   "meaning": "a.不留心的，不注意的 ad无论如何，不管怎样",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "region",
+   "meaning": "n.1.地区，区域2.范围",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "register",
+   "meaning": "n.登记，注册 1，登记，注册，2.把（邮件）挂号",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "regretv./",
+   "meaning": "n，遗，澳悔，抱歉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "regular",
+   "meaning": "a.1.有规律的，有规则的2．整齐的，匀称的 3.正规的，正式的，4，经常的，习惯性的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tegulate",
+   "meaning": "v.1.使有条理/秩序，整顿2.调整，调节",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "regulation",
+   "meaning": "n.l.规章，规则2.管理，控制3.调整，调节 reinforce机.增强 rejectD.1.拒绝，排斤，抵制，驳回2.舍弃3.退掉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "relate",
+   "meaning": "v.1.叙述，讲述2.（to）联系，关联",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "relation",
+   "meaning": "n.1.关系，联系2.亲属，亲戚",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "relative",
+   "meaning": "a1.相对的，比较的2.有关系的，相关的 n，亲属，亲戚",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "relax",
+   "meaning": "v.（使）松弛，放松",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "release",
+   "meaning": "v.1.释放，解放2.发表，发行",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "reliable",
+   "meaning": "a，可靠的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "relief",
+   "meaning": "n.1.（痛苦等的）减轻，解除 2.宽慰，安心 3.救济，救援",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "relieve",
+   "meaning": "v.1.减轻，解除，2.使解除（职务）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "religion",
+   "meaning": "n宗教，信仰",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "religious",
+   "meaning": "a.1.宗教的2.笃信宗教的，虞诚的 reluctantq.不情愿的，勉强的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rely",
+   "meaning": "v.（on）依靠，依赖",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "remai",
+   "meaning": "n 2.1.下，余留2.留待，尚须3.仍然是 依旧是 n.[常pl.]1.残余，余额2.遗迹",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "remark",
+   "meaning": "n.评语，议论，意见 0.1.（on）评论.谈论、2.注意到.察觉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "remarkable",
+   "meaning": "a.l.显著的，值得注意的2.异常的，非 凡的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "remedy",
+   "meaning": "n.l.补救方法，治疗措施2.药品 .1.纠正.补敦，2.治疗医治 rememberc.1.记住，记得2.（t0）代向……致意，代 向..问好 remind.（of）提醒，使想起",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "remote",
+   "meaning": "a，遥远的，解的，疏远的 removeV.1.排除.消除，去掉2.搬迁，移动，运走",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "renew",
+   "meaning": "v.1.更新，续（约）2.重新开始，重建",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rent",
+   "meaning": "v.租，租赁 n.租金",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "repair",
+   "meaning": "n.修理，修补 .1.修理，修补2.补救，纠正",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "repeat",
+   "meaning": "v.重复，重说，重做 n.重复",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "replace",
+   "meaning": "v.1.替换，取代2.把.....放回原处",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "reply",
+   "meaning": "v./n，回答，答复",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "report",
+   "meaning": "n.1.报告，汇报2.报道 1报告，汇报2.说，叙述3.报道 representw.1.描述，表示2.代表，代理3.象征，体现",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "representative",
+   "meaning": "n，代表，代理人 1.（of）典型的，有代表性的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "republic",
+   "meaning": "n.共和国",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "reputation",
+   "meaning": "n.名气，名声，名望",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "request./",
+   "meaning": "n，请求，要求 requirec.1.需要2.要求，命令",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rescueD./",
+   "meaning": "n.营救，援数",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "research",
+   "meaning": "n./v。研究、调查 resembleD.像.类拟",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "reserve",
+   "meaning": "v.1.保留，储备，2，预定，预约 n.储备（物），储藏量，储备金",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "reset",
+   "meaning": "v.重放，重调",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "residence",
+   "meaning": "n.住宅，住处",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "resident",
+   "meaning": "n，居民，定居者 a.居住的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "resist",
+   "meaning": "v.1.抵抗.反抗、2,忍住，抵制",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "resolution",
+   "meaning": "n.1.决心，决定2.坚定，刚毅3.解决",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "resort",
+   "meaning": "n.胜地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "resource",
+   "meaning": "n.1.[pl.]资源,财力2.应付办法.对策",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "respect",
+   "meaning": "v.尊敬.尊重 n.1.尊敬，尊重2.[pl.]敬意，问候",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "respective",
+   "meaning": "a.各自的，各个的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "respectively",
+   "meaning": "ad1.分别地2.各自地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tespond",
+   "meaning": "v.1.回答，答复2.（to）响应，反应",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "response",
+   "meaning": "n.1.回答，答复2.反应，响应",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "responsibility",
+   "meaning": "n，1.责任，责任心2.职责，义务",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "responsible",
+   "meaning": "a,1.（for，to）需负责任的，承担责任的 2.有责任感的，负责可靠的3.责任重大 的，重要的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rest",
+   "meaning": "n，1.休息，睡眠”2.停止，静止/3.（the~）其 余的人或物 .1.休息，睡2.放靠，拥3.（on）依靠，依赖",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "restaurant",
+   "meaning": "n餐馆，饭店",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "restrain",
+   "meaning": "v.（from）1.抑制，遏制2.阻止，控制",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "restrict",
+   "meaning": "v.限制：约束",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "result",
+   "meaning": "n，结果，成果，成绩 .1.（in）导致.结果是 2.（from）起因于 因......而造成 resume 2.（中断后）重新开始，恢复 n.简历",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "retain",
+   "meaning": "v.保持，保留 retire V.1.退休2.退却，撤退 3.就瘦",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "retreat",
+   "meaning": "v.撤退，退却",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "return",
+   "meaning": "v.l.返回，回来2.归还，送还3.回报 n.1.返回，归来2.还，归还",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "teveal",
+   "meaning": "v.1.展现，显示，揭示，2．揭露，泄露.透露",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "reverse",
+   "meaning": "v.颠倒，倒转 n.1.相反.反转.颠倒，2.背面.后面 a.相反的，倒转的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "review",
+   "meaning": "n.1.评论2.回顾3.复习 y,1.回顾2.复习",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "revise",
+   "meaning": "v.1.修订，订正，校正2.复习",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "revolution",
+   "meaning": "n.革命",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "revolutionary",
+   "meaning": "a.1.革命的2.大变革的 ，革命者 reward,报酬.赏金，奖赏 .1.酬劳.奖赏2.报答",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rice",
+   "meaning": "n，稻，稻米，大米",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rich",
+   "meaning": "a.l.富的，有钱的2.富饶的，肥沃的3.充足 的，丰富的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rid",
+   "meaning": "v.（of）使摆脱，使去掉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rideV./",
+   "meaning": "n骑，乘",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ridiculous",
+   "meaning": "a.可笑的，荒馋的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "right",
+   "meaning": "a1，正确的，对的2.合适的，恰当的3.右 边的，右方的4.正常的，健康的 ad1.对，不错2.直接地，径直地3.正好，完全 n.1.权利.法权2.右面",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ring",
+   "meaning": "n.1.戒指2.圆圈，环3.铃声 2.1.按（铃）.敲（钟）2.打电话 riseD.1.升起，上升，2.起立，起床3.上涨，增高 n.1.上涨，增高2.起源，发生 risk冒.....的危险 n.冒险，风险",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rival",
+   "meaning": "n.竞争对手，敌手 a竞争的 1.与......竞争",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "river",
+   "meaning": "n.河流",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "road",
+   "meaning": "n.路，道路，途径 roast.烤，灸，烘",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rob",
+   "meaning": "v.1.抢劫，盗取2.非法剥夺",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "robot",
+   "meaning": "n.机器人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rock",
+   "meaning": "n.岩石，石块 .（使）摇摆，（使）摇晃",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rocket",
+   "meaning": "n.火箭",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "role",
+   "meaning": "n.1.角色2.作用，任务",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "roll",
+   "meaning": "v.1.滚动，滚落，翻落2.（使）摇摆，（使）摇晃 3.，轧4.卷，绕 n.1.一卷，卷状物2.面包卷3.名单，名册",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Roman",
+   "meaning": "a.罗马的 n.罗马人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "roof",
+   "meaning": "n.屋顶 ro0mn.1.房间，室2.空间，地方3.余地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "root",
+   "meaning": "n.1.根（部）2.根本，根源，根由 v.（使）生根，（使）扎根",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rope",
+   "meaning": "n.绳，索",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rose",
+   "meaning": "n.玫瑰，薇",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rough",
+   "meaning": "a.1.粗糙的2.粗略的，大致的3.粗野的 粗暴的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "round",
+   "meaning": "a.圆的，球形的 prep.1.围绕2.在…各处，在…··附近 ad.1.围绕地，旋转地2.在周围 n1.一轮，一局2.巡行。巡视",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "route",
+   "meaning": "n路.路线",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "routine",
+   "meaning": "a例行的，日常的，常规的 n.例行公事，惯例，惯带的程序",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "royal",
+   "meaning": "a.王室的，皇家的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rubber",
+   "meaning": "n.1.橡皮2.橡胶（制品） a橡胶的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rubbish",
+   "meaning": "n.1.垃圾.废物2.废话",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rude",
+   "meaning": "a，1.租鲁的，不礼貌的，2.粗糙的，粗随的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ruin",
+   "meaning": "v.（被）毁灭，被）毁坏 n1.毁灭，灭亡，没落2.「pl.l废坡，遗迹",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rule",
+   "meaning": "v.统治，控制，支配 n.1.规章，条例2.习惯.惯例3.统治，管辖",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ruler",
+   "meaning": "n.1.统治者.支配者2.（直）尺",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "run",
+   "meaning": "n2.1.（使）跑.（使）奔跑.逃跑2.行驶，驾驭 3.运转.开动4.蔓延，伸展5.经营.管理 6.流，消 n.运行，运转",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rural",
+   "meaning": "a.农村的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rush",
+   "meaning": "v.（使）冲，（使）突进 n.冲，急速行进",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Russia",
+   "meaning": "n，俄国，俄罗斯",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Russian",
+   "meaning": "a.1.俄罗斯的，俄国的2.俄罗斯人的，俄 国人的3.俄语的 n.1.俄罗斯人，俄国人2，俄语",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sad",
+   "meaning": "a，悲哀的，伤心的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "safe",
+   "meaning": "a.1.安全的，平安的2.牢靠的，可靠的 n.保险箱",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "safety",
+   "meaning": "n.1.安全，保险 2.安全设备.保险装置",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sail",
+   "meaning": "n.1.帆2.航行 航行 sailor,J,水毛.海员",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sake",
+   "meaning": "n.目的，缘故，理由",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "salary",
+   "meaning": "n.薪金，薪水",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sale",
+   "meaning": "n.1.出售卖2.贱卖，廉价出售 3.[pl.]销售额",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "salesman",
+   "meaning": "n.售货员，推销员",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "salt",
+   "meaning": "n.盐（类 2.在.....中放盐，用盐腌制",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "salutation",
+   "meaning": "n.称呼语 same q.同一的，相同的，同样的 pron。同样的人（或事物）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sample",
+   "meaning": "n.样品，试样，实例，标本 D.抽样（试验或调查）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sand",
+   "meaning": "n.1.沙2.p.沙",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sandwich",
+   "meaning": "n.三明治，夹心面包 .夹入，挤人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "satellite",
+   "meaning": "n.卫星，人造卫星",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "satisfaction",
+   "meaning": "n.1.满足，满意，2，乐事,快事",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "satisfactory",
+   "meaning": "a，令人满意的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "satisfy",
+   "meaning": "v.使满足，使满意",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Saturday",
+   "meaning": "n.星期六 save %.1.救，挽救2.储蓄，保存，保留3.节省，节 约，省去",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "saving",
+   "meaning": "n.1.节省，节约2.[pl.]储蓄金，存款 8 v.1.说，说明，表达，2.假定，假设，比如说 n。要说的话，所说的话，意见",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "scale",
+   "meaning": "n.1.刻度，标度2.「pl.]天平.磅秤.3.比例 （尺）4.规模范围",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "scarce",
+   "meaning": "a.1.缺乏的，不足的2.稀少的，罕见的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "scarcely",
+   "meaning": "ad几乎不，简直没有，勉强",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "scare",
+   "meaning": "n.惊恐，恐慌 V.惊吓，受惊，使恐惧 scatler制.1,散开.驱散2.撒撒摇",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "scene",
+   "meaning": "n,1.景色.景象2.背景，布景，舞台3. 场（戏），场面 scenerynl.风景，景色2.舞台布景",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "scenic",
+   "meaning": "a，景色好的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "schedule",
+   "meaning": "n.时间表，日程安排表 .安排，排定",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "scheme",
+   "meaning": "n.1.计划，方案2.阴谋3.系统，组合",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "scholar",
+   "meaning": "n.学者",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "scholarship",
+   "meaning": "n.1.奖学金2.学问，学识",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "school",
+   "meaning": "n.1.学校，（大学里的）学院2.学派，流派 ciencer.1.科学2.学科 scientific，a.科学（上）的，科学性的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "scientist",
+   "meaning": "n科学家",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "score",
+   "meaning": "n.1.得分，分数2.二十个 v.得（分），记（分），给......打分",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "scream",
+   "meaning": "v.尖声叫，高声叫 n.尖叫声，惊叫声",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "screen",
+   "meaning": "n.1.屏幕2．帘，屏风 .掩蔽，遮蔽",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "screw",
+   "meaning": "n.螺旋，螺丝（钉） .拧，拧紧",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sea",
+   "meaning": "n海，海洋",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "seal",
+   "meaning": "n.1.封印2.图章 密封",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "search.u./",
+   "meaning": "n，搜索，寻我，操查",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "season",
+   "meaning": "n.1.季（节）时节2.旺季",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "seat",
+   "meaning": "n.1.座，座位，底座2.所在地，场所 0.使坐下，领….....就座",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "second",
+   "meaning": "num.第二 a.二等的，次要的 .秒，瞬间",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "secondary",
+   "meaning": "a.1.次要的，从属的，辅助的 2.中级的 第二（位）的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sectet",
+   "meaning": "a秘密的.机密的 n.秘密",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "secretary",
+   "meaning": "n.1.秘书2.书记3.部长，大臣",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "section",
+   "meaning": "n.1.章节2，部分3.部门，科4.截面 剖面",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "secure",
+   "meaning": "a，安全的.牢固的，可靠的 v。使安全，保卫",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "security",
+   "meaning": "n.安全 see .1.看见2.理解，领会3.获悉，知道4.会 见，访问",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "seed",
+   "meaning": "n.种（子），籽 seek寻找，探索，追求 seem好像，似乎",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "seize",
+   "meaning": "v.1.抓住，捉住，2．夺取，攻占",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "seldom",
+   "meaning": "ad很少，不常 select选择.挑选 a.精选的，挑选出来的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "selection",
+   "meaning": "n.1.选择，挑选2.被选中者，人选者 3.可供选择的事物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "selective",
+   "meaning": "a.选择的，有选择能力的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "self",
+   "meaning": "n.自己，自我，自身",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "selfish",
+   "meaning": "a.自私的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sell",
+   "meaning": "v.卖出售经销",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "semester",
+   "meaning": "n.学期",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "seminar",
+   "meaning": "n学术讨论会",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "senale",
+   "meaning": "n.参议院，上院",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "send",
+   "meaning": "v.1.送，寄2.派遣，打发",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "senior",
+   "meaning": "a.1.较年长的，年高的 2.资格较老的，地位 较高的.高年级的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sense",
+   "meaning": "n，1.感官，官能2.感觉 3.观念，意识，辨别 力4.意义，意思 .感觉到，意识到",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sensible",
+   "meaning": "a.明智的，合情合理的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sensitive",
+   "meaning": "a.1.（to）敏感的，神经过敏的 2.灵敏的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sentence",
+   "meaning": "n.1.句子.句2.判决，宜判 .宜判，判决",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "separate",
+   "meaning": "a.分离的，分开的 。分离，分开",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "September",
+   "meaning": "n.九月",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sequence",
+   "meaning": "n.1.连续，接续，一连串2.次序，顺序",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "series",
+   "meaning": "n.1.一系列.连续、2.系列（从书产品",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "serious",
+   "meaning": "a.1.严肃的，庄重的2.重大的，严重的，危 急的3.认真的，当真的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "servant",
+   "meaning": "n.仆人 serve1.服务，尽责2.招待，侍候，端上（食物等",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "service",
+   "meaning": "n.1，服务，效劳，帮助，用处，2.公共设施 （公共设施的）运转3.维修，保养4.政府 部门：服务性事业 D.维修，保养",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "set",
+   "meaning": "n.1.一套，副，一组2.电气（或电子）器械，装置 .1.放.要置2.树立，创造3.使开始，使若手 4.调整，校正5.（日月等）落下沉 a.事先确定的，固定不变的，规定的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "settle",
+   "meaning": "v.1.安放安顿2.定居3.解决，调停 4.安排，料理",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "settlement",
+   "meaning": "n.1.解决，协议2.居留地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "seventeen",
+   "meaning": "num.十七.十七个",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "seventy",
+   "meaning": "num.七十七十个",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "several",
+   "meaning": "a.几个，若干，数个",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "severe",
+   "meaning": "a.1.严厉的，严格的2.严峻的，艰难的 SeW.缝（纫）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sex",
+   "meaning": "n性别",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shade",
+   "meaning": "n.1.荫，阴暗2.遮光物，罩 V.遮藏，遮光",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shadow",
+   "meaning": "n.1.阴影，阴.影子2.暗处",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shaken./",
+   "meaning": "v.1.摇动，摇、2.颜抖，震动",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shallaux.",
+   "meaning": "v.1．将（要），会2.必须，应该",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shallow",
+   "meaning": "a.1.浅的2.浅薄的 n.[常pl.]浅滩，浅水处",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shame",
+   "meaning": "n.1，着耻.着魂，2.耻屏，丢脸，3，带来耻果 的人（或事物），倒毒的事",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shape",
+   "meaning": "n.1.形状.外形2.情况，状态 .形成，成形，塑造",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "share",
+   "meaning": "v.1.分配，均分2.分享，分担，共有 ：1.一份.份额2.股份",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shareholder",
+   "meaning": "n.股东",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sharp",
+   "meaning": "a.1.锋利的，锐利的2.轮廊分明的，清楚的 3.刺耳的，尖声的 ad指时刻正准",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shave",
+   "meaning": "v.莉，刮，创 n，刮脸，修面",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "she",
+   "meaning": "n.她",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sheep",
+   "meaning": "n.（绵）羊",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sheet",
+   "meaning": "n.1.被单2.一张，一片，薄片，薄板",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shelf",
+   "meaning": "n.架子，捆板",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shell",
+   "meaning": "n.1.壳，外壳2.炮弹",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shelter",
+   "meaning": "n.1.掩藏处，躲避处2.掩蔽，保护 掩，躲避，底护 shift.l.替换.改变2.移动，转移 n.1.替换，转变2.班，轮班",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shine",
+   "meaning": "v.闪光，发光 n光泽，光亮",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ship",
+   "meaning": "n.（大）船，舰 。用船运，装运，运送",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shipment",
+   "meaning": "n.装船，装运",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shirt",
+   "meaning": "n.衬衫",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shock",
+   "meaning": "n.1.震动，冲击2.电击，触电3.震惊，令 人震惊的事 .1.（使）震动2.（使）震惊",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shoe",
+   "meaning": "n.鞋 shoot 1.发射，射中，射击2.射（门），投（篮 3.飞快地移动，迅速上升4.发芽 n.1.射击，发射2.嫩枝，苗",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shop",
+   "meaning": "n.1.商店，店铺2：工厂，车间 .去商店，购物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shore",
+   "meaning": "n.（河湖、海洋等）滨、岸",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shorl",
+   "meaning": "a.1.短的，矮的2.短暂的，短促的，简短的 3.（of）缺乏，不足 n.[pl.]短裤",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shortage",
+   "meaning": "n.不足，缺少",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shortcoming",
+   "meaning": "n.短处，缺点",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shortly",
+   "meaning": "ad1.立刻.不久2.简短地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shot",
+   "meaning": "n.1.开枪，射击2.射门，投篮3.弹丸，炮弹， 子弹",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shouldaux.",
+   "meaning": "n.1.[shall的过去式]2.[义务，责任]应 当，应该3.[假设]万一，竟然4.[推测]可能",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shoulder",
+   "meaning": "n.肩（部） .肩负，承担",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shoutv./",
+   "meaning": "n呼喊，喊叫 show2.1.显出，显示 2.出示，展出3.表明，证明 4.指示.引领 n.1.展览（会）2.演出",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shower",
+   "meaning": "n.1.阵雨，暴雨2.淋浴，淋浴器3.一阵， 一大批",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shut",
+   "meaning": "v.关（闭），合上",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "shy",
+   "meaning": "a.l.怕羞的，脂膜的2.胆祛的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sick",
+   "meaning": "a1.有病的,患病的2.恶心的，想吐的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "side",
+   "meaning": "n1.边，侧面，旁边2.坡岸3.一面，一边，一方 .（with）支持，站在….的一边",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sight",
+   "meaning": "n.1.视力,视觉2.看见，督见3.视域，眼界 4.情景，奇观",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sightseeing",
+   "meaning": "n.观光，游览",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sign",
+   "meaning": "n1.标记，符号，（招）牌2.踪迹，征兆，迹象 .签（名），署（名）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "signal",
+   "meaning": "n.信号，暗号 .发信号，用信号联系",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "signature",
+   "meaning": "n.签名，署名，签字",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "significance",
+   "meaning": "n.1.意思，含义2.重要性，重大",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "significant",
+   "meaning": "a.1.相当数量的，不可忽略的2.重要 的，意义重大的，3.意味深长的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "silence",
+   "meaning": "n.1.寂静2.沉默，绒默 .使沉默，使安静",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "silent",
+   "meaning": "a.寂静的，沉默的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "silk",
+   "meaning": "n.丝，绸",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "silly",
+   "meaning": "a.傻的，愚套的，糊涂的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "silvr",
+   "meaning": "n银，银器，银币",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "similar",
+   "meaning": "a.相似的，类似的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "simple",
+   "meaning": "a1.简单的，简明的2.朴素的3.单纯的， 纯朴的，4.识钝的头脑简单的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "simply",
+   "meaning": "ad1.简单地，简明地2.完全，简直3.仅 仅，只不过4.朴素地，简朴地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "simultaneous",
+   "meaning": "a.同时的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sincec",
+   "meaning": "prep.自……以来，从……以后 conj.1.自......以来2.因为，既然 ad.后来，从那以后",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sincere",
+   "meaning": "a.诚实的，真诚的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sincerely",
+   "meaning": "ad.由裹地.真心地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sing",
+   "meaning": "v.（演）唱",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "single",
+   "meaning": "a.1.单人的，单独的 2.单一的，单个的 3.未婚的，独身的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "singular",
+   "meaning": "a.1.单数的2.非凡的，突出的3.独一 的，唯一的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sink",
+   "meaning": "v.（使)下沉，下落 n.水槽，水池",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sir",
+   "meaning": "n.1.先生，长官2.[S-用于姓名前]......爵士",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sister",
+   "meaning": "n.姐妹 sitw（使）坐.（便）就座",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "site",
+   "meaning": "n场所，地点",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "situation",
+   "meaning": "n.1，形势，局面 2.处境，状况3.位置 地点",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "six",
+   "meaning": "num.六.六个（人或物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sixteen",
+   "meaning": "num.十六，十六个",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sixty",
+   "meaning": "num.六十，六十个",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "size",
+   "meaning": "n.（尺寸等的）大小，数量等的）多少，尺码 skate_n.冰鞋 灌冰，滑冰",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sketch",
+   "meaning": "n.l.素描，速写2.略图，草图3.概述，纲要 D。素描，速写.画草图",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "skill",
+   "meaning": "n.1.技能.技巧，技艺2.熟练，能力",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "skilled",
+   "meaning": "a.熟练的，有本领的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "skillful",
+   "meaning": "a有技术的，姻熟的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "skin",
+   "meaning": "n.1.皮（肤）2.兽皮，毛皮 3.外皮，外壳 v.剥去......的皮",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "skirt",
+   "meaning": "n.1.裙子2.（常作～s）边缘，外围",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sky",
+   "meaning": "n天（空），天气",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "slave",
+   "meaning": "n.奴隶，苦工",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sleep",
+   "meaning": "n./u.睡，睡觉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sleeve",
+   "meaning": "n袖子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lice",
+   "meaning": "n.1.薄片.切片2.一份，部分 v.把......切成片",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "slide",
+   "meaning": "v.（使）滑动，（使）滑行 .1.滑道2.滑行，滑动3.幻灯片",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "slight",
+   "meaning": "a.1.轻微的，微小的2.纤细的，瘦弱的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "slope",
+   "meaning": "n.1.斜坡，斜面2.倾斜，斜度 .（使）倾斜",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "slow",
+   "meaning": "a.1.慢的2.迟钝的，不活跃的 （使）放慢，（使）减速",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "small",
+   "meaning": "a.1.小的2.少的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "smart",
+   "meaning": "a.1.漂亮的，时毫的2.聪明的，精明的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "smell",
+   "meaning": "n.l.气味，臭味2.嘎觉 D.1.，闻，闻到2.有（或散发）气味，有（或 散出）......的气味",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "smilen./",
+   "meaning": "v微笑",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "smoke",
+   "meaning": "n.1.烟，烟雾2.吸烟，抽烟 .1.抽（烟）2.冒烟",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "smooth",
+   "meaning": "a.1.光滑的，平滑的，平整的2.平稳的，平 静的，顺利的3.流畅的，和谐悦目的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "smuggle",
+   "meaning": "v.走私",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "snack",
+   "meaning": "n.1.小吃2.快餐",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "snake",
+   "meaning": "n.蛇",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "snow",
+   "meaning": "n雪 .下雪 0 conj.1.因而，所以 2.那么，这样看来 ad.l.那么，多么2.同样，也一样3.像这样 像那样",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "soap",
+   "meaning": "n肥皂",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "social",
+   "meaning": "a.1.社会的2.交际的，社交的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "society",
+   "meaning": "n.1.社会2.社团。协会、3.社交界",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sock",
+   "meaning": "n.短袜",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "soda",
+   "meaning": "n.1.苏打2.汽水",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "soft",
+   "meaning": "a.1.柔软的，松柔的2.轻柔的，和缓的3.细 嫩的，光滑的4.不含酒精的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "software",
+   "meaning": "n.软件",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "soil",
+   "meaning": "n.泥王，土堰 2.弄脏，（使）变脏",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sole",
+   "meaning": "a，单独的，唯一的，仅有的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "solid",
+   "meaning": "a1.固体的2.实心的 3.结实的，可靠的 n.固体",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "solution",
+   "meaning": "n.1.解答，解决（办法）2.溶解，溶液",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "solve",
+   "meaning": "v.解决，解答 somedel.1.一些，若干，有些2.某个，某一 pron。1.一些，若干2.有些人，有些东西 d.1.大约2.稍微，有点儿",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "somebody",
+   "meaning": "n.某人，有人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "somehow",
+   "meaning": "ad.1.以某种方式，用某种方法，2.不知怎 么地 someone pron。有人，某人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "something",
+   "meaning": "n.某事，某物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sometime",
+   "meaning": "ad将来某一时候",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sometimes",
+   "meaning": "ad.有时，间或",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "somewhat",
+   "meaning": "ad.稍微，有点",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "somewhere",
+   "meaning": "ad,在某处，到某处",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "son",
+   "meaning": "n儿子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "song",
+   "meaning": "n.1.歌，歌曲2．歌唱，（虫、鸟等的）鸣声",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "soon",
+   "meaning": "ad.不久，很快",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sophisticated",
+   "meaning": "a.1.老于世故的，老练的2.精密的， 尖端的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sorrow",
+   "meaning": "n.悲哀，悲痛",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sorry",
+   "meaning": "a,1.难过的，不安的，遗的2.对不起的，抱 歉的3.可怜的，可悲的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ort",
+   "meaning": "n种类.类别，品种 .把......分类，整理",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sul",
+   "meaning": "n1.灵魂心灵2.人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sound",
+   "meaning": "n.声音，响声 D.1.发音，响2.听起来，似乎 a.1.健康的，完好的2.正确的，合理的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "soup",
+   "meaning": "n汤",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "source",
+   "meaning": "n.1.源，根源，源头2.来源，出处",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "south",
+   "meaning": "n.南.南方，南部 ad向南方",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "southemn",
+   "meaning": "a南方的，南部的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "souvenir",
+   "meaning": "n纪念品",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "space",
+   "meaning": "n.1.间隔，距离2.场地，空地，余地 3.空间，太空 .留间隔，隔开",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "spacecraft",
+   "meaning": "n.航天器，宇宙飞船",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "spade",
+   "meaning": "n，钦，铲",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "span",
+   "meaning": "n.1.一段时间2.跨距，跨度",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Spanish",
+   "meaning": "a1.西班牙（人）的2.西班牙语的 n西班牙语",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "spate",
+   "meaning": "a.1.多余的，剩下的2.备用的 0.1.节约，齐惜，省掉2.让给，抽出",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "speak",
+   "meaning": "v.1.说话.交谈2.说，讲3.演说，发言",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "special",
+   "meaning": "a特殊的，专门的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "spccialist",
+   "meaning": "n.专家",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "specialize",
+   "meaning": "v.1.专攻，专门从事2．专门化，专营",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "specific",
+   "meaning": "a1，明确的，具体的2．特定的，特有的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "specification",
+   "meaning": "n.1.详细说明2.[常pl.]规格，规范",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "specimen",
+   "meaning": "n.样本，样品",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "spectator",
+   "meaning": "n.观众",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "specch",
+   "meaning": "n1.演说.讲话2.说话，言语",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "speed",
+   "meaning": "n速度，迅速，快 。1.迅速前进.快走 2.加速",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "spell",
+   "meaning": "v.拼写",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "spend",
+   "meaning": "v.1.花费，消耗2.度过，消磨",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sphere",
+   "meaning": "n.1.球（体）2.范围，领域",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "spill",
+   "meaning": "v.（使）溢出，（使）洒落",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "spirit",
+   "meaning": "n.1.精神，心灵2.勇气，志气3.[pl.]情 绪，心情4.[pl]酒精，烈酒",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "splendid",
+   "meaning": "a.1.灿烂的，壮丽的，辉煌的 2.极好的 splitw.1.切开，劈开，撕裂2.分裂，分离",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "spoil",
+   "meaning": "v.1.损坏，破坏2.宠坏，激爱",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sponsor",
+   "meaning": "v.1.发起，主办2.倡议，赞助 n发起者，主办者",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "spoon",
+   "meaning": "n.匙，调类",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sport",
+   "meaning": "n.1.运动2.[pl.]运动会 spot n。1.斑点，污渍2.地点，场所 D。看见，发现",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "spread",
+   "meaning": "n./v.1.张开，伸展，扩展2.散布，传播 蔓延",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "spring.",
+   "meaning": "n1.春，春天2.跳，跃3.泉，源泉4.弹 簧，发条 .跳，跳跃",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "square",
+   "meaning": "n.1.正方形，方块2.广场 a.1.正方形的，方的2.平方的 .求平方，求...的面积",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stable",
+   "meaning": "a.稳定的，稳固的，固定的 h.概，牛（或羊）机",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "slaff",
+   "meaning": "n.全体职员，全体人员 为……配备人员",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stage",
+   "meaning": "n.1.舞台，戏剧2.阶段，时期",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stain",
+   "meaning": "n.污点，污迹 .染污，给......着色",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stair",
+   "meaning": "n.常p.楼梯，楼阶",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "slamp",
+   "meaning": "n.1.邮票，印花2.印，图章 3.踩脚，踩踏 v.1.踩脚，踩踏2.盖章，盖印",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stand",
+   "meaning": "v.1.站，起立2.坐落，被放置3.竖立 4.容忍，经受，抵得 n，台，座",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "standard",
+   "meaning": "n.标准，规格，水平 a.标准的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "star",
+   "meaning": "n.1.（恒）星，天体2，明星，名角",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "slare",
+   "meaning": "v.凝视.注视",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "start",
+   "meaning": "v.1.开始，着手2.动身，出发 3.吃惊，惊起 n.1.开端，起点，2.惊起，惊跳",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "starve",
+   "meaning": "v.（使）挨饿.（使）饿死",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "state",
+   "meaning": "n.1.状态，情况2.国家3.州 v，陈述，说明",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "statement",
+   "meaning": "n1.说明，声明2.报单",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "slation",
+   "meaning": "n.（车）站.所，后",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "statistics",
+   "meaning": "n.统计（学）：统计数字 slatuer.塑像，雕像",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "status",
+   "meaning": "n.地位，身份 stay.1.留下，逗留，暂住2.保持，继续是 n，逗留，停留，暂停",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "steady",
+   "meaning": "a.1.稳的，稳定的，不变的2．坚定的，镇 定的 .（使)稳定，（使）固定",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "steal",
+   "meaning": "v.偷盗，窃取",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "steam",
+   "meaning": "n.蒸汽，水汽 .1.蒸发.发出蒸汽2.葵者",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sleel",
+   "meaning": "n.钢，钢铁",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stee",
+   "meaning": "a.陡哨的，陡直的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "step",
+   "meaning": "n.1.步，脚步，步伐2.台阶，梯级 3.步骤，招 施，阶段 .走，踏，踩",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stereo",
+   "meaning": "n.立体声",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stereotype",
+   "meaning": "n.陈规.陈见",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stick",
+   "meaning": "n.棍，棒，手杖 .1.刺.截，扎2.粘贴，粘住，钉住",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stiff",
+   "meaning": "a.1.硬的，僵直的2.拘谨的，生硬的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "still",
+   "meaning": "ad.1.还，仍然2.更，还要 静止的，寂静的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stimulate",
+   "meaning": "v.刺激，激励 stipulate，明确要求，规定 stiry.1.损拌，措动，2.微动，移动3，激励，打会 4.惊动，搅乱5.引起，煸动",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stock",
+   "meaning": "n.1.备料，库存现货2.股票，公位 .储备，贮存",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stocking",
+   "meaning": "n.长袜",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stomach",
+   "meaning": "n.胃，肚子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stone",
+   "meaning": "n.l.石头，石块2.宝石",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stop",
+   "meaning": "v1.停止，中止2.塞住，堵塞3.阻止，阻拦 4，逗留，顺走访 n，1.停车站，停留地点，2.停止，停留",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "store",
+   "meaning": "n.1.商店.店铺2.储藏，储备 以.储惑，储备",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "storm",
+   "meaning": "n.暴（风）雨，暴（风）雪",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "story",
+   "meaning": "n.1.故事.传说，小说2.楼层（=storey）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stove",
+   "meaning": "n.炉子.火炉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "straight",
+   "meaning": "a1.直的，笔直的2．整齐的，有条理的 3.正置的，坦率的 ad直接，径直",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "strange",
+   "meaning": "a.1.奇怪的，奇异的2.陌生的，生疏的 3.外地的，异乡的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stranger",
+   "meaning": "n.l.陌生人2.外地人，外国人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "strategy",
+   "meaning": "n.战略，策略",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "straw",
+   "meaning": "n.1.稻草，麦杆2．吸管",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stream",
+   "meaning": "n.1.小河，溪流2.流，一股，一串 .流，涌",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "street",
+   "meaning": "n，街道，马路",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "strength",
+   "meaning": "n.力量，实力 strengthenc.加强，巩固",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stress",
+   "meaning": "n.1.压力，紧张2.着重，强调3.重音 ）.强调，着重",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stretch",
+   "meaning": "v.拉伸，伸展 n.伸展，扩张",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "strict",
+   "meaning": "a.1.严格的，严房的 2.严谨的，精确的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "strike",
+   "meaning": "v.1.打，击，撞2.要工3.给......以印象，使 受吸引4.（钟等）敲响，报点5.使突然想 起，使认为 n.黑工",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stroke",
+   "meaning": "n.l.击.敲2.（时钟等的）敲，响3.一举 一着，成功的努力4.笔画，一笔5.中风 （疾病等的）突然发作",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "strong",
+   "meaning": "a.l.强壮的，强大的2.坚固的，坚强的 3.强烈的，浓的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "slructure",
+   "meaning": "n.1.结构，构造2.建筑物 ）.建筑，建造",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "strugglen./",
+   "meaning": "v.斗争，搏斗，奋斗，努力",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "student",
+   "meaning": "n.（天中学校的）学生，学者，研究者",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "studio",
+   "meaning": "n.1.工作室2.画室3.电影摄影场 4.演播室",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "study",
+   "meaning": "v.学习，研究，细察 n.1.学习，研究2.书房",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stuff",
+   "meaning": "n原料，材料，东西物品 .把......塞满，把.....·塞进",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "stupid",
+   "meaning": "a.桑的，迟钝的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "style",
+   "meaning": "n.1.风格，文体2.式样，时式，类型",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "subject",
+   "meaning": "n.1.主题，题目2.学科，科目3.主语 a.（to）易遭....··的.受......支配的 （to）使遗受，使服从",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "submission",
+   "meaning": "n.l.服从2.（文件等）提交",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "submit",
+   "meaning": "v.1.（使）服从：（使）屈服2.呈交，提交",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "substance",
+   "meaning": "n.1.物质，材料2.实质，本质3，要旨， 实质性的东西",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "substantial",
+   "meaning": "a.1可观的，大量的2.牢固的，坚实的 结实的3.实在的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "substitute",
+   "meaning": "n，代用品，替补 .代替，接替",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "suburb",
+   "meaning": "n.市郊，郊区",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "subway",
+   "meaning": "n.1.地铁2.地道",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "succeed",
+   "meaning": "v.1.成功2.继承，接替",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "success",
+   "meaning": "n.成就，成功 suchdel.这样的，这种的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sudden",
+   "meaning": "a.突然的，意外的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "suddenly",
+   "meaning": "ad突然地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "suffer",
+   "meaning": "v,1.经受，遭受，蒙受2.受痛苦，受疼痛。受 苦难，患病3.受损害.受损失",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sufficient",
+   "meaning": "a.足够的，充分的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sugar",
+   "meaning": "n.食糖 suggest.1建议，提议2.使想起，意思是，暗示",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "suggestion",
+   "meaning": "n.建议，意见，暗示 suitw1.合适，适合，中·....的意，2.相称，相当 n.1.（一套）外装2.起诉，诉讼",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "suitable",
+   "meaning": "a.合适的，适宜的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sum",
+   "meaning": "n.l.总数，总和2.金额，款子3.算术题 .合计.总计",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "summarize/summarise",
+   "meaning": "v.（作）機括，（作）总结",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "summary",
+   "meaning": "n.摘要，概要",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "summer",
+   "meaning": "n夏大，夏季",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sun",
+   "meaning": "n太阳",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Sunday",
+   "meaning": "n.星期日",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sunlight",
+   "meaning": "n阳光，日光",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sunny",
+   "meaning": "a1.阳光充足的，和照的2，乐观的，快乐的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sunrise",
+   "meaning": "n.日出.黎明",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sunset",
+   "meaning": "n.日落，傍晚",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sunshine",
+   "meaning": "n日光，日照",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "superficial",
+   "meaning": "a.1.肤浅的，浅薄的2.表面的，外表的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "superior",
+   "meaning": "a1.较好的，优良的2.较多的，较大的 3.较高的，上级的，有优越感的 n.上级，长官",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "supermarket",
+   "meaning": "n.超级市场",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "supper",
+   "meaning": "n晚餐",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "supplement",
+   "meaning": "v.增补，补充 n.1.增补（物），补充（物） 2.（报刊等 的）增刊副刊 supply.供给，供应，提供 n.供应（量）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "support",
+   "meaning": "v.1.支撑，支承2.支持，拥护3.供养，维持 n1.支持，支撑2，供养，赔养 supposc 机1，料想，猜想，假定，认为，2.「用于祈使 语句]让，设",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sure",
+   "meaning": "a，1.确信的，有把握的2，可靠的，稳固的 3.一定的，必定的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "surface",
+   "meaning": "n.表面，外表",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "surgery",
+   "meaning": "n.外科 surprise.使论异，使惊奇 n1.惊奇，论异2．令人惊奇的事物，意想 不到的事物 surtound.围往，环绕，围困",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "surroundings",
+   "meaning": "n.周围的事物，环境",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "surveyn./",
+   "meaning": "v1.测量，勘测2.全面审视，调查 survivec.l.幸免于.幸存2.比.....活得长 suspectc.怀疑，疑有 n，嫌疑犯，可疑分子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "suspicion",
+   "meaning": "n.怀疑，涉嫌",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "suspicious",
+   "meaning": "a怀疑的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "swallow",
+   "meaning": "v.吞，咽 n燕子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sweat",
+   "meaning": "n.汗.出汗 .（使）出汗",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sweater",
+   "meaning": "n.运动衣，套头衫.毛衣 sweepm.1.扫，清扫2.（风）吹，浪）冲3.扫过，掠过",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sweet",
+   "meaning": "a.1.甜的2.可爱的，美好的3.芳香的，味 道好的 n.[pl.]糖果，甜食",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "swimn./",
+   "meaning": "v.游泳",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "swing",
+   "meaning": "v.1.摇摆，摇荡，挥动2，转身，转向 n.1.秋千2.摇摆，摆动，挥动",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "switch",
+   "meaning": "n.1.开关.电闸2.转变，转换 ）.转变，转换",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sworde",
+   "meaning": "n，剑.刀",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "symbol",
+   "meaning": "n.1.象征，标志2.符号，代号",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "sympathy",
+   "meaning": "n.同情，同情心",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "symphony",
+   "meaning": "n.交响乐",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "symptom",
+   "meaning": "n.症状",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "synthetic",
+   "meaning": "a,1.合成的，人造的2.综合（性）的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "syslem",
+   "meaning": "n.1.系统，体系2.制度，体制",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "systematic",
+   "meaning": "a.系统的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "table",
+   "meaning": "n.1.桌子，台子2.表格",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tablet",
+   "meaning": "n药片",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tackle",
+   "meaning": "n.用具 。解决，处理",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tag",
+   "meaning": "n.标签，标牌",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tail",
+   "meaning": "n.l.尾巴，尾状物2.后部，尾部",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tailor",
+   "meaning": "n.裁缝 V.1.裁剪，缝制2.特制 take2.1.拿.取2，带去，携带3.需要，花费 4.记录，拍摄，5，取得，接受，6，认为，当作 7.捕获，抓住8.做（一次动作）9，领会理解 10.吃，喝，服（药等）11.搭乘（交通工具） 12.就（座位等）13.测量（体温、尺寸等）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tale",
+   "meaning": "n，故事，传说",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "talent",
+   "meaning": "n.1.才能，天资2.人才",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "talk",
+   "meaning": "v.1.讲话，交谈，谈论2.商谈，商讨 n.1.讲话，交谈，演讲2.[pl.]商谈，正式会谈， 会议",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tall",
+   "meaning": "a.高的，高大的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tank",
+   "meaning": "n.1.箱，罐，槽2.坦克",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tape",
+   "meaning": "n.1.带子，胶布2．磁带 1.用带子捆.用胶布固定，2.录音，录像",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "target",
+   "meaning": "n.1.子2.目标，对象",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "task",
+   "meaning": "n.任务，工作，作业",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "taste",
+   "meaning": "n.1.味味道.滋味2，趣味，鉴赏力 3.感受，体会 v.1.品尝，辨味2.（of）有····.味道 3.经受，体验到 n.1.税（款）2.负担 对…....征税",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "taxi",
+   "meaning": "n.出租汽车",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tea",
+   "meaning": "n.1.茶（叶）2.茶点",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "teach",
+   "meaning": "v.1.教.讲授2.教训",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "teacher",
+   "meaning": "n.教师，教员",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "team",
+   "meaning": "n.队，组",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tear",
+   "meaning": "n.眼泪 .撕（碎）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "technical",
+   "meaning": "a技术的，工艺的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lechnique",
+   "meaning": "n.i.技术.技能，2，技巧，手艺",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "technology",
+   "meaning": "n.技术,工艺",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "teenager",
+   "meaning": "n.（13~19岁的）少年",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "telephone/phone",
+   "meaning": "n.电话（机） ，打电话（给）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "telescope",
+   "meaning": "n.望远镜",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "television/TV",
+   "meaning": "n.电视机） lellw.1.讲话，讲述，告诉2.盼附，命令 3.辨别，分辨，认出，识别",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "teller",
+   "meaning": "n.（银行的）出纳员",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "temper",
+   "meaning": "n脾气，情绪",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "temperature",
+   "meaning": "n.1.温度，体温2.发烧",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "temple",
+   "meaning": "n.庙宇，神殿，寺院",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "temporary",
+   "meaning": "a暂时的，临时的，一时的 tempt1.1.吸引，引起…···的兴趣2.引诱，诱惑",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ten",
+   "meaning": "num十.十个 tendV.1.趋向，倾向2.照管，护理",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tendency",
+   "meaning": "n.1.趋向，趋势，倾向",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tender",
+   "meaning": "a1.温柔的2.嫩的，平和的3.脆弱的，敏感的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tennis",
+   "meaning": "n.网球",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tense",
+   "meaning": "a，拉紧的，紧张的 n.[动词的]时态",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tent",
+   "meaning": "n.帐篷",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "term",
+   "meaning": "n.1.学期2.期限，任期3.名称术语 4.[pl]条款，条件",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "terminal",
+   "meaning": "n.1.终点（站），末端2.终端 a.末端的，终点的，极限的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "terrible",
+   "meaning": "a.1，可怕的，孩人的2.很糟的，极坏的 3.极度的，厉害的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lerritory",
+   "meaning": "n.1.领王，版图2.领域，范围",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "testn./",
+   "meaning": "v,1.测试，试验2.检验，考验 3.化验",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "text",
+   "meaning": "n1.正文，原文2．课文",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "than",
+   "meaning": "conj比",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "thank",
+   "meaning": "v.感谢 n.[pl.]感谢（的话），谢意",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "that",
+   "meaning": "n那，那个 conj.[引出名词性、定语、同位语从句等 ad,那样，那么",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "the",
+   "meaning": "art.这，那",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "theatre/theater",
+   "meaning": "n.1.戏院，剧场 2.（总称）戏剧，剧 本3.阶梯教室",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "heir",
+   "meaning": "pron.「they的所有格]他们的，她们的，它们的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "theirs",
+   "meaning": "n.[they的物主代词]他们的（所有物），她们 的（所有物）.它们的（所有物）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "them",
+   "meaning": "n.[they的宾格]他们，她们，它们",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "themselves",
+   "meaning": "n.1.他们自己，她们自己，它们自己 2.拖们亲自，她们亲自，它们亲自",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "then",
+   "meaning": "ad1.当时，（在）那时2.那么3.然后，于是",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "theory",
+   "meaning": "n.1.理论，原理2．学说",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "there",
+   "meaning": "ad1，在那里，往那里2.在那方面，在那点上 3.用于引起注意加强语气等！4.写be连 用，表示“有”",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "therefore",
+   "meaning": "ad.因此，所以",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "thermometer",
+   "meaning": "n.温度计，体温表 these der./pron。[this的复数]这些",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "they",
+   "meaning": "n.他们，她们，它们",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "thick",
+   "meaning": "a.1.厚的，粗的2.稠的.浓的3，密的，密 集的 ad,密集地：厚厚地：浓浓地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "thief",
+   "meaning": "n贼，小愉",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "thin",
+   "meaning": "a.1.薄的，细的，瘦的2.稀薄的，淡薄的 3.稀少的，稀疏的 .（使）变薄，（使）变细，（使）变稿",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "thing",
+   "meaning": "n.1.物，东西2.事，事情，事件",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "think",
+   "meaning": "v.1.想，思索2.认为，以为 3.想要，打算",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "third",
+   "meaning": "num.第三（个）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "thirsty",
+   "meaning": "a.1.口渴的2.（for）渴望的，渴求的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "thirteen",
+   "meaning": "num.十三，十三个 thirty nlum.三十三十个",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "this",
+   "meaning": "a.1.这.这个2.今，本",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "thorough",
+   "meaning": "a，彻底的，完全的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "those",
+   "meaning": "n.[that的复数]那些",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "though",
+   "meaning": "conj.尽管，虽然 ad.「一般用在句末]可是，不过，然而",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "thought",
+   "meaning": "n.1.思想2.思考.思维，思想活动 3.想法见解",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "thoughtful",
+   "meaning": "a1.沉思的，思考的2.体贴的，关心的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "thousand",
+   "meaning": "num.1.千.千个（人或物）2.[~s]许许多 多的，成千上万的 a，1.一千的，一千个的2.许许多多的，成 千上万的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "thread",
+   "meaning": "n.1.线.细丝2.线索，思路 v.1.穿（针、线等）2.穿过，通过",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "threal",
+   "meaning": "n.1.威胁，恐吓，2.凶兆.征兆",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "threate",
+   "meaning": "n动1.威胁，恐吓，2.预示（危险）快要来临 是..的征兆",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "three",
+   "meaning": "num.三，三个",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "throat",
+   "meaning": "n咽喉，喉呢，噪子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "through",
+   "meaning": "prep.1.穿过，通过2.自始至终3.以，用， 凭借，经由4.因为，由于 ad.1.从头到尾，自始至终2.直达地 3.彻底地，完全地 a.直达的，直通的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "throughout",
+   "meaning": "prep.遍及，贯穿 ad,到处，自始至终，贯穿全部地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "throw",
+   "meaning": "v.投，扔，抛",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "thumb",
+   "meaning": "n.拇指",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "thunder",
+   "meaning": "n.1.雷，雷声2.雷鸣般响声，轰隆声 v.打雷，轰隆响 ThursdayB,星期四",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "thus",
+   "meaning": "ad1.如此，这样2.因此，从而",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ticket",
+   "meaning": "n.1.票，门票，车票2.标签，签条3.（交通 违章）罚款单",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tide",
+   "meaning": "n.1.潮，潮汐2.潮流，趋势",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tidy",
+   "meaning": "a，整洁的，整齐的 整理.收拾，使·...整活",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tie",
+   "meaning": "v.1.系，扎，捆、2.把..···.打结，系上 n.1.领带，领结，2.纽带，联系、3.束缚，牵连",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tiger",
+   "meaning": "n.虎",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tight",
+   "meaning": "a.1.紧的，牢固的2．紧身的，紧贴的3.密 封的，透不过的4．紧密的 ad紧紧地，牢固地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "illprep./",
+   "meaning": "conj.直到（......为止）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "time",
+   "meaning": "n.1.时间,时候，时刻2.次，回3.时机，机 会4.倍5.常p时代历史时期",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tiny",
+   "meaning": "a.极小的，微小的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tip",
+   "meaning": "n.1.末端.尖端2.小费 .1.给小费2.轻触，轻硬",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tired",
+   "meaning": "a.1.疲劳的，累的2.(of）厌倦的.庆烦的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tissuc",
+   "meaning": "n.1.（生物的）组织2.薄的织物，薄纱，薄纸",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "title",
+   "meaning": "n.1.题目，标题2.称号，称呼，头衔 10 prep.1.[表示方向]向，往2.[表示动作的对象] 给.....于...．··3.[表示时间]直到......为止， 在.之前4.[表示对比、比例、选择]比，对 5.[表示程度、范围]到，达6.[不定式的符号",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "toast",
+   "meaning": "n.1.烤面包（片）吐司2.祝酒，祝酒辞 v.1.烘，烤2.（向.....）祝酒",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tobacco",
+   "meaning": "n.烟草，烟叶",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "today",
+   "meaning": "ad1.在今天，在今日2.现在，在当代 n.1.今天，今日2.现在，当代",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "toe",
+   "meaning": "n.脚趾，足尖",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "together",
+   "meaning": "ad1.在一起，共同 2.总和地，合计地，到 一起",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "toilet",
+   "meaning": "n.刻所，离洗室",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tolerate",
+   "meaning": "v.容忍，忍受，容许，宽想",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tomato",
+   "meaning": "n.西红柿，番茄",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tomorrow",
+   "meaning": "ad在明天，在明日 n.1.明天2.来日，未来",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ton",
+   "meaning": "n.吨",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tone",
+   "meaning": "n.1.腔调，语气2.音，音调，声调 3.风气，气 氛4.色调",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tongue",
+   "meaning": "n.1.舌头2.语言",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tonight",
+   "meaning": "ad在今晚，在今夜 n.今晚，今夜 1o0。 ad.1.也，还2.太，过于",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tool",
+   "meaning": "n.工具，用具",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tooth",
+   "meaning": "n.1.（牙)齿2.齿状物 top、 n.1.顶.顶端2.上边，上面3.首位，最高的 地位4.顶点，最高点 a.1.最高的，最好的2.顶上的，顶端3.最重 要的，居首位的 .1.达到......的顶部，居......之上2．高过， 超过",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "topic",
+   "meaning": "n.题目，话题，主题",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "torch",
+   "meaning": "n.1.火炬，火把2.手电筒",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "total",
+   "meaning": "n.总数总计 0.总的，全部的 V.合计，总数达",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "touch",
+   "meaning": "v.1.触摸，碰到2.触动，感动 3.涉及，论及 n.1.接触，碰到2.少许，一点",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tough",
+   "meaning": "a.1.强壮的，坚强的，能吃苦耐劳的2.（肉等 食物）老的3.坚韧的，牢固的4.困难的，艰 苦的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tourn./",
+   "meaning": "v，旅行，旅游，观光",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tourist",
+   "meaning": "n.旅游者，观光者，浏览者 toward（s）prep.1.向，朝2.对于，关于3.接近 将近",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "towel",
+   "meaning": "n.毛巾,手巾",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tower",
+   "meaning": "n.塔，高楼 v.高算，屹立",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "town",
+   "meaning": "n，镇，市镇",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "toy",
+   "meaning": "n.玩具 trace，n足迹，形过 D.追踪，探索",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "track",
+   "meaning": "n.l.跑道，小路，轨道 2.足迹，踪迹 .跟踪，追踪",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "trade",
+   "meaning": "n.1，贸易，商业，交易，交换2，行业，职业 ，进行交易，做买卖，交换",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "trademark",
+   "meaning": "n.商标",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tradition",
+   "meaning": "n.传统，惯例",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Iraffc",
+   "meaning": "n.交通.交通量",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "train",
+   "meaning": "n.1.列车，火车2.一连串，一系列3.行列 培训.培养.假炼",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "training",
+   "meaning": "n.训练.培养，锻炼",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "transaction",
+   "meaning": "n.交易",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "transfern./",
+   "meaning": "v.1.迁移，转移2.转让，过户3.调 动，转职，转学",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "transform",
+   "meaning": "n.l.（使）变形，（使）转变2.改造，改善， 改革",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "transit",
+   "meaning": "n.通行运辑",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "translate",
+   "meaning": "v.翻译",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "transparent",
+   "meaning": "a1，透明的 2.显然的.明显的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "transport",
+   "meaning": "v.运输，运送 n.1.运输，运送2.运输工具",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "trap",
+   "meaning": "n.陷阱，圈套 .诱捕，使中圈套",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "travely./",
+   "meaning": "n旅行,游历",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tray",
+   "meaning": "n.盘，托盘，碟",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "treasure",
+   "meaning": "n.1.金银财宝，财富 2.珍品.珍藏 珍爱.珍视.珍避 [reat .1.对待，看待2.处理3.医疗，医治 4.款待，请（客）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "treaty",
+   "meaning": "n.条约，协定",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tree",
+   "meaning": "n树",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tremendous",
+   "meaning": "a.巨大的，极大的，非常的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "trend",
+   "meaning": "n.趋向，趋势，倾向",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "trial",
+   "meaning": "n.1.讯问.审讯2.试用，试验",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "triangle",
+   "meaning": "n.三角（形） trick.欺诈，哄骗 n.1.论计，花招2.跨门，决烤3，恶作剧，戏 弄4.戏法，把戏",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "trip",
+   "meaning": "n.旅行，行程 .半倒，失误",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "troop",
+   "meaning": "n.1.常pl.]军队，部队2，一群，一队一） 大批",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "trouble",
+   "meaning": "n.l.麻烦，苦恼，困难2.疾病，故障3.纠 纷，动乱 v.1.（使）烦恼，使......优虑 2．麻烦，使... 费心",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "trousers",
+   "meaning": "n.长裤",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "truck",
+   "meaning": "n卡车，载重汽车",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "true",
+   "meaning": "a1.真实的，确实的2，真的，真正的3.忠诚 的，忠实的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "truly",
+   "meaning": "ad真正地，忠实地 trust.l.信任，信赖，相信2.委托，托付3.信心，希望 n.信任，信赖",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "truth",
+   "meaning": "n.1.真相.实情2.忠实性，真实性3.真理",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "try",
+   "meaning": "v.l.尝试，试图，努力2.试验，试用3.审讯 审理 n，尝试，试图，努力",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tube",
+   "meaning": "n.1.管，软管2.地铁3.电子管，显像管",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Tuesday",
+   "meaning": "n星期二",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tuition",
+   "meaning": "n.学费",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tune",
+   "meaning": "n.1.曲调，曲子2.和谐，协调 .调音，调整",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tunnel",
+   "meaning": "n.隧道，地道",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Lur",
+   "meaning": "n.y.l.（使）转动，（使）旋转 2.（使）变化，（使）变得 n.（依次轮流时各自的）一次机会",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "tutor",
+   "meaning": "n.1.教师2.（大学的）导师",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "twelfth",
+   "meaning": "num.第十二",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "welve.",
+   "meaning": "num.十二，十二个",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "twentieth",
+   "meaning": "num.第二十",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "lwenty",
+   "meaning": "num.二十，二十个",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "twenty-first",
+   "meaning": "num.第二十一",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "twice",
+   "meaning": "ad两倍，两次",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "twin.",
+   "meaning": "n.李生儿之一，两个非常相像的人或物之一 a.1.李生的2.成双的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "twistn./",
+   "meaning": "v.1.抢，搓2.扭，拧3.扭转，扭弯",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "two",
+   "meaning": "num.二，两个",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "type",
+   "meaning": "n.l.类型，种类，品种2.铅字 打字",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "typewriter",
+   "meaning": "n.打字机",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "typical",
+   "meaning": "a.1.典型的，有代表性的2．（品质、性格等 方面）特有的，独特的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "typist",
+   "meaning": "n.打字员",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ugly",
+   "meaning": "a1.难看的，丑（陋）的2.讨厌的，丑恶的，卑 劣的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ultimate",
+   "meaning": "a.1，最后的，最终的2.根本的，基本的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "umbrclla",
+   "meaning": "n，伞，雨伞",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "unable",
+   "meaning": "a，不能的，不会的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "uncle",
+   "meaning": "n.伯父，叔父，鼻父，姑丈，姨丈",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "under",
+   "meaning": "prep.1.在….下面2.少于.低于3.在……情 况下.在中",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "underground",
+   "meaning": "a.1.地（面）下的 2.秘密的，不公开的 ad.1，在地（面）下2.秘密地，不公 开地 n.地铁 underline.1在…..·下面划底线-2，强调 understand.1.理解，懂2.得知，听说，获悉，3.以 为，认为，猜想",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "understanding",
+   "meaning": "n.1.理解（力）2.谅解，协议 a.有理解力的，通情达理的 undertake D.1.承担，担任2.许诺，保证3.着手 做，从事 uundo 1.解开.松开2.取消消除",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "undoubtedly",
+   "meaning": "ad无疑，必定",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "uneasy",
+   "meaning": "a.1.心神不安的，优愿的，2.不安宁的，令人 不安的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "uncxpccted",
+   "meaning": "a.想不到的，意外的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "unfair",
+   "meaning": "a.1.不公正的,不公平的2.不正当的，不正 直的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "unfortunately",
+   "meaning": "ad不幸地，可惜的是",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "uniform",
+   "meaning": "n.制服，军服 a.相同的，一律的，一贯的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "union",
+   "meaning": "n.1.工会，协会.联盟，2.结合，联合，合开",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "unique",
+   "meaning": "a1.唯一的，2.独特时，独一无二的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "unit",
+   "meaning": "n.1.单元，单位2，部件，元件，装置 unile，y.（使)联合.（使）团结，（使）统一",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "united",
+   "meaning": "a.统一的：联合的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "universal",
+   "meaning": "a.1.普遍的，全体的，共同的 2.通用的 万能的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "universe",
+   "meaning": "n，宇宙，万物，世界",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "university",
+   "meaning": "n.（综合性）大学",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "unless",
+   "meaning": "conj.除非，若不",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "unlike",
+   "meaning": "a.不像 prep.不同于，不似",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "unnecessary",
+   "meaning": "a.不必要的，无用的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "unpreeedented",
+   "meaning": "a，空前的，无前例的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "untilprep./",
+   "meaning": "conj.1.直到（·+...为止）2.用于否定 句]到......之前，直到.....",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "inusual",
+   "meaning": "a.1.不平常的少有的，2.与众不同的，独特的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "up",
+   "meaning": "ad1.向上，在上面2.往上游3.[情绪上]高 昂起来，激动起来4.....光..·...元 prep.在……···上，沿着······往上",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "upon",
+   "meaning": "prep.=on",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "upper",
+   "meaning": "a.1.（地点、位置）在…上方的，上部的 2.上级的，高等的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "upset",
+   "meaning": "v.1.打乱，扰乱2.使.心烦意乱，使（身 体肠胃等）不适3.打翻，推翻",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "upstairs",
+   "meaning": "ad在楼上，往楼上 a.楼上的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "upward",
+   "meaning": "a.向上的，上升的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "urge",
+   "meaning": "n.[常作an～]强烈的欲望，迫切的要求，冲动 .1.鼓励，激励2.催促，力欢",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "rgent",
+   "meaning": "a.急迫的，紧要的，紧急的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "us",
+   "meaning": "n.[we的宾格]我们",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "usage",
+   "meaning": "n.用法",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "use",
+   "meaning": "v.1.用，使用，应用2.运用，利用3.耗费，消费 n1.使用，应用2.运用，利用3.用途，效用",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "used",
+   "meaning": "a.l.（to）惯带的，习惯于······的2，用过的 旧的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "useful",
+   "meaning": "a.有用的，有益的，有效的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "usual",
+   "meaning": "a通常的，平常的，惯常的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "usually",
+   "meaning": "ad.通常",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "utility",
+   "meaning": "n.1.功用，效用2.公用事业",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "utilize",
+   "meaning": "v.利用",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "vacation",
+   "meaning": "n.休假，假期",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "vain",
+   "meaning": "a.1.徒劳的，无效的，不成功的2.自负的，爱 虚荣的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "valid",
+   "meaning": "a.1.有效的2.有根据的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "validity",
+   "meaning": "n.1.确实性2.效力",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "valley",
+   "meaning": "n.1.山谷，溪谷2.流域",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "valuable",
+   "meaning": "a.贵重的，有价值的 n.[常pl.]贵重物品[尤指音饰]",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "value",
+   "meaning": "n.1.价值2.有用性，重要性3.[pl.]价值 观念，标准 v.1.尊重，重视，珍视2.评价，估价",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "vanish",
+   "meaning": "v.消失，逐渐消散",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "variable",
+   "meaning": "a.易变的，可变的 n，变量",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "variety",
+   "meaning": "n,1.变化.多样化2.品种，变种3.种种， 多种多样",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "various",
+   "meaning": "a.1.不同的，各种客样的，2.不止一个的，许 多的3.多方面的，多种的 vary2.改变，（使）变化",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "vegelable",
+   "meaning": "n.蔬菜，植物 a蔬菜的，植物的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "vehicle",
+   "meaning": "n1.交通工具，车辆2.传播媒介,工具 手段",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "venture",
+   "meaning": "n.冒险（行动）：（为赢利而投资其中的）企业 v.1.冒险（行事）2.敢于，大胆表示",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "verb",
+   "meaning": "n.动词 verify.1.核实，查对2，证明，证实",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "version",
+   "meaning": "n.1.版本2.译本.译文3.说法，描述",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "vetsus",
+   "meaning": "prep.对，相对",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "vellical",
+   "meaning": "a，垂直的.竖的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "very",
+   "meaning": "ad.很，非常 a1.同一的，正是的，恰好的 2.完全的，十 足的 Veleram 老手，老兵",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "veto",
+   "meaning": "n否决",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "via",
+   "meaning": "prep.经由，经过，通过",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "vice",
+   "meaning": "n.邪恶（行为），道德败坏（行为 a，代替的.副的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "victim",
+   "meaning": "n.栖特品.受害者",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "victory",
+   "meaning": "n.胜利.成功",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "video",
+   "meaning": "n录像（机） a.1.电视的.视频的2.录像的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "view",
+   "meaning": "n，1.看法，见解。观点2.观察，视域，眼界3.景 色，风景 .1.看待，考虑，估量2.观察，看",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "village",
+   "meaning": "n.乡村，村庄，村",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "violencc",
+   "meaning": "n,1.暴力（行为），强暴（行为）2.猛烈，剧 烈强烈",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "violent",
+   "meaning": "a.1.暴力引起的，强暴的2.猛烈的，剧烈 的，强烈的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "violin",
+   "meaning": "n.小提琴",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "virtual",
+   "meaning": "a.事实上的，实际上的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "virtually",
+   "meaning": "ad实际上，事实上",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "virtue",
+   "meaning": "n.1.美德，德行2.优点，长处",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "virus",
+   "meaning": "n.病毒",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "visa",
+   "meaning": "n签证",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "visible",
+   "meaning": "a，看得见的，可见的，有形的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "vision",
+   "meaning": "n.1.想象（力），幻想，幻觉2．视力，视觉 3.目光，眼力",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "visitv./",
+   "meaning": "n.1.参观，游览2.访问，作客",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "visitor",
+   "meaning": "n.参观者，游客，访问者，客人，来宾",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "visual",
+   "meaning": "a，视觉的，看得见的，形象化的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "vital",
+   "meaning": "a.1.生死做关的，致命的2.极其重要的，必不 可少的3.有生命的，充满生机的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "ivid",
+   "meaning": "a.1.鲜艳的，2.生动的，翻树如生的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "vocabulary",
+   "meaning": "n.1.词汇（量）2.词（汇）表",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "voice",
+   "meaning": "n，1.说话声音噪音，噪子2.（表达出的）意 见3.语态 .说（话）（用言语）表达",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "volt",
+   "meaning": "n.伏（特",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "voltage",
+   "meaning": "n.电压 volumeh.l.卷.册，书卷、2，体积，容积，容量 3.音量，响度",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "vote",
+   "meaning": "n.1.票，选票2，投票，选举，表决 .投票，选举，表决",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "voyage",
+   "meaning": "n.航海，航行，旅行，航程 航海，航行，旅行",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wage",
+   "meaning": "n.[常pl.]工资 ，进行，从事.开展 wait.等，等候，等待 n等待，等待的时间",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "waiter",
+   "meaning": "n.（男）侍者，（男）招待（员）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "waitress",
+   "meaning": "n.女招待（员） wakem.1.醒.醒来2.唤醒，弄醇 3.使认识（或意 识）到，激起，引起，唤起 walky.走，步行，散步 n.走，步行，散步",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "walkman",
+   "meaning": "n.随身听",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wall",
+   "meaning": "n.墙，壁，围墙 wanderc.1.排何，漫步，闲逛2.走神，（神志）忧 wantD.1.要，想要，希望2.缺乏，缺少3.需要 n.1.需要的东西2.缺乏.不足",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "war",
+   "meaning": "n1.战争2.斗争，竞争",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "warm",
+   "meaning": "a.1.温暖的，暖和的2.热情的，热心的 .（使）温暖",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wash",
+   "meaning": "n.1.洗，洗涤2.要洗的衣物，洗好的衣物 2).1.洗，洗涤2.（浪涛）冲刷，拍打 waste .浪费.消耗 n.1.浪费.消耗2.废料，弃物 a.1.废的，丢弃的，无用的2.荒芜的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "watch",
+   "meaning": "n.1.表2.着管，监视 D.1.注视，观看2.看守，监视",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "water",
+   "meaning": "n.水 洒水，浇水，灌漏 wave .1.（使）波动，（使）摇晃 2.挥手（或物）示意 （或指挥） n.1.波浪，波涛，波纹2.（手、臂或物的）挥动",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Way",
+   "meaning": "n.1.方法，手段，方式2.方面，方向3.路途， 路线，路程",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "we",
+   "meaning": "n我们",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "weak",
+   "meaning": "a.1.（身体等）虚弱的，无力的2.（能力等）弱的 差的3.不牢固的，薄弱的4.微弱的，淡薄的，稀 薄的5.（论据等）不充分的，无说服力的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wealth",
+   "meaning": "n.1.财富，财产2.丰富，大量",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "weapon",
+   "meaning": "n.武器，兵器",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wear",
+   "meaning": "v.l.穿着，戴着，佩带2，穿破，磨损，用旧 3.蓄，留（须、发等）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "weather",
+   "meaning": "n.天气.气象",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "web",
+   "meaning": "n.网，蜘蛛网",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "website",
+   "meaning": "n.网址",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "Wednesday",
+   "meaning": "n.星期三",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "week",
+   "meaning": "n.星期，周",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "weekend",
+   "meaning": "n.周末",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "weckly",
+   "meaning": "a，每周的，一周一次的 ad一周一次地 n.周报，周刊",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "weep",
+   "meaning": "v.哭泣，流泊",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "weigh",
+   "meaning": "v.1.称（......的重量) 2.认真考虑，权衡",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "weight",
+   "meaning": "n.l.重量，体重2.砖码.秤碗3.重要性 重大价值",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "welcomev./n/i",
+   "meaning": "n.欢迎 a.受欢迎的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "welfare",
+   "meaning": "n福利，福利救济",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "well",
+   "meaning": "int.[表示惊异、顺从、让步等]哎呀，好啦，那 么，嗯 ad1.好.令人满意地2.完全地，充分地 3.有理由地，怡当地 a.健康的，良好的 n.井，水井",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "West",
+   "meaning": "n.西，西方，西部 ad向西方，在西方，自西方",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "western",
+   "meaning": "a，西方的.西部的 wetal湿的，潮的2.多雨的，雨天的 .（使）弄湿，（使）变漂",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "whatdel./pro",
+   "meaning": "n.l.什么2.多么的，何等的 3.…东西，…….事情",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "whatever",
+   "meaning": "det./pron。1.无论什么.不管什么2.任 何.....的事物，凡是…...的东西3.不管怎样 的，无论什么样的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wheat",
+   "meaning": "n小麦",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wheel",
+   "meaning": "n.轮，车轮",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "when",
+   "meaning": "ad1.什么时候，何时2.「关系副词1在. 的时候 conj.1.在…时，当…时2.那时，然后 3.可是，然而",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "where",
+   "meaning": "ad在哪里，到哪里 conj在.地方",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wherever",
+   "meaning": "conj.无论在哪里，无论到哪里 ad1.无论什么地方2．究竟在哪里",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "whether",
+   "meaning": "conj.1.是否，会不会2.不管，无论",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "whichdet./pro",
+   "meaning": "n,l.哪一个，哪一些 2.指代前面提到的事物",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "whicheverdel./pro",
+   "meaning": "n无论哪个，无论哪些",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "while",
+   "meaning": "conj.1.当.....的时候，和.....同时2．而，然 而3.虽然，尽管 n一会儿一段）时间",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "whisky",
+   "meaning": "n.威士忌",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "whispern./",
+   "meaning": "v.低语，耳语，私语，密谈",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "white",
+   "meaning": "a.1.白色的.白的2.白人的 n.白色",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "whodet./pro",
+   "meaning": "n.1.谁，什么人2.[指代先行词",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "whole",
+   "meaning": "n.全部，整体 a，1.全部的，全体的2.完整的，无缺的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "whom",
+   "meaning": "pron.[who的宾格]谁",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "whose",
+   "meaning": "det./pron.1.谁的2.[指代先行词]那个 （人）的，那些（人）的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "why",
+   "meaning": "ad.l.[疑问副词]为什么 2.关系副词.. 的原因/理由 inl.啃，哎呀",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wide",
+   "meaning": "a.1.宽的，宽阔的 2.广泛的 ad全部地，充分地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "widespread",
+   "meaning": "a.遍及广大范围的，流传很广的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wife",
+   "meaning": "n妻子",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wild",
+   "meaning": "a.1.野生的，未驱化的 2.荒凉的3.难以约 東的，放荡的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "willaux.",
+   "meaning": "v.1.将，会2.要，愿意 n.1.意志，毅力，2.意，心愿，欲望3.决心 主见4、遗听",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "willing",
+   "meaning": "a.愿意的，乐意的，心甘情愿的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "win",
+   "meaning": "n.y.1.获胜.赢，2.（经过努力）赢得，获得，最得",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wind",
+   "meaning": "n.1.风2.气息，呼吸 .1.绕：缠2.（给···.··）上发条",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "window",
+   "meaning": "n.窗（户、口）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wine",
+   "meaning": "n.(葡萄）酒",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wing",
+   "meaning": "n.翼，翅膀",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "winter",
+   "meaning": "n.冬，冬季",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wipe",
+   "meaning": "n./v。擦，抹，措",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wire",
+   "meaning": "n.金属丝，电线",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wisdom",
+   "meaning": "n.1，智慧，明智，2，学间",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wise",
+   "meaning": "a1.有智慧的，聪明的2.明智的，英明的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wish",
+   "meaning": "n.1.原望，希望2.祝愿，祝辞 v.1.希望，想要2.但愿3.祝，祝愿",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wit",
+   "meaning": "n.智力，才智",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "with",
+   "meaning": "prep，1．和....在一起，跟，同2，用，以，霜 3.具有，带有4.对…….关于5.因，由于 6.随着7.虽然，尽管",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "withdraw",
+   "meaning": "v.1.收回.取回，提取2.撤退，撤销，退出 3.撤回所说的话（或所做的事",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "withdrawal",
+   "meaning": "n.l.提款2.撤销",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "within",
+   "meaning": "prep.在……里面，在…····内部，在….以内 ad在内部，在里面",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "without",
+   "meaning": "prep.无，没有 withslandy.经受，承受，抵住",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "witness",
+   "meaning": "n.1.目击者，见证人2.证据，证言 1，目击，目赌2.（为...）作证，证明",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wolf",
+   "meaning": "n.狼",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "woman",
+   "meaning": "n.成年女子，妇女 wonder2.1.（对.....·）感到惊讶，感到论异 2.（对······）感到疑惑，觉得好奇，想知道 n1.惊奇，惊异2.奇迹，奇观",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wonderful",
+   "meaning": "a，1.令人惊奇的，奇妙的2，精彩的：绝她 的，了不起的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wood",
+   "meaning": "n.1.木材，木头，木料2.木柴，柴火 3.常pl森林树林",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "woo",
+   "meaning": "n.1.羊毛2.毛线.毛织品 wotdT.1.词.单词.学2.谈话.3.言语，话 4.消息，传闻5.诺言，保证",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "work",
+   "meaning": "n.1.工作（量）劳动作业2.工作成果，产品 3.作品，著作4.[pl厂 V.1.工作，劳动2.（使）运转，开动，操作 3.起作用，有效",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "worker",
+   "meaning": "n工人.劳动者，工作者",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "workshop",
+   "meaning": "n1.车间，工场，作坊2．研讨会，讲习班",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "world",
+   "meaning": "n1.世界，地球，天下2.世间，人间 3.界，领域",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "worry",
+   "meaning": "v.（使）烦恼，（使）发愁，（使）担心 n.担心，发愁，忧虑",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wOrse",
+   "meaning": "a更坏的，更差的 ad更坏，更差",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "worshipn./",
+   "meaning": "v.1.崇拜，崇敬2.敬奉，信奉 worst 9.最坏的，最差的 ad最坏，最差",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "worth",
+   "meaning": "a.1.值.....钱，相当于···价值2.值得，具 有…价值 n价值，作用",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "worthwhile",
+   "meaning": "a.值得（做）的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "worthy",
+   "meaning": "a1.值得的.配得上的2，有价值的，可尊 敬的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "would",
+   "meaning": "aux.v.1.[will的过去式]2.[表示过去的习 惯行为、习俗]老是，总会3.表示设想、推测、 可能性也许，大概4.表示婉转的请求一请 5.表示喜欢、愿意]要，肯，会",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wound",
+   "meaning": "n.创伤，伤口 .伤害",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wrap",
+   "meaning": "v.包，裹，缠绕 n，披肩，围巾",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wrist",
+   "meaning": "n.腕，腕关节",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "write",
+   "meaning": "v.1.写，书写，写字2，写作，作曲3.写信 （给），函告",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "writer",
+   "meaning": "n.作者，作家",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "writing",
+   "meaning": "n.l.著作，作品2.（书）写，写作",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "wrong",
+   "meaning": "a.1.错误的，不正确的2.不道德的，不正当 的，不合法的3.不正常的，有毛病的 d错误地，不正确，不对",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "yard",
+   "meaning": "n.1.院子，场地2.码（英美长度单位，=3英尺）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "year",
+   "meaning": "n.年，年份",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "yearly",
+   "meaning": "a.每年的，一年一度的 ad每年，一年一次地",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "yllow",
+   "meaning": "a.黄的 n.黄色",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "yes",
+   "meaning": "ad.是，是的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "yesterday",
+   "meaning": "n.昨天 ad.在昨天",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "yet",
+   "meaning": "ad.1.还，尚，仍然2.已经3.然而，但是 ad.甚至，更",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "yield",
+   "meaning": "n.l.生产.出产2.产生（效果收益等）带来 3.让出.放弃4.（使）屈服（使）顺从，（使）投除 n.出产，产量，收益",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "you",
+   "meaning": "pron.你.你们",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "young",
+   "meaning": "a.1.幼小的，青年的2.年轻人（似）的 3没有经验的，年轻无知的 n，青年，年轻人",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "your",
+   "meaning": "n.[you的所有格]你的，你们的",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "yours",
+   "meaning": "n.[you的物主代词]你（们）的（东西）",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "yourself",
+   "meaning": "n.l.你自己2.你亲自",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "yourselves",
+   "meaning": "n.你们自己",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "youth",
+   "meaning": "n.1.年轻，青春，青（少）年时代2.男青年，小 伙子3.[总称]（男女）青年们 eT0 num.零 n.零点，零度",
+   "cat": "大纲3400词"
+  },
+  {
+   "term": "zone",
+   "meaning": "n，地区，区域，地带 Z00 n.动物园",
+   "cat": "大纲3400词"
+  }
+ ],
  "exam2024": {
   "id": "s24",
   "part": "真题",
