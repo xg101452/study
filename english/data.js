@@ -1,0 +1,4609 @@
+window.ENG_DATA = {
+ "meta": {
+  "exam": "四川省2027年普通高等学校专升本考试 · 大学英语",
+  "examDate": "2027-04-15T09:00:00+08:00",
+  "total": 150,
+  "target": 120,
+  "time": 120,
+  "structure": [
+   {
+    "part": "Part I",
+    "name": "词汇与语法结构",
+    "score": 20,
+    "desc": "20道单选/填空式选择题，每题1分（按2025真题）"
+   },
+   {
+    "part": "Part II",
+    "name": "阅读理解",
+    "score": 40,
+    "desc": "4篇文章，每篇后设若干小题，四选一"
+   },
+   {
+    "part": "Part III",
+    "name": "完形填空",
+    "score": 30,
+    "desc": "20个空，每空四选一，每题1.5分（按2025真题）"
+   },
+   {
+    "part": "Part IV",
+    "name": "补全对话",
+    "score": 10,
+    "desc": "一段长对话，5个空，从7个选项中选5个"
+   },
+   {
+    "part": "Part V",
+    "name": "选词填空",
+    "score": 10,
+    "desc": "一篇短文10个空，从备选词中选词填空"
+   },
+   {
+    "part": "Part VI",
+    "name": "翻译（英译汉）",
+    "score": 15,
+    "desc": "英译汉；官方考纲同时列有汉译英，作为备选"
+   },
+   {
+    "part": "Part VII",
+    "name": "短文写作",
+    "score": 25,
+    "desc": "根据提纲/情景写一篇不少于100词的英语短文"
+   }
+  ],
+  "targetTable": [
+   {
+    "module": "词汇与语法结构",
+    "full": 20,
+    "now": 12,
+    "goal": 17,
+    "action": "每天20题，错题按语法点归档；先把时态、非谓语、从句、情态动词拿下"
+   },
+   {
+    "module": "阅读理解",
+    "full": 40,
+    "now": 24,
+    "goal": 32,
+    "action": "每天1篇限时训练，题干定位 + 同义替换；生词只背真题词"
+   },
+   {
+    "module": "完形填空",
+    "full": 30,
+    "now": 18,
+    "goal": 24,
+    "action": "隔天1篇，先读首句抓主线，再看上下文复现和逻辑"
+   },
+   {
+    "module": "补全对话",
+    "full": 10,
+    "now": 6,
+    "goal": 8,
+    "action": "背常见场景功能句，按“问句找答句、答句找问句”做题"
+   },
+   {
+    "module": "选词填空",
+    "full": 10,
+    "now": 5,
+    "goal": 8,
+    "action": "先标词性，再按空格成分和搭配选词"
+   },
+   {
+    "module": "翻译",
+    "full": 15,
+    "now": 9,
+    "goal": 13,
+    "action": "每天2句，先找主谓宾，再补修饰；背高频句型"
+   },
+   {
+    "module": "短文写作",
+    "full": 25,
+    "now": 16,
+    "goal": 18,
+    "action": "背3个万能框架，每周写1篇并逐句改错，保证100词以上"
+   }
+  ]
+ },
+ "plan": [
+  {
+   "stage": "第1阶段 · 打地基",
+   "weeks": "第1–4周（现在–1月中旬）",
+   "theme": "词汇 + 词法",
+   "color": "#c46980",
+   "goal": "把高考90分的地基补到“看得懂句子、选得对词形”。",
+   "tasks": [
+    {
+     "id": "p1-1",
+     "t": "每天30–50个高频词：先背本站「高频词汇」的动词短语和易混词，再用真题生词本滚动复习"
+    },
+    {
+     "id": "p1-2",
+     "t": "语法16讲：完成词法7讲（名词→词义辨析），每讲先看规则再刷3–4题"
+    },
+    {
+     "id": "p1-3",
+     "t": "每天拆2个长句：标出主语、谓语、宾语/表语，再找定语/状语"
+    },
+    {
+     "id": "p1-4",
+     "t": "周末：把本周错题重做一遍，只记“错因 + 正确规则”，不抄整题"
+    }
+   ]
+  },
+  {
+   "stage": "第2阶段 · 攻句法",
+   "weeks": "第5–8周（1月中旬–2月中旬）",
+   "theme": "句法 + 词汇语法题",
+   "color": "#b23a2e",
+   "goal": "能判断时态语态、从句、非谓语，词汇语法20题稳定到15分以上。",
+   "tasks": [
+    {
+     "id": "p2-1",
+     "t": "按顺序学句法9讲：时态语态→主谓一致→三大从句→虚拟→非谓语→特殊句式"
+    },
+    {
+     "id": "p2-2",
+     "t": "每天完成10道语法题，并把错题按“时态/语态/从句/非谓语/固定搭配”打标签"
+    },
+    {
+     "id": "p2-3",
+     "t": "完成2025真题Part I 20题，先做后看解析，目标18/20"
+    },
+    {
+     "id": "p2-4",
+     "t": "每周复盘一次错题本，重点看反复错的2–3个语法点"
+    }
+   ]
+  },
+  {
+   "stage": "第3阶段 · 题型专项",
+   "weeks": "第9–11周（2月下旬–3月上旬）",
+   "theme": "阅读 + 完形 + 选词 + 对话",
+   "color": "#8a5a00",
+   "goal": "客观题110分拿稳89分（阅读32、完形24、对话8、选词8、语法17=89），主观题40分拿31分，合计120。",
+   "tasks": [
+    {
+     "id": "p3-1",
+     "t": "阅读：每天1篇，限时8分钟；做完必须回原文标出每个答案的依据句"
+    },
+    {
+     "id": "p3-2",
+     "t": "完形：隔天1篇，先读首句和结尾，找上下文复现、转折、因果"
+    },
+    {
+     "id": "p3-3",
+     "t": "补全对话和选词填空：各做2组，整理功能句和词性判断错误"
+    },
+    {
+     "id": "p3-4",
+     "t": "每周1次错题回顾：只看错题题干和正确选项，口头说理由"
+    }
+   ]
+  },
+  {
+   "stage": "第4阶段 · 主观题提分",
+   "weeks": "第12–13周（3月中旬）",
+   "theme": "翻译 + 写作",
+   "color": "#2b4a8b",
+   "goal": "翻译拿到12–13分，作文稳定在16–18分（结构完整、少语法错）。",
+   "tasks": [
+    {
+     "id": "p4-1",
+     "t": "翻译：每天2句（1句英译汉 + 1句汉译英），先自己写再对照参考答案"
+    },
+    {
+     "id": "p4-2",
+     "t": "写作：背熟3个框架（建议信/通知/观点类），积累10个万能句"
+    },
+    {
+     "id": "p4-3",
+     "t": "每周写1篇100–120词作文，写完按清单自查时态、主谓一致、单复数、拼写"
+    },
+    {
+     "id": "p4-4",
+     "t": "把4篇范文读熟，重点记开头和结尾句，不背整篇难词"
+    }
+   ]
+  },
+  {
+   "stage": "第5阶段 · 套卷冲刺",
+   "weeks": "第14–16周（3月下旬–4月考前）",
+   "theme": "真题套卷 + 错题回炉",
+   "color": "#1f6b4a",
+   "goal": "按120分钟完整节奏训练，稳住120分；考前只做高性价比复习。",
+   "tasks": [
+    {
+     "id": "p5-1",
+     "t": "每周1套完整模拟：严格120分钟，按“语法15分钟→阅读30分钟→完形20分钟→对话8分钟→选词10分钟→翻译10分钟→写作27分钟”分配"
+    },
+    {
+     "id": "p5-2",
+     "t": "每套卷做完先自己批改，再统计各题型得分，对照120分目标表找短板"
+    },
+    {
+     "id": "p5-3",
+     "t": "错题本二刷：只做曾经做错的题，做对后打勾"
+    },
+    {
+     "id": "p5-4",
+     "t": "考前3天：背作文框架和高频词，不做新难题；保持每天听读10分钟英语"
+    }
+   ]
+  }
+ ],
+ "daily": [
+  {
+   "time": "20分钟",
+   "task": "词汇滚动",
+   "detail": "新词20个 + 复习昨天/上周的错词，重点是动词短语和易混词"
+  },
+  {
+   "time": "25分钟",
+   "task": "语法/题型学习",
+   "detail": "看1个语法专题或1种题型技巧，只记规则 + 例句"
+  },
+  {
+   "time": "25分钟",
+   "task": "限时刷题",
+   "detail": "10道词汇语法，或1篇阅读/完形/选词/对话"
+  },
+  {
+   "time": "10分钟",
+   "task": "错题与翻译",
+   "detail": "把当天错题抄下错因；写1–2句翻译"
+  },
+  {
+   "time": "10分钟",
+   "task": "朗读背诵",
+   "detail": "朗读范文或题干，培养语感（基础弱也能做）"
+  }
+ ],
+ "skills": [
+  {
+   "id": "sk1",
+   "name": "补全对话",
+   "en": "Situational Dialogue",
+   "score": "10分 · 5空 · 7选5（2025真题）",
+   "tag": "实考题型",
+   "intro": "一段长对话挖5个空，从7个选项里选出最合适的5项，有2项多余，每个选项最多用一次。",
+   "steps": [
+    "先读选项，在旁边标功能：问候、提问、回答、建议、感谢、道歉、告别。",
+    "看空格的位置和标点：空格在问句位置就找问句选项；在答句位置就找陈述选项。",
+    "抓人称、时态、场景词：看病、购物、问路、预订、邀请、打电话各有惯用表达。",
+    "先填最有把握的，再用排除法缩小范围，最后检查多余两项是否确实不合语境。"
+   ],
+   "tips": [
+    "问句—答句配对最常考：What/How/Why 开头的问句，回答要对应信息。",
+    "注意礼貌用语：Would you mind...? 答语用 Of course not / Not at all；肯定用 Yes, please / I'd love to。",
+    "遇到 Yes/No 回答，要回看问句是肯定还是否定。"
+   ],
+   "traps": [
+    "只看到相同单词就选，忽略语境和逻辑。",
+    "忘记每个选项只能用一次，把同一项用了两次。",
+    "忽略时态：过去时问句要配过去时答语。"
+   ]
+  },
+  {
+   "id": "sk2",
+   "name": "词汇与语法结构",
+   "en": "Vocabulary and Structure",
+   "score": "20分 · 20题 · 1分/题（2025真题）",
+   "tag": "实考题型",
+   "intro": "20个不完整句子，四选一。词汇和语法并重，是整张卷子的“地基题”。",
+   "steps": [
+    "先判断空格在句中作什么成分：主语、谓语、宾语、定语、状语还是连接词。",
+    "找时间标志、主谓一致、固定搭配、从句缺不缺成分。",
+    "用排除法：先排除明显搭配错误或时态错误的选项。",
+    "不会的题不要卡住，先做下一题，平均每题不超过1分钟。"
+   ],
+   "tips": [
+    "时态题先找时间词：since/for/in recent years→现在完成；yesterday/ago→一般过去；by+过去→过去完成。",
+    "非谓语题看逻辑主语和主动/被动：主动 doing，被动 done，目的/将来 to do。",
+    "从句题先判断缺不缺成分：缺成分用 what/which/who，不缺成分用 that/whether。"
+   ],
+   "traps": [
+    "动词短语辨析靠平时积累：work out / turn out / take out / leave out 要成组记。",
+    "主谓一致先找真正主语，别看 with / as well as 后面的词。",
+    "虚拟语气注意“与过去相反：had done + would have done”。"
+   ]
+  },
+  {
+   "id": "sk3",
+   "name": "阅读理解",
+   "en": "Reading Comprehension",
+   "score": "40分 · 4篇（2025真题）",
+   "tag": "实考题型 · 分值最高",
+   "intro": "4篇文章共40分，是拉分最大的板块。90分想上120，阅读必须从24分左右提到32分以上。",
+   "steps": [
+    "先读题干，圈定位词（人名、地名、数字、时间、专有名词），不要先通读全文。",
+    "回原文找到定位句，再读前后各一句；答案必须能在原文找到依据。",
+    "比对选项：正确答案常是原文的同义改写；排除无中生有、偷换概念、以偏概全、绝对化。",
+    "主旨题看首段、尾段和各段首句；推断题不选原文原句照抄的选项；词义题看上下文。"
+   ],
+   "tips": [
+    "转折词 but / however / yet 后面常是考点；因果关系 because / so / therefore 要看清方向。",
+    "举例 for example / such as 前后：例子是为了支持前面的观点。",
+    "包含 all / always / never / only / must 的选项要特别小心，除非原文明确支持。",
+    "态度题看作者使用的形容词、副词和情感词。"
+   ],
+   "traps": [
+    "凭记忆或常识选，不回原文定位。",
+    "看到原文有相同单词就选，忽略同义改写才是答案。",
+    "过度推断：原文只说“可能”，选项说“一定”。"
+   ]
+  },
+  {
+   "id": "sk4",
+   "name": "选词填空",
+   "en": "Banked Cloze",
+   "score": "10分 · 10空（2025真题）",
+   "tag": "实考题型",
+   "intro": "一篇短文挖10个空，从方框备选词中选词填空，每个词最多用一次。",
+   "steps": [
+    "先看备选词，标出词性：名词、动词、形容词、副词、介词、连词。",
+    "读首句抓大意，再逐句看空格前后的语法线索。",
+    "根据空格在句中的成分判断词性：主语/宾语缺名词，谓语缺动词，名词前缺形容词，修饰动词用副词。",
+    "利用固定搭配和上下文语义选词；已确定的词划掉，降低后面难度。"
+   ],
+   "tips": [
+    "先填词性唯一、把握大的空，再处理需要看语境的空。",
+    "注意时态和主谓一致：主语第三人称单数时，谓语动词看是否要加 -s。",
+    "备选词中如果有两个同词性，比较词义和搭配，不要只看词性。"
+   ],
+   "traps": [
+    "不判断词性，凭中文意思乱填。",
+    "忽略“每词只用一次”的要求。",
+    "看到自己熟悉的词就选，不看句子成分。"
+   ]
+  },
+  {
+   "id": "sk5",
+   "name": "选句填空（考纲备选）",
+   "en": "Sentence Insertion",
+   "score": "考纲题型 · 近年实考少",
+   "tag": "备选题型",
+   "intro": "短文挖5个空，从6–7个句子中选出合适的5句；2024–2025真题未考，但仍在官方考纲题型范围内。",
+   "steps": [
+    "看空格位置：段首看主题句，段中看过渡/解释/举例，段尾看总结。",
+    "找指代词（this/that/these/they/it）和复现词，判断与前后文的衔接。",
+    "抓逻辑关系：转折、因果、递进、举例、对比。",
+    "先填把握大的，排除多余选项。"
+   ],
+   "tips": [
+    "段首句通常概括本段；段尾句常总结上文或引出下文。",
+    "注意人称和时态一致。"
+   ],
+   "traps": [
+    "只凭一个相同单词就选，忽略整体逻辑。",
+    "忘记多余选项不填。"
+   ]
+  },
+  {
+   "id": "sk6",
+   "name": "完形填空",
+   "en": "Cloze",
+   "score": "30分 · 20空 · 1.5分/题（2025真题）",
+   "tag": "实考题型",
+   "intro": "一篇短文挖20个空，每空ABCD四选一。分值高，是120分目标里必须拿下的24分。",
+   "steps": [
+    "先读首句和末句，确定文章主旨、时态和情感基调。",
+    "通读全文，先填有明显固定搭配、逻辑词或上下文复现的空。",
+    "再处理需要上下文的空：往前/往后看一到两句，找同义词、反义词、因果关系、转折。",
+    "最后通读检查：把所选词代入，看语法、语义和文章逻辑是否通顺。"
+   ],
+   "tips": [
+    "上下文复现：同一段反复出现的词或其同义词常是答案线索。",
+    "逻辑词 but / however / so / because / although 决定选项方向。",
+    "动词题看主语和时态，名词题看修饰语和搭配，形容词/副词题看情感色彩。"
+   ],
+   "traps": [
+    "只读空格所在句，不联系上下文。",
+    "被形近词、同根词干扰：adapt/adopt, affect/effect, rise/raise。",
+    "忽略文章首尾的情感转折。"
+   ]
+  },
+  {
+   "id": "sk7",
+   "name": "短文改错（考纲备选）",
+   "en": "Proofreading",
+   "score": "考纲题型 · 近年实考少",
+   "tag": "备选题型",
+   "intro": "一篇短文中有若干处错误，涉及词法、句法、行文逻辑，要求找出并改正。",
+   "steps": [
+    "通读全文，理解大意和时态基调。",
+    "逐句检查：主谓一致、时态、单复数、冠词、介词、代词、连词、非谓语、形容词/副词。",
+    "按规范改：增词、删词、改词，不整句重写。",
+    "改完通读，确认句子语法正确、逻辑通顺。"
+   ],
+   "tips": [
+    "常考错误：时态前后不一致；主谓不一致；可数名词单复数；a/an/the 误用；介词搭配；代词性别/格；连词误用。"
+   ],
+   "traps": [
+    "改动太多，把正确的地方改错。",
+    "只改语法不看逻辑。"
+   ]
+  },
+  {
+   "id": "sk8",
+   "name": "翻译",
+   "en": "Translation",
+   "score": "15分（2025为英译汉；考纲含汉译英）",
+   "tag": "实考题型",
+   "intro": "2025真题Part VI是英译汉（15分）；官方考纲同时列有英译汉、汉译英，都可能作为备选题型出现。",
+   "steps": [
+    "先断句：找出每句的主谓宾/主系表，把长句拆成“主干 + 修饰”。",
+    "英译汉：先直译主干，再调整定语/状语位置，使中文通顺；不要漏掉否定、时态、代词。",
+    "汉译英：先确定时态和人称，再选简单、正确的句型；不会的难词用同义简单词替换。",
+    "检查：主谓一致、单复数、冠词、介词、时态、拼写。"
+   ],
+   "tips": [
+    "高频句型：It is + adj. + to do；not...until；so...that；定语从句；被动语态；There is no doubt that...",
+    "汉译英宁简勿繁：用会用的句型，不用生僻大词。"
+   ],
+   "traps": [
+    "逐字直译，语序生硬。",
+    "漏译否定词、时态或“的/地/得”的修饰关系。",
+    "时态混乱：叙述过去用一般过去时，客观事实用一般现在时。"
+   ]
+  },
+  {
+   "id": "sk9",
+   "name": "短文写作",
+   "en": "Writing",
+   "score": "25分 · 100词以上（2025真题）",
+   "tag": "实考题型",
+   "intro": "根据题目和提纲写一篇不少于100词的英语短文，2025真题为活动投稿《One Day Without a Mobile Phone》。",
+   "steps": [
+    "审题：确定文体（书信/通知/议论文/记叙）、人称、时态和要点数量。",
+    "列提纲：开头点题，中间2–3个要点各配一句细节，结尾总结或呼吁。",
+    "写作：先写简单正确的句子，再用连接词串起来；不会的表达换简单说法。",
+    "检查：字数是否100词以上、时态、主谓一致、单复数、拼写、大小写、标点。"
+   ],
+   "tips": [
+    "三段式最稳：开头1–2句、正文4–6句、结尾1–2句。",
+    "每段用连接词：Besides / What's more / However / As a result / In short。",
+    "写字工整，段落分明；25分作文，内容完整和语言准确比华丽词更重要。"
+   ],
+   "traps": [
+    "跑题：没按提纲写。",
+    "字数不够100词。",
+    "通篇简单句堆砌，缺少连接词。",
+    "时态混乱、主谓不一致、拼写错误多。"
+   ]
+  },
+  {
+   "id": "sk10",
+   "name": "词汇与语法结构（大纲对比）",
+   "en": "Official Scope",
+   "score": "官方考纲：约3500词 + 语法项目表",
+   "tag": "考纲要求",
+   "intro": "官方要求掌握约3500个常用单词及搭配，并掌握考纲附录的语法项目；本站按库课145课目录压缩为16个语法专题 + 9类题型。",
+   "steps": [
+    "先掌握高频词和固定搭配，再扩充大纲词。",
+    "语法按专题学，每个专题只记核心规则 + 例句 + 错题。",
+    "所有练习都以四川专升本真题风格为标准。"
+   ],
+   "tips": [
+    "2024–2025实考题型为：词汇与语法结构、阅读理解、完形填空、补全对话、选词填空、翻译、短文写作。"
+   ],
+   "traps": [
+    "不要拿外省题型或考研英语难度的题目当复习重点。"
+   ]
+  }
+ ],
+ "writing": {
+  "grading": [
+   "内容完整：覆盖题目所有要点",
+   "语言准确：时态、主谓一致、单复数、冠词、拼写",
+   "结构清晰：三段式、段落之间有连接词",
+   "字数达标：不少于100词（建议100–120词）",
+   "卷面整洁：书写工整，不作大段涂改"
+  ],
+  "templates": [
+   {
+    "name": "开头句",
+    "items": [
+     "It is well known that ... plays an important role in our daily life.",
+     "Recently, ... has become a hot topic among students.",
+     "I am writing to invite you to ... / to give you some advice on ...",
+     "As is shown in the chart, ..."
+    ]
+   },
+   {
+    "name": "正文衔接",
+    "items": [
+     "First of all, ... What's more, ... Last but not least, ...",
+     "On the one hand, ... On the other hand, ...",
+     "For example, ... / such as ...",
+     "However, every coin has two sides."
+    ]
+   },
+   {
+    "name": "结尾句",
+    "items": [
+     "In short, ... is beneficial to us in many ways.",
+     "Only in this way can we ...",
+     "I hope my advice will be helpful to you.",
+     "Let's take action right now to ..."
+    ]
+   }
+  ],
+  "prompts": [
+   {
+    "id": "w1",
+    "title": "One Day Without a Mobile Phone",
+    "type": "2025真题 · 活动投稿（记叙+议论）",
+    "requirement": "你校英语协会正举办以“One Day Without a Mobile Phone”为题的英语写作比赛，请你写一篇英语短文，描述没有手机的一天。字数100词左右。",
+    "model": "Last Sunday, I decided to spend a whole day without my mobile phone. At first, I felt a little worried, because I used to check messages whenever I was free.\n\nIn the morning, I read a book and helped my mother cook lunch. Without the phone, I noticed how delicious the food was and how happy my mother looked. In the afternoon, I went for a walk in the park and talked with my friends face to face. We laughed a lot. In the evening, I wrote down what I had done in my diary.\n\nThis experience taught me that life is more colorful when we put down our phones. I will do it again to enjoy the real world.",
+    "words": 121,
+    "notes": [
+     "用一般过去时叙述一天经历（Last Sunday / In the morning / In the afternoon / In the evening）。",
+     "开头点题，中间按时间顺序写2–3件事，结尾写感受和决定。",
+     "亮点词块：spend a whole day without..., notice how..., face to face, put down our phones."
+    ]
+   },
+   {
+    "id": "w2",
+    "title": "A Letter of Advice on Learning English",
+    "type": "建议信",
+    "requirement": "你的朋友 Li Hua 觉得英语难学，写信向你求助。请你给他写一封回信，提出至少三条学习建议。字数100词左右。",
+    "model": "Dear Li Hua,\n\nI'm sorry to hear that you find English difficult. Here are some suggestions that may help you.\n\nFirst, you should build a habit of reading English aloud every morning. It can improve your pronunciation and give you more confidence. Second, try to learn five new words and one useful phrase every day, and review them at weekends. Third, don't be afraid of making mistakes. Speak English with your classmates as much as possible, because practice makes perfect.\n\nI hope my advice will be helpful to you. I'm sure you will make great progress if you keep trying.\n\nYours,\nLi Ming",
+    "words": 112,
+    "notes": [
+     "建议信格式：称呼、正文、落款。",
+     "三条建议用 First / Second / Third 衔接，每条后面补一句原因或做法。",
+     "结尾表达希望和鼓励。"
+    ]
+   },
+   {
+    "id": "w3",
+    "title": "An English Speech Contest",
+    "type": "通知（Notice）",
+    "requirement": "你校英语协会将举办英语演讲比赛，请写一则通知，内容包括：比赛时间、地点、主题、报名方式。字数100词左右。",
+    "model": "Notice\n\nIn order to improve our spoken English and increase our interest in learning English, the English Association will hold an English speech contest.\n\nThe contest will take place in the school hall at 3:00 p.m. on March 15. The topic is “My Dream”. Each speaker has five minutes to give a speech. Anyone who wants to take part should sign up at the school office before March 10. Please prepare your speech carefully and arrive on time.\n\nAll students are welcome to watch the contest. We hope to see you there!\n\nThe English Association",
+    "words": 108,
+    "notes": [
+     "通知格式：标题 Notice、正文、落款。",
+     "用一般将来时说明活动安排。",
+     "要点齐全：目的、时间、地点、主题、报名方式。"
+    ]
+   },
+   {
+    "id": "w4",
+    "title": "Should Students Use Mobile Phones in Class?",
+    "type": "观点议论文",
+    "requirement": "有人说上课应该允许带手机，也有人说学生不应该在课堂上使用手机。请写一篇短文，谈谈你的看法并给出理由。字数100词左右。",
+    "model": "Some people believe that students should be allowed to use mobile phones in class, while others disagree with them.\n\nIn my opinion, students should not use mobile phones in class. First, mobile phones can easily take our attention away from the teacher. For example, a message or a short video may make us miss an important point. Second, looking at the screen for a long time is bad for our eyes. Third, talking to classmates about the lesson is more helpful than chatting online.\n\nIn short, we can use mobile phones after class to search for information, but we should keep them away from the classroom. Only in this way can we study well.",
+    "words": 120,
+    "notes": [
+     "观点类三段式：引出话题—表明观点+理由—总结。",
+     "理由用 First / Second / Third + 举例。",
+     "结尾用 Only in this way can we... 倒装句型加分（用对才算）。"
+    ]
+   }
+  ],
+  "patterns": [
+   {
+    "en": "It is + adj. + for sb. + to do sth.",
+    "zh": "对某人来说做某事是……的",
+    "eg": "It is important for us to develop good reading habits."
+   },
+   {
+    "en": "There is no doubt that ...",
+    "zh": "毫无疑问……",
+    "eg": "There is no doubt that practice makes perfect."
+   },
+   {
+    "en": "play an important role in ...",
+    "zh": "在……中起重要作用",
+    "eg": "Reading plays an important role in learning English."
+   },
+   {
+    "en": "not only ... but also ...",
+    "zh": "不仅……而且……",
+    "eg": "He not only studies hard but also helps others."
+   },
+   {
+    "en": "spend ... on sth. / (in) doing sth.",
+    "zh": "花时间/金钱做某事",
+    "eg": "I spend half an hour reading English every day."
+   },
+   {
+    "en": "The more ..., the more ...",
+    "zh": "越……，越……",
+    "eg": "The more you practice, the better you will speak."
+   },
+   {
+    "en": "Only in this way can we ...",
+    "zh": "只有这样我们才能……（倒装）",
+    "eg": "Only in this way can we improve our English."
+   }
+  ]
+ },
+ "translations": [
+  {
+   "id": "t1",
+   "type": "英译汉",
+   "q": "The more you practice speaking English, the more confident you will become.",
+   "a": "你练习说英语越多，你就会变得越自信。",
+   "note": "the + 比较级..., the + 比较级... 表示“越……，越……”。"
+  },
+  {
+   "id": "t2",
+   "type": "英译汉",
+   "q": "It is necessary for college students to learn how to manage their time.",
+   "a": "大学生有必要学会如何管理自己的时间。",
+   "note": "It is necessary for sb. to do sth. 句型；learn how to do sth. 学做某事。"
+  },
+  {
+   "id": "t3",
+   "type": "英译汉",
+   "q": "Although the task was difficult, we managed to finish it on time with the help of our teacher.",
+   "a": "虽然这项任务很难，但在老师的帮助下我们设法按时完成了它。",
+   "note": "although 引导让步状语从句；manage to do 设法做成；with the help of 在……的帮助下。"
+  },
+  {
+   "id": "t4",
+   "type": "英译汉",
+   "q": "The book, which was written by a young teacher, has become popular among middle school students.",
+   "a": "这本书是一位年轻教师写的，它已经在中学生中流行起来。",
+   "note": "which 引导非限制性定语从句；be written by 由……写；become popular among 在……中受欢迎。"
+  },
+  {
+   "id": "t5",
+   "type": "英译汉",
+   "q": "People are encouraged to take public transport instead of driving private cars to protect the environment.",
+   "a": "为了保护环境，人们被鼓励乘坐公共交通工具而不是开私家车。",
+   "note": "be encouraged to do 被鼓励做；instead of 而不是；take public transport 乘公共交通。"
+  },
+  {
+   "id": "t6",
+   "type": "汉译英",
+   "q": "学好英语需要时间和耐心。",
+   "a": "Learning English well takes time and patience. / It takes time and patience to learn English well.",
+   "note": "动名词作主语或 It takes... to do；patience 耐心。"
+  },
+  {
+   "id": "t7",
+   "type": "汉译英",
+   "q": "我昨天直到完成作业才去睡觉。",
+   "a": "I didn't go to bed until I finished my homework yesterday.",
+   "note": "not...until... 直到……才；主句和从句都用一般过去时。"
+  },
+  {
+   "id": "t8",
+   "type": "汉译英",
+   "q": "老师建议我们应该每天坚持阅读。",
+   "a": "The teacher suggested that we (should) keep reading every day.",
+   "note": "suggest 表建议后接 (should) do；keep doing 坚持做。"
+  },
+  {
+   "id": "t9",
+   "type": "汉译英",
+   "q": "只有努力学习，我们才能实现自己的梦想。",
+   "a": "Only by studying hard can we realize our dreams.",
+   "note": "Only + 状语位于句首，主句部分倒装 can we...；realize one's dream 实现梦想。"
+  },
+  {
+   "id": "t10",
+   "type": "汉译英",
+   "q": "他的家乡发生了很大的变化，这一点让他很惊讶。",
+   "a": "Great changes have taken place in his hometown, which makes him very surprised. / He is very surprised at the great changes that have taken place in his hometown.",
+   "note": "take place 发生（无被动）；which 引导非限制性定语从句指代前面整件事。"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g01",
+   "part": "词法",
+   "title": "名词",
+   "kuke": "词法 · 课时42–45（名词01–03 + 随堂检测）",
+   "lead": "名词考三件事：可数不可数、单复数变化、所有格；它还会直接影响主谓一致和冠词选择。",
+   "sections": [
+    {
+     "h": "可数与不可数",
+     "body": "可数名词有单复数，前面可加 a/an 或数词；不可数名词没有复数形式，不能直接加 a/an，要用 **much / a lot of / some** 或量词短语。\n**常考不可数名词：** advice, information, news, furniture, equipment, luggage, homework, housework, weather, progress, knowledge, traffic, music。"
+    },
+    {
+     "h": "复数变化规则",
+     "body": "一般加 -s；以 s, x, ch, sh 结尾加 -es；辅音字母 + y 变 y 为 i 再加 -es；以 f/fe 结尾多数变 ves（leaf→leaves, knife→knives, wife→wives），但 roof→roofs, proof→proofs, belief→beliefs。\n**不规则：** man→men, woman→women, child→children, foot→feet, tooth→teeth, mouse→mice, goose→geese。\n**单复同形：** sheep, deer, fish, Chinese, Japanese。**常作复数：** people, police, clothes, trousers, glasses（眼镜）。"
+    },
+    {
+     "h": "所有格",
+     "body": "表示有生命的人或动物、时间、距离、国家等用 **'s**：Tom's book, five minutes' walk, China's capital。\n无生命的名词一般用 **of**：the door of the room。\n**共有**只在最后一个名词加 's：Tom and Jim's room（两人共住一间）；**各自所有**分别加 's：Tom's and Jim's rooms（各自的房间）。"
+    },
+    {
+     "h": "名词作定语",
+     "body": "名词修饰名词时，一般前面的名词用**单数**：a book shop, two girl students（但 man/woman 修饰时两个词都变复数：two women teachers）。"
+    }
+   ],
+   "examples": [
+    {
+     "en": "The teacher gave us some useful advice on reading.",
+     "zh": "老师给了我们一些关于阅读的有用建议。"
+    },
+    {
+     "en": "It is about ten minutes' walk from my home to the library.",
+     "zh": "从我家到图书馆大约步行十分钟。"
+    },
+    {
+     "en": "Two women teachers took part in the meeting.",
+     "zh": "两位女教师参加了会议。"
+    }
+   ],
+   "traps": [
+    "information, advice, news, furniture, equipment 都是不可数名词，不能写 informations / advices。",
+    "two pieces of advice / a piece of news：不可数名词的“数量”靠量词体现。",
+    "ten minutes' walk（复数所有格，先加 s 再加 '）；不能说 ten minutes walk。",
+    "people 作“人”讲时本身就是复数，谓语用复数；the people 指“人民”时也用复数。"
+   ],
+   "quiz": [
+    {
+     "type": "single",
+     "stem": "The teacher gave us some useful ______ on how to improve our reading.",
+     "opts": [
+      [
+       "A",
+       "advices"
+      ],
+      [
+       "B",
+       "advice"
+      ],
+      [
+       "C",
+       "suggestion"
+      ],
+      [
+       "D",
+       "informations"
+      ]
+     ],
+     "ans": "B",
+     "exp": "advice 不可数，不能加 s；some 后可直接接不可数名词。suggestion 可数，前面要用 a 或 some suggestions。"
+    },
+    {
+     "type": "single",
+     "stem": "It's about ______ walk from my home to the library.",
+     "opts": [
+      [
+       "A",
+       "ten minutes"
+      ],
+      [
+       "B",
+       "ten minute's"
+      ],
+      [
+       "C",
+       "ten minutes'"
+      ],
+      [
+       "D",
+       "ten-minutes"
+      ]
+     ],
+     "ans": "C",
+     "exp": "表示“十分钟的步行路程”，先变复数 minutes，再加所有格符号 '，即 ten minutes' walk。"
+    },
+    {
+     "type": "single",
+     "stem": "Much of the ______ in this area has been polluted.",
+     "opts": [
+      [
+       "A",
+       "waters"
+      ],
+      [
+       "B",
+       "water"
+      ],
+      [
+       "C",
+       "rivers"
+      ],
+      [
+       "D",
+       "lakes"
+      ]
+     ],
+     "ans": "B",
+     "exp": "much of the 后接不可数名词 water；谓语 has been polluted 也提示主语视为单数。"
+    }
+   ]
+  },
+  {
+   "id": "g02",
+   "part": "词法",
+   "title": "代词",
+   "kuke": "词法 · 课时46–50（代词01–04 + 随堂检测）",
+   "lead": "代词的得分点在“格”和“指代范围”：主格作主语、宾格作宾语、物主代词分两种、反身代词固定搭配。",
+   "sections": [
+    {
+     "h": "人称代词与物主代词",
+     "body": "主格：I, you, he, she, it, we, they（作主语）。\n宾格：me, you, him, her, it, us, them（作动词或介词的宾语）。\n形容词性物主代词 my, your, his, her, its, our, their 后必须接名词；名词性物主代词 mine, yours, his, hers, its, ours, theirs 单独使用，相当于“物主代词 + 名词”。\n**反身代词：** myself, yourself, himself, herself, itself, ourselves, yourselves, themselves。**固定搭配：** enjoy oneself, help oneself to, teach oneself, by oneself, lose oneself in, make oneself at home。"
+    },
+    {
+     "h": "it 的用法",
+     "body": "① 指代前文提到的同名同物：I bought a book and read it.\n② 指天气、时间、距离：It is fine today. It is two miles from here.\n③ **形式主语：** It is important for us to learn English. It is no use crying.\n④ **形式宾语：** think / find / make / consider + it + adj./n. + to do / that 从句。\n⑤ **强调句：** It is/was ... that/who ..."
+    },
+    {
+     "h": "不定代词",
+     "body": "both / either / neither 指**两者**；all / any / none 指**三者及以上**。\nboth 表示“两者都”；either 表示“两者中任何一个”；neither 表示“两者都不”。\nall 表示“全都”；any 表示“任何一个/一些”；none 表示“都不”。\nanother 表示“三者及以上中的另一个”；other 表示“其他的”；others 表示“其他人/物”；the other 表示“两者中的另一个”；the others 表示“其余全部”。"
+    },
+    {
+     "h": "one / that / those 替代",
+     "body": "one / ones 替代前文提到的**同类不同物**的可数名词；that 替代不可数名词或单数可数名词；those 替代复数名词，常用于比较结构：The weather in Chengdu is warmer than that in Harbin."
+    }
+   ],
+   "examples": [
+    {
+     "en": "We invited Linda and Cathy to dinner, but neither of them came.",
+     "zh": "我们邀请了琳达和凯西吃晚饭，但她们俩都没来。"
+    },
+    {
+     "en": "He found it difficult to finish the work on time.",
+     "zh": "他发现按时完成这项工作很难。"
+    },
+    {
+     "en": "The weather in Chengdu is warmer than that in Harbin in winter.",
+     "zh": "冬天成都的天气比哈尔滨的更暖和。"
+    }
+   ],
+   "traps": [
+    "me 和 my 别混：between you and me（介词后用宾格）；my book（作定语）。",
+    "neither 是“两者都不”，none 是“三者及以上都不”，不要看中文“都没”就随便选。",
+    "it 作形式宾语：think it important to do（不能选 that/this）。",
+    "在比较结构里替代前面的不可数名词或单数名词用 that，复数用 those。"
+   ],
+   "quiz": [
+    {
+     "type": "single",
+     "stem": "Tom and Jack were both tired, but ______ wanted to stop for a rest.",
+     "opts": [
+      [
+       "A",
+       "both"
+      ],
+      [
+       "B",
+       "none"
+      ],
+      [
+       "C",
+       "neither"
+      ],
+      [
+       "D",
+       "all"
+      ]
+     ],
+     "ans": "C",
+     "exp": "Tom 和 Jack 是两个人，且 but 表转折；表示“两者都不”用 neither。"
+    },
+    {
+     "type": "single",
+     "stem": "He found ______ difficult to finish the work on time.",
+     "opts": [
+      [
+       "A",
+       "that"
+      ],
+      [
+       "B",
+       "it"
+      ],
+      [
+       "C",
+       "this"
+      ],
+      [
+       "D",
+       "its"
+      ]
+     ],
+     "ans": "B",
+     "exp": "find it + adj. + to do sth，it 作形式宾语，真正宾语是后面的不定式。"
+    },
+    {
+     "type": "single",
+     "stem": "The weather in Chengdu is warmer than ______ in Harbin in winter.",
+     "opts": [
+      [
+       "A",
+       "that"
+      ],
+      [
+       "B",
+       "those"
+      ],
+      [
+       "C",
+       "it"
+      ],
+      [
+       "D",
+       "one"
+      ]
+     ],
+     "ans": "A",
+     "exp": "比较对象是“天气”，不可数名词在比较结构中用 that 替代，避免重复 the weather。"
+    }
+   ]
+  },
+  {
+   "id": "g03",
+   "part": "词法",
+   "title": "动词与情态动词",
+   "kuke": "词法 · 课时51–56（动词01–02、情态动词01–02 + 随堂检测）",
+   "lead": "先分清动词类型，再记情态动词的“推测、许可、义务”三组含义，以及“情态动词 + have done”的固定意思。",
+   "sections": [
+    {
+     "h": "动词分类",
+     "body": "**实义动词：** 表示动作或状态；及物动词 vt. 后可直接跟宾语，不及物动词 vi. 后不直接跟宾语（要加介词）。\n**系动词：** be, become, get, turn, look, feel, sound, taste, smell, seem, keep, remain, stay, grow，后接形容词作表语。\n**助动词：** be, do, have, will, would，用于构成时态、语态、否定和疑问。\n**情态动词：** can/could, may/might, must, need, dare, shall/should, will/would, used to, had better。"
+    },
+    {
+     "h": "情态动词核心含义",
+     "body": "can/could 能力、许可、可能；could 比 can 委婉。\nmay/might 许可、推测（may 可能性比 might 大）。\nmust 必须；**肯定推测“一定”**；mustn't 禁止。\ncan't 否定推测“不可能”。\nneedn't 不必；should/ought to 应该。\nhad better + 动词原形“最好做”，否定 **had better not do**。\nused to do 过去常常；be used to doing 习惯于；be used to do 被用来做。"
+    },
+    {
+     "h": "情态动词 + have done",
+     "body": "must have done 一定做过（对过去的肯定推测）；can't have done 不可能做过；may/might have done 可能做过；should/ought to have done 本应该做而没做；shouldn't have done 本不该做却做了；needn't have done 本不必做却做了。"
+    },
+    {
+     "h": "句子成分与五大基本句型（读句子的基础）",
+     "body": "句子成分：主语、谓语、宾语、表语、定语、状语、宾语补足语。\n**五大基本句型：** ① 主＋谓（The sun rises.）；② 主＋谓＋宾（I like English.）；③ 主＋系＋表（She is a student.）；④ 主＋谓＋双宾（He gave me a book.）；⑤ 主＋谓＋宾＋宾补（We keep the room clean.）。\n读长句时先找主语和谓语，再把定语、状语、从句括号化，主干就清楚了。"
+    }
+   ],
+   "examples": [
+    {
+     "en": "You must be tired—you have been working for ten hours.",
+     "zh": "你一定累了——你已经连续工作十个小时了。"
+    },
+    {
+     "en": "I needn't have bought so much food—nobody came to the party.",
+     "zh": "我本不必买这么多食物的——没人来参加聚会。"
+    }
+   ],
+   "traps": [
+    "must 表推测只用于肯定句；否定推测用 can't，不用 mustn't。",
+    "mustn't 是“禁止”，needn't 是“不必”，回答 Must I...? 用 No, you needn't。",
+    "had better 后接动词原形，否定形式是 had better not do。",
+    "be used to doing（习惯于）与 be used to do（被用来做）只差一个 to 后面接什么。"
+   ],
+   "quiz": [
+    {
+     "type": "single",
+     "stem": "—Must I hand in the report today?\n—No, you ______. You can hand it in tomorrow.",
+     "opts": [
+      [
+       "A",
+       "mustn't"
+      ],
+      [
+       "B",
+       "can't"
+      ],
+      [
+       "C",
+       "needn't"
+      ],
+      [
+       "D",
+       "shouldn't"
+      ]
+     ],
+     "ans": "C",
+     "exp": "must 提问时，否定回答用 needn't（不必）；mustn't 是“禁止”。"
+    },
+    {
+     "type": "single",
+     "stem": "You ______ be hungry now—you had a big lunch just an hour ago.",
+     "opts": [
+      [
+       "A",
+       "mustn't"
+      ],
+      [
+       "B",
+       "can't"
+      ],
+      [
+       "C",
+       "needn't"
+      ],
+      [
+       "D",
+       "shouldn't"
+      ]
+     ],
+     "ans": "B",
+     "exp": "根据“一小时前才吃大餐”可知是强烈否定推测“不可能”，用 can't。"
+    },
+    {
+     "type": "single",
+     "stem": "I ______ have bought so much food—nobody came to the party.",
+     "opts": [
+      [
+       "A",
+       "needn't"
+      ],
+      [
+       "B",
+       "mustn't"
+      ],
+      [
+       "C",
+       "can't"
+      ],
+      [
+       "D",
+       "shouldn't"
+      ]
+     ],
+     "ans": "A",
+     "exp": "“本没有必要买却买了”用 needn't have done；shouldn't have done 是“本不该做却做了”，语义偏责备。"
+    }
+   ]
+  },
+  {
+   "id": "g04",
+   "part": "词法",
+   "title": "形容词和副词",
+   "kuke": "词法 · 课时57–61（形容词和副词01–04 + 随堂检测）",
+   "lead": "形容词修饰名词或放在系动词后；副词修饰动词、形容词、其他副词或整个句子。比较级和最高级是必考点。",
+   "sections": [
+    {
+     "h": "比较级与最高级",
+     "body": "单音节和部分双音节：-er / -est（big→bigger, easy→easier, hot→hotter）。\n多音节：more / most（more beautiful, most important）。\n不规则：good/well→better→best；bad/badly/ill→worse→worst；many/much→more→most；little→less→least；far→farther/further→farthest/furthest。\n**常用结构：** as + 原级 + as；not as/so + 原级 + as；比较级 + than；the + 比较级..., the + 比较级...；比较级 + and + 比较级；much / far / even / still / a lot + 比较级；the + 最高级 + in / of / among；one of the + 最高级 + 复数名词。"
+    },
+    {
+     "h": "-ly 结尾但作形容词",
+     "body": "friendly, lovely, lively, lonely, likely, daily, weekly, monthly 都是**形容词**，不是副词；需要用副词时用 in a friendly way 等。"
+    },
+    {
+     "h": "同根副词辨析",
+     "body": "hard 努力地 / hardly 几乎不；late 晚地 / lately 最近；high 高地（具体）/ highly 高度地（抽象）；most 最 / mostly 主要地；close 近地 / closely 密切地；deep 深地 / deeply 深深地（感情）；wide 宽地 / widely 广泛地。"
+    }
+   ],
+   "examples": [
+    {
+     "en": "The more you practice, the more fluently you will speak English.",
+     "zh": "你练习得越多，英语就会说得越流利。"
+    },
+    {
+     "en": "This is the most exciting film I have ever seen.",
+     "zh": "这是我看过的最激动人心的电影。"
+    },
+    {
+     "en": "He worked hard to finish the task before the deadline.",
+     "zh": "他努力工作以在截止日期前完成任务。"
+    }
+   ],
+   "traps": [
+    "the more..., the more... 中第二个 more 后接形容词/副词，不能用比较级和最高级混搭。",
+    "one of the + 最高级 + 复数名词：one of the most important problems。",
+    "hardly 不是“努力地”，而是“几乎不”，是否定词。",
+    "much / even / far / still 可以修饰比较级，very 不能修饰比较级（very good 可以，very better 不行）。"
+   ],
+   "quiz": [
+    {
+     "type": "single",
+     "stem": "The more you practice, ______ you will speak English.",
+     "opts": [
+      [
+       "A",
+       "the fluent"
+      ],
+      [
+       "B",
+       "the more fluently"
+      ],
+      [
+       "C",
+       "more fluent"
+      ],
+      [
+       "D",
+       "the most fluently"
+      ]
+     ],
+     "ans": "B",
+     "exp": "the + 比较级..., the + 比较级... 表示“越……，越……”。修饰动词 speak 要用副词 fluently，比较级是 more fluently，前面加 the。"
+    },
+    {
+     "type": "single",
+     "stem": "This is ______ film I have ever seen.",
+     "opts": [
+      [
+       "A",
+       "a more exciting"
+      ],
+      [
+       "B",
+       "the most exciting"
+      ],
+      [
+       "C",
+       "most exciting"
+      ],
+      [
+       "D",
+       "the more exciting"
+      ]
+     ],
+     "ans": "B",
+     "exp": "I have ever seen 表示范围，用最高级 the most exciting。"
+    },
+    {
+     "type": "single",
+     "stem": "He worked ______ to finish the task before the deadline.",
+     "opts": [
+      [
+       "A",
+       "hardly"
+      ],
+      [
+       "B",
+       "hard"
+      ],
+      [
+       "C",
+       "harder"
+      ],
+      [
+       "D",
+       "hardest"
+      ]
+     ],
+     "ans": "B",
+     "exp": "work hard 是“努力工作”；hardly 是“几乎不”；此处没有比较对象，用原级副词 hard。"
+    }
+   ]
+  },
+  {
+   "id": "g05",
+   "part": "词法",
+   "title": "连词和介词",
+   "kuke": "词法 · 课时62–64（连词和介词01–02 + 随堂检测）",
+   "lead": "连词连接句子，介词连接词与词；考试最爱考“because 不与 so 连用、although 不与 but 连用”以及时间/地点/方式介词的固定搭配。",
+   "sections": [
+    {
+     "h": "并列连词",
+     "body": "and（并列/顺承）、but（转折）、or（选择/否则）、so（结果）、for（因为，表补充说明）、nor（也不）。\n**关联结构：** both...and...（两者都，谓语复数）；either...or...（要么……要么）；neither...nor...（既不……也不）；not only...but also...（不仅……而且）；not...but...（不是……而是）。\n**主谓一致：** either...or / neither...nor / not only...but also / not...but 连接主语时遵循**就近原则**；both...and 谓语用复数。"
+    },
+    {
+     "h": "从属连词",
+     "body": "时间：when, while, as, before, after, until, since, as soon as。\n原因：because（最直接，回答 why）, since（既然/因为）, as（由于）, now that。\n条件：if, unless（= if not）, as long as, in case。\n让步：although, though, even if, even though, while（位于句首表“虽然”）。\n结果：so + adj./adv. + that；such + (a/an) + adj. + n. + that。\n目的：so that / in order that + 从句；in order to / so as to + 动词原形。"
+    },
+    {
+     "h": "介词核心用法",
+     "body": "时间：in + 年/月/季节/上午/下午/晚上；on + 具体某天/某天上午；at + 时刻/年龄/中午/夜晚；for + 时间段；since + 时间点；in + 时间段（表将来“在……之后”）。\n方式：by + 交通工具/方式（by bus, by mail）；with + 具体工具/伴随；in + 语言/材料/方式（in English, in ink）。\n**固定搭配：** be good at, be interested in, be afraid of, be proud of, be responsible for, be strict with sb / in sth, look forward to + doing, pay attention to + doing, instead of + doing, because of + 名词/代词/doing。"
+    }
+   ],
+   "examples": [
+    {
+     "en": "Although it was raining heavily, they went on with the sports meeting.",
+     "zh": "尽管雨下得很大，他们仍继续开运动会。"
+    },
+    {
+     "en": "You will fail the exam unless you work harder.",
+     "zh": "除非你更努力学习，否则你会考试不及格。"
+    },
+    {
+     "en": "We are looking forward to seeing you again.",
+     "zh": "我们期待着再次见到你。"
+    }
+   ],
+   "traps": [
+    "because 和 so 不能同时出现在一个句子里；although/though 和 but 不能同时用。",
+    "look forward to / pay attention to / be used to 里的 to 是介词，后接名词或动名词 doing。",
+    "unless = if...not，本身已含否定，从句谓语用肯定形式。",
+    "in + 时间段表“将来”时，常用于一般将来时：He will come back in two days."
+   ],
+   "quiz": [
+    {
+     "type": "single",
+     "stem": "______ it was raining heavily, they went on with the sports meeting.",
+     "opts": [
+      [
+       "A",
+       "Although"
+      ],
+      [
+       "B",
+       "Because"
+      ],
+      [
+       "C",
+       "But"
+      ],
+      [
+       "D",
+       "So"
+      ]
+     ],
+     "ans": "A",
+     "exp": "前后是让步关系“尽管……仍……”，用 Although；although 不与 but 连用。"
+    },
+    {
+     "type": "single",
+     "stem": "You will fail the exam ______ you work harder.",
+     "opts": [
+      [
+       "A",
+       "if"
+      ],
+      [
+       "B",
+       "unless"
+      ],
+      [
+       "C",
+       "because"
+      ],
+      [
+       "D",
+       "though"
+      ]
+     ],
+     "ans": "B",
+     "exp": "unless 表示“除非”，相当于 if you don't work harder。"
+    },
+    {
+     "type": "single",
+     "stem": "We are looking forward to ______ you again.",
+     "opts": [
+      [
+       "A",
+       "see"
+      ],
+      [
+       "B",
+       "seeing"
+      ],
+      [
+       "C",
+       "saw"
+      ],
+      [
+       "D",
+       "been seen"
+      ]
+     ],
+     "ans": "B",
+     "exp": "look forward to 中的 to 是介词，后接动名词 seeing。"
+    }
+   ]
+  },
+  {
+   "id": "g06",
+   "part": "词法",
+   "title": "数词和冠词",
+   "kuke": "词法 · 课时65–68（数词和冠词01–03 + 随堂检测）",
+   "lead": "冠词只有 a/an/the/零冠词四种形式，但规则细；先记“泛指、特指、固定搭配”三条主线，再记数词的书写和分数表达。",
+   "sections": [
+    {
+     "h": "冠词",
+     "body": "**a/an：** 泛指“一个/一类中的任意一个”；a 用于辅音音素前，an 用于元音音素前（an hour, an honest boy, an English book, an apple；注意 a university, a useful book, a one-hour trip）。\n**the：** 特指双方都知道的/上文提到过的；世上独一无二的（the sun, the moon）；方位、最高级、序数词前；乐器前（play the piano）；姓氏复数前表“一家人”（the Wangs）；年代（in the 1990s）；“越……越……”结构中的名词前。\n**零冠词：** 三餐、球类、棋类、学科、语言、季节、星期、月份、节日（play football, have breakfast, in spring, on Monday）；by + 交通工具（by bus/by bike）；固定短语 go to school（上学），go to the school（去学校那地方）。"
+    },
+    {
+     "h": "数词",
+     "body": "基数词变序数词：one→first, two→second, three→third, five→fifth, eight→eighth, nine→ninth, twelve→twelfth, twenty→twentieth。\nhundred / thousand / million 前有具体数字时不加 s，也不加 of：two hundred students；表示泛指数时用 hundreds of（成百上千的）。\n**分数：** 分子用基数词，分母用序数词；分子大于 1 时分母加 s：one third, two thirds, three fifths。\n**表达年龄/年代：** in one's twenties（在某人二十多岁时）；in the 1990s（在20世纪90年代）；a twenty-year-old girl（复合形容词里 year 不加 s）。"
+    }
+   ],
+   "examples": [
+    {
+     "en": "My sister can play the violin, and I like playing basketball.",
+     "zh": "我姐姐会拉小提琴，我喜欢打篮球。"
+    },
+    {
+     "en": "It takes about an hour to get there by subway.",
+     "zh": "坐地铁到那里大约要一个小时。"
+    },
+    {
+     "en": "The Great Wall is one of the greatest wonders in the world.",
+     "zh": "长城是世界上最伟大的奇迹之一。"
+    }
+   ],
+   "traps": [
+    "an hour / an honest boy：看的是元音**音素**，不是字母 h。",
+    "a university / a useful book：字母 u 但发 /juː/ 辅音音素，用 a。",
+    "play + 乐器加 the（play the piano）；play + 球类不加 the（play football）。",
+    "in the 1990s 要加 the 和 s；in his twenties 用所有格。"
+   ],
+   "quiz": [
+    {
+     "type": "single",
+     "stem": "My sister can play ______ violin, and I like playing ______ basketball.",
+     "opts": [
+      [
+       "A",
+       "the; the"
+      ],
+      [
+       "B",
+       "the; /"
+      ],
+      [
+       "C",
+       "/; the"
+      ],
+      [
+       "D",
+       "/; /"
+      ]
+     ],
+     "ans": "B",
+     "exp": "play 后接乐器要加 the（play the violin）；接球类不加冠词（play basketball）。"
+    },
+    {
+     "type": "single",
+     "stem": "It takes about ______ hour to get there by subway.",
+     "opts": [
+      [
+       "A",
+       "a"
+      ],
+      [
+       "B",
+       "an"
+      ],
+      [
+       "C",
+       "the"
+      ],
+      [
+       "D",
+       "/"
+      ]
+     ],
+     "ans": "B",
+     "exp": "hour 的 h 不发音，以元音音素 /aʊ/ 开头，用 an。"
+    },
+    {
+     "type": "single",
+     "stem": "______ Great Wall is one of the greatest wonders in the world.",
+     "opts": [
+      [
+       "A",
+       "A"
+      ],
+      [
+       "B",
+       "An"
+      ],
+      [
+       "C",
+       "The"
+      ],
+      [
+       "D",
+       "/"
+      ]
+     ],
+     "ans": "C",
+     "exp": "the Great Wall 是专有名词，定冠词 the；one of the + 最高级 + 复数名词。"
+    }
+   ]
+  },
+  {
+   "id": "g07",
+   "part": "词法",
+   "title": "词义辨析与词语搭配",
+   "kuke": "词法 · 课时69–72（常见词义辨析和词语搭配01–03 + 随堂检测）",
+   "lead": "这一块没有捷径：把常考动词短语、形容词介词搭配和易混词按组记，比零散背单词更有效。",
+   "sections": [
+    {
+     "h": "高频动词短语",
+     "body": "look up 查阅；look after 照顾；look for 寻找；look forward to 期待（to + doing）；look like 看起来像。\nput off 推迟；put up 张贴/搭建/举起；put on 穿上/上演/增加；put away 收起来。\ntake off 起飞/脱下；take up 占据/开始从事；take out 取出；take part in 参加。\nturn on/off 打开/关闭；turn up 调高/出现；turn down 调低/拒绝。\ngive up 放弃；give in 屈服；give away 赠送/泄露。\ncarry out 执行；work out 解决/算出/锻炼；make up 组成/编造/化妆；break down 出故障/分解；break out 爆发；run out of 用完；come up with 想出；deal with 处理；depend on 依靠；set up 建立；find out 查明；go over 复习/检查；hand in 上交。"
+    },
+    {
+     "h": "形容词 + 介词搭配",
+     "body": "be good at 擅长；be weak in 在……弱；be interested in 对……感兴趣；be strict with sb / in sth 对某人严格/对某事严格；be famous for 因……出名；be famous as 作为……出名；be familiar with 熟悉（人作主语）；be familiar to 为……所熟悉（物作主语）；be full of 充满；be proud of 为……自豪；be responsible for 对……负责；be satisfied with 对……满意；be afraid of 害怕；be sure of/about 确信。"
+    },
+    {
+     "h": "易混词速辨",
+     "body": "borrow 借入（borrow sth from sb）；lend 借出（lend sb sth）；keep 借多久（How long can I keep it?）。\nspend 人作主语（spend 钱/时间 on sth / in doing）；cost 物作主语（sth costs sb money）；take 形式主语 It takes sb time to do；pay 人作主语（pay money for sth）。\naffect 动词“影响”；effect 名词“影响/效果”（have an effect on）。\nrise 不及物“上升”；raise 及物“举起/提高”；arise 不及物“出现/发生”。\nlie（躺）过去式 lay；lay（放置/下蛋）过去式 laid。\naccept 表示主观接受；receive 表示客观上收到。\nsound 自然界声音；voice 人的嗓音；noise 噪音。\nexcept 除……之外（不包括）；besides 除……之外还有（包括）。\nsuccess n. → successful adj. → successfully adv.；pronounce v. → pronunciation n.；explain v. → explanation n.；describe v. → description n.；decide v. → decision n。"
+    },
+    {
+     "h": "构词法（合成、派生、转换）",
+     "body": "**合成法：** 两个词合成新词：blackboard, homework, heart-broken, well-known。\n**派生法：** 前缀改变意思：un-（unhappy）, dis-（dislike）, im-/in-（impossible, incorrect）, re-（rebuild）, inter-（international）, pre-（preview/预）。后缀改变词性：-er/-or（worker, actor, visitor）, -tion/-sion（action, decision）, -ment（development）, -ness（happiness）, -ity（ability）, -ful（useful）, -less（careless）, -able（comfortable）, -ive（active）, -ly（quickly, friendly）。\n**转换法：** 词形不变、词性改变：water n. → v. 浇水；empty adj. → v. 倒空；better adj. → v. 改善。"
+    }
+   ],
+   "examples": [
+    {
+     "en": "Please look up the new word in the dictionary.",
+     "zh": "请在词典里查这个新词。"
+    },
+    {
+     "en": "It took us three hours to work out the problem.",
+     "zh": "我们花了三个小时解决这个问题。"
+    },
+    {
+     "en": "Her parents are very strict with her.",
+     "zh": "她的父母对她很严格。"
+    }
+   ],
+   "traps": [
+    "borrow/lend/keep：borrow 是“借进来”，lend 是“借出去”，keep 可以接时间段。",
+    "affect 是动词，effect 是名词：Smoking affects health. = Smoking has an effect on health.",
+    "except 与 besides 方向相反：Everyone came except Tom（Tom 没来）；Besides Tom, others came（Tom 也来了）。",
+    "rise（升）没有宾语；raise（举起/提高）必须带宾语：The sun rises. / Raise your hand."
+   ],
+   "quiz": [
+    {
+     "type": "single",
+     "stem": "It took us three hours to ______ the problem.",
+     "opts": [
+      [
+       "A",
+       "work out"
+      ],
+      [
+       "B",
+       "turn out"
+      ],
+      [
+       "C",
+       "take out"
+      ],
+      [
+       "D",
+       "leave out"
+      ]
+     ],
+     "ans": "A",
+     "exp": "work out the problem 表示“解决/算出问题”；turn out 结果是，take out 取出，leave out 遗漏。"
+    },
+    {
+     "type": "single",
+     "stem": "Her parents are very strict ______ her.",
+     "opts": [
+      [
+       "A",
+       "with"
+      ],
+      [
+       "B",
+       "in"
+      ],
+      [
+       "C",
+       "at"
+      ],
+      [
+       "D",
+       "for"
+      ]
+     ],
+     "ans": "A",
+     "exp": "be strict with sb 对某人严格；be strict in sth 对某事严格。"
+    },
+    {
+     "type": "single",
+     "stem": "Please ______ the new word in the dictionary.",
+     "opts": [
+      [
+       "A",
+       "look up"
+      ],
+      [
+       "B",
+       "look after"
+      ],
+      [
+       "C",
+       "look for"
+      ],
+      [
+       "D",
+       "look at"
+      ]
+     ],
+     "ans": "A",
+     "exp": "look up the new word in the dictionary 查词典；look after 照顾，look for 寻找，look at 看。"
+    }
+   ]
+  },
+  {
+   "id": "g08",
+   "part": "句法",
+   "title": "时态和语态",
+   "kuke": "句法 · 课时73–79（时态和语态01–06 + 随堂检测）",
+   "lead": "专升本最核心的句法题：先看时间标志确定时态，再看主语与谓语是主动还是被动确定语态。",
+   "sections": [
+    {
+     "h": "高频时态结构",
+     "body": "**一般现在时：** do/does，表习惯、客观真理、现阶段状态、时刻表。\n**一般过去时：** did，表过去某时的动作或状态。\n**一般将来时：** will do / be going to do / be to do。\n**现在进行时：** am/is/are doing，表现在正在或现阶段；come/go/leave/arrive 可用现在进行表将来。\n**过去进行时：** was/were doing，表过去某一时刻正在做。\n**现在完成时：** have/has done，表过去发生对现在有影响，或从过去持续到现在；标志：since, for, so far, in recent years, already, yet, ever, never。\n**过去完成时：** had done，表“过去的过去”；标志：by/by the time/before + 过去时间。\n**过去将来时：** would do / was(were) going to do，表从过去看将要发生。"
+    },
+    {
+     "h": "被动语态",
+     "body": "结构：be + 过去分词。\n一般现在：am/is/are done；一般过去：was/were done；一般将来：will be done；现在完成：have/has been done；过去完成：had been done；现在进行：am/is/are being done；情态动词：can/must/should be done。\n不及物动词（happen, take place, appear, disappear, rise, arrive, come, go）**没有被动语态**。"
+    },
+    {
+     "h": "主将从现",
+     "body": "在 if, unless, when, as soon as, until, before, after 等引导的时间/条件状语从句中，用一般现在时表将来，主句用一般将来时：If it rains tomorrow, we will stay at home."
+    },
+    {
+     "h": "考纲中的其余时态（了解结构）",
+     "body": "**将来进行时：** will be doing（将来某时正在做）：This time tomorrow I will be flying to Beijing.\n**将来完成时：** will have done（到将来某时已完成）：By next year, I will have graduated.\n**现在完成进行时：** has/have been doing（从过去持续到现在，可能还会继续）：I have been learning English for ten years.\n**过去完成进行时：** had been doing（过去某时之前一直在做）：He had been waiting for an hour before she arrived."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The number of students in our school has increased since 2020.",
+     "zh": "自2020年以来，我校学生人数增加了。"
+    },
+    {
+     "en": "When he arrived at the station, the train had already left.",
+     "zh": "当他到达车站时，火车已经开走了。"
+    },
+    {
+     "en": "A new library will be built in our town next year.",
+     "zh": "明年我们镇将建一座新图书馆。"
+    }
+   ],
+   "traps": [
+    "in recent years 常与现在完成时连用；yesterday/ago 常与一般过去时连用。",
+    "by the time + 过去时，主句常用过去完成时（had done）。",
+    "happen / take place 是不及物动词，不能说 was happened。",
+    "主语是动作承受者才用被动；先判断“谁做”还是“被做”。"
+   ],
+   "quiz": [
+    {
+     "type": "single",
+     "stem": "The number of students in our school ______ since 2020.",
+     "opts": [
+      [
+       "A",
+       "increases"
+      ],
+      [
+       "B",
+       "increased"
+      ],
+      [
+       "C",
+       "has increased"
+      ],
+      [
+       "D",
+       "have increased"
+      ]
+     ],
+     "ans": "C",
+     "exp": "since 2020 是现在完成时标志；the number of + 复数名词作主语，谓语用单数 has increased。"
+    },
+    {
+     "type": "single",
+     "stem": "When he arrived at the station, the train ______ already.",
+     "opts": [
+      [
+       "A",
+       "has left"
+      ],
+      [
+       "B",
+       "had left"
+      ],
+      [
+       "C",
+       "left"
+      ],
+      [
+       "D",
+       "would leave"
+      ]
+     ],
+     "ans": "B",
+     "exp": "“到达车站”是过去时，“火车已经开走”发生在它之前，是“过去的过去”，用过去完成时 had left。"
+    },
+    {
+     "type": "single",
+     "stem": "A new library ______ in our town next year.",
+     "opts": [
+      [
+       "A",
+       "builds"
+      ],
+      [
+       "B",
+       "built"
+      ],
+      [
+       "C",
+       "will build"
+      ],
+      [
+       "D",
+       "will be built"
+      ]
+     ],
+     "ans": "D",
+     "exp": "图书馆是“被建造”，next year 表将来，用一般将来时的被动语态 will be built。"
+    },
+    {
+     "type": "single",
+     "stem": "If it ______ tomorrow, we will stay at home.",
+     "opts": [
+      [
+       "A",
+       "rains"
+      ],
+      [
+       "B",
+       "will rain"
+      ],
+      [
+       "C",
+       "rained"
+      ],
+      [
+       "D",
+       "is raining"
+      ]
+     ],
+     "ans": "A",
+     "exp": "if 引导条件状语从句，遵循“主将从现”，从句用一般现在时 rains。"
+    }
+   ]
+  },
+  {
+   "id": "g09",
+   "part": "句法",
+   "title": "主谓一致",
+   "kuke": "句法 · 课时80–82（主谓一致01–02 + 随堂检测）",
+   "lead": "主谓一致考“真正的主语是谁”：看中心词、看连接词、看整体还是复数。",
+   "sections": [
+    {
+     "h": "就远原则",
+     "body": "主语后接 with, together with, along with, as well as, besides, including, except, rather than 等短语时，谓语动词与**前面的真正主语**一致：The teacher, together with some students, is visiting the factory."
+    },
+    {
+     "h": "就近原则",
+     "body": "either...or..., neither...nor..., not only...but also..., not...but..., or 连接两个主语时，谓语与**离它最近的主语**一致：Either Tom or his parents are going to visit the museum."
+    },
+    {
+     "h": "常考单复数判定",
+     "body": "each / every / either / neither / one of / no + 单数名词作主语，谓语用单数。\nthe number of + 复数名词，主语是“数量”，谓语用单数；a number of + 复数名词，意思是“许多”，谓语用复数。\n动词不定式、动名词、主语从句作主语，谓语用单数。\n时间、金钱、距离、度量作主语视为整体，谓语用单数：Twenty years is a long time.\nand 连接两个不同的人或物，谓语用复数；指同一人或同一物时用单数：The singer and writer is coming."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The teacher, together with some students, is visiting the factory now.",
+     "zh": "老师和一些学生正在参观工厂。"
+    },
+    {
+     "en": "Either Tom or his parents are going to visit the museum.",
+     "zh": "要么汤姆去，要么他父母去参观博物馆。"
+    }
+   ],
+   "traps": [
+    "The number of... 谓语用单数；A number of... 谓语用复数。",
+    "with / as well as 后面的成分不影响谓语，别被“就近”骗了。",
+    "Each of the students has a dictionary（each 单数）；The students each have a dictionary（each 作同位语，主语复数）。",
+    "Twenty years is... 表整体时间用单数。"
+   ],
+   "quiz": [
+    {
+     "type": "single",
+     "stem": "The number of students in our school ______ more than 2,000.",
+     "opts": [
+      [
+       "A",
+       "are"
+      ],
+      [
+       "B",
+       "were"
+      ],
+      [
+       "C",
+       "is"
+      ],
+      [
+       "D",
+       "have been"
+      ]
+     ],
+     "ans": "C",
+     "exp": "the number of + 复数名词表示“……的数量”，作主语时谓语用单数 is。"
+    },
+    {
+     "type": "single",
+     "stem": "Either Tom or his parents ______ going to visit the museum.",
+     "opts": [
+      [
+       "A",
+       "is"
+      ],
+      [
+       "B",
+       "are"
+      ],
+      [
+       "C",
+       "has"
+      ],
+      [
+       "D",
+       "was"
+      ]
+     ],
+     "ans": "B",
+     "exp": "either...or... 连接主语时遵循就近原则，离谓语最近的是 his parents（复数），用 are。"
+    },
+    {
+     "type": "single",
+     "stem": "The teacher, together with some students, ______ visiting the factory now.",
+     "opts": [
+      [
+       "A",
+       "are"
+      ],
+      [
+       "B",
+       "were"
+      ],
+      [
+       "C",
+       "is"
+      ],
+      [
+       "D",
+       "have been"
+      ]
+     ],
+     "ans": "C",
+     "exp": "together with 后面的成分不影响谓语，真正主语是 The teacher（单数），且 now 提示现在进行时，用 is。"
+    }
+   ]
+  },
+  {
+   "id": "g10",
+   "part": "句法",
+   "title": "定语从句",
+   "kuke": "句法 · 课时83–86（定语从句01–03 + 随堂检测）",
+   "lead": "定语从句三步：找先行词 → 看从句缺什么 → 选关系词。缺主语/宾语用关系代词，缺状语用关系副词。",
+   "sections": [
+    {
+     "h": "关系词选择",
+     "body": "**关系代词：** that（人或物，作主语/宾语）；which（物，作主语/宾语）；who（人，作主语/宾语）；whom（人，作宾语）；whose（人/物，作定语，后接名词）；as（such...as / the same...as / as is known）。\n**关系副词：** when（时间，作时间状语）；where（地点，作地点状语）；why（原因，作原因状语，先行词 reason）。\n关系代词在从句中作宾语时可以省略；关系副词在从句中作状语，不能换成 that。"
+    },
+    {
+     "h": "只用 that 的情况",
+     "body": "先行词是 all, anything, everything, nothing, little, much, none 等不定代词；\n先行词被 only, any, no, all, very, few, little 修饰；\n先行词被最高级或序数词修饰；\n先行词既有人又有物；\n主句以 who / which 开头，避免重复。"
+    },
+    {
+     "h": "不用 that 的情况",
+     "body": "非限制性定语从句（逗号隔开）不用 that；\n介词后面的关系代词只能用 which（物）或 whom（人）；\n先行词本身是 that 时。"
+    },
+    {
+     "h": "介词 + 关系代词",
+     "body": "介词由从句谓语动词的搭配或先行词决定：the house in which he lives = the house where he lives；the person to whom I spoke = the person who/whom I spoke to。"
+    }
+   ],
+   "examples": [
+    {
+     "en": "The day is bound to come when all people in the world shall live in peace.",
+     "zh": "全世界人民都生活在和平中的那一天一定会到来。"
+    },
+    {
+     "en": "This is the house where he lived in his childhood.",
+     "zh": "这就是他童年时住过的房子。"
+    },
+    {
+     "en": "I will never forget the days which we spent together.",
+     "zh": "我永远不会忘记我们一起度过的那些日子。"
+    }
+   ],
+   "traps": [
+    "先行词是时间/地点，但关系词在从句中作宾语时，用 which/that，不用 when/where：the days which we spent。",
+    "whose 后必须接名词：The girl whose father is a doctor...。",
+    "非限制性定语从句不能用 that；介词后不能用 that。",
+    "the reason why... 与 the reason which/that... 要看从句缺状语还是主语/宾语。"
+   ],
+   "quiz": [
+    {
+     "type": "single",
+     "stem": "The day is bound to come ______ all people in the world shall live in peace.",
+     "opts": [
+      [
+       "A",
+       "when"
+      ],
+      [
+       "B",
+       "where"
+      ],
+      [
+       "C",
+       "that"
+      ],
+      [
+       "D",
+       "which"
+      ]
+     ],
+     "ans": "A",
+     "exp": "先行词是 The day（时间），从句 all people...shall live in peace 成分完整，缺时间状语，用关系副词 when。"
+    },
+    {
+     "type": "single",
+     "stem": "This is the house ______ he lived in his childhood.",
+     "opts": [
+      [
+       "A",
+       "where"
+      ],
+      [
+       "B",
+       "which"
+      ],
+      [
+       "C",
+       "that"
+      ],
+      [
+       "D",
+       "when"
+      ]
+     ],
+     "ans": "A",
+     "exp": "live 是不及物动词，live in the house；从句缺地点状语，用 where（= in which）。"
+    },
+    {
+     "type": "single",
+     "stem": "I will never forget the days ______ we spent together in the countryside.",
+     "opts": [
+      [
+       "A",
+       "when"
+      ],
+      [
+       "B",
+       "where"
+      ],
+      [
+       "C",
+       "which"
+      ],
+      [
+       "D",
+       "why"
+      ]
+     ],
+     "ans": "C",
+     "exp": "spend 是及物动词，spent the days 缺宾语，用关系代词 which/that，不用 when。"
+    }
+   ]
+  },
+  {
+   "id": "g11",
+   "part": "句法",
+   "title": "名词性从句",
+   "kuke": "句法 · 课时87–89（名词性从句01–02 + 随堂检测）",
+   "lead": "名词性从句包括主语、宾语、表语、同位语从句。判断缺不缺成分：缺成分用连接代词/副词，不缺成分用 that；表示“是否”用 whether/if。",
+   "sections": [
+    {
+     "h": "连接词",
+     "body": "**that：** 无词义，在从句中不作成分，宾语从句中可省略，其他从句中一般不省略。\n**whether/if：** 表示“是否”；主语从句、表语从句、同位语从句、介词后以及 whether...or not 中只能用 whether。\n**连接代词：** what（……的东西/事情，作主语/宾语/表语）；who, whom, which, whose, whoever。\n**连接副词：** when, where, why, how（作状语）。"
+    },
+    {
+     "h": "语序与时态",
+     "body": "所有名词性从句都用**陈述句语序**（主语 + 谓语），即使主句是疑问句：Do you know where he lives?\n主句是过去时，宾语从句一般用相应的过去时态；客观真理仍用一般现在时。"
+    },
+    {
+     "h": "it 作形式主语",
+     "body": "It is + adj./n. + that...：It is important that we should learn English well. \nIt is said/reported/believed/known that... 据说/据报道/据信/众所周知……"
+    },
+    {
+     "h": "同位语从句",
+     "body": "跟在 fact, news, idea, suggestion, order, advice, promise 等抽象名词后，解释说明该名词的具体内容；that 不作成分但不省略。suggestion/advice/order 等后的同位语从句常用 (should) + 动词原形。"
+    }
+   ],
+   "examples": [
+    {
+     "en": "That you are coming to the conference is the best news I have heard these days.",
+     "zh": "你要来参加会议是我这几天听到的最好的消息。"
+    },
+    {
+     "en": "I don't know whether he will come or not.",
+     "zh": "我不知道他是否会来。"
+    },
+    {
+     "en": "What he said at the meeting surprised everyone.",
+     "zh": "他在会上说的话让每个人都很吃惊。"
+    }
+   ],
+   "traps": [
+    "that 在从句中不作成分；what 必须在从句中作主语、宾语或表语。",
+    "whether...or not 不能换成 if...or not；介词后表“是否”也只能用 whether。",
+    "名词性从句语序永远是陈述语序：I wonder where he is，不是 where is he。",
+    "The question is whether...（表语从句）；The question is what...（缺成分才用 what）。"
+   ],
+   "quiz": [
+    {
+     "type": "single",
+     "stem": "______ you are coming to the conference is the best news I have heard these days.",
+     "opts": [
+      [
+       "A",
+       "What"
+      ],
+      [
+       "B",
+       "That"
+      ],
+      [
+       "C",
+       "When"
+      ],
+      [
+       "D",
+       "Why"
+      ]
+     ],
+     "ans": "B",
+     "exp": "主语从句 you are coming to the conference 成分完整，不缺任何成分，用 that（无词义、不作成分）。"
+    },
+    {
+     "type": "single",
+     "stem": "I don't know ______ he will come or not.",
+     "opts": [
+      [
+       "A",
+       "if"
+      ],
+      [
+       "B",
+       "whether"
+      ],
+      [
+       "C",
+       "that"
+      ],
+      [
+       "D",
+       "what"
+      ]
+     ],
+     "ans": "B",
+     "exp": "与 or not 连用只能用 whether，不能用 if。"
+    },
+    {
+     "type": "single",
+     "stem": "______ he said at the meeting surprised everyone.",
+     "opts": [
+      [
+       "A",
+       "That"
+      ],
+      [
+       "B",
+       "What"
+      ],
+      [
+       "C",
+       "Which"
+      ],
+      [
+       "D",
+       "Whether"
+      ]
+     ],
+     "ans": "B",
+     "exp": "从句 said 后缺宾语，缺成分要用连接代词 what（……的话）。"
+    },
+    {
+     "type": "single",
+     "stem": "The question is ______ we can finish the work on time.",
+     "opts": [
+      [
+       "A",
+       "what"
+      ],
+      [
+       "B",
+       "that"
+      ],
+      [
+       "C",
+       "whether"
+      ],
+      [
+       "D",
+       "which"
+      ]
+     ],
+     "ans": "C",
+     "exp": "表语从句成分完整，句意“问题是我们能否按时完成”，用 whether。"
+    }
+   ]
+  },
+  {
+   "id": "g12",
+   "part": "句法",
+   "title": "状语从句",
+   "kuke": "句法 · 课时90–93（状语从句01–03 + 随堂检测）",
+   "lead": "状语从句靠“逻辑关系”选连词：时间、原因、条件、让步、目的、结果、比较。注意主将从现。",
+   "sections": [
+    {
+     "h": "九类连词",
+     "body": "**时间：** when, while, as, before, after, until/till, since, as soon as, by the time。\n**原因：** because, since, as, now that。\n**条件：** if, unless, as long as, in case。\n**让步：** although, though, even if, even though, while（句首表“虽然”），no matter + 疑问词 = whatever/whoever/whichever/however。\n**目的：** so that, in order that, for fear that（唯恐/以免）。\n**结果：** so + adj./adv. + that；such + (a/an) + adj. + n. + that。\n**比较：** than, as...as, not as/so...as, the more..., the more...。\n**地点：** where, wherever。\n**方式：** as, as if/as though。"
+    },
+    {
+     "h": "高频句型",
+     "body": "not...until... 直到……才：He didn't go to bed until he finished his homework.\nIt is + 时间段 + since + 一般过去时：It is three years since he joined the army.\nno sooner...than... / hardly...when... 一……就……（主句用过去完成时，从句用一般过去时，且 no sooner/hardly 位于句首时主句倒装）。\nso...that 与 such...that 的区别：so 修饰形容词/副词，such 修饰名词；so many/much/few/little + 名词 + that。"
+    }
+   ],
+   "examples": [
+    {
+     "en": "She always puts her medicine on the top of the shelf for fear that the children might take them by mistake.",
+     "zh": "她总是把药放在架子顶部，唯恐孩子们误拿。"
+    },
+    {
+     "en": "Although I understand what you said, I can't agree with you.",
+     "zh": "虽然我理解你说的话，但我不能同意你。"
+    },
+    {
+     "en": "I will wait here until you come back.",
+     "zh": "我会在这里等到你回来。"
+    }
+   ],
+   "traps": [
+    "for fear that 表示“唯恐/以免”，so that 表示“以便/为了”，语义方向相反。",
+    "although 不与 but 连用；because 不与 so 连用。",
+    "until 用于肯定句表示“直到……为止”（动作持续），not...until 表示“直到……才”（动作此时才开始）。",
+    "时间/条件/让步状语从句中不能用 will 表将来，用一般现在时。"
+   ],
+   "quiz": [
+    {
+     "type": "single",
+     "stem": "She always puts her medicine on the top of the shelf ______ the children might take them by mistake.",
+     "opts": [
+      [
+       "A",
+       "so that"
+      ],
+      [
+       "B",
+       "such that"
+      ],
+      [
+       "C",
+       "in order that"
+      ],
+      [
+       "D",
+       "for fear that"
+      ]
+     ],
+     "ans": "D",
+     "exp": "把药放高处是为了“唯恐孩子误拿”，for fear that 表示“唯恐/以免”；so that/in order that 表示“以便”。"
+    },
+    {
+     "type": "single",
+     "stem": "______ I understand what you said, I can't agree with you.",
+     "opts": [
+      [
+       "A",
+       "Although"
+      ],
+      [
+       "B",
+       "Because"
+      ],
+      [
+       "C",
+       "Unless"
+      ],
+      [
+       "D",
+       "Since"
+      ]
+     ],
+     "ans": "A",
+     "exp": "前后是让步关系“虽然……但……”，用 Although，且不与 but 连用。"
+    },
+    {
+     "type": "single",
+     "stem": "I will wait here ______ you come back.",
+     "opts": [
+      [
+       "A",
+       "until"
+      ],
+      [
+       "B",
+       "unless"
+      ],
+      [
+       "C",
+       "though"
+      ],
+      [
+       "D",
+       "since"
+      ]
+     ],
+     "ans": "A",
+     "exp": "wait here until... 表示“一直等到……”，until 表持续到某时。"
+    },
+    {
+     "type": "single",
+     "stem": "______ you work harder, you will fail the exam.",
+     "opts": [
+      [
+       "A",
+       "If"
+      ],
+      [
+       "B",
+       "Unless"
+      ],
+      [
+       "C",
+       "Because"
+      ],
+      [
+       "D",
+       "Though"
+      ]
+     ],
+     "ans": "B",
+     "exp": "unless = if...not，“除非你更努力，否则你会不及格”。"
+    }
+   ]
+  },
+  {
+   "id": "g13",
+   "part": "句法",
+   "title": "虚拟语气",
+   "kuke": "句法 · 课时94–97（虚拟语气01–03 + 随堂检测）",
+   "lead": "虚拟语气考“与事实相反的假设”：记牢 if 条件句三套时态、wish 三套时态、建议要求命令类 should do。",
+   "sections": [
+    {
+     "h": "if 非真实条件句",
+     "body": "**与现在事实相反：** if + 一般过去时（be 用 were），主句 would/could/might/should + do。\n**与过去事实相反：** if + had done，主句 would/could/might/should + have done。\n**与将来事实相反：** if + were to do / should do / 一般过去时，主句 would/could/might/should + do。\n**倒装：** 省略 if 时把 were / had / should 提到主语前：Were I you...；Had he worked harder...；Should it rain tomorrow..."
+    },
+    {
+     "h": "wish 与 would rather",
+     "body": "wish 后宾语从句：与现在相反用过去式（I wish I knew）；与过去相反用 had done（I wish I had gone）；与将来相反用 would/could + do。\nwould rather + 从句：与现在/将来相反用一般过去时；与过去相反用过去完成时。"
+    },
+    {
+     "h": "should 型虚拟",
+     "body": "建议、要求、命令类动词：suggest, advise, order, demand, require, request, insist, propose, recommend 等后的宾语从句用 **(should) + 动词原形**。\n相应名词 suggestion, advice, order, demand, requirement, proposal 后的表语/同位语从句也用 (should) + 动词原形。\nIt is important / necessary / essential / natural / strange that... + (should) + 动词原形。\n注意：suggest 表示“暗示”、insist 表示“坚持说”时不用虚拟语气。"
+    }
+   ],
+   "examples": [
+    {
+     "en": "Had he worked harder, he would have got through the exams.",
+     "zh": "如果他当时更努力学习，他就能通过考试了。"
+    },
+    {
+     "en": "I wish I had gone to the party yesterday.",
+     "zh": "我真希望昨天去参加聚会了。"
+    },
+    {
+     "en": "The doctor suggested that he stay in bed for a few days.",
+     "zh": "医生建议他卧床几天。"
+    }
+   ],
+   "traps": [
+    "与过去相反：从句 had done，主句 would have done，缺一不可。",
+    "if 省略倒装只提前 were / had / should，不能提前 did 或 ordinary动词。",
+    "suggest 表“建议”用 (should) do；表“暗示/表明”时用陈述语气。",
+    "wish 与过去相反用 had done，不要看成 if 条件句混用。"
+   ],
+   "quiz": [
+    {
+     "type": "single",
+     "stem": "Had he worked harder, he ______ the exams.",
+     "opts": [
+      [
+       "A",
+       "must have got through"
+      ],
+      [
+       "B",
+       "would have got through"
+      ],
+      [
+       "C",
+       "would get through"
+      ],
+      [
+       "D",
+       "could get through"
+      ]
+     ],
+     "ans": "B",
+     "exp": "Had he worked harder = If he had worked harder，与过去事实相反；主句用 would have done。"
+    },
+    {
+     "type": "single",
+     "stem": "I wish I ______ to the party yesterday.",
+     "opts": [
+      [
+       "A",
+       "went"
+      ],
+      [
+       "B",
+       "have gone"
+      ],
+      [
+       "C",
+       "had gone"
+      ],
+      [
+       "D",
+       "would go"
+      ]
+     ],
+     "ans": "C",
+     "exp": "wish 后表示与过去事实相反，用过去完成时 had gone。"
+    },
+    {
+     "type": "single",
+     "stem": "The doctor suggested that he ______ in bed for a few days.",
+     "opts": [
+      [
+       "A",
+       "stays"
+      ],
+      [
+       "B",
+       "stayed"
+      ],
+      [
+       "C",
+       "stay"
+      ],
+      [
+       "D",
+       "would stay"
+      ]
+     ],
+     "ans": "C",
+     "exp": "suggest 表“建议”时，宾语从句用 (should) + 动词原形，should 可省略，故用 stay。"
+    },
+    {
+     "type": "single",
+     "stem": "It is necessary that every student ______ the school rules.",
+     "opts": [
+      [
+       "A",
+       "obeys"
+      ],
+      [
+       "B",
+       "obey"
+      ],
+      [
+       "C",
+       "obeyed"
+      ],
+      [
+       "D",
+       "will obey"
+      ]
+     ],
+     "ans": "B",
+     "exp": "It is necessary that... 句型中用 (should) + 动词原形，every student 后用原形 obey。"
+    }
+   ]
+  },
+  {
+   "id": "g14",
+   "part": "句法",
+   "title": "非谓语动词",
+   "kuke": "句法 · 课时98–104（非谓语动词01–06 + 随堂检测）",
+   "lead": "非谓语三看：看逻辑主语（主动还是被动）、看时间关系（将来/进行/完成）、看句子成分（主宾表定状补）。",
+   "sections": [
+    {
+     "h": "三种形式与含义",
+     "body": "**不定式 to do：** 表目的、将来、计划；可作主语、宾语、表语、定语、状语、宾语补足语。\n**动名词 doing：** 具有名词性，可作主语、宾语、表语、定语。\n**现在分词 doing：** 表主动、进行，作定语、状语、宾语补足语。\n**过去分词 done：** 表被动、完成，作定语、状语、宾语补足语。"
+    },
+    {
+     "h": "只接 doing 的动词与固定结构",
+     "body": "enjoy, finish, avoid, practice, mind, suggest, consider, keep, imagine, admit, deny, postpone, miss, risk + doing。\n介词后 + doing：look forward to, pay attention to, be used to, be interested in, instead of, because of。\n固定：be worth doing, be busy doing, It is no use/good doing, can't help doing, feel like doing。"
+    },
+    {
+     "h": "接 to do 与 doing 意思不同",
+     "body": "stop to do 停下来去做另一件事 / stop doing 停止正在做的事；\nremember/forget/regret to do 未做 / doing 已做；\ntry to do 努力做 / try doing 尝试做；\nmean to do 打算做 / mean doing 意味着；\nneed doing = need to be done（需要被做）。"
+    },
+    {
+     "h": "感官动词与使役动词",
+     "body": "see/hear/watch/find/notice + sb + do（全过程）/ doing（正在进行）/ done（被动完成）。\nmake/have/let + sb + do；get + sb + to do；have/get + sth + done（让别人做某事/遭遇某事）。\nwith + 宾语 + doing（主动/进行）/ done（被动/完成）/ to do（将来）。"
+    }
+   ],
+   "examples": [
+    {
+     "en": "It is no use arguing about the issue because he will never change his mind.",
+     "zh": "为这个问题争论没有用，因为他永远不会改变主意。"
+    },
+    {
+     "en": "The children were surprised when the teacher had them close their books unexpectedly.",
+     "zh": "当老师突然让他们合上书时，孩子们很吃惊。"
+    },
+    {
+     "en": "Seen from the top of the hill, the city looks beautiful.",
+     "zh": "从山顶上看，这座城市很美。"
+    }
+   ],
+   "traps": [
+    "It is no use doing sth：固定用动名词，不能用 to do。",
+    "have sb do sth（让某人做）与 have sth done（让某事被做）不同。",
+    "非谓语作状语时，其逻辑主语必须与主句主语一致；Seen from the hill 的主语是 the city（被看）。",
+    "need doing 主动形式表被动意义，等于 need to be done。"
+   ],
+   "quiz": [
+    {
+     "type": "single",
+     "stem": "It is no use ______ about the issue because he will never change his mind.",
+     "opts": [
+      [
+       "A",
+       "argue"
+      ],
+      [
+       "B",
+       "argued"
+      ],
+      [
+       "C",
+       "to arguing"
+      ],
+      [
+       "D",
+       "arguing"
+      ]
+     ],
+     "ans": "D",
+     "exp": "It is no use doing sth 是固定句型，用动名词 arguing。"
+    },
+    {
+     "type": "single",
+     "stem": "The children were surprised when the teacher had them ______ their books unexpectedly.",
+     "opts": [
+      [
+       "A",
+       "close"
+      ],
+      [
+       "B",
+       "closed"
+      ],
+      [
+       "C",
+       "closing"
+      ],
+      [
+       "D",
+       "to close"
+      ]
+     ],
+     "ans": "A",
+     "exp": "have sb do sth 表示“让某人做某事”，have 后用不带 to 的不定式 close。"
+    },
+    {
+     "type": "single",
+     "stem": "______ from the top of the hill, the city looks beautiful.",
+     "opts": [
+      [
+       "A",
+       "Seen"
+      ],
+      [
+       "B",
+       "Seeing"
+      ],
+      [
+       "C",
+       "To see"
+      ],
+      [
+       "D",
+       "See"
+      ]
+     ],
+     "ans": "A",
+     "exp": "主句主语 the city 与 see 是被动关系（城市被看），用过去分词 Seen 作状语。"
+    },
+    {
+     "type": "single",
+     "stem": "He kept ______ for the bus for half an hour.",
+     "opts": [
+      [
+       "A",
+       "wait"
+      ],
+      [
+       "B",
+       "waited"
+      ],
+      [
+       "C",
+       "waiting"
+      ],
+      [
+       "D",
+       "to wait"
+      ]
+     ],
+     "ans": "C",
+     "exp": "keep doing sth 表示“一直做某事”，用动名词 waiting。"
+    }
+   ]
+  },
+  {
+   "id": "g15",
+   "part": "句法",
+   "title": "强调句和倒装句",
+   "kuke": "句法 · 课时105–107（强调句和倒装句01–02 + 随堂检测）",
+   "lead": "强调句看 It is/was ... that 能否去掉后还原完整句；倒装句看句首否定词、only 状语、so...that 和 as 让步。",
+   "sections": [
+    {
+     "h": "强调句",
+     "body": "结构：**It is/was + 被强调部分 + that/who + 其他部分**。\n强调人时可用 who/that；强调其他成分用 that；去掉 It is/was...that 后句子仍完整成立，这是判断强调句的方法。\n特殊疑问句的强调：Wh- + is/was + it + that...?\nnot...until 的强调：It was not until...that...（直到……才……）。"
+    },
+    {
+     "h": "完全倒装",
+     "body": "表语、状语或方向性副词位于句首时，把谓语动词全部提前：At the top of the hill stands a temple.\nThere be 句型；Here / There / Now / Then / Up / Down / In / Out / Away 等开头：Here comes the bus.（主语是代词时不倒装：Here it comes.）"
+    },
+    {
+     "h": "部分倒装",
+     "body": "否定词或半否定词位于句首：never, hardly, scarcely, seldom, little, no sooner, not only, neither, nor, not until, at no time, in no way, under no circumstances 等，助动词/be/情态动词提到主语前。\n**only + 状语/介词短语**位于句首，主句部分倒装：Only in this way can we solve the problem.\n**so...that...** 中 so + adj./adv. 位于句首，主句部分倒装：So fast does he run that...\n**as/though 让步：** 形容词/副词/动词/名词 + as + 主语 + 谓语：Hard as he tried, he failed。"
+    },
+    {
+     "h": "省略（考纲了解）",
+     "body": "**状语从句省略：** 当从句主语与主句主语一致且含 be 动词时，可省略“主语 + be”：When (he was) young, he liked reading. / If (it is) necessary, call me.\n**不定式省略：** 保留 to 代替前面的动词：I asked him to help, but he didn't want to (help).\n**并列句省略：** 前后相同成分可省略：He likes tea and she (likes) coffee."
+    }
+   ],
+   "examples": [
+    {
+     "en": "It was not until midnight that he came back home.",
+     "zh": "直到午夜他才回到家。"
+    },
+    {
+     "en": "Only in this way can we solve the problem successfully.",
+     "zh": "只有用这种方法我们才能成功解决这个问题。"
+    },
+    {
+     "en": "Never have I seen such a wonderful performance before.",
+     "zh": "我以前从未看过这么精彩的表演。"
+    }
+   ],
+   "traps": [
+    "强调句去掉 It is/was...that 句子应完整；定语从句去掉后句子不完整。",
+    "not until 的强调句结构是 It was not until...that...，that 不能换成 when。",
+    "only 修饰主语时不倒装：Only he knows the answer；only 修饰状语位于句首才倒装。",
+    "as 引导让步从句用倒装：Hard as he tried，不是 As hard as he tried。"
+   ],
+   "quiz": [
+    {
+     "type": "single",
+     "stem": "It was not until midnight ______ he came back home.",
+     "opts": [
+      [
+       "A",
+       "when"
+      ],
+      [
+       "B",
+       "that"
+      ],
+      [
+       "C",
+       "which"
+      ],
+      [
+       "D",
+       "where"
+      ]
+     ],
+     "ans": "B",
+     "exp": "not...until 的强调句固定结构：It was not until...that...。"
+    },
+    {
+     "type": "single",
+     "stem": "Only in this way ______ the problem successfully.",
+     "opts": [
+      [
+       "A",
+       "we can solve"
+      ],
+      [
+       "B",
+       "can we solve"
+      ],
+      [
+       "C",
+       "we solved"
+      ],
+      [
+       "D",
+       "did we can solve"
+      ]
+     ],
+     "ans": "B",
+     "exp": "only + 方式状语位于句首，主句用部分倒装，把情态动词 can 提到主语 we 前。"
+    },
+    {
+     "type": "single",
+     "stem": "Never ______ such a wonderful performance before.",
+     "opts": [
+      [
+       "A",
+       "I have seen"
+      ],
+      [
+       "B",
+       "have I seen"
+      ],
+      [
+       "C",
+       "I saw"
+      ],
+      [
+       "D",
+       "did I see"
+      ]
+     ],
+     "ans": "B",
+     "exp": "否定词 Never 位于句首，句子部分倒装，且 before 提示现在完成时 have I seen。"
+    },
+    {
+     "type": "single",
+     "stem": "Hard as ______, he couldn't pass the driving test.",
+     "opts": [
+      [
+       "A",
+       "he tried"
+      ],
+      [
+       "B",
+       "did he try"
+      ],
+      [
+       "C",
+       "he tries"
+      ],
+      [
+       "D",
+       "tries he"
+      ]
+     ],
+     "ans": "A",
+     "exp": "as 引导让步状语从句时，把形容词/副词提前，但主语和谓语不倒装：Hard as he tried。"
+    }
+   ]
+  },
+  {
+   "id": "g16",
+   "part": "句法",
+   "title": "感叹句、祈使句和反意疑问句",
+   "kuke": "句法 · 课时108–110（感叹句、祈使句和反意疑问句01–02 + 随堂检测）",
+   "lead": "这三类句子常放在单选/补全对话里：感叹句看中心词是名词还是形容词；反意疑问句看“前肯后否、主语代词、否定词”。",
+   "sections": [
+    {
+     "h": "感叹句",
+     "body": "**What + (a/an) + adj. + 名词 + (主语 + 谓语)!**：What a beautiful day it is! What fine weather! What interesting books!\n**How + adj./adv. + (主语 + 谓语)!**：How fast he runs! How beautiful the flowers are!\n判断：去掉主语谓语后，中心词是名词用 What；中心词是形容词/副词用 How。"
+    },
+    {
+     "h": "祈使句",
+     "body": "以动词原形开头，省略主语 you：Open the door, please.\n否定：Don't + 动词原形；No + 动名词（No smoking!）。\n反意疑问：一般用 will you?；Let's... 用 shall we?；Let us... 用 will you?"
+    },
+    {
+     "h": "反意疑问句",
+     "body": "基本原则：前肯后否，前否后肯；主语用代词；there be 用 there。\n否定词 hardly, scarcely, seldom, never, nothing, nobody, no one, none, neither, few, little 等视为否定。\nI am... 用 aren't I?（口语）/ am I not?（正式）。\nI think/believe/suppose + 宾语从句，反意部分看从句；但主句主语是 I/we 且含否定转移时看从句肯定形式：I don't think he is right, is he?"
+    },
+    {
+     "h": "陈述句与疑问句（考纲句子种类）",
+     "body": "**陈述句：** 肯定/否定（I like it. / I don't like it.）。\n**一般疑问句：** 助动词/be/情态动词提前（Do you like it?）。\n**特殊疑问句：** 疑问词 + 一般疑问语序（Where do you live?）。\n**选择疑问句：** or 连接两个选项（Tea or coffee?）。\n**反意疑问句：** 见上文规则。"
+    }
+   ],
+   "examples": [
+    {
+     "en": "What fine weather it is today!",
+     "zh": "今天天气真好啊！"
+    },
+    {
+     "en": "Let's go for a walk after dinner, shall we?",
+     "zh": "晚饭后我们去散步吧，好吗？"
+    },
+    {
+     "en": "He hardly ever goes to bed before midnight, does he?",
+     "zh": "他几乎从不半夜前睡觉，是吧？"
+    }
+   ],
+   "traps": [
+    "What a beautiful day!（day 可数单数要加 a）；What fine weather!（weather 不可数不加 a）。",
+    "Let's 用 shall we；Let us 用 will you。",
+    "hardly / never / few / little / nothing 是否定词，反意部分要用肯定形式。",
+    "I don't think... 反意部分看从句并保持肯定：I don't think he is right, is he?"
+   ],
+   "quiz": [
+    {
+     "type": "single",
+     "stem": "______ fine weather it is today!",
+     "opts": [
+      [
+       "A",
+       "What"
+      ],
+      [
+       "B",
+       "What a"
+      ],
+      [
+       "C",
+       "How"
+      ],
+      [
+       "D",
+       "How a"
+      ]
+     ],
+     "ans": "A",
+     "exp": "weather 是不可数名词，感叹句用 What + 形容词 + 不可数名词，不加 a。"
+    },
+    {
+     "type": "single",
+     "stem": "Let's go for a walk after dinner, ______?",
+     "opts": [
+      [
+       "A",
+       "will you"
+      ],
+      [
+       "B",
+       "shall we"
+      ],
+      [
+       "C",
+       "do we"
+      ],
+      [
+       "D",
+       "don't we"
+      ]
+     ],
+     "ans": "B",
+     "exp": "Let's... 的反意疑问句固定用 shall we。"
+    },
+    {
+     "type": "single",
+     "stem": "He hardly ever goes to bed before midnight, ______?",
+     "opts": [
+      [
+       "A",
+       "does he"
+      ],
+      [
+       "B",
+       "doesn't he"
+      ],
+      [
+       "C",
+       "did he"
+      ],
+      [
+       "D",
+       "didn't he"
+      ]
+     ],
+     "ans": "A",
+     "exp": "hardly 是否定词，前否后肯；goes 是一般现在时第三人称单数，用 does he。"
+    },
+    {
+     "type": "single",
+     "stem": "The new movie directed by Jia Ling is quite inspiring, ______?",
+     "opts": [
+      [
+       "A",
+       "isn't it"
+      ],
+      [
+       "B",
+       "is it"
+      ],
+      [
+       "C",
+       "did she"
+      ],
+      [
+       "D",
+       "didn't she"
+      ]
+     ],
+     "ans": "A",
+     "exp": "主语是 The new movie，用 it 替代；前肯后否，谓语 is，所以用 isn't it。"
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "cat": "动词短语",
+   "term": "look up",
+   "meaning": "查阅；抬头看",
+   "eg": "You can look up the new word in the dictionary."
+  },
+  {
+   "cat": "动词短语",
+   "term": "look after",
+   "meaning": "照顾，照看",
+   "eg": "She has to look after her younger brother at home."
+  },
+  {
+   "cat": "动词短语",
+   "term": "look forward to",
+   "meaning": "期待，盼望（to 是介词，后接名词/doing）",
+   "eg": "We are looking forward to hearing from you soon."
+  },
+  {
+   "cat": "动词短语",
+   "term": "put off",
+   "meaning": "推迟，延期",
+   "eg": "Don't put off what you can do today until tomorrow."
+  },
+  {
+   "cat": "动词短语",
+   "term": "put up",
+   "meaning": "张贴；搭建；举起",
+   "eg": "They put up a notice on the school gate."
+  },
+  {
+   "cat": "动词短语",
+   "term": "put on",
+   "meaning": "穿上；上演；增加（体重）",
+   "eg": "Put on your coat—it's cold outside."
+  },
+  {
+   "cat": "动词短语",
+   "term": "take off",
+   "meaning": "起飞；脱下",
+   "eg": "The plane took off on time despite the rain."
+  },
+  {
+   "cat": "动词短语",
+   "term": "take up",
+   "meaning": "占据（时间/空间）；开始从事；学着做",
+   "eg": "Reading takes up most of my free time."
+  },
+  {
+   "cat": "动词短语",
+   "term": "take part in",
+   "meaning": "参加（活动）",
+   "eg": "More than 200 students took part in the sports meeting."
+  },
+  {
+   "cat": "动词短语",
+   "term": "turn on / turn off",
+   "meaning": "打开 / 关闭（电器、水龙头等）",
+   "eg": "Please turn off the lights before you leave the classroom."
+  },
+  {
+   "cat": "动词短语",
+   "term": "turn up / turn down",
+   "meaning": "调高 / 调低；出现 / 拒绝",
+   "eg": "Could you turn down the music? / He turned down the job offer."
+  },
+  {
+   "cat": "动词短语",
+   "term": "give up",
+   "meaning": "放弃",
+   "eg": "Never give up, and you will succeed in the end."
+  },
+  {
+   "cat": "动词短语",
+   "term": "give in",
+   "meaning": "屈服，让步",
+   "eg": "He finally gave in and agreed to our plan."
+  },
+  {
+   "cat": "动词短语",
+   "term": "give away",
+   "meaning": "赠送；泄露",
+   "eg": "She gave away her old books to the children in the village."
+  },
+  {
+   "cat": "动词短语",
+   "term": "carry out",
+   "meaning": "执行，实施",
+   "eg": "The plan was carried out successfully."
+  },
+  {
+   "cat": "动词短语",
+   "term": "work out",
+   "meaning": "解决；算出；锻炼",
+   "eg": "It took us two hours to work out the problem."
+  },
+  {
+   "cat": "动词短语",
+   "term": "make up",
+   "meaning": "组成；编造；化妆；弥补",
+   "eg": "Women make up about half of the students in our school."
+  },
+  {
+   "cat": "动词短语",
+   "term": "break down",
+   "meaning": "出故障；分解；（情绪）失控",
+   "eg": "Our car broke down on the way to the station."
+  },
+  {
+   "cat": "动词短语",
+   "term": "break out",
+   "meaning": "（战争、火灾、疾病等）爆发",
+   "eg": "A big fire broke out in the factory last night."
+  },
+  {
+   "cat": "动词短语",
+   "term": "run out of",
+   "meaning": "用完，耗尽",
+   "eg": "We are running out of time, so let's hurry up."
+  },
+  {
+   "cat": "动词短语",
+   "term": "come up with",
+   "meaning": "想出（主意、办法等）",
+   "eg": "He came up with a good idea to solve the problem."
+  },
+  {
+   "cat": "动词短语",
+   "term": "deal with",
+   "meaning": "处理，应对",
+   "eg": "Learning how to deal with stress is important for students."
+  },
+  {
+   "cat": "动词短语",
+   "term": "depend on",
+   "meaning": "依靠；取决于",
+   "eg": "Success depends on hard work and good habits."
+  },
+  {
+   "cat": "动词短语",
+   "term": "pay attention to",
+   "meaning": "注意（to 是介词，后接名词/doing）",
+   "eg": "Please pay attention to the pronunciation of this word."
+  },
+  {
+   "cat": "动词短语",
+   "term": "set up",
+   "meaning": "建立，设立",
+   "eg": "They set up a small library in the village."
+  },
+  {
+   "cat": "动词短语",
+   "term": "find out",
+   "meaning": "查明，弄清",
+   "eg": "I want to find out why he was late for class."
+  },
+  {
+   "cat": "动词短语",
+   "term": "go over",
+   "meaning": "复习；检查",
+   "eg": "Let's go over our notes before the exam."
+  },
+  {
+   "cat": "动词短语",
+   "term": "hand in",
+   "meaning": "上交，提交",
+   "eg": "Please hand in your homework on time."
+  },
+  {
+   "cat": "动词短语",
+   "term": "join in",
+   "meaning": "参加，加入（活动）",
+   "eg": "Would you like to join in our discussion?"
+  },
+  {
+   "cat": "动词短语",
+   "term": "be used to doing",
+   "meaning": "习惯于做某事（to 是介词）",
+   "eg": "He is used to getting up early in the morning."
+  },
+  {
+   "cat": "形容词/副词辨析",
+   "term": "hard / hardly",
+   "meaning": "hard 努力地、猛力地；hardly 几乎不",
+   "eg": "He works hard. / I can hardly believe the news."
+  },
+  {
+   "cat": "形容词/副词辨析",
+   "term": "late / lately",
+   "meaning": "late 晚地、迟地；lately 最近",
+   "eg": "He came to school late. / I haven't seen him lately."
+  },
+  {
+   "cat": "形容词/副词辨析",
+   "term": "high / highly",
+   "meaning": "high 高地（具体）；highly 高度地、非常（抽象）",
+   "eg": "The bird flew high. / English is highly useful."
+  },
+  {
+   "cat": "形容词/副词辨析",
+   "term": "most / mostly",
+   "meaning": "most 最；mostly 主要地、大部分",
+   "eg": "The students are mostly from Sichuan."
+  },
+  {
+   "cat": "形容词/副词辨析",
+   "term": "close / closely",
+   "meaning": "close 近地；closely 密切地、仔细地",
+   "eg": "Please listen closely to the teacher."
+  },
+  {
+   "cat": "形容词/副词辨析",
+   "term": "deep / deeply",
+   "meaning": "deep 深地（具体）；deeply 深深地（感情/抽象）",
+   "eg": "We were deeply moved by the story."
+  },
+  {
+   "cat": "形容词/副词辨析",
+   "term": "wide / widely",
+   "meaning": "wide 宽地、充分地张开；widely 广泛地",
+   "eg": "English is widely used around the world."
+  },
+  {
+   "cat": "形容词/副词辨析",
+   "term": "near / nearly",
+   "meaning": "near 在附近；nearly 几乎，差不多",
+   "eg": "It is nearly ten o'clock."
+  },
+  {
+   "cat": "形容词/副词辨析",
+   "term": "friendly / lovely / lively",
+   "meaning": "友好的 / 可爱的 / 活泼的（都是形容词，不是副词）",
+   "eg": "The people here are very friendly."
+  },
+  {
+   "cat": "形容词/副词辨析",
+   "term": "alone / lonely",
+   "meaning": "alone 独自地（客观）；lonely 孤独的（主观感受）",
+   "eg": "He lives alone, but he doesn't feel lonely."
+  },
+  {
+   "cat": "形容词/副词辨析",
+   "term": "alive / living / live",
+   "meaning": "alive 活着的（多作表语/后置定语）；living 活着的、生活的；live 现场直播的、活的（作定语）",
+   "eg": "The fish is still alive. / a live football match"
+  },
+  {
+   "cat": "形容词/副词辨析",
+   "term": "economic / economical",
+   "meaning": "economic 经济的；economical 节约的、经济实惠的",
+   "eg": "The country's economic development is rapid. / an economical car"
+  },
+  {
+   "cat": "形容词/副词辨析",
+   "term": "respectable / respectful",
+   "meaning": "respectable 值得尊敬的；respectful 有礼貌的、尊敬他人的",
+   "eg": "Students should be respectful to their teachers."
+  },
+  {
+   "cat": "形容词/副词辨析",
+   "term": "considerable / considerate",
+   "meaning": "considerable 相当大的；considerate 体贴的",
+   "eg": "She is always considerate of others."
+  },
+  {
+   "cat": "形容词/副词辨析",
+   "term": "sensitive / sensible",
+   "meaning": "sensitive 敏感的；sensible 明智的、合理的",
+   "eg": "It was a sensible decision to save money."
+  },
+  {
+   "cat": "形容词/副词辨析",
+   "term": "interested / interesting",
+   "meaning": "interested 感到有趣的（人）；interesting 令人感兴趣的（物）",
+   "eg": "I am interested in the interesting story."
+  },
+  {
+   "cat": "易混词",
+   "term": "affect / effect",
+   "meaning": "affect v. 影响；effect n. 影响，效果",
+   "eg": "Smoking affects our health. / It has a bad effect on our health."
+  },
+  {
+   "cat": "易混词",
+   "term": "adapt / adopt",
+   "meaning": "adapt 适应、改编；adopt 收养、采纳",
+   "eg": "He soon adapted to the new school life."
+  },
+  {
+   "cat": "易混词",
+   "term": "advice / advise",
+   "meaning": "advice n. 建议（不可数）；advise v. 建议",
+   "eg": "He gave me some useful advice. / I advise you to read more."
+  },
+  {
+   "cat": "易混词",
+   "term": "borrow / lend / keep",
+   "meaning": "borrow 借入；lend 借出；keep 借多久",
+   "eg": "May I borrow your pen? / How long can I keep the book?"
+  },
+  {
+   "cat": "易混词",
+   "term": "spend / cost / take / pay",
+   "meaning": "spend 人作主语（花时间/钱）；cost 物作主语；take 用 It takes...；pay 人作主语（付钱）",
+   "eg": "It took me two hours to finish the work."
+  },
+  {
+   "cat": "易混词",
+   "term": "rise / raise / arise",
+   "meaning": "rise 不及物“上升”；raise 及物“举起、提高”；arise 不及物“出现、发生”",
+   "eg": "The sun rises in the east. / Raise your hand."
+  },
+  {
+   "cat": "易混词",
+   "term": "lie / lay",
+   "meaning": "lie 躺（过去式 lay）；lay 放置、下蛋（过去式 laid）",
+   "eg": "He lay on the grass. / She laid the book on the desk."
+  },
+  {
+   "cat": "易混词",
+   "term": "receive / accept",
+   "meaning": "receive 客观上收到；accept 主观上接受",
+   "eg": "I received the gift, but I didn't accept it."
+  },
+  {
+   "cat": "易混词",
+   "term": "bring / take / fetch",
+   "meaning": "bring 带来；take 带走；fetch 去取来",
+   "eg": "Please bring your dictionary here."
+  },
+  {
+   "cat": "易混词",
+   "term": "sound / voice / noise",
+   "meaning": "sound 声音（自然界）；voice 嗓音；noise 噪音",
+   "eg": "She has a lovely voice. / Don't make so much noise."
+  },
+  {
+   "cat": "易混词",
+   "term": "except / besides",
+   "meaning": "except 除……之外（不包括）；besides 除……之外还有（包括）",
+   "eg": "Everyone came except Tom. / Besides Tom, Jack also came."
+  },
+  {
+   "cat": "易混词",
+   "term": "among / between",
+   "meaning": "among 在三者及以上之间；between 在两者之间",
+   "eg": "She is the tallest among the three girls."
+  },
+  {
+   "cat": "易混词",
+   "term": "price / cost / value",
+   "meaning": "price 价格；cost 成本、花费；value 价值",
+   "eg": "The price of the computer is too high."
+  },
+  {
+   "cat": "易混词",
+   "term": "custom / habit",
+   "meaning": "custom 风俗、习俗；habit 个人习惯",
+   "eg": "It is a Chinese custom to eat dumplings at the Spring Festival."
+  },
+  {
+   "cat": "易混词",
+   "term": "accident / incident / event",
+   "meaning": "accident 意外事故；incident 事件；event 重大事件/活动",
+   "eg": "He was hurt in a traffic accident."
+  },
+  {
+   "cat": "易混词",
+   "term": "source / resource",
+   "meaning": "source 来源；resource 资源",
+   "eg": "Water is a precious natural resource."
+  },
+  {
+   "cat": "易混词",
+   "term": "principal / principle",
+   "meaning": "principal 校长；主要的；principle 原则",
+   "eg": "We should stick to the principle of honesty."
+  },
+  {
+   "cat": "易混词",
+   "term": "join / take part in",
+   "meaning": "join 加入组织、团体；take part in 参加活动",
+   "eg": "He joined the music club last term."
+  },
+  {
+   "cat": "易混词",
+   "term": "look / see / watch / notice",
+   "meaning": "look 看（动作）；see 看见（结果）；watch 观看（动态）；notice 注意到",
+   "eg": "Look at the blackboard, please."
+  },
+  {
+   "cat": "易混词",
+   "term": "say / tell / speak / talk",
+   "meaning": "say 说（内容）；tell 告诉（人）；speak 说话/讲语言；talk 交谈",
+   "eg": "He told me an interesting story."
+  },
+  {
+   "cat": "写作高频词块",
+   "term": "play an important role in",
+   "meaning": "在……中起重要作用",
+   "eg": "Reading plays an important role in learning a language."
+  },
+  {
+   "cat": "写作高频词块",
+   "term": "be beneficial to",
+   "meaning": "对……有益",
+   "eg": "Doing exercise every day is beneficial to our health."
+  },
+  {
+   "cat": "写作高频词块",
+   "term": "make a difference",
+   "meaning": "起作用，带来改变",
+   "eg": "Small actions can make a big difference."
+  },
+  {
+   "cat": "写作高频词块",
+   "term": "take measures to do sth.",
+   "meaning": "采取措施做某事",
+   "eg": "We should take measures to reduce air pollution."
+  },
+  {
+   "cat": "写作高频词块",
+   "term": "raise awareness of",
+   "meaning": "提高对……的意识",
+   "eg": "Schools should raise students' awareness of safety."
+  },
+  {
+   "cat": "写作高频词块",
+   "term": "be faced with",
+   "meaning": "面临，面对",
+   "eg": "We are faced with many choices after graduation."
+  },
+  {
+   "cat": "写作高频词块",
+   "term": "make full use of",
+   "meaning": "充分利用",
+   "eg": "We should make full use of our time at school."
+  },
+  {
+   "cat": "写作高频词块",
+   "term": "have a positive effect on",
+   "meaning": "对……有积极影响",
+   "eg": "Good habits have a positive effect on our study."
+  },
+  {
+   "cat": "写作高频词块",
+   "term": "in addition / what's more",
+   "meaning": "此外，而且（递进）",
+   "eg": "In addition, we should take notes in class."
+  },
+  {
+   "cat": "写作高频词块",
+   "term": "on the one hand ... on the other hand",
+   "meaning": "一方面……另一方面……",
+   "eg": "On the one hand, phones bring convenience; on the other hand, they waste time."
+  },
+  {
+   "cat": "写作高频词块",
+   "term": "as a result / therefore",
+   "meaning": "因此，结果",
+   "eg": "He worked hard. As a result, he passed the exam."
+  },
+  {
+   "cat": "写作高频词块",
+   "term": "however / on the contrary",
+   "meaning": "然而 / 相反",
+   "eg": "The task was difficult. However, we didn't give up."
+  },
+  {
+   "cat": "写作高频词块",
+   "term": "instead of",
+   "meaning": "代替，而不是（后接名词/doing）",
+   "eg": "Let's walk to school instead of taking a bus."
+  },
+  {
+   "cat": "写作高频词块",
+   "term": "not only ... but also ...",
+   "meaning": "不仅……而且……",
+   "eg": "She not only sings well but also dances beautifully."
+  },
+  {
+   "cat": "写作高频词块",
+   "term": "so ... that ...",
+   "meaning": "如此……以至于……",
+   "eg": "He was so tired that he fell asleep at once."
+  },
+  {
+   "cat": "写作高频词块",
+   "term": "It is + adj. + for sb. + to do sth.",
+   "meaning": "对某人来说做某事是……的",
+   "eg": "It is important for us to learn English well."
+  },
+  {
+   "cat": "写作高频词块",
+   "term": "There is no doubt that ...",
+   "meaning": "毫无疑问……",
+   "eg": "There is no doubt that practice makes perfect."
+  },
+  {
+   "cat": "写作高频词块",
+   "term": "Only in this way can we ...",
+   "meaning": "只有这样我们才能……（倒装）",
+   "eg": "Only in this way can we solve the problem."
+  },
+  {
+   "cat": "写作高频词块",
+   "term": "as far as I'm concerned",
+   "meaning": "就我而言",
+   "eg": "As far as I'm concerned, honesty is the most important quality."
+  },
+  {
+   "cat": "写作高频词块",
+   "term": "set a good example to",
+   "meaning": "为……树立好榜样",
+   "eg": "Parents should set a good example to their children."
+  },
+  {
+   "cat": "写作高频词块",
+   "term": "take the place of",
+   "meaning": "代替，取代",
+   "eg": "Online shopping can't completely take the place of shopping in stores."
+  },
+  {
+   "cat": "写作高频词块",
+   "term": "It takes time and patience to do sth.",
+   "meaning": "做某事需要时间和耐心",
+   "eg": "It takes time and patience to learn a foreign language."
+  }
+ ],
+ "exam2025": {
+  "id": "s25",
+  "part": "真题",
+  "kind": "single",
+  "type": "single",
+  "title": "2025年四川专升本《大学英语》真题 · Part I 词汇与语法结构",
+  "intro": "共20题，每题1分，共20分。题目和答案按库课《2025年四川省专升本大学英语真题复现（回忆版）》及真题答案页核对；解析为本站补充。",
+  "source": "库课网校《2025年四川省专升本大学英语真题复现（回忆版）》Part I（回忆版）；答案页：1–5 CCCBD，6–10 DDCAD，11–15 ABADC，16–20 ABBCD。",
+  "questions": [
+   {
+    "stem": "Henry likes to play _______ piano, while his brother prefers playing _______ football.",
+    "opts": [
+     [
+      "A",
+      "the; the"
+     ],
+     [
+      "B",
+      "a; a"
+     ],
+     [
+      "C",
+      "the; /"
+     ],
+     [
+      "D",
+      "/; the"
+     ]
+    ],
+    "ans": "C",
+    "exp": "play 后接乐器要加 the（play the piano）；接球类不加冠词（play football）。"
+   },
+   {
+    "stem": "We invited Linda and Cathy to dinner, but _______ of them came.",
+    "opts": [
+     [
+      "A",
+      "both"
+     ],
+     [
+      "B",
+      "none"
+     ],
+     [
+      "C",
+      "neither"
+     ],
+     [
+      "D",
+      "all"
+     ]
+    ],
+    "ans": "C",
+    "exp": "Linda 和 Cathy 是两个人，but 表转折，表示“两者都不”用 neither。none 用于三者及以上。"
+   },
+   {
+    "stem": "The number of new energy vehicles in our country _______ a lot in recent years.",
+    "opts": [
+     [
+      "A",
+      "increases"
+     ],
+     [
+      "B",
+      "increased"
+     ],
+     [
+      "C",
+      "has increased"
+     ],
+     [
+      "D",
+      "have increased"
+     ]
+    ],
+    "ans": "C",
+    "exp": "in recent years 是现在完成时标志；the number of + 复数名词作主语，谓语用单数 has increased。"
+   },
+   {
+    "stem": "—Juicy graduated from college at a very young age.\n—She _______ have been a smart student.",
+    "opts": [
+     [
+      "A",
+      "can"
+     ],
+     [
+      "B",
+      "must"
+     ],
+     [
+      "C",
+      "should"
+     ],
+     [
+      "D",
+      "might"
+     ]
+    ],
+    "ans": "B",
+    "exp": "must have done 表示对过去的肯定推测“一定做过”；“她这么年轻就大学毕业，一定是个聪明的学生”。"
+   },
+   {
+    "stem": "She wondered what effective measures _______ to increase the productivity.",
+    "opts": [
+     [
+      "A",
+      "will take"
+     ],
+     [
+      "B",
+      "would take"
+     ],
+     [
+      "C",
+      "will he taken"
+     ],
+     [
+      "D",
+      "would be taken"
+     ]
+    ],
+    "ans": "D",
+    "exp": "wondered 是过去时，宾语从句用过去范畴的时态；measures 与 take 是被动关系，用 would be taken。"
+   },
+   {
+    "stem": "—Have you ever been to Beijing?\n—No, I wish I _______.",
+    "opts": [
+     [
+      "A",
+      "have"
+     ],
+     [
+      "B",
+      "will"
+     ],
+     [
+      "C",
+      "do"
+     ],
+     [
+      "D",
+      "had"
+     ]
+    ],
+    "ans": "D",
+    "exp": "wish 后表示与过去事实相反的愿望，用过去完成时 had（have been 的省略）。"
+   },
+   {
+    "stem": "It is no use _______ about the issue because he will never change his mind.",
+    "opts": [
+     [
+      "A",
+      "argue"
+     ],
+     [
+      "B",
+      "argued"
+     ],
+     [
+      "C",
+      "to arguing"
+     ],
+     [
+      "D",
+      "arguing"
+     ]
+    ],
+    "ans": "D",
+    "exp": "It is no use doing sth 是固定句型，用动名词 arguing。"
+   },
+   {
+    "stem": "We don’t think _______ possible to master a foreign language with not much memory work.",
+    "opts": [
+     [
+      "A",
+      "this"
+     ],
+     [
+      "B",
+      "that"
+     ],
+     [
+      "C",
+      "it"
+     ],
+     [
+      "D",
+      "its"
+     ]
+    ],
+    "ans": "C",
+    "exp": "think it + adj. + to do sth，it 作形式宾语，真正的宾语是后面的不定式。"
+   },
+   {
+    "stem": "_______ do you think will be the best employee of the year in your company?",
+    "opts": [
+     [
+      "A",
+      "Who"
+     ],
+     [
+      "B",
+      "What"
+     ],
+     [
+      "C",
+      "How"
+     ],
+     [
+      "D",
+      "Why"
+     ]
+    ],
+    "ans": "A",
+    "exp": "do you think 是插入语，后面用陈述语序；will be 前缺主语，指人用 Who。"
+   },
+   {
+    "stem": "She always puts her medicine on the top of the shelf _______ the children might take them by mistake.",
+    "opts": [
+     [
+      "A",
+      "so that"
+     ],
+     [
+      "B",
+      "such that"
+     ],
+     [
+      "C",
+      "in order that"
+     ],
+     [
+      "D",
+      "for fear that"
+     ]
+    ],
+    "ans": "D",
+    "exp": "把药放在高处是“唯恐/以免”孩子误拿，for fear that 表示“唯恐，以免”；so that/in order that 表示“以便”。"
+   },
+   {
+    "stem": "The day is bound to come _______ all people in the world shall live in peace.",
+    "opts": [
+     [
+      "A",
+      "when"
+     ],
+     [
+      "B",
+      "where"
+     ],
+     [
+      "C",
+      "that"
+     ],
+     [
+      "D",
+      "which"
+     ]
+    ],
+    "ans": "A",
+    "exp": "先行词是 The day（时间），从句 all people...shall live in peace 成分完整，缺时间状语，用关系副词 when。"
+   },
+   {
+    "stem": "_______ you are coming to the conference is the best news I have heard these days.",
+    "opts": [
+     [
+      "A",
+      "What"
+     ],
+     [
+      "B",
+      "That"
+     ],
+     [
+      "C",
+      "When"
+     ],
+     [
+      "D",
+      "Why"
+     ]
+    ],
+    "ans": "B",
+    "exp": "主语从句 you are coming to the conference 成分完整，用无词义、不作成分的 That。"
+   },
+   {
+    "stem": "The children were surprised when the teacher had them _______ their books unexpectedly.",
+    "opts": [
+     [
+      "A",
+      "close"
+     ],
+     [
+      "B",
+      "closed"
+     ],
+     [
+      "C",
+      "closing"
+     ],
+     [
+      "D",
+      "to close"
+     ]
+    ],
+    "ans": "A",
+    "exp": "have sb do sth 表示“让某人做某事”，have 后用不带 to 的不定式 close。"
+   },
+   {
+    "stem": "It is more than twenty years _______ Johnson came to Chengdu.",
+    "opts": [
+     [
+      "A",
+      "as"
+     ],
+     [
+      "B",
+      "till"
+     ],
+     [
+      "C",
+      "after"
+     ],
+     [
+      "D",
+      "since"
+     ]
+    ],
+    "ans": "D",
+    "exp": "It is + 时间段 + since + 一般过去时，表示“自从……以来已经……年了”。"
+   },
+   {
+    "stem": "The exercise was _______ the abilities of most of the class.",
+    "opts": [
+     [
+      "A",
+      "behind"
+     ],
+     [
+      "B",
+      "beside"
+     ],
+     [
+      "C",
+      "beyond"
+     ],
+     [
+      "D",
+      "between"
+     ]
+    ],
+    "ans": "C",
+    "exp": "beyond one's abilities 表示“超出某人的能力范围”。"
+   },
+   {
+    "stem": "Don’t bother Tom. He is trying to _______ the problem.",
+    "opts": [
+     [
+      "A",
+      "work out"
+     ],
+     [
+      "B",
+      "turn out"
+     ],
+     [
+      "C",
+      "take out"
+     ],
+     [
+      "D",
+      "leave out"
+     ]
+    ],
+    "ans": "A",
+    "exp": "work out the problem 解决/算出问题；turn out 结果是，leave out 遗漏。"
+   },
+   {
+    "stem": "Had he worked harder, he _______ the exams.",
+    "opts": [
+     [
+      "A",
+      "must have got through"
+     ],
+     [
+      "B",
+      "would have got through"
+     ],
+     [
+      "C",
+      "would get through"
+     ],
+     [
+      "D",
+      "could get through"
+     ]
+    ],
+    "ans": "B",
+    "exp": "Had he worked harder = If he had worked harder，与过去事实相反；主句用 would have done。"
+   },
+   {
+    "stem": "Don’t forget to ask the shop for a _______ after you have paid.",
+    "opts": [
+     [
+      "A",
+      "recipe"
+     ],
+     [
+      "B",
+      "receipt"
+     ],
+     [
+      "C",
+      "receiver"
+     ],
+     [
+      "D",
+      "reception"
+     ]
+    ],
+    "ans": "B",
+    "exp": "receipt 收据；recipe 食谱；receiver 接收者/听筒；reception 接待。"
+   },
+   {
+    "stem": "The success of the film Nezha 2 _______ the charm of Chinese traditional culture.",
+    "opts": [
+     [
+      "A",
+      "rejects"
+     ],
+     [
+      "B",
+      "recalls"
+     ],
+     [
+      "C",
+      "reflects"
+     ],
+     [
+      "D",
+      "reminds"
+     ]
+    ],
+    "ans": "C",
+    "exp": "reflect 反映、体现；reject 拒绝；recall 回忆起；remind 提醒。"
+   },
+   {
+    "stem": "The world market is _______ changing. We must anticipate the changes and make timely adjustments.",
+    "opts": [
+     [
+      "A",
+      "steadily"
+     ],
+     [
+      "B",
+      "regularly"
+     ],
+     [
+      "C",
+      "scarcely"
+     ],
+     [
+      "D",
+      "constantly"
+     ]
+    ],
+    "ans": "D",
+    "exp": "constantly 不断地、经常地，符合“世界市场不断变化”；steadily 稳定地，regularly 有规律地，scarcely 几乎不。"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "id": "dialogue1",
+   "part": "补全对话",
+   "kind": "pick",
+   "title": "补全对话专项 1 · 在餐厅点餐",
+   "intro": "从下列7个选项中选出能填入空白处的最佳选项，有两项多余，每个选项只能用一次。",
+   "passage": "A: Good evening. Welcome to Sunshine Restaurant. (1)______\nB: I'd like a table for two, please.\nA: I'm sorry, but the tables by the window are all taken. (2)______\nB: That's fine.\nA: Here is the menu. (3)______\nB: Yes, I'd like beef noodles and a green salad.\nA: Would you like something to drink?\nB: A glass of orange juice, please.\nA: OK. (4)______\nB: No, that's all.\nA: Your food will be ready soon.\nB: (5)______ I have a meeting at seven.\nA: About fifteen minutes. It's 6:20 now, so you have enough time.",
+   "bank": [
+    [
+     "A",
+     "How can I help you?"
+    ],
+    [
+     "B",
+     "Would you like a table by the window?"
+    ],
+    [
+     "C",
+     "Would you mind sitting at a table near the door?"
+    ],
+    [
+     "D",
+     "May I take your order now?"
+    ],
+    [
+     "E",
+     "Would you like anything else?"
+    ],
+    [
+     "F",
+     "How long will it take?"
+    ],
+    [
+     "G",
+     "Can I have the bill, please?"
+    ]
+   ],
+   "questions": [
+    {
+     "stem": "第(1)空",
+     "ans": "A",
+     "exp": "下文答语是 I'd like a table for two，说明服务员在问“有什么可以帮您”，选 A。"
+    },
+    {
+     "stem": "第(2)空",
+     "ans": "C",
+     "exp": "窗边桌子已被订完，服务员询问是否介意坐门边的桌子；下文 That's fine 表示同意，选 C。"
+    },
+    {
+     "stem": "第(3)空",
+     "ans": "D",
+     "exp": "递上菜单后请客人点餐，下文 Yes, I'd like beef noodles... 是点餐内容，选 D。"
+    },
+    {
+     "stem": "第(4)空",
+     "ans": "E",
+     "exp": "客人回答 No, that's all（不用别的了），说明服务员问“还要点别的吗”，选 E。"
+    },
+    {
+     "stem": "第(5)空",
+     "ans": "F",
+     "exp": "下文回答 About fifteen minutes，说明问的是“要多久”，选 F。"
+    }
+   ]
+  },
+  {
+   "id": "dialogue2",
+   "part": "补全对话",
+   "kind": "pick",
+   "title": "补全对话专项 2 · 看医生",
+   "intro": "从下列7个选项中选出能填入空白处的最佳选项，有两项多余。",
+   "passage": "A: Good morning, doctor.\nB: Good morning. (1)______\nA: I have a bad headache and a sore throat.\nB: (2)______\nA: For about two days.\nB: Let me take your temperature. You have a slight fever. (3)______\nA: No, I don't feel like eating much.\nB: You have caught a cold. (4)______\nA: Yes, I can. Thank you.\nB: Take the medicine three times a day and drink more water. (5)______\nA: I will. Thank you, doctor.",
+   "bank": [
+    [
+     "A",
+     "What's wrong with you?"
+    ],
+    [
+     "B",
+     "How long have you been like this?"
+    ],
+    [
+     "C",
+     "Have you taken any medicine?"
+    ],
+    [
+     "D",
+     "Are you allergic to any medicine?"
+    ],
+    [
+     "E",
+     "Have you eaten anything this morning?"
+    ],
+    [
+     "F",
+     "Can you take this medicine after meals?"
+    ],
+    [
+     "G",
+     "Remember not to stay up late."
+    ]
+   ],
+   "questions": [
+    {
+     "stem": "第(1)空",
+     "ans": "A",
+     "exp": "病人回答 I have a bad headache...，说明医生在问“你怎么了”，选 A。"
+    },
+    {
+     "stem": "第(2)空",
+     "ans": "B",
+     "exp": "答语 For about two days 表示时间段，问的是“像这样多久了”，选 B。"
+    },
+    {
+     "stem": "第(3)空",
+     "ans": "E",
+     "exp": "答语 No, I don't feel like eating much 回应“今天早上吃东西了吗”，选 E。"
+    },
+    {
+     "stem": "第(4)空",
+     "ans": "F",
+     "exp": "答语 Yes, I can 回应 Can you...? 的问句；医生确认病人能饭后服药，选 F。"
+    },
+    {
+     "stem": "第(5)空",
+     "ans": "G",
+     "exp": "医生最后叮嘱“记得不要熬夜”，病人回答 I will，选 G。"
+    }
+   ]
+  },
+  {
+   "id": "reading1",
+   "part": "阅读理解",
+   "kind": "reading",
+   "title": "阅读理解专项 1 · 如何应对考试焦虑（应用文/说明文）",
+   "intro": "阅读短文，从每题所给的四个选项中选出最佳选项。",
+   "passage": "Many students feel nervous before exams. A little stress can help you stay focused, but too much of it may make it hard to think clearly. How can we deal with test anxiety? Here are some practical suggestions.\n\nFirst, start preparing early. When you have a study plan, you know what to do each day and you will feel more confident. Second, get enough sleep. Staying up late to review may seem helpful, but a tired brain cannot remember or think well. Third, take deep breaths when you feel worried. A few minutes of slow breathing can calm your body and mind. Finally, do not compare yourself with others. Every student learns in different ways; what matters is that you make progress step by step.\n\nRemember that a test is only a way to check your learning, not a judgment of your whole life. If you prepare carefully and take care of yourself, you will do your best.",
+   "questions": [
+    {
+     "stem": "What is the passage mainly about?",
+     "opts": [
+      [
+       "A",
+       "How to deal with test anxiety."
+      ],
+      [
+       "B",
+       "Why exams are becoming more difficult."
+      ],
+      [
+       "C",
+       "How to make a study plan for a new term."
+      ],
+      [
+       "D",
+       "Why students should compare with others."
+      ]
+     ],
+     "ans": "A",
+     "exp": "文章首段提出问题 How can we deal with test anxiety，接着给出四条建议，主旨是应对考试焦虑的方法。"
+    },
+    {
+     "stem": "According to Paragraph 2, why is staying up late to review NOT a good idea?",
+     "opts": [
+      [
+       "A",
+       "It makes you feel more confident."
+      ],
+      [
+       "B",
+       "A tired brain cannot remember or think well."
+      ],
+      [
+       "C",
+       "It helps you finish your study plan earlier."
+      ],
+      [
+       "D",
+       "It makes you sleep too much the next day."
+      ]
+     ],
+     "ans": "B",
+     "exp": "原文直接说“a tired brain cannot remember or think well”，故选 B。"
+    },
+    {
+     "stem": "The word “anxiety” in Paragraph 1 most probably means ______.",
+     "opts": [
+      [
+       "A",
+       "Excitement."
+      ],
+      [
+       "B",
+       "Anger."
+      ],
+      [
+       "C",
+       "Worry and nervousness."
+      ],
+      [
+       "D",
+       "Happiness."
+      ]
+     ],
+     "ans": "C",
+     "exp": "前文说 many students feel nervous before exams，且后文给出放松建议，anxiety 意为“焦虑、担心”，选 C。"
+    },
+    {
+     "stem": "Which of the following is NOT mentioned as a suggestion?",
+     "opts": [
+      [
+       "A",
+       "Starting to prepare early."
+      ],
+      [
+       "B",
+       "Getting enough sleep."
+      ],
+      [
+       "C",
+       "Taking deep breaths."
+      ],
+      [
+       "D",
+       "Drinking more coffee at night."
+      ]
+     ],
+     "ans": "D",
+     "exp": "文中四条建议是：早准备、睡够、深呼吸、不与他人比较；没有提到晚上多喝咖啡，选 D。"
+    },
+    {
+     "stem": "What can we infer from the last paragraph?",
+     "opts": [
+      [
+       "A",
+       "One exam decides our whole life."
+      ],
+      [
+       "B",
+       "Only clever students can do well in exams."
+      ],
+      [
+       "C",
+       "We should prepare carefully and take care of ourselves."
+      ],
+      [
+       "D",
+       "Stress is always harmful to students."
+      ]
+     ],
+     "ans": "C",
+     "exp": "最后一段说考试只是检验学习的方式，并鼓励“prepare carefully and take care of yourself”，选 C。"
+    }
+   ]
+  },
+  {
+   "id": "reading2",
+   "part": "阅读理解",
+   "kind": "reading",
+   "title": "阅读理解专项 2 · 陈明学英语的故事（记叙文）",
+   "intro": "阅读短文，从每题所给的四个选项中选出最佳选项。",
+   "passage": "When Chen Ming entered college, he was afraid of English. He could not understand his teacher and often stayed silent in class. One day, his teacher suggested that he watch an English movie with subtitles (字幕). Chen Ming chose a movie about a boy and his dog. At first, he had to read the subtitles all the time. After a few weeks, he found that he could understand some short sentences without looking at the subtitles. He became interested and began to write down useful expressions.\n\nLater, Chen Ming joined the school's English corner. He was nervous on his first visit, but a friendly student invited him to join a discussion about movies. They talked for nearly an hour. Chen Ming made several mistakes, but nobody laughed at him. Instead, they helped him correct the mistakes and encouraged him to speak more.\n\nBy the end of the term, Chen Ming could give a short speech in English. He said, “I used to think I had no talent for English. Now I know the secret is to keep practicing and not to be afraid of making mistakes.”",
+   "questions": [
+    {
+     "stem": "Why did Chen Ming often stay silent in class at first?",
+     "opts": [
+      [
+       "A",
+       "He had no interest in movies."
+      ],
+      [
+       "B",
+       "He could not understand his teacher."
+      ],
+      [
+       "C",
+       "He did not like his classmates."
+      ],
+      [
+       "D",
+       "He was too shy to speak Chinese."
+      ]
+     ],
+     "ans": "B",
+     "exp": "第一段第二句“He could not understand his teacher and often stayed silent in class”直接给出原因。"
+    },
+    {
+     "stem": "What helped Chen Ming improve his English?",
+     "opts": [
+      [
+       "A",
+       "Watching English movies with subtitles and writing down useful expressions."
+      ],
+      [
+       "B",
+       "Translating everything into Chinese."
+      ],
+      [
+       "C",
+       "Memorizing the whole dictionary."
+      ],
+      [
+       "D",
+       "Studying alone without talking to others."
+      ]
+     ],
+     "ans": "A",
+     "exp": "第一段提到老师建议看带字幕的英文电影，他开始记有用表达；第二段参加英语角练习口语，A 概括正确。"
+    },
+    {
+     "stem": "The word “encouraged” in Paragraph 2 is closest in meaning to “_______”.",
+     "opts": [
+      [
+       "A",
+       "gave confidence to"
+      ],
+      [
+       "B",
+       "ordered"
+      ],
+      [
+       "C",
+       "laughed at"
+      ],
+      [
+       "D",
+       "worried about"
+      ]
+     ],
+     "ans": "A",
+     "exp": "encourage sb to do sth 意为“鼓励某人做某事、给某人信心”，与 gave confidence to 最接近。"
+    },
+    {
+     "stem": "What can we learn from Chen Ming's story?",
+     "opts": [
+      [
+       "A",
+       "Only talented students can learn English well."
+      ],
+      [
+       "B",
+       "Learning a language takes practice and courage."
+      ],
+      [
+       "C",
+       "English movies are more useful than books."
+      ],
+      [
+       "D",
+       "Students should never make mistakes."
+      ]
+     ],
+     "ans": "B",
+     "exp": "陈明通过坚持练习和不害怕犯错取得进步，故事说明语言学习需要练习和勇气。"
+    },
+    {
+     "stem": "Which is the best title for the passage?",
+     "opts": [
+      [
+       "A",
+       "A Movie About a Boy and His Dog"
+      ],
+      [
+       "B",
+       "The Secret of Learning English"
+      ],
+      [
+       "C",
+       "How to Join the English Corner"
+      ],
+      [
+       "D",
+       "A Friendly Teacher"
+      ]
+     ],
+     "ans": "B",
+     "exp": "文章主要讲陈明从害怕英语到找到学习英语的秘诀：keep practicing and not be afraid of making mistakes，B 最概括。"
+    }
+   ]
+  },
+  {
+   "id": "cloze1",
+   "part": "完形填空",
+   "kind": "reading",
+   "title": "完形填空专项 1 · 不要害怕犯错（10空训练）",
+   "intro": "阅读短文，从每题所给的四个选项中选出最佳选项。（实考为20空，本专项用10空练习方法）",
+   "passage": "When I was in high school, I was very afraid of making mistakes in English. I seldom raised my hand in class (1)______ I thought my classmates would laugh at me. One day, our teacher told us a story. She said that a baby learns to walk by (2)______ many times. Nobody laughs at a baby because it falls. Instead, people always (3)______ it to try again.\n\nAfter hearing the story, I decided to change. I began to answer questions in class, (4)______ I sometimes gave wrong answers. To my surprise, my classmates did not laugh at me. They listened to me (5)______ and helped me correct my mistakes. My teacher also smiled and said, “You are brave. Keep (6)______!”\n\nFrom then on, I found that mistakes were not (7)______ things. They showed me what I did not know and helped me (8)______. I also learned that the only way to make progress is to practice (9)______. Now, when I meet a difficult question, I always tell myself, “Don't be afraid of (10)______ mistakes. Just try.”",
+   "questions": [
+    {
+     "stem": "第(1)空",
+     "opts": [
+      [
+       "A",
+       "because"
+      ],
+      [
+       "B",
+       "so"
+      ],
+      [
+       "C",
+       "but"
+      ],
+      [
+       "D",
+       "unless"
+      ]
+     ],
+     "ans": "A",
+     "exp": "前后是因果关系：我很少举手，因为我觉得同学会笑我。"
+    },
+    {
+     "stem": "第(2)空",
+     "opts": [
+      [
+       "A",
+       "falling"
+      ],
+      [
+       "B",
+       "fall"
+      ],
+      [
+       "C",
+       "fell"
+      ],
+      [
+       "D",
+       "fallen"
+      ]
+     ],
+     "ans": "A",
+     "exp": "介词 by 后接动名词，by falling many times 表示“通过多次摔倒”。"
+    },
+    {
+     "stem": "第(3)空",
+     "opts": [
+      [
+       "A",
+       "encourage"
+      ],
+      [
+       "B",
+       "tell"
+      ],
+      [
+       "C",
+       "laugh at"
+      ],
+      [
+       "D",
+       "stop"
+      ]
+     ],
+     "ans": "A",
+     "exp": "人们总是鼓励婴儿再试一次；encourage sb to do sth。"
+    },
+    {
+     "stem": "第(4)空",
+     "opts": [
+      [
+       "A",
+       "so"
+      ],
+      [
+       "B",
+       "even if"
+      ],
+      [
+       "C",
+       "because"
+      ],
+      [
+       "D",
+       "unless"
+      ]
+     ],
+     "ans": "B",
+     "exp": "“尽管我有时答错”仍开始回答问题，even if 引导让步状语从句。"
+    },
+    {
+     "stem": "第(5)空",
+     "opts": [
+      [
+       "A",
+       "careful"
+      ],
+      [
+       "B",
+       "carefully"
+      ],
+      [
+       "C",
+       "careless"
+      ],
+      [
+       "D",
+       "more careful"
+      ]
+     ],
+     "ans": "B",
+     "exp": "修饰动词 listened 用副词 carefully。"
+    },
+    {
+     "stem": "第(6)空",
+     "opts": [
+      [
+       "A",
+       "to try"
+      ],
+      [
+       "B",
+       "try"
+      ],
+      [
+       "C",
+       "trying"
+      ],
+      [
+       "D",
+       "tried"
+      ]
+     ],
+     "ans": "C",
+     "exp": "keep doing sth 表示“继续做某事”，用 trying。"
+    },
+    {
+     "stem": "第(7)空",
+     "opts": [
+      [
+       "A",
+       "good"
+      ],
+      [
+       "B",
+       "bad"
+      ],
+      [
+       "C",
+       "happy"
+      ],
+      [
+       "D",
+       "fine"
+      ]
+     ],
+     "ans": "B",
+     "exp": "后文说错误能让人知道哪里不会并帮助进步，所以错误不是“坏”事，选 bad。"
+    },
+    {
+     "stem": "第(8)空",
+     "opts": [
+      [
+       "A",
+       "improve"
+      ],
+      [
+       "B",
+       "improved"
+      ],
+      [
+       "C",
+       "improving"
+      ],
+      [
+       "D",
+       "improvement"
+      ]
+     ],
+     "ans": "A",
+     "exp": "help sb do sth，用动词原形 improve。"
+    },
+    {
+     "stem": "第(9)空",
+     "opts": [
+      [
+       "A",
+       "more and more"
+      ],
+      [
+       "B",
+       "less and less"
+      ],
+      [
+       "C",
+       "no longer"
+      ],
+      [
+       "D",
+       "at last"
+      ]
+     ],
+     "ans": "A",
+     "exp": "“进步的唯一方法是越来越多地练习”，practice more and more。"
+    },
+    {
+     "stem": "第(10)空",
+     "opts": [
+      [
+       "A",
+       "make"
+      ],
+      [
+       "B",
+       "makes"
+      ],
+      [
+       "C",
+       "making"
+      ],
+      [
+       "D",
+       "made"
+      ]
+     ],
+     "ans": "C",
+     "exp": "be afraid of 后接动名词 making。"
+    }
+   ]
+  },
+  {
+   "id": "banked1",
+   "part": "选词填空",
+   "kind": "pick",
+   "title": "选词填空专项 1 · 养宠物（10空）",
+   "intro": "从方框中选择合适的词填入空白处，每个词只能用一次，有两项多余。",
+   "passage": "Many families like to keep a pet. A pet can bring a lot of (1)______ to our life. For example, a dog can make us feel less (2)______ when we are home alone. However, keeping a pet is not an easy job. It requires time, money and (3)______.\n\nFirst, you need to (4)______ sure that your home is safe for the animal. Small objects should be put away because a pet may (5)______ them by mistake. Second, you should feed it (6)______ and give it clean water. If your pet gets sick, you must take it to the (7)______ at once. Third, it is important to (8)______ your pet with love. Spend some time playing with it every day.\n\nRemember, a pet is a member of your family, not a toy. Before you decide to (9)______ one, think carefully about whether you can take care of it for its whole life. If you can, a pet will bring you many (10)______ years.",
+   "bank": [
+    [
+     "A",
+     "joy"
+    ],
+    [
+     "B",
+     "lonely"
+    ],
+    [
+     "C",
+     "patience"
+    ],
+    [
+     "D",
+     "make"
+    ],
+    [
+     "E",
+     "eat"
+    ],
+    [
+     "F",
+     "regularly"
+    ],
+    [
+     "G",
+     "vet"
+    ],
+    [
+     "H",
+     "treat"
+    ],
+    [
+     "I",
+     "keep"
+    ],
+    [
+     "J",
+     "happy"
+    ],
+    [
+     "K",
+     "but"
+    ],
+    [
+     "L",
+     "waste"
+    ]
+   ],
+   "questions": [
+    {
+     "stem": "第(1)空",
+     "ans": "A",
+     "exp": "bring a lot of joy 带来很多快乐；joy 为不可数名词。"
+    },
+    {
+     "stem": "第(2)空",
+     "ans": "B",
+     "exp": "feel less lonely 感到不那么孤独；lonely 作表语。"
+    },
+    {
+     "stem": "第(3)空",
+     "ans": "C",
+     "exp": "养宠物需要时间、金钱和耐心，time, money and patience 并列。"
+    },
+    {
+     "stem": "第(4)空",
+     "ans": "D",
+     "exp": "make sure 确保，固定搭配。"
+    },
+    {
+     "stem": "第(5)空",
+     "ans": "E",
+     "exp": "宠物可能会误吃东西，may 后接动词原形 eat。"
+    },
+    {
+     "stem": "第(6)空",
+     "ans": "F",
+     "exp": "feed it regularly 定期喂它；副词修饰动词 feed。"
+    },
+    {
+     "stem": "第(7)空",
+     "ans": "G",
+     "exp": "宠物生病要立刻带去看兽医，the vet 兽医。"
+    },
+    {
+     "stem": "第(8)空",
+     "ans": "H",
+     "exp": "treat your pet with love 用爱对待宠物。"
+    },
+    {
+     "stem": "第(9)空",
+     "ans": "I",
+     "exp": "decide to keep one 决定养一只宠物。"
+    },
+    {
+     "stem": "第(10)空",
+     "ans": "J",
+     "exp": "many happy years 许多快乐的岁月。"
+    }
+   ]
+  },
+  {
+   "id": "insert1",
+   "part": "选句填空",
+   "kind": "pick",
+   "title": "选句填空专项（考纲备选）· 在新学校交朋友",
+   "intro": "从方框中选择合适的句子填入空白处，每个选项只能用一次，有一项多余。",
+   "passage": "Starting at a new school can be exciting, but it can also be difficult. Here are some suggestions to help you make friends.\n\nFirst, be friendly. (1)______ A smile shows people that you are easy to talk to.\n\nSecond, join a club. (2)______ You can meet students who have the same interests as you.\n\nThird, learn to listen. (3)______ When your classmates are talking, listen carefully and show interest.\n\nFourth, be helpful. (4)______ Small acts of kindness can make people remember you.\n\nFinally, be yourself. (5)______ True friends will like you for who you are.",
+   "bank": [
+    [
+     "A",
+     "Don't be afraid to introduce yourself to others."
+    ],
+    [
+     "B",
+     "It is a good way to share your hobbies with others."
+    ],
+    [
+     "C",
+     "Listening is as important as talking."
+    ],
+    [
+     "D",
+     "If someone has trouble with homework, you can offer help."
+    ],
+    [
+     "E",
+     "You don't need to change your personality to please others."
+    ],
+    [
+     "F",
+     "You should spend more time on your study."
+    ]
+   ],
+   "questions": [
+    {
+     "stem": "第(1)空",
+     "ans": "A",
+     "exp": "本段主题是 be friendly，后文说微笑让人愿意接近；A“不要害怕向别人介绍自己”与本段衔接最自然。"
+    },
+    {
+     "stem": "第(2)空",
+     "ans": "B",
+     "exp": "参加社团是分享兴趣、认识志同道合同学的好方法，B 承接 join a club。"
+    },
+    {
+     "stem": "第(3)空",
+     "ans": "C",
+     "exp": "本段主题是 learn to listen，C“倾听和说话一样重要”直接点题。"
+    },
+    {
+     "stem": "第(4)空",
+     "ans": "D",
+     "exp": "本段主题是 be helpful，D“如果同学作业有困难，你可以提供帮助”是具体例子。"
+    },
+    {
+     "stem": "第(5)空",
+     "ans": "E",
+     "exp": "本段主题是 be yourself，E“不需要改变性格去取悦别人”与此一致；F 无关。"
+    }
+   ]
+  }
+ ],
+ "proofreading": [
+  {
+   "q": "I am very interesting in learning English.",
+   "a": "interesting → interested",
+   "exp": "人作主语表示“对……感兴趣”用 interested；interesting 修饰物。"
+  },
+  {
+   "q": "She has lived in Chengdu since ten years.",
+   "a": "since → for",
+   "exp": "ten years 是时间段，用 for；since 后接时间点。"
+  },
+  {
+   "q": "Everyone are here today, so let's begin the meeting.",
+   "a": "are → is",
+   "exp": "everyone 作主语时谓语用单数 is。"
+  },
+  {
+   "q": "The teacher asked us don't talk in class.",
+   "a": "don't talk → not to talk",
+   "exp": "ask sb not to do sth 告诉某人不要做某事。"
+  },
+  {
+   "q": "Although he was tired, but he kept working.",
+   "a": "去掉 but",
+   "exp": "although 与 but 不能同时使用。"
+  }
+ ],
+ "sources": {
+  "official": "四川省教育厅《四川省普通高校专升本考试要求 大学英语》（2024年起统一命题的依据）",
+  "officialUrl": "https://edu.sc.gov.cn/scedu/c100495/2021/8/5/0fb9140b78414a36899ae0faf30c30de/files/1cb1516ec04244ba8e3259df8ecf30cb.pdf",
+  "kukeTitle": "库课《2027年-四川-大学英语》课程目录（145课时）",
+  "kukeUrl": "https://book-uniapp-cli.kuke99.com/learn-center/live-detail?id=900408233715552256&userBuyUnitGoodsId=994676663691825152&internalSystemId=undefined",
+  "exam2025Note": "2025真题Part I题目、答案与写作题目来自库课网校公开发布的《2025年四川省专升本大学英语真题复现（回忆版）》；其余专项练习为本站依据四川考纲与真题题型编写的原创练习，不冒充真题。",
+  "kukeSections": [
+   {
+    "name": "赠品资料（含教材习题解析）",
+    "desc": "考试要求、答题卡、3400词汇音频、高频易错变形词、高频短语、写作句型、语法公式、提分秘籍"
+   },
+   {
+    "name": "第1节 英语零基础入门",
+    "desc": "英语知识入门01–06 + 随堂检测（词性、句子成分、基本句型）"
+   },
+   {
+    "name": "第2节 词法",
+    "desc": "名词、代词、动词、情态动词、形容词和副词、连词和介词、数词和冠词、词义辨析和词语搭配"
+   },
+   {
+    "name": "第3节 句法",
+    "desc": "时态和语态、主谓一致、定语从句、名词性从句、状语从句、虚拟语气、非谓语动词、强调句和倒装句、感叹句/祈使句/反意疑问句"
+   },
+   {
+    "name": "第4节 补全对话",
+    "desc": "补全对话技巧 + 随堂检测"
+   },
+   {
+    "name": "第5节 词汇与语法结构",
+    "desc": "讲解01–04 + 测试要点及解题技巧 + 试题举例及精讲 + 随堂检测"
+   },
+   {
+    "name": "第6节 阅读理解",
+    "desc": "测试要点及解题技巧 + 试题举例及精讲 + 随堂检测"
+   },
+   {
+    "name": "第7节 选词填空",
+    "desc": "测试要点及解题技巧 + 试题举例及精讲 + 随堂检测"
+   },
+   {
+    "name": "第8节 选句填空",
+    "desc": "解题技巧 + 试题举例及精讲 + 随堂检测"
+   },
+   {
+    "name": "第9节 完形填空",
+    "desc": "测试要点及解题技巧 + 试题举例及精讲 + 随堂检测"
+   },
+   {
+    "name": "第10节 短文改错",
+    "desc": "常见错误设置01–02 + 试题举例及精讲 + 随堂检测"
+   },
+   {
+    "name": "第11节 翻译",
+    "desc": "翻译的解题技巧01–02 + 试题举例及精讲 + 随堂检测"
+   },
+   {
+    "name": "第12节 短文写作",
+    "desc": "信函类应用文、非信函类应用文、提纲/命题/图画/图表类短文、读后续写和概要写作、试题举例及精讲、随堂检测"
+   }
+  ]
+ },
+ "quizCount": 120
+};

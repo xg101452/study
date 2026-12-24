@@ -1,0 +1,538 @@
+(function () {
+  'use strict';
+  var D = window.ENG_DATA;
+  var LS = 'eng2027_v1';
+  var state = loadState();
+  var vocabCat = '全部';
+  var vocabQuery = '';
+  var vocabHide = false;
+
+  var ALL_GROUPS = [];
+  var GMAP = {};
+  var QINDEX = {};
+
+  D.grammar.forEach(function (g) {
+    ALL_GROUPS.push({ id: g.id, part: g.part, kind: 'single', title: g.title, questions: g.quiz, grammar: true, kuke: g.kuke });
+  });
+  ALL_GROUPS.push(D.exam2025);
+  D.groups.forEach(function (g) { ALL_GROUPS.push(g); });
+  ALL_GROUPS.forEach(function (g) {
+    GMAP[g.id] = g;
+    g.questions.forEach(function (q, i) {
+      var qid = g.id + ':' + (i + 1);
+      QINDEX[qid] = { q: q, g: g, i: i, qid: qid };
+    });
+  });
+
+  function loadState() {
+    var base = { ans: {}, wrong: {}, plan: {}, vocab: {}, draft: {} };
+    try {
+      var raw = JSON.parse(localStorage.getItem(LS) || '{}');
+      Object.keys(base).forEach(function (k) { if (raw[k] && typeof raw[k] === 'object') base[k] = raw[k]; });
+    } catch (e) {}
+    return base;
+  }
+  function saveState() { try { localStorage.setItem(LS, JSON.stringify(state)); } catch (e) {} }
+  function esc(s) {
+    if (s === null || s === undefined) return '';
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  function fmt(s) {
+    return esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>');
+  }
+  function optsOf(g, q) { return q.opts && q.opts.length ? q.opts : (g.bank || []); }
+  function qidOf(g, i) { return g.id + ':' + (i + 1); }
+  function qIndexOf(g, i) { return g.questions[i]; }
+
+  function groupStats(g) {
+    var n = g.questions.length, answered = 0, correct = 0;
+    g.questions.forEach(function (q, i) {
+      var s = state.ans[qidOf(g, i)];
+      if (s) { answered++; if (s.ok) correct++; }
+    });
+    return { n: n, answered: answered, correct: correct };
+  }
+  function allTasks() { return D.plan.reduce(function (arr, p) { return arr.concat(p.tasks); }, []); }
+  function doneTasks() { return allTasks().filter(function (t) { return state.plan[t.id]; }).length; }
+  function wrongCount() { return Object.keys(state.wrong).length; }
+  function daysLeft() {
+    var ms = new Date(D.meta.examDate).getTime() - Date.now();
+    return Math.max(0, Math.ceil(ms / 86400000));
+  }
+  function wordCount(s) {
+    var m = String(s || '').match(/[A-Za-z]+(?:[-'][A-Za-z]+)*/g);
+    return m ? m.length : 0;
+  }
+
+  var NAV = [
+    ['home', '总', '学习总览'], ['plan', '计', '90→120 计划'], ['grammar', '法', '语法 16 讲'],
+    ['skills', '题', '题型技巧'], ['vocab', '词', '高频词汇'], ['practice', '练', '专项训练'],
+    ['exam2025', '真', '2025 真题'], ['writing', '写', '写作模板'], ['wrong', '错', '错题本'], ['syllabus', '纲', '考纲与课程']
+  ];
+  function navHTML() {
+    return NAV.map(function (n) {
+      var extra = n[0] === 'wrong' ? '<span class="cnt" id="navWrong" style="display:' + (wrongCount() ? 'inline' : 'none') + '">' + wrongCount() + '</span>' : '';
+      return '<a href="#/' + n[0] + '" data-page="' + n[0] + '"><span class="ico">' + n[1] + '</span>' + n[2] + extra + '</a>';
+    }).join('');
+  }
+  function updateNav(page) {
+    Array.prototype.forEach.call(document.querySelectorAll('.nav a'), function (a) {
+      a.classList.toggle('active', a.getAttribute('data-page') === page);
+    });
+    var c = document.getElementById('navWrong');
+    if (c) { c.textContent = wrongCount(); c.style.display = wrongCount() ? 'inline' : 'none'; }
+  }
+
+  /* ---------- quiz rendering ---------- */
+  function feedbackHTML(saved, q) {
+    if (!saved) return '<div class="qfb"></div>';
+    var cls = saved.ok ? 'qfb show ok' : 'qfb show bad';
+    var lead = saved.ok ? '<b>✔ 回答正确。</b>' : '<b>✘ 选错了，正确答案是 ' + esc(q.ans) + '。</b>';
+    return '<div class="' + cls + '">' + lead + ' ' + fmt(q.exp || '') + '</div>';
+  }
+  function singleQuestionHTML(g, i) {
+    var q = g.questions[i], qid = qidOf(g, i), saved = state.ans[qid], opts = optsOf(g, q);
+    var cls = 'qcard' + (saved ? ' answered' : '');
+    var optsHTML = opts.map(function (o) {
+      var k = o[0], text = o[1], oc = 'opt';
+      if (saved) {
+        if (k === q.ans) oc += ' correct';
+        if (k === saved.picked && !saved.ok) oc += ' wrong';
+      }
+      return '<button type="button" class="' + oc + '" data-k="' + esc(k) + '"' + (saved ? ' disabled' : '') + '><span class="k">' + esc(k) + '.</span><span>' + esc(text) + '</span></button>';
+    }).join('');
+    return '<div class="' + cls + '" data-qid="' + qid + '"><div class="qhead"><span class="qno">Q' + (i + 1) + '</span><div class="qstem">' + esc(q.stem) + '</div></div><div class="opts">' + optsHTML + '</div>' + feedbackHTML(saved, q) + '</div>';
+  }
+  function pickGroupHTML(g) {
+    var bankHTML = '<div class="bank">' + (g.bank || []).map(function (b) {
+      return '<div><b>' + esc(b[0]) + '.</b> ' + esc(b[1]) + '</div>';
+    }).join('') + '</div>';
+    var rows = g.questions.map(function (q, i) {
+      var qid = qidOf(g, i), saved = state.ans[qid];
+      var val = saved ? saved.picked : '';
+      var opts = '<option value="">请选择</option>' + (g.bank || []).map(function (b) {
+        return '<option value="' + esc(b[0]) + '"' + (val === b[0] ? ' selected' : '') + '>' + esc(b[0]) + '. ' + esc(b[1]) + '</option>';
+      }).join('');
+      var cls = 'pickrow' + (saved ? (saved.ok ? ' ok' : ' bad') : '');
+      var fb = saved ? '<span class="pfb">' + (saved.ok ? '✔ 正确' : '✘ 正确答案：<b>' + esc(q.ans) + '</b>') + ' · ' + esc(q.exp || '') + '</span>' : '';
+      return '<div class="' + cls + '" data-qid="' + qid + '"><span class="plabel">' + esc(q.stem) + '</span><select class="picksel" data-qid="' + qid + '"' + (saved ? ' disabled' : '') + '>' + opts + '</select>' + fb + '</div>';
+    }).join('');
+    var stats = groupStats(g);
+    var btn = stats.answered >= stats.n ? '' : '<div style="margin:8px 0 4px"><button type="button" class="btn pick-submit" data-g="' + g.id + '">提交本组答案</button></div>';
+    return bankHTML + rows + btn;
+  }
+  function quizBlockHTML(g) {
+    var headTitle = g.grammar ? '随堂自测' : g.title;
+    var intro = g.intro ? '<p class="lead">' + fmt(g.intro) + '</p>' : '';
+    var source = g.source ? '<p class="note">题目来源：' + esc(g.source) + '</p>' : '';
+    var passage = g.passage ? '<div class="passage">' + esc(g.passage) + '</div>' : '';
+    var body = g.kind === 'pick' ? pickGroupHTML(g) : g.questions.map(function (q, i) { return singleQuestionHTML(g, i); }).join('');
+    return '<div class="quizblock" data-g="' + g.id + '"><div class="quiz-top"><h3>' + esc(headTitle) + '</h3><span class="scorebadge" data-score="' + g.id + '">' + scoreText(g) + '</span></div>' + intro + source + passage + body + '</div>';
+  }
+  function scoreText(g) {
+    var s = groupStats(g);
+    return '已答 ' + s.answered + '/' + s.n + ' · 答对 ' + s.correct;
+  }
+  function refreshGroup(gid) {
+    var g = GMAP[gid]; if (!g) return;
+    var el = document.querySelector('.quizblock[data-g="' + gid + '"]');
+    if (el) el.outerHTML = quizBlockHTML(g);
+    else {
+      Array.prototype.forEach.call(document.querySelectorAll('[data-score="' + gid + '"]'), function (x) { x.textContent = scoreText(g); });
+    }
+  }
+  function refreshAllScores() {
+    Array.prototype.forEach.call(document.querySelectorAll('[data-score]'), function (el) {
+      var g = GMAP[el.getAttribute('data-score')];
+      if (g) el.textContent = scoreText(g);
+    });
+  }
+
+  function handleOpt(btn) {
+    var card = btn.closest('.qcard');
+    if (!card || card.classList.contains('answered')) return;
+    var qid = card.getAttribute('data-qid'), item = QINDEX[qid];
+    if (!item) return;
+    var picked = btn.getAttribute('data-k'), ok = picked === item.q.ans;
+    state.ans[qid] = { picked: picked, ok: ok };
+    if (ok) delete state.wrong[qid]; else state.wrong[qid] = { picked: picked };
+    saveState();
+    card.classList.add('answered');
+    Array.prototype.forEach.call(card.querySelectorAll('.opt'), function (x) {
+      x.disabled = true;
+      if (x.getAttribute('data-k') === item.q.ans) x.classList.add('correct');
+      if (x.getAttribute('data-k') === picked && !ok) x.classList.add('wrong');
+    });
+    var fb = card.querySelector('.qfb');
+    if (fb) {
+      fb.className = 'qfb show ' + (ok ? 'ok' : 'bad');
+      fb.innerHTML = (ok ? '<b>✔ 回答正确。</b>' : '<b>✘ 选错了，正确答案是 ' + esc(item.q.ans) + '。</b>') + ' ' + fmt(item.q.exp || '');
+    }
+    refreshAllScores();
+    updateNav(document.body.getAttribute('data-page'));
+  }
+  function handlePick(btn) {
+    var block = btn.closest('.quizblock');
+    if (!block) return;
+    var gid = block.getAttribute('data-g'), g = GMAP[gid];
+    if (!g) return;
+    var rows = block.querySelectorAll('.pickrow');
+    var pending = [];
+    for (var i = 0; i < rows.length; i++) {
+      var sel = rows[i].querySelector('select');
+      var qid = rows[i].getAttribute('data-qid');
+      if (state.ans[qid]) continue;
+      var val = sel.value;
+      if (!val) { sel.style.borderColor = '#b23a2e'; sel.focus(); return; }
+      pending.push([qid, val]);
+    }
+    pending.forEach(function (p) {
+      var item = QINDEX[p[0]]; if (!item) return;
+      var ok = p[1] === item.q.ans;
+      state.ans[p[0]] = { picked: p[1], ok: ok };
+      if (ok) delete state.wrong[p[0]]; else state.wrong[p[0]] = { picked: p[1] };
+    });
+    saveState();
+    refreshGroup(gid);
+    updateNav(document.body.getAttribute('data-page'));
+  }
+
+  /* ---------- pages ---------- */
+  function hero(title, kicker, desc, crumb) {
+    return '<header class="hero"><div class="wrap">' +
+      (crumb ? '<div class="crumb">' + crumb + '</div>' : '') +
+      '<div class="kicker">' + kicker + '</div><h1>' + title + '</h1><p>' + desc + '</p></div></header>';
+  }
+  function renderHome() {
+    var ansKeys = Object.keys(state.ans);
+    var corr = ansKeys.filter(function (k) { return state.ans[k].ok; }).length;
+    var rate = ansKeys.length ? Math.round(corr * 100 / ansKeys.length) : 0;
+    var tasks = allTasks().length, done = doneTasks();
+    var planPct = tasks ? Math.round(done * 100 / tasks) : 0;
+    var targets = D.meta.targetTable.map(function (r) {
+      return '<tr><td><b>' + esc(r.module) + '</b></td><td class="c num">' + r.full + '</td><td class="c num">' + r.now + '</td><td class="c num"><b>' + r.goal + '</b></td><td>' + esc(r.action) + '</td></tr>';
+    }).join('');
+    var stages = D.plan.map(function (s, i) {
+      return '<div class="qcard-link" style="border-left:4px solid ' + s.color + '"><b>' + esc(s.stage) + '</b><span>' + esc(s.weeks) + ' · ' + esc(s.theme) + '</span><span>' + esc(s.goal) + '</span></div>';
+    }).join('');
+    var daily = D.daily.map(function (d) {
+      return '<tr><td class="num"><b>' + esc(d.time) + '</b></td><td><b>' + esc(d.task) + '</b></td><td>' + esc(d.detail) + '</td></tr>';
+    }).join('');
+    return '<header class="hero"><div class="wrap"><div class="homehead"><div>' +
+      '<div class="kicker">2027 四川专升本 · 大学英语 · 为你定制</div>' +
+      '<h1>高考 90 → 专升本 120</h1>' +
+      '<p>基础不是零，但也不够稳。我们不追求难题，只把四川专升本必考的词汇、语法和七类实考题型练熟：把能拿的分拿稳，目标 150 分制拿 120 分。</p>' +
+      '<div class="statrow"><span class="pill">距离考试 <b>' + daysLeft() + ' 天</b></span><span class="pill">满分 <b>150</b></span><span class="pill">考试时间 <b>120 分钟</b></span><span class="pill">目标 <b>120 分</b></span></div>' +
+      '</div><div class="scorebox"><div><div class="from">90</div><small>高考英语</small></div><div class="arrow">→</div><div><div class="to">120</div><small>专升本目标</small></div></div></div></div></header>' +
+      '<div class="wrap">' +
+      '<div class="statgrid"><div class="stat"><b>' + ansKeys.length + ' / ' + D.quizCount + '</b><span>已练题目</span></div><div class="stat"><b>' + rate + '%</b><span>当前正确率</span></div><div class="stat"><b>' + wrongCount() + '</b><span>错题待复盘</span></div><div class="stat"><b>' + planPct + '%</b><span>16 周计划完成</span><div class="bar"><i style="width:' + planPct + '%"></i></div></div></div>' +
+      '<div class="section"><div class="sec-h"><h2>120 分怎么来：先看提分账本</h2><span class="sub">按 2025 真题题型与分值拆解；90 分为起点估分，不是官方成绩</span></div><div class="tablewrap"><table><thead><tr><th>题型</th><th class="c">满分</th><th class="c">90分起点</th><th class="c">120目标</th><th>怎么提</th></tr></thead><tbody>' + targets + '<tr><td><b>合计</b></td><td class="c num"><b>150</b></td><td class="c num"><b>90</b></td><td class="c num"><b>120</b></td><td>客观题 110 分拿稳 89 分，主观题 40 分拿稳 31 分</td></tr></tbody></table></div><p class="note">客观题＝词汇语法20＋阅读40＋完形30＋补全对话10＋选词填空10；主观题＝翻译15＋写作25。2024–2025 实考按此 7 部分组卷，考纲仍保留选句填空、短文改错、汉译英作为可能题型，本站也做了基础覆盖。</p></div>' +
+      '<div class="section"><div class="sec-h"><h2>你的 16 周提分路线</h2><a href="#/plan" class="small">查看完整每日任务 →</a></div><div class="grid grid-3">' + stages + '</div></div>' +
+      '<div class="section"><div class="sec-h"><h2>先从哪里学</h2><span class="sub">按优先级排序，点开就能用</span></div><div class="grid grid-4">' +
+      '<a class="qcard-link" href="#/grammar"><b>① 语法 16 讲</b><span>词法 7 讲 + 句法 9 讲，每讲配 3–4 道随堂题</span><em>先补地基 →</em></a>' +
+      '<a class="qcard-link" href="#/vocab"><b>② 高频词汇</b><span>动词短语、易混词、形容词副词辨析、写作词块</span><em>每天滚动背 →</em></a>' +
+      '<a class="qcard-link" href="#/exam2025"><b>③ 2025 真题 Part I</b><span>20 道真题，答案已核对，配逐题解析</span><em>摸清真题难度 →</em></a>' +
+      '<a class="qcard-link" href="#/practice/dialogue"><b>④ 题型专项</b><span>补全对话、阅读、完形、选词填空、翻译</span><em>学一型练一型 →</em></a>' +
+      '<a class="qcard-link" href="#/skills"><b>题型技巧</b><span>10 类考纲题型的步骤、信号词和避坑</span><em>做题前先看 →</em></a>' +
+      '<a class="qcard-link" href="#/writing"><b>写作模板</b><span>4 篇范文 + 3 个万能框架 + 高分句型</span><em>背框架，不背整篇 →</em></a>' +
+      '<a class="qcard-link" href="#/wrong"><b>错题本</b><span>做错的题自动收进来，按错因复盘</span><em>反复错的才是重点 →</em></a>' +
+      '<a class="qcard-link" href="#/syllabus"><b>考纲与课程对照</b><span>官方考纲 + 库课145课目录，确认不跑偏</span><em>知道范围再学 →</em></a>' +
+      '</div></div>' +
+      '<div class="section"><div class="sec-h"><h2>每天 90 分钟怎么安排</h2><span class="sub">时间紧就按 60 分钟压缩：词汇15 + 语法/题型20 + 刷题15 + 错题10</span></div><div class="card"><div class="tablewrap"><table><tbody>' + daily + '</tbody></table></div></div></div>' +
+      '<div class="foot">小野寺 · 英语提分站｜内容依据四川省教育厅大学英语考试要求与库课2027四川大学英语课程目录整理</div></div>';
+  }
+
+  function renderPlan() {
+    var tasks = allTasks().length, done = doneTasks(), pct = tasks ? Math.round(done * 100 / tasks) : 0;
+    var stages = D.plan.map(function (s) {
+      var stasks = s.tasks.map(function (t) {
+        var checked = state.plan[t.id] ? ' checked' : '';
+        return '<label class="task' + (state.plan[t.id] ? ' done' : '') + '"><input type="checkbox" class="plan-check" data-id="' + t.id + '"' + checked + '><span>' + esc(t.t) + '</span></label>';
+      }).join('');
+      return '<div class="stage" style="border-left-color:' + s.color + '"><h3><span>' + esc(s.stage) + '</span><span class="weeks">' + esc(s.weeks) + '</span></h3><div class="small muted">' + esc(s.theme) + '</div><div class="goal">' + esc(s.goal) + '</div>' + stasks + '</div>';
+    }).join('');
+    return hero('90→120 的 16 周学习计划', 'PLAN · 现在到 2027 年 4 月', '高考 90 分说明你有基础，但词汇、语法和题型熟练度不够。这份计划不按“学霸进度”排，而按“每天能坚持 60–90 分钟”排：先补词法句法，再攻题型，最后套卷冲刺。', '<a href="#/home">← 返回总览</a>') +
+      '<div class="wrap"><div class="statgrid"><div class="stat"><b id="planDone">' + done + ' / ' + tasks + '</b><span>已完成任务</span><div class="bar"><i id="planBar" style="width:' + pct + '%"></i></div></div><div class="stat"><b>' + daysLeft() + ' 天</b><span>距离考试（预计4月15日）</span></div><div class="stat"><b>5 阶段</b><span>地基→句法→题型→主观题→套卷</span></div><div class="stat"><b>120 分</b><span>目标总分（满分150）</span></div></div>' +
+      '<p class="note" style="margin-top:10px">打勾会保存在本机浏览器；换设备不会同步。进度只是帮助坚持，不是给别人看的。</p>' + stages +
+      '<div class="section"><div class="sec-h"><h2>每天 90 分钟模板</h2></div><div class="card"><div class="tablewrap"><table><tbody>' + D.daily.map(function (d) { return '<tr><td class="num"><b>' + esc(d.time) + '</b></td><td><b>' + esc(d.task) + '</b></td><td>' + esc(d.detail) + '</td></tr>'; }).join('') + '</tbody></table></div></div></div>' +
+      '<div class="foot">计划执行到第 4 周，至少完成语法词法 7 讲并背完 2 轮高频词；没完成就先别开新阶段。</div></div>';
+  }
+
+  function renderGrammarList() {
+    var cards = D.grammar.map(function (g) {
+      var s = groupStats(GMAP[g.id]);
+      var p = s.n ? Math.round(s.correct * 100 / s.n) : 0;
+      return '<a class="topic" href="#/grammar/' + g.id + '"><div class="top"><b>' + esc(g.title) + '</b><span class="tag ' + (g.part === '词法' ? 'pink' : 'blue') + '">' + esc(g.part) + '</span></div><div class="meta">' + esc(g.kuke) + '</div><div class="prog">随堂题 ' + s.n + ' 道 · 已答 ' + s.answered + ' · 答对 ' + s.correct + '（' + p + '%）</div></a>';
+    }).join('');
+    return hero('语法 16 讲', 'GRAMMAR · 词法 7 讲 + 句法 9 讲', '按库课《2027年-四川-大学英语》词法、句法目录压缩而成：每讲只留考试最常考的核心规则、例句、易错点和随堂题。先看规则，马上做题，错题回错题本。', '<a href="#/home">← 返回总览</a>') +
+      '<div class="wrap"><div class="callout">学习顺序建议：词法 7 讲（g01–g07）→ 句法 9 讲（g08–g16）。如果你基础特别弱，先看第1–7讲，再进入第8讲时态语态；每讲做完随堂题再学下一讲。</div><div class="topic-grid" style="margin-top:14px">' + cards + '</div></div>';
+  }
+  function renderGrammarDetail(id) {
+    var idx = -1;
+    for (var i = 0; i < D.grammar.length; i++) if (D.grammar[i].id === id) idx = i;
+    if (idx < 0) return renderGrammarList();
+    var g = D.grammar[idx], grp = GMAP[g.id];
+    var secs = g.sections.map(function (s) {
+      return '<div class="article"><h3>' + esc(s.h) + '</h3><div class="body">' + fmt(s.body) + '</div></div>';
+    }).join('');
+    var exs = g.examples.map(function (e) {
+      return '<div class="ex"><b>' + esc(e.en) + '</b><span>' + esc(e.zh) + '</span></div>';
+    }).join('');
+    var traps = '<div class="traps"><h3>易错提醒</h3><ul>' + g.traps.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></div>';
+    var prev = idx > 0 ? '<a href="#/grammar/' + D.grammar[idx - 1].id + '">← ' + esc(D.grammar[idx - 1].title) + '</a>' : '';
+    var next = idx < D.grammar.length - 1 ? '<a href="#/grammar/' + D.grammar[idx + 1].id + '">' + esc(D.grammar[idx + 1].title) + ' →</a>' : '';
+    return hero(esc(g.title), '语法第 ' + (idx + 1) + ' / 16 讲 · ' + g.part, esc(g.lead), '<a href="#/grammar">← 返回语法 16 讲</a>') +
+      '<div class="wrap"><div class="subnav"><span class="tag ' + (g.part === '词法' ? 'pink' : 'blue') + '">' + esc(g.part) + '</span><span class="tag gray">' + esc(g.kuke) + '</span></div>' +
+      secs + '<div class="article"><h3>例句（先读英文，再对照中文）</h3>' + exs + '</div>' + traps +
+      '<div class="section"><div class="sec-h"><h2>随堂自测</h2><span class="sub">做完看解析，错题自动进错题本</span></div>' + quizBlockHTML(grp) + '</div>' +
+      '<div class="subnav" style="justify-content:space-between;margin-top:14px">' + prev + next + '</div></div>';
+  }
+
+  function skillPracticeLink(id) {
+    var map = { sk1: '#/practice/dialogue', sk2: '#/exam2025', sk3: '#/practice/reading', sk4: '#/practice/banked', sk5: '#/practice/optional', sk6: '#/practice/cloze', sk7: '#/practice/optional', sk8: '#/practice/translate', sk9: '#/writing', sk10: '#/syllabus' };
+    return map[id] || '#/practice/dialogue';
+  }
+  function renderSkillsList() {
+    var cards = D.skills.map(function (s) {
+      return '<a class="topic" href="#/skills/' + s.id + '"><div class="top"><b>' + esc(s.name) + '</b><span class="tag ' + (s.tag === '实考题型' ? 'green' : (s.tag === '备选题型' ? 'gold' : (s.tag === '考纲要求' ? 'blue' : 'pink'))) + '">' + esc(s.tag) + '</span></div><div class="meta">' + esc(s.score) + '</div><div class="prog">' + esc(s.intro) + '</div></a>';
+    }).join('');
+    return hero('四川专升本英语题型技巧', 'SKILLS · 9 类考纲题型 + 考纲对比', '2024–2025 年四川专升本《大学英语》实考组卷为 7 部分：词汇与语法结构、阅读理解、完形填空、补全对话、选词填空、翻译（英译汉）、短文写作。官方考纲另外列有选句填空、短文改错、汉译英，本站按“实考优先、备选覆盖”整理。', '<a href="#/home">← 返回总览</a>') +
+      '<div class="wrap"><div class="topic-grid">' + cards + '</div></div>';
+  }
+  function renderSkillsDetail(id) {
+    var s = null;
+    D.skills.forEach(function (x) { if (x.id === id) s = x; });
+    if (!s) return renderSkillsList();
+    var band = s.tag === '实考题型' ? 'green' : (s.tag === '备选题型' ? 'gold' : (s.tag === '考纲要求' ? 'blue' : 'pink'));
+    return hero(esc(s.name) + ' <span style="font-size:16px;color:var(--muted);font-weight:400">' + esc(s.en) + '</span>', '题型技巧 · ' + esc(s.tag), esc(s.intro), '<a href="#/skills">← 返回题型技巧</a>') +
+      '<div class="wrap"><div class="subnav"><span class="tag ' + band + '">' + esc(s.score) + '</span></div>' +
+      '<div class="article"><h3>解题步骤</h3><ol class="body">' + s.steps.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol></div>' +
+      '<div class="article"><h3>提分技巧 / 信号词</h3><ul class="body">' + s.tips.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>' +
+      '<div class="traps"><h3>常见失分点</h3><ul>' + s.traps.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>' +
+      '<div style="margin-top:12px"><a class="btn" href="' + skillPracticeLink(s.id) + '">去做对应练习 →</a> <a class="btn ghost" href="#/skills">返回题型列表</a></div></div>';
+  }
+
+  function vocabCats() {
+    var arr = ['全部'];
+    D.vocab.forEach(function (v) { if (arr.indexOf(v.cat) < 0) arr.push(v.cat); });
+    return arr;
+  }
+  function vocabFiltered() {
+    var q = vocabQuery.trim().toLowerCase();
+    return D.vocab.filter(function (v) {
+      if (vocabCat !== '全部' && v.cat !== vocabCat) return false;
+      if (!q) return true;
+      return (v.term + ' ' + v.meaning + ' ' + v.eg).toLowerCase().indexOf(q) >= 0;
+    });
+  }
+  function vocabListHTML() {
+    var list = vocabFiltered();
+    if (!list.length) return '<div class="empty">没有找到匹配的词汇，换个关键词试试。</div>';
+    return list.map(function (v) {
+      var known = !!state.vocab[v.term];
+      return '<div class="vcard"><div class="vtop"><div><div class="vterm">' + esc(v.term) + '</div><div class="small muted">' + esc(v.cat) + '</div></div><button type="button" class="vbtn' + (known ? ' on' : '') + '" data-term="' + esc(v.term) + '">' + (known ? '已掌握 ✓' : '标记掌握') + '</button></div><div class="vmean">' + esc(v.meaning) + '</div><div class="veg">' + esc(v.eg) + '</div></div>';
+    }).join('');
+  }
+  function updateVocabList() {
+    var el = document.getElementById('vocabList');
+    if (el) { el.innerHTML = vocabListHTML(); el.classList.toggle('hidemean', vocabHide); }
+    var c = document.getElementById('vocabCount');
+    if (c) c.textContent = vocabFiltered().length + ' 条 · 已掌握 ' + Object.keys(state.vocab).filter(function (k) { return state.vocab[k]; }).length + ' 条';
+  }
+  function renderVocab() {
+    var cats = vocabCats().map(function (c) {
+      return '<button type="button" data-vcat="' + esc(c) + '" class="' + (c === vocabCat ? 'on' : '') + '">' + esc(c) + '</button>';
+    }).join('');
+    return hero('高频词汇与词块', 'VOCAB · 按考纲 3500 词范围精选', '高考 90 分最常见的缺口是“认识但用不对、看到短语反应慢”。这里先收 88 条最常考的动词短语、易混词、形容词副词辨析和写作词块；每天背 20 个，滚动复习。', '<a href="#/home">← 返回总览</a>') +
+      '<div class="wrap"><div class="vocab-tools"><input id="vocabSearch" type="search" placeholder="搜词、释义或例句，例如：look / affect / 影响"><label class="small muted" style="display:flex;align-items:center;gap:4px"><input type="checkbox" id="vocabHide"> 遮住释义自测</label><span id="vocabCount" class="small muted"></span></div>' +
+      '<div class="subnav" id="vocabCats">' + cats + '</div><div id="vocabList" class="vocab-list' + (vocabHide ? ' hidemean' : '') + '">' + vocabListHTML() + '</div>' +
+      '<p class="note" style="margin-top:12px">背法：先看英文想中文 → 点“遮住释义”自测 → 能说出中文和例句里的用法才算掌握。标记状态保存在本机浏览器。</p></div>';
+  }
+
+  function renderPractice(tab) {
+    var tabs = [['dialogue', '补全对话'], ['reading', '阅读理解'], ['cloze', '完形填空'], ['banked', '选词填空'], ['translate', '翻译'], ['optional', '备选题型']];
+    if (!tabs.some(function (t) { return t[0] === tab; })) tab = 'dialogue';
+    var sub = '<div class="subnav">' + tabs.map(function (t) { return '<a href="#/practice/' + t[0] + '" class="' + (t[0] === tab ? 'on' : '') + '">' + t[1] + '</a>'; }).join('') + '</div>';
+    var content = '';
+    if (tab === 'translate') {
+      content = D.translations.map(function (t) {
+        return '<div class="card" style="margin:9px 0"><span class="tag ' + (t.type === '英译汉' ? 'pink' : 'blue') + '">' + esc(t.type) + '</span><div class="qstem" style="margin:7px 0">' + esc(t.q) + '</div><details class="model"><summary>查看参考答案与要点</summary><div class="model-essay">' + esc(t.a) + '</div><div class="note">' + esc(t.note) + '</div></details></div>';
+      }).join('');
+    } else if (tab === 'optional') {
+      content = quizBlockHTML(GMAP['insert1']) + '<div class="section"><div class="sec-h"><h2>短文改错专项（考纲备选）</h2><span class="sub">先自己找错并改，再展开答案</span></div>' +
+        D.proofreading.map(function (p, i) {
+          return '<div class="card" style="margin:9px 0"><div class="qstem">' + (i + 1) + '. ' + esc(p.q) + '</div><details class="model"><summary>查看改法与解析</summary><div class="model-essay"><b>改法：</b>' + esc(p.a) + '</div><div class="note">' + esc(p.exp) + '</div></details></div>';
+        }).join('') + '</div>';
+    } else {
+      var partMap = { dialogue: '补全对话', reading: '阅读理解', cloze: '完形填空', banked: '选词填空' };
+      var gs = D.groups.filter(function (g) { return g.part === partMap[tab]; });
+      content = gs.map(function (g) { return quizBlockHTML(g); }).join('');
+      if (tab === 'dialogue') content += '<p class="note">实考补全对话为一段长对话、5个空、7个选项（2项多余）。本站目前做了2组共10空；做完对照解析看“问句—答句”和场景词。</p>';
+      if (tab === 'reading') content += '<p class="note">实考阅读共4篇、40分。这里先放2篇原创训练（说明文+记叙文），重点练“回原文找依据句”，不要凭感觉选。</p>';
+      if (tab === 'cloze') content += '<p class="note">实考完形20空、30分；本站用10空短篇帮你练“先读首句—找上下文复现—看逻辑”。</p>';
+      if (tab === 'banked') content += '<p class="note">实考选词填空10空、10分；做题顺序：标词性 → 看空格成分 → 固定搭配 → 排除已用。</p>';
+    }
+    return hero('专项训练', 'PRACTICE · 学完一个题型，马上练一个题型', '所有选择题做完立即判分并显示解析，做错的题自动收进错题本。翻译和备选题型用“先自己写，再看参考答案”的方式。', '<a href="#/home">← 返回总览</a>') +
+      '<div class="wrap">' + sub + content + '</div>';
+  }
+
+  function renderExam2025() {
+    return hero('2025 年四川专升本英语真题 · Part I', 'REAL EXAM · 词汇与语法结构 20 分', '先限时 15 分钟独立做完，再看解析。这 20 题是2025年真题回忆版，答案来自库课真题答案页，解析由本站补充。做完后重点看：你错的是时态、从句、非谓语，还是固定搭配？', '<a href="#/exam2025">← 真题页</a>') +
+      '<div class="wrap"><div class="callout"><b>使用方式：</b>这一页只收2025真题的 Part I（词汇与语法结构），因为其他题型（阅读/完形等）的完整原文在公开回忆版中缺失，不编造。真题写作题在 <a href="#/writing">写作模板</a> 中有原题与范文。专项训练里的阅读、完形等是依据四川题型编写的原创练习，不冒充真题。</div>' +
+      quizBlockHTML(D.exam2025) +
+      '<div class="card" style="margin-top:12px"><h3>做完后怎么复盘</h3><p class="small muted" style="margin:0">① 把错题按原因归类：时态/语态、非谓语、从句、情态动词、固定搭配、词义辨析。② 回到对应语法专题看规则，再重做。③ 把题干里不认识的词抄进词汇本，不要只背选项。</p></div></div>';
+  }
+
+  function renderWriting() {
+    var grading = D.writing.grading.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
+    var tmpl = D.writing.templates.map(function (t) {
+      return '<div class="card"><h3>' + esc(t.name) + '</h3><ul class="notes" style="color:var(--ink2);font-size:13px">' + t.items.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>';
+    }).join('');
+    var patterns = D.writing.patterns.map(function (p) {
+      return '<tr><td><b>' + esc(p.en) + '</b><br><span class="small muted">' + esc(p.zh) + '</span></td><td>' + esc(p.eg) + '</td></tr>';
+    }).join('');
+    var prompts = D.writing.prompts.map(function (p) {
+      var draft = state.draft[p.id] || '';
+      return '<div class="prompt"><div><span class="tag pink">' + esc(p.type) + '</span> <span class="small muted">参考 ' + p.words + ' 词</span></div><h3 style="margin-top:6px">' + esc(p.title) + '</h3><div class="req">' + esc(p.requirement) + '</div>' +
+        '<textarea class="draft" data-draft="' + p.id + '" placeholder="先自己写 100 词左右，再展开参考范文对照…">' + esc(draft) + '</textarea><div class="draft-meta"><span>草稿自动保存在本机</span><span id="wc-' + p.id + '">' + wordCount(draft) + ' 词</span></div>' +
+        '<details class="model"><summary>查看参考范文与亮点解析</summary><div class="model-essay">' + esc(p.model) + '</div><ul class="notes">' + p.notes.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('') + '</ul></details></div>';
+    }).join('');
+    return hero('短文写作模板与范文', 'WRITING · 25 分 · 100 词以上', '作文不需要华丽词藻，先做到“不跑题、结构清、语法对、字数够”。看结构 → 背句型 → 自己写 → 对照范文改。下面4个题目含2025真题，范文为本站原创参考。', '<a href="#/home">← 返回总览</a>') +
+      '<div class="wrap"><div class="grid grid-2"><div class="card"><h3>评分自查清单</h3><ul class="notes" style="color:var(--ink2);font-size:13.2px">' + grading + '</ul></div><div class="card"><h3>30 分钟时间分配</h3><p class="small muted" style="margin:0">审题 3 分钟 → 列提纲 4 分钟 → 写作 18 分钟 → 检查 5 分钟。先保证写完，再求句式变化；不确定的高级句型不要硬塞。</p></div></div>' +
+      '<div class="section"><div class="sec-h"><h2>三个万能框架</h2></div><div class="grid grid-3">' + tmpl + '</div></div>' +
+      '<div class="section"><div class="sec-h"><h2>高分句型（用对才加分）</h2></div><div class="tablewrap"><table><thead><tr><th>句型</th><th>例句</th></tr></thead><tbody>' + patterns + '</tbody></table></div></div>' +
+      '<div class="section"><div class="sec-h"><h2>题目与参考范文</h2><span class="sub">先写草稿，再看范文</span></div>' + prompts + '</div></div>';
+  }
+
+  function renderWrong() {
+    var keys = Object.keys(state.wrong);
+    var content;
+    if (!keys.length) {
+      content = '<div class="empty">还没有错题。去 <a href="#/exam2025">2025真题</a> 或 <a href="#/practice/dialogue">专项训练</a> 做几组题，做错的会自动收进来。</div>';
+    } else {
+      content = '<div class="subnav"><button type="button" class="btn ghost small" id="wrongClear">清空错题本</button></div>' + keys.map(function (qid) {
+        var it = QINDEX[qid]; if (!it) return '';
+        var q = it.q, g = it.g, saved = state.wrong[qid];
+        var opts = optsOf(g, q).map(function (o) { return '<div>' + esc(o[0]) + '. ' + esc(o[1]) + '</div>'; }).join('');
+        var stem = q.stem ? q.stem : (g.title + ' ' + q.q);
+        return '<div class="wrongcard"><div class="wq"><span class="qno">' + esc(g.title) + '</span> ' + esc(stem) + '</div><div class="small muted" style="margin-top:5px;display:grid;gap:2px">' + opts + '</div><div class="wa">你的答案：<b style="color:var(--red)">' + esc(saved && saved.picked ? saved.picked : '未答') + '</b> · 正确答案：<b style="color:var(--green)">' + esc(q.ans) + '</b></div><div class="note" style="margin-top:4px">' + esc(q.exp || '') + '</div><div style="margin-top:7px"><button type="button" class="btn ghost small wrong-remove" data-qid="' + qid + '">移出错题本</button> <a class="btn ghost small" href="' + (g.grammar ? '#/grammar/' + g.id : (g.id === 's25' ? '#/exam2025' : '#/practice/dialogue')) + '">回到练习</a></div></div>';
+      }).join('');
+    }
+    return hero('错题本', 'WRONG BOOK · 反复错的才是重点', '这里只保存你做错的题，做对后会自动移出。复盘不是抄题，而是写清“我为什么错、下次看什么信号”。', '<a href="#/home">← 返回总览</a>') + '<div class="wrap">' + content + '</div>';
+  }
+
+  function renderSyllabus() {
+    var officialTypes = ['补全对话', '词汇与语法结构', '阅读理解', '选词填空', '选句填空', '完形填空', '短文改错', '英译汉', '汉译英', '短文写作'];
+    var struct = D.meta.structure.map(function (s) {
+      return '<tr><td class="num">' + esc(s.part) + '</td><td><b>' + esc(s.name) + '</b></td><td class="c num"><b>' + s.score + '分</b></td><td>' + esc(s.desc) + '</td></tr>';
+    }).join('');
+    var secs = D.sources.kukeSections.map(function (s, i) {
+      return '<tr><td class="c num">' + (i === 0 ? '赠' : i) + '</td><td><b>' + esc(s.name) + '</b></td><td>' + esc(s.desc) + '</td></tr>';
+    }).join('');
+    return hero('考纲与课程对照', 'SYLLABUS · 只学四川专升本范围', '本站严格按四川省普通高校专升本《大学英语》考试要求（2024年起统一命题依据）和库课《2027年-四川-大学英语》145课目录组织内容；不混入外省题型、不编造考点。', '<a href="#/home">← 返回总览</a>') +
+      '<div class="wrap"><div class="card"><h3>官方考试基本信息</h3><p class="small" style="margin:0;color:var(--ink2)">考试时间 120 分钟，满分 150 分（客观题约70%，主观题约30%）；要求掌握约3500个常用单词及搭配、考纲附录语法项目；题型从下列10类中选择部分题型组卷：</p><div class="subnav" style="margin:9px 0 0">' + officialTypes.map(function (t) { return '<span class="tag gray">' + t + '</span>'; }).join('') + '</div></div>' +
+      '<div class="section"><div class="sec-h"><h2>2024–2025 实考组卷结构（7部分 · 150分）</h2><span class="sub">2025真题 Part I/III/IV/V/VI/VII 明确标分；2024同型</span></div><div class="tablewrap"><table><thead><tr><th>部分</th><th>题型</th><th class="c">分值</th><th>说明</th></tr></thead><tbody>' + struct + '</tbody></table></div><p class="note">说明：官方考纲是“从10类题型中选择部分组卷”，所以每年题型可能有微调；2024–2025实考采用以上7部分。选句填空、短文改错、汉译英仍在考纲内，本站“题型技巧/专项训练”已做基础覆盖，但优先级低于实考7类。</p></div>' +
+      '<div class="section"><div class="sec-h"><h2>库课《2027年-四川-大学英语》课程结构（145课时）</h2><a href="' + D.sources.kukeUrl + '" target="_blank" rel="noopener" class="small">打开库课课程页 →</a></div><div class="tablewrap"><table><thead><tr><th class="c">序</th><th>课程小节</th><th>内容</th></tr></thead><tbody>' + secs + '</tbody></table></div><p class="note">本站把库课的零基础入门+词法+句法压缩为16个语法专题，把9类题型拆成解题步骤、专项练习和2025真题Part I；库课视频里逐条展开的例句不可能全文照搬，但考点范围与题型结构一一对应。</p></div>' +
+      '<div class="section"><div class="sec-h"><h2>资料来源</h2></div><div class="card srcs"><p style="margin:0 0 6px">① ' + esc(D.sources.official) + '：<a href="' + D.sources.officialUrl + '" target="_blank" rel="noopener">查看官方 PDF</a></p><p style="margin:0 0 6px">② ' + esc(D.sources.kukeTitle) + '：<a href="' + D.sources.kukeUrl + '" target="_blank" rel="noopener">查看课程页</a></p><p style="margin:0">③ ' + esc(D.sources.exam2025Note) + '</p></div></div>' +
+      '<div class="callout"><b>怎么用本站：</b>先看 <a href="#/plan">16周计划</a> 确定阶段 → 按 <a href="#/grammar">语法16讲</a> 学规则并做随堂题 → 用 <a href="#/vocab">高频词汇</a> 每天滚动背 → 按 <a href="#/skills">题型技巧</a> 去 <a href="#/practice/dialogue">专项训练</a> → 用 <a href="#/exam2025">2025真题</a> 和 <a href="#/writing">写作模板</a> 收口。错题会自动进 <a href="#/wrong">错题本</a>。</div></div>';
+  }
+
+  function render() {
+    if (!location.hash) { try { history.replaceState(null, '', '#/home'); } catch (e) { location.hash = '#/home'; } }
+    var route = (location.hash || '#/home').replace(/^#\/?/, '').split('/');
+    var page = route[0] || 'home';
+    var arg = route[1] || '';
+    var html, navPage = page;
+    if (page === 'home') html = renderHome();
+    else if (page === 'plan') html = renderPlan();
+    else if (page === 'grammar') html = arg ? renderGrammarDetail(arg) : renderGrammarList();
+    else if (page === 'skills') html = arg ? renderSkillsDetail(arg) : renderSkillsList();
+    else if (page === 'vocab') html = renderVocab();
+    else if (page === 'practice') html = renderPractice(arg || 'dialogue');
+    else if (page === 'exam2025') html = renderExam2025();
+    else if (page === 'writing') html = renderWriting();
+    else if (page === 'wrong') html = renderWrong();
+    else if (page === 'syllabus') html = renderSyllabus();
+    else { html = renderHome(); page = 'home'; navPage = 'home'; }
+    document.body.setAttribute('data-page', navPage);
+    document.getElementById('app').innerHTML = html;
+    updateNav(navPage);
+    document.title = ({
+      home: '小野寺 · 英语提分站｜2027 四川专升本大学英语',
+      plan: '90→120 学习计划｜小野寺英语提分站',
+      grammar: '语法16讲｜小野寺英语提分站',
+      skills: '题型技巧｜小野寺英语提分站',
+      vocab: '高频词汇｜小野寺英语提分站',
+      practice: '专项训练｜小野寺英语提分站',
+      exam2025: '2025真题 Part I｜小野寺英语提分站',
+      writing: '写作模板｜小野寺英语提分站',
+      wrong: '错题本｜小野寺英语提分站',
+      syllabus: '考纲与课程｜小野寺英语提分站'
+    })[page] || '小野寺 · 英语提分站';
+    if (page === 'vocab') updateVocabList();
+    window.scrollTo(0, 0);
+  }
+
+  /* ---------- events ---------- */
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var opt = t.closest ? t.closest('.opt') : null;
+    if (opt) { handleOpt(opt); return; }
+    var submit = t.closest ? t.closest('.pick-submit') : null;
+    if (submit) { handlePick(submit); return; }
+    var wr = t.closest ? t.closest('.wrong-remove') : null;
+    if (wr) {
+      var qid = wr.getAttribute('data-qid');
+      delete state.wrong[qid]; delete state.ans[qid]; saveState(); render(); return;
+    }
+    if (t.id === 'wrongClear') {
+      if (confirm('确定清空错题本吗？')) { state.wrong = {}; saveState(); render(); }
+      return;
+    }
+    var vk = t.closest ? t.closest('.vocab-know') : null;
+    if (!vk) vk = t.classList && t.classList.contains('vbtn') ? t : null;
+    if (vk) {
+      var term = vk.getAttribute('data-term');
+      if (state.vocab[term]) delete state.vocab[term]; else state.vocab[term] = true;
+      saveState(); updateVocabList(); return;
+    }
+    var vcat = t.getAttribute ? t.getAttribute('data-vcat') : null;
+    if (vcat) {
+      vocabCat = vcat;
+      Array.prototype.forEach.call(document.querySelectorAll('#vocabCats button'), function (b) { b.classList.toggle('on', b.getAttribute('data-vcat') === vocabCat); });
+      updateVocabList(); return;
+    }
+  });
+  document.addEventListener('input', function (e) {
+    var t = e.target;
+    if (t.id === 'vocabSearch') { vocabQuery = t.value; updateVocabList(); return; }
+    if (t.classList && t.classList.contains('draft')) {
+      var id = t.getAttribute('data-draft');
+      state.draft[id] = t.value; saveState();
+      var wc = document.getElementById('wc-' + id);
+      if (wc) wc.textContent = wordCount(t.value) + ' 词';
+    }
+  });
+  document.addEventListener('change', function (e) {
+    var t = e.target;
+    if (t.classList && t.classList.contains('plan-check')) {
+      var id = t.getAttribute('data-id');
+      if (t.checked) state.plan[id] = true; else delete state.plan[id];
+      saveState();
+      var task = t.closest('.task'); if (task) task.classList.toggle('done', t.checked);
+      var tasks = allTasks().length, done = doneTasks(), pct = tasks ? Math.round(done * 100 / tasks) : 0;
+      var pd = document.getElementById('planDone'); if (pd) pd.textContent = done + ' / ' + tasks;
+      var pb = document.getElementById('planBar'); if (pb) pb.style.width = pct + '%';
+      return;
+    }
+    if (t.id === 'vocabHide') {
+      vocabHide = t.checked;
+      var list = document.getElementById('vocabList');
+      if (list) list.classList.toggle('hidemean', vocabHide);
+    }
+  });
+  window.addEventListener('hashchange', render);
+
+  document.getElementById('nav').innerHTML = navHTML();
+  render();
+})();
