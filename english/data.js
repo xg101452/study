@@ -25412,6 +25412,381 @@ window.ENG_DATA = {
      "exp": "文章开头指出熬夜学习效果相反，结尾说 Studying hard does not mean giving up sleep，作者反对用熬夜换学习时间，选 D。"
     }
    ]
+  },
+  {
+   "id": "reading2026a",
+   "part": "阅读理解",
+   "kind": "reading",
+   "title": "2026真题回忆版 · 阅读 Passage 1（创业成功靠什么）",
+   "intro": "2026专升本英语真题回忆版阅读理解，题目与答案按公开回忆版整理，仅供练习参考。",
+   "passage": "Many people dream of becoming an entrepreneur, but starting a business is not as simple as having a good idea. Research shows that about 20 percent of new businesses fail within the first two years, and about half fail within five years. So what makes some businesses succeed while others fail?\n\nExperts say one of the most important factors is planning. A clear and detailed business plan helps entrepreneurs set goals, identify risks, and understand their market. However, planning alone is not enough. Successful entrepreneurs are also flexible. They are willing to adjust their products or services according to customers' feedback.\n\nAnother key factor is their attitude toward failure. Many successful entrepreneurs have experienced serious setbacks, such as losing a major client or running out of money. Instead of giving up, they treat these experiences as opportunities to learn and improve. American entrepreneur Sara Blakely, founder of a billion-dollar company, once said that at her family dinner table her father would ask, “What did you fail at this week?” This taught her that failure could be valuable.\n\nFinally, successful businesses usually have a strong team. While the founder may have vision and energy, it is the employees, partners, and advisors who help turn a great idea into a real business.",
+   "questions": [
+    {
+     "stem": "What does the passage mainly discuss?",
+     "opts": [
+      [
+       "A",
+       "How to write a good business plan."
+      ],
+      [
+       "B",
+       "Why some businesses succeed."
+      ],
+      [
+       "C",
+       "The importance of learning from failures."
+      ],
+      [
+       "D",
+       "The dreams of entrepreneurs."
+      ]
+     ],
+     "ans": "B",
+     "exp": "全文围绕“为什么一些企业成功而另一些失败”展开，分析规划、面对失败的态度、团队等因素，选 B。"
+    },
+    {
+     "stem": "According to the passage, about how many new businesses fail within five years?",
+     "opts": [
+      [
+       "A",
+       "About 20 percent."
+      ],
+      [
+       "B",
+       "About 30 percent."
+      ],
+      [
+       "C",
+       "About 50 percent."
+      ],
+      [
+       "D",
+       "About 80 percent."
+      ]
+     ],
+     "ans": "C",
+     "exp": "第一段说 about half fail within five years，即约50%，选 C。"
+    },
+    {
+     "stem": "The word “setbacks” in Paragraph 3 is closest in meaning to ______.",
+     "opts": [
+      [
+       "A",
+       "achievements"
+      ],
+      [
+       "B",
+       "difficulties"
+      ],
+      [
+       "C",
+       "customers"
+      ],
+      [
+       "D",
+       "opportunities"
+      ]
+     ],
+     "ans": "B",
+     "exp": "setbacks 意为“挫折、障碍”，与 difficulties 最接近；后文客户流失、资金耗尽都是困难，选 B。"
+    },
+    {
+     "stem": "Why does the author mention Sara Blakely?",
+     "opts": [
+      [
+       "A",
+       "To show that family support is necessary for success."
+      ],
+      [
+       "B",
+       "To introduce a new way of running a business."
+      ],
+      [
+       "C",
+       "To explain what successful businesses have in common."
+      ],
+      [
+       "D",
+       "To illustrate a positive attitude toward failure."
+      ]
+     ],
+     "ans": "D",
+     "exp": "Sara Blakely 的故事用来说明“把失败当作学习机会”的态度，例证第三段观点，选 D。"
+    },
+    {
+     "stem": "Which of the following is LEAST likely to be a reason for business success according to the passage?",
+     "opts": [
+      [
+       "A",
+       "Investing huge amounts of money."
+      ],
+      [
+       "B",
+       "Being flexible in response to feedback."
+      ],
+      [
+       "C",
+       "Building a strong team."
+      ],
+      [
+       "D",
+       "Making detailed plans."
+      ]
+     ],
+     "ans": "A",
+     "exp": "文中提到规划、灵活应变、对待失败的态度和团队，没有说投入大量资金，选 A。"
+    }
+   ]
+  },
+  {
+   "id": "reading2026b",
+   "part": "阅读理解",
+   "kind": "reading",
+   "title": "2026真题回忆版 · 阅读 Passage 2（quiet quitting）",
+   "intro": "2026专升本英语真题回忆版阅读理解，题目与答案按公开回忆版整理，仅供练习参考。",
+   "passage": "The trend of “quiet quitting” has spread among young employees in recent years. However, the term does not mean actually leaving a job. Instead, it refers to doing only what is required and refusing to take on extra work or answer messages outside working hours.\n\nMany young workers say quiet quitting is a response to “hustle culture,” which encourages employees to work as hard as possible and put work above almost everything else. In today's fast-paced world, they argue, setting boundaries is necessary to protect their mental health and maintain a reasonable work-life balance.\n\nBut some managers and business leaders see the trend differently. They believe that going above and beyond at work is necessary for career growth and that employees who only do the bare minimum are unlikely to be promoted. Some critics also worry that quiet quitting may affect a company's overall performance.\n\nSo is quiet quitting a sign of laziness, or a healthy way to avoid burnout? The answer may depend on your perspective. What is clear, however, is that the trend reflects a deeper change in how people think about work and life, particularly among the younger generation.",
+   "questions": [
+    {
+     "stem": "What does “quiet quitting” mean according to the passage?",
+     "opts": [
+      [
+       "A",
+       "Leaving a job without informing the manager."
+      ],
+      [
+       "B",
+       "Working only as much as one is required to."
+      ],
+      [
+       "C",
+       "Refusing to cooperate with other employees."
+      ],
+      [
+       "D",
+       "Taking a break from work for a long time."
+      ]
+     ],
+     "ans": "B",
+     "exp": "第一段说 quiet quitting 指只做分内的事、拒绝额外工作，并非真的辞职，选 B。"
+    },
+    {
+     "stem": "Why do many young workers favor quiet quitting?",
+     "opts": [
+      [
+       "A",
+       "They want to start their own businesses."
+      ],
+      [
+       "B",
+       "They are not interested in getting promoted."
+      ],
+      [
+       "C",
+       "They want to keep a balance between work and life."
+      ],
+      [
+       "D",
+       "They want to avoid working altogether."
+      ]
+     ],
+     "ans": "C",
+     "exp": "第二段说年轻人这样做是为保护心理健康、保持工作与生活的合理平衡，选 C。"
+    },
+    {
+     "stem": "What is some managers' attitude toward quiet quitting?",
+     "opts": [
+      [
+       "A",
+       "Understanding."
+      ],
+      [
+       "B",
+       "Negative."
+      ],
+      [
+       "C",
+       "Uninterested."
+      ],
+      [
+       "D",
+       "Encouraging."
+      ]
+     ],
+     "ans": "B",
+     "exp": "第三段说管理者认为只做最低要求不利于晋升，还可能影响公司业绩，态度偏负面，选 B。"
+    },
+    {
+     "stem": "The phrase “going above and beyond” in Paragraph 3 most likely means ______.",
+     "opts": [
+      [
+       "A",
+       "doing more than expected"
+      ],
+      [
+       "B",
+       "making mistakes at work"
+      ],
+      [
+       "C",
+       "cooperating with managers"
+      ],
+      [
+       "D",
+       "making business decisions"
+      ]
+     ],
+     "ans": "A",
+     "exp": "going above and beyond 表示“超出期望做得更多”，选 A。"
+    },
+    {
+     "stem": "What can we learn from the last paragraph?",
+     "opts": [
+      [
+       "A",
+       "Quiet quitting is simply a form of laziness."
+      ],
+      [
+       "B",
+       "Most older workers support quiet quitting."
+      ],
+      [
+       "C",
+       "Opinions about quiet quitting differ."
+      ],
+      [
+       "D",
+       "Quiet quitting has become less popular."
+      ]
+     ],
+     "ans": "C",
+     "exp": "最后一段说答案取决于视角，说明人们对 quiet quitting 看法不一，选 C。"
+    }
+   ]
+  },
+  {
+   "id": "reading2026c",
+   "part": "阅读理解",
+   "kind": "reading",
+   "title": "2026真题回忆版 · 阅读 Passage 3（智能家居的隐形成本）",
+   "intro": "2026专升本英语真题回忆版阅读理解，题目与答案按公开回忆版整理，仅供练习参考。",
+   "passage": "Smart home technology has developed rapidly over the past decade. Devices such as smart speakers, thermostats, security cameras, and lighting systems can now be controlled through a single smartphone app or by voice commands. This technology is supposed to make our lives more convenient, but is it really saving us time?\n\nA recent study found that while smart devices can relieve us of some small tasks, they may also create new demands. For example, users need to install devices, download apps, update software, reset passwords, and solve connection problems. Over time, these extra tasks can add up to a lot of “hidden work.”\n\nFurthermore, “smart” does not always mean “safe.” Many smart home devices collect large amounts of personal data, including when you are at home, when you leave, and what appliances you use. If this information is not properly protected, it could be misused by companies or stolen by hackers. In some reported cases, strangers have hacked into home security cameras.\n\nDespite these concerns, experts doubt that the smart home industry will slow down. Demand for convenience and energy saving is still strong. The key, they say, is to design systems that are truly user-friendly, and to establish stricter rules for data protection.",
+   "questions": [
+    {
+     "stem": "According to the passage, smart home devices can be controlled by ______.",
+     "opts": [
+      [
+       "A",
+       "remote control only"
+      ],
+      [
+       "B",
+       "a smartphone app or voice commands"
+      ],
+      [
+       "C",
+       "facial recognition"
+      ],
+      [
+       "D",
+       "manual buttons only"
+      ]
+     ],
+     "ans": "B",
+     "exp": "第一段明确说 through a single smartphone app or by voice commands，选 B。"
+    },
+    {
+     "stem": "What is the “hidden work” mentioned in Paragraph 2?",
+     "opts": [
+      [
+       "A",
+       "Housework that is too difficult to handle."
+      ],
+      [
+       "B",
+       "Work done by smart devices automatically."
+      ],
+      [
+       "C",
+       "Extra time spent on installation and maintenance."
+      ],
+      [
+       "D",
+       "Work done secretly by home workers."
+      ]
+     ],
+     "ans": "C",
+     "exp": "第二段列举安装、下载应用、更新软件、重置密码、解决连接问题等额外维护工作，选 C。"
+    },
+    {
+     "stem": "What is a safety concern about smart home devices?",
+     "opts": [
+      [
+       "A",
+       "They are too expensive to repair."
+      ],
+      [
+       "B",
+       "They may cause electricity problems."
+      ],
+      [
+       "C",
+       "Personal data may be stolen or misused."
+      ],
+      [
+       "D",
+       "They are difficult for older people to use."
+      ]
+     ],
+     "ans": "C",
+     "exp": "第三段说设备收集大量个人数据，保护不当可能被公司滥用或被黑客窃取，选 C。"
+    },
+    {
+     "stem": "The word “misused” in Paragraph 3 is closest in meaning to ______.",
+     "opts": [
+      [
+       "A",
+       "used incorrectly or illegally"
+      ],
+      [
+       "B",
+       "stored safely"
+      ],
+      [
+       "C",
+       "completely deleted"
+      ],
+      [
+       "D",
+       "widely shared"
+      ]
+     ],
+     "ans": "A",
+     "exp": "misused 意为“被不当/非法使用”，与 used incorrectly or illegally 最接近，选 A。"
+    },
+    {
+     "stem": "What do experts think about the future of smart home technology?",
+     "opts": [
+      [
+       "A",
+       "It will soon disappear."
+      ],
+      [
+       "B",
+       "It will continue to grow."
+      ],
+      [
+       "C",
+       "It will be completely replaced by traditional devices."
+      ],
+      [
+       "D",
+       "It will only be used in office buildings."
+      ]
+     ],
+     "ans": "B",
+     "exp": "最后一段说专家怀疑行业会放缓，且需求仍强劲，说明他们认为智能家居会继续发展，选 B。"
+    }
+   ]
   }
  ],
  "proofreading": [
@@ -27326,5 +27701,5 @@ window.ENG_DATA = {
    }
   ]
  },
- "quizCount": 301
+ "quizCount": 316
 };

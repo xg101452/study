@@ -445,7 +445,7 @@
       var gs = D.groups.filter(function (g) { return g.part === partMap[tab]; });
       content = gs.map(function (g) { return quizBlockHTML(g); }).join('');
       if (tab === 'dialogue') content += '<p class="note">实考补全对话为一段长对话、5个空、7个选项（2项多余）。本站目前做了4组共20空；做完对照解析看“问句—答句”和场景词。</p>';
-      if (tab === 'reading') content += '<p class="note">实考阅读共4篇、40分。这里放了6篇原创训练（说明文+记叙文），重点练“回原文找依据句”，不要凭感觉选。</p>';
+      if (tab === 'reading') content += '<p class="note">实考阅读共4篇、40分。这里放了6篇原创训练（说明文+记叙文）+ 2026真题回忆版阅读3篇，重点练“回原文找依据句”，不要凭感觉选。</p>';
       if (tab === 'cloze') content += '<p class="note">实考完形20空、30分；本站用10空短篇帮你练“先读首句—找上下文复现—看逻辑”。</p>';
       if (tab === 'banked') content += '<p class="note">实考选词填空10空、10分；做题顺序：标词性 → 看空格成分 → 固定搭配 → 排除已用。</p>';
     }
