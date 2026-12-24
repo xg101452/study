@@ -8571,6 +8571,671 @@ window.ENG_DATA = {
      "exp": "老师说不在于技术本身好坏，而在于我们是否保持好奇和提问，C符合文意。"
     }
    ]
+  },
+  {
+   "id": "dialogue4",
+   "part": "补全对话",
+   "kind": "pick",
+   "title": "补全对话专项 4 · 在图书馆借书（5空）",
+   "intro": "从下列7个选项中选出能填入空白处的最佳选项，有两项多余，每个选项只能用一次。",
+   "passage": "Librarian: Good morning. (1)______\nStudent: I'd like to borrow some books on English writing.\nLibrarian: Sure. (2)______\nStudent: I'm preparing for the zhuanshengben exam. I need books about writing.\nLibrarian: I see. The books are on the second shelf over there. (3)______\nStudent: Thank you. By the way, how many books can I borrow at a time?\nLibrarian: (4)______\nStudent: I see. And when should I return them?\nLibrarian: You can keep them for one month. (5)______\nStudent: OK, thanks. I'll come back before the deadline.",
+   "bank": [
+    [
+     "A",
+     "What can I do for you?"
+    ],
+    [
+     "B",
+     "What do you need them for?"
+    ],
+    [
+     "C",
+     "Could you show me your student card?"
+    ],
+    [
+     "D",
+     "You can borrow up to five books at a time."
+    ],
+    [
+     "E",
+     "Would you like me to show you where they are?"
+    ],
+    [
+     "F",
+     "Don't forget to return them on time, or you will have to pay a fine."
+    ],
+    [
+     "G",
+     "How long can I keep them?"
+    ]
+   ],
+   "questions": [
+    {
+     "stem": "第(1)空",
+     "ans": "A",
+     "exp": "下文学生说明想借英语写作书，说明图书管理员在问“有什么可以帮您”，选 A。"
+    },
+    {
+     "stem": "第(2)空",
+     "ans": "B",
+     "exp": "学生回答自己在准备专升本考试、需要写作书，说明管理员问“借这些书做什么用”，选 B。"
+    },
+    {
+     "stem": "第(3)空",
+     "ans": "E",
+     "exp": "管理员告知书在哪排后又主动提出带学生过去，下文 Thank you 表示接受帮助，选 E。"
+    },
+    {
+     "stem": "第(4)空",
+     "ans": "D",
+     "exp": "上文问一次能借几本，回答 up to five books at a time，选 D。"
+    },
+    {
+     "stem": "第(5)空",
+     "ans": "F",
+     "exp": "管理员说明借期一个月后提醒按时还书，否则罚款；下文保证 before the deadline，选 F。"
+    }
+   ]
+  },
+  {
+   "id": "banked3",
+   "part": "选词填空",
+   "kind": "pick",
+   "title": "选词填空专项 3 · 如何提高英语听力（10空）",
+   "intro": "从方框中选择合适的词填入空白处，每个词只能用一次，有两项多余。",
+   "passage": "Listening is one of the most important (1)______ in learning English. Many students complain that they can read English well but cannot understand what people say. Here is some (2)______ advice.\n\nFirst, choose materials that are a little (3)______ than your level. If the material is too difficult, you will feel (4)______ and give up easily. Second, listen every day. Fifteen minutes a day is better than three hours once a week. Third, do not (5)______ every new word. Try to guess its meaning from the (6)______. In real conversations, you cannot stop to look up every word. Fourth, repeat what you hear. This helps you get used to the (7)______ and rhythm of English. Finally, be (8)______. Listening improves slowly, so you should not lose heart when you fail to understand something at first.\n\nWith (9)______ practice, you will find that you can understand more and more. (10)______, listening is a skill that improves through daily effort.",
+   "bank": [
+    [
+     "A",
+     "skills"
+    ],
+    [
+     "B",
+     "useful"
+    ],
+    [
+     "C",
+     "easier"
+    ],
+    [
+     "D",
+     "frustrated"
+    ],
+    [
+     "E",
+     "stop"
+    ],
+    [
+     "F",
+     "context"
+    ],
+    [
+     "G",
+     "pronunciation"
+    ],
+    [
+     "H",
+     "patient"
+    ],
+    [
+     "I",
+     "regular"
+    ],
+    [
+     "J",
+     "Remember"
+    ],
+    [
+     "K",
+     "boring"
+    ],
+    [
+     "L",
+     "expensive"
+    ]
+   ],
+   "questions": [
+    {
+     "stem": "第(1)空",
+     "ans": "A",
+     "exp": "one of the most important + 复数名词，listening skills 听力技能，选 skills。"
+    },
+    {
+     "stem": "第(2)空",
+     "ans": "B",
+     "exp": "some useful advice 一些有用的建议；advice 不可数，用形容词 useful 修饰。"
+    },
+    {
+     "stem": "第(3)空",
+     "ans": "C",
+     "exp": "a little easier than your level 比你的水平稍容易一点，用比较级 easier。"
+    },
+    {
+     "stem": "第(4)空",
+     "ans": "D",
+     "exp": "材料太难会感到沮丧并容易放弃，feel frustrated 感到挫败。"
+    },
+    {
+     "stem": "第(5)空",
+     "ans": "E",
+     "exp": "不要每个生词都停下来查，do not 后接动词原形 stop。"
+    },
+    {
+     "stem": "第(6)空",
+     "ans": "F",
+     "exp": "guess its meaning from the context 从上下文猜词义。"
+    },
+    {
+     "stem": "第(7)空",
+     "ans": "G",
+     "exp": "get used to the pronunciation and rhythm 习惯发音和节奏。"
+    },
+    {
+     "stem": "第(8)空",
+     "ans": "H",
+     "exp": "be patient 有耐心；后文说听力进步慢、不要灰心。"
+    },
+    {
+     "stem": "第(9)空",
+     "ans": "I",
+     "exp": "with regular practice 通过规律练习；形容词 regular 修饰名词 practice。"
+    },
+    {
+     "stem": "第(10)空",
+     "ans": "J",
+     "exp": "Remember 记住（动词原形位于句首，提醒总结）；后接逗号引出结论。"
+    }
+   ]
+  },
+  {
+   "id": "cloze2",
+   "part": "完形填空",
+   "kind": "reading",
+   "title": "完形填空专项 2 · 一次失败的教训（10空）",
+   "intro": "阅读短文，从每题所给的四个选项中选出最佳选项。",
+   "passage": "Last term, I took part in an English speech contest for the first time. I was so (1)______ that I could not sleep the night before. When I stood on the stage, my hands were shaking and I forgot the first sentence of my speech. I felt very (2)______ and wanted to run away.\n\nHowever, when I looked at the audience, I saw my teacher smiling at me. Her eyes seemed to say, “Take it easy.” I took a deep (3)______ and began again. This time, I spoke slowly and (4)______. Although I did not win a prize, I (5)______ my speech without stopping.\n\nAfter the contest, I was afraid that my classmates would laugh at me. To my (6)______, they all came to comfort me and said I was brave. My teacher told me that failure is not (7)______; what matters is what we learn from it. She advised me to (8)______ more time practicing pronunciation and to speak in front of my friends often.\n\nSince then, I have not been afraid of speaking in public. I have learned that confidence does not come (9)______, but from practice. Next year, I will (10)______ part in the contest again and do better.",
+   "questions": [
+    {
+     "stem": "第(1)空",
+     "opts": [
+      [
+       "A",
+       "excited"
+      ],
+      [
+       "B",
+       "nervous"
+      ],
+      [
+       "C",
+       "bored"
+      ],
+      [
+       "D",
+       "lazy"
+      ]
+     ],
+     "ans": "B",
+     "exp": "后文说睡不着、手抖、忘词，说明比赛前很紧张，选 nervous。"
+    },
+    {
+     "stem": "第(2)空",
+     "opts": [
+      [
+       "A",
+       "proud"
+      ],
+      [
+       "B",
+       "calm"
+      ],
+      [
+       "C",
+       "embarrassed"
+      ],
+      [
+       "D",
+       "pleased"
+      ]
+     ],
+     "ans": "C",
+     "exp": "忘词后想逃跑，心情应是尴尬的，embarrassed 符合语境。"
+    },
+    {
+     "stem": "第(3)空",
+     "opts": [
+      [
+       "A",
+       "breath"
+      ],
+      [
+       "B",
+       "look"
+      ],
+      [
+       "C",
+       "walk"
+      ],
+      [
+       "D",
+       "rest"
+      ]
+     ],
+     "ans": "A",
+     "exp": "take a deep breath 深吸一口气，固定搭配。"
+    },
+    {
+     "stem": "第(4)空",
+     "opts": [
+      [
+       "A",
+       "clearly"
+      ],
+      [
+       "B",
+       "angrily"
+      ],
+      [
+       "C",
+       "carelessly"
+      ],
+      [
+       "D",
+       "silently"
+      ]
+     ],
+     "ans": "A",
+     "exp": "slowly and clearly 缓慢而清楚地讲，副词并列修饰 spoke。"
+    },
+    {
+     "stem": "第(5)空",
+     "opts": [
+      [
+       "A",
+       "finished"
+      ],
+      [
+       "B",
+       "forgot"
+      ],
+      [
+       "C",
+       "started"
+      ],
+      [
+       "D",
+       "broke"
+      ]
+     ],
+     "ans": "A",
+     "exp": "虽然没有获奖，但这次没有停顿地完成了演讲，finished 符合。"
+    },
+    {
+     "stem": "第(6)空",
+     "opts": [
+      [
+       "A",
+       "disappointment"
+      ],
+      [
+       "B",
+       "surprise"
+      ],
+      [
+       "C",
+       "sadness"
+      ],
+      [
+       "D",
+       "shame"
+      ]
+     ],
+     "ans": "B",
+     "exp": "to one's surprise 令某人惊讶的是；同学没有嘲笑反而安慰，出乎意料。"
+    },
+    {
+     "stem": "第(7)空",
+     "opts": [
+      [
+       "A",
+       "important"
+      ],
+      [
+       "B",
+       "possible"
+      ],
+      [
+       "C",
+       "terrible"
+      ],
+      [
+       "D",
+       "meaningless"
+      ]
+     ],
+     "ans": "C",
+     "exp": "失败并不可怕，重要的是从中学到什么；not terrible 符合语境。"
+    },
+    {
+     "stem": "第(8)空",
+     "opts": [
+      [
+       "A",
+       "spend"
+      ],
+      [
+       "B",
+       "take"
+      ],
+      [
+       "C",
+       "cost"
+      ],
+      [
+       "D",
+       "pay"
+      ]
+     ],
+     "ans": "A",
+     "exp": "spend time doing sth 花时间做某事，主语是人。"
+    },
+    {
+     "stem": "第(9)空",
+     "opts": [
+      [
+       "A",
+       "easily"
+      ],
+      [
+       "B",
+       "slowly"
+      ],
+      [
+       "C",
+       "quietly"
+      ],
+      [
+       "D",
+       "luckily"
+      ]
+     ],
+     "ans": "A",
+     "exp": "自信不是轻易得来的，而是来自练习；does not come easily 不易获得。"
+    },
+    {
+     "stem": "第(10)空",
+     "opts": [
+      [
+       "A",
+       "take"
+      ],
+      [
+       "B",
+       "join"
+      ],
+      [
+       "C",
+       "make"
+      ],
+      [
+       "D",
+       "play"
+      ]
+     ],
+     "ans": "A",
+     "exp": "take part in 参加，固定短语；will 后接动词原形。"
+    }
+   ]
+  },
+  {
+   "id": "reading5",
+   "part": "阅读理解",
+   "kind": "reading",
+   "title": "阅读理解专项 5 · 兼职工作教会我的事（记叙+议论）",
+   "intro": "阅读短文，从每题所给的四个选项中选出最佳选项。",
+   "passage": "Many college students in China take part-time jobs during vacations or weekends. Some work as waiters in restaurants, others give lessons to younger children, and still others help in supermarkets. They take these jobs for different reasons: to earn pocket money, to gain experience, or simply to know what real work is like.\n\nZhang Lin, a student at a vocational college in Chengdu, worked as a waiter last summer. At first, he found it tiring to stand for eight hours a day. He also made mistakes when taking orders. But instead of giving up, he learned to write down every order carefully and repeat it to the customer. By the end of the month, he had become one of the most careful workers in the restaurant.\n\nZhang Lin says the job taught him more than money. He now understands how hard his parents work and how important it is to be polite to service workers. He also learned to manage his time better, because he had to balance work and study.\n\nHowever, teachers warn that students should not spend too much time on part-time jobs. Study is still their main task. The best choice is to find a job that is related to one's major or that helps develop useful skills, and to arrange the working hours reasonably.\n\nFor Zhang Lin, the experience was worth it. “Every job teaches you something,” he says, “as long as you are willing to learn.”",
+   "questions": [
+    {
+     "stem": "What is the passage mainly about?",
+     "opts": [
+      [
+       "A",
+       "Why college students should not work at all."
+      ],
+      [
+       "B",
+       "What students can learn from part-time jobs and how to balance them with study."
+      ],
+      [
+       "C",
+       "How to find a well-paid job in Chengdu."
+      ],
+      [
+       "D",
+       "Why restaurants need more waiters."
+      ]
+     ],
+     "ans": "B",
+     "exp": "文章以张林的兼职经历说明兼职能带来成长，同时提醒合理安排时间、以学习为主，B最全面。"
+    },
+    {
+     "stem": "What problem did Zhang Lin have at first?",
+     "opts": [
+      [
+       "A",
+       "He made mistakes when taking orders."
+      ],
+      [
+       "B",
+       "He could not get along with customers."
+      ],
+      [
+       "C",
+       "He refused to stand for eight hours."
+      ],
+      [
+       "D",
+       "He forgot how to cook noodles."
+      ]
+     ],
+     "ans": "A",
+     "exp": "第二段说 He also made mistakes when taking orders，选 A。"
+    },
+    {
+     "stem": "What did Zhang Lin learn from the job?",
+     "opts": [
+      [
+       "A",
+       "He learned how to run a restaurant."
+      ],
+      [
+       "B",
+       "He learned that money is everything."
+      ],
+      [
+       "C",
+       "He came to understand his parents and learned to manage time."
+      ],
+      [
+       "D",
+       "He learned to avoid serving rude customers."
+      ]
+     ],
+     "ans": "C",
+     "exp": "第三段说他理解父母工作辛苦、学会礼貌对待服务人员，也学会管理时间，C最完整。"
+    },
+    {
+     "stem": "What do teachers advise students to do?",
+     "opts": [
+      [
+       "A",
+       "Spend all their weekends on part-time jobs."
+      ],
+      [
+       "B",
+       "Give up part-time jobs completely."
+      ],
+      [
+       "C",
+       "Only work in restaurants near the college."
+      ],
+      [
+       "D",
+       "Choose jobs related to their major and arrange hours reasonably."
+      ]
+     ],
+     "ans": "D",
+     "exp": "第四段建议选择与专业相关或能培养技能的工作，并合理安排工作时间，选 D。"
+    },
+    {
+     "stem": "What does Zhang Lin think of his part-time job experience?",
+     "opts": [
+      [
+       "A",
+       "It was a waste of his summer vacation."
+      ],
+      [
+       "B",
+       "It was too tiring to be worth it."
+      ],
+      [
+       "C",
+       "It was worthwhile because every job teaches something."
+      ],
+      [
+       "D",
+       "It was only useful for earning money."
+      ]
+     ],
+     "ans": "C",
+     "exp": "最后一段他说 the experience was worth it，并说 Every job teaches you something，选 C。"
+    }
+   ]
+  },
+  {
+   "id": "reading6",
+   "part": "阅读理解",
+   "kind": "reading",
+   "title": "阅读理解专项 6 · 睡眠也是学习的一部分（说明文）",
+   "intro": "阅读短文，从每题所给的四个选项中选出最佳选项。",
+   "passage": "Many students believe that the more hours they stay up, the more they will learn. Yet research shows the opposite. A tired brain cannot focus well, and information learned late at night is often forgotten quickly. In fact, sleep plays an important role in memory.\n\nDuring sleep, the brain organizes what we have learned during the day. It keeps important information and throws away what is unnecessary. That is why a good night's sleep after studying can help you remember new words and grammar rules better. Students who sleep well also feel less anxious before exams.\n\nSo how can students improve their sleep? First, try to go to bed and get up at the same time every day, even on weekends. Second, avoid using mobile phones for at least half an hour before sleep, because the bright screen makes it harder to fall asleep. Third, do not drink coffee or strong tea in the evening. Finally, if you cannot sleep because of worry, write down your worries on paper and tell yourself to deal with them tomorrow.\n\nStudying hard does not mean giving up sleep. A healthy mind needs enough rest. If you want to do well in the exam, make sleep part of your study plan.",
+   "questions": [
+    {
+     "stem": "What is the passage mainly about?",
+     "opts": [
+      [
+       "A",
+       "Why sleep is important for learning and how to sleep better."
+      ],
+      [
+       "B",
+       "Why students should study late at night."
+      ],
+      [
+       "C",
+       "How to drink coffee before exams."
+      ],
+      [
+       "D",
+       "How to use mobile phones to learn English."
+      ]
+     ],
+     "ans": "A",
+     "exp": "文章说明睡眠对记忆的重要作用，并给出改善睡眠的建议，A最全面。"
+    },
+    {
+     "stem": "According to the passage, what does the brain do during sleep?",
+     "opts": [
+      [
+       "A",
+       "It stops thinking completely."
+      ],
+      [
+       "B",
+       "It forgets everything learned during the day."
+      ],
+      [
+       "C",
+       "It organizes learned information and keeps what is important."
+      ],
+      [
+       "D",
+       "It makes students more worried about exams."
+      ]
+     ],
+     "ans": "C",
+     "exp": "第二段说 the brain organizes what we have learned during the day. It keeps important information，选 C。"
+    },
+    {
+     "stem": "Why should students avoid using mobile phones before sleep?",
+     "opts": [
+      [
+       "A",
+       "Because phones are too expensive."
+      ],
+      [
+       "B",
+       "Because the bright screen makes it harder to fall asleep."
+      ],
+      [
+       "C",
+       "Because phones will wake up the whole family."
+      ],
+      [
+       "D",
+       "Because phones make people drink more coffee."
+      ]
+     ],
+     "ans": "B",
+     "exp": "第三段明确说 the bright screen makes it harder to fall asleep，选 B。"
+    },
+    {
+     "stem": "Which of the following is NOT mentioned as a way to improve sleep?",
+     "opts": [
+      [
+       "A",
+       "Going to bed at the same time every day."
+      ],
+      [
+       "B",
+       "Avoiding mobile phones for half an hour before sleep."
+      ],
+      [
+       "C",
+       "Drinking coffee or strong tea in the evening."
+      ],
+      [
+       "D",
+       "Writing down worries on paper."
+      ]
+     ],
+     "ans": "C",
+     "exp": "文章建议晚上不要喝咖啡或浓茶，C与原文相反，不是改善睡眠的方法。"
+    },
+    {
+     "stem": "What is the author's attitude toward staying up late to study?",
+     "opts": [
+      [
+       "A",
+       "Supportive."
+      ],
+      [
+       "B",
+       "Excited."
+      ],
+      [
+       "C",
+       "Unclear."
+      ],
+      [
+       "D",
+       "Opposed."
+      ]
+     ],
+     "ans": "D",
+     "exp": "文章开头指出熬夜学习效果相反，结尾说 Studying hard does not mean giving up sleep，作者反对用熬夜换学习时间，选 D。"
+    }
+   ]
   }
  ],
  "proofreading": [
@@ -9169,6 +9834,575 @@ window.ENG_DATA = {
    ]
   }
  },
+ "mock2": {
+  "id": "mock2",
+  "title": "2027 四川专升本大学英语全真模拟卷（二）",
+  "minutes": 120,
+  "intro": "按2025四川实考7部分组卷：Part I 20题20分，Part II 阅读4篇20题40分，Part III 完形2篇20空30分，Part IV 补全对话5空10分，Part V 选词填空10空10分，Part VI 翻译5句15分，Part VII 写作25分，满分150分。客观题110分系统自动判分；翻译15分和写作25分请对照参考答案与评分清单自评。本卷阅读3、4两篇与模拟卷一重合，其余为新增题；为原创练习组卷，不冒充真题。",
+  "grammar": {
+   "id": "mock2_grammar",
+   "part": "全真模考",
+   "kind": "single",
+   "type": "single",
+   "title": "Part I 词汇与语法结构（20题 · 20分）",
+   "intro": "每题1分，共20分。",
+   "questions": [
+    {
+     "stem": "The meeting ______ tomorrow is about how to improve our study habits.",
+     "opts": [
+      [
+       "A",
+       "hold"
+      ],
+      [
+       "B",
+       "held"
+      ],
+      [
+       "C",
+       "to be held"
+      ],
+      [
+       "D",
+       "holding"
+      ]
+     ],
+     "ans": "C",
+     "exp": "会议明天将被举行，用不定式被动 to be held 作后置定语，表将来。"
+    },
+    {
+     "stem": "It is no use ______ about the past; we should look ahead.",
+     "opts": [
+      [
+       "A",
+       "worry"
+      ],
+      [
+       "B",
+       "worrying"
+      ],
+      [
+       "C",
+       "to worry"
+      ],
+      [
+       "D",
+       "worried"
+      ]
+     ],
+     "ans": "B",
+     "exp": "It is no use doing sth 做某事没有用，用动名词 worrying。"
+    },
+    {
+     "stem": "She is one of the few students who ______ passed the exam.",
+     "opts": [
+      [
+       "A",
+       "has"
+      ],
+      [
+       "B",
+       "have"
+      ],
+      [
+       "C",
+       "is"
+      ],
+      [
+       "D",
+       "was"
+      ]
+     ],
+     "ans": "B",
+     "exp": "one of + 复数名词，定语从句先行词是复数 students，谓语用复数 have。"
+    },
+    {
+     "stem": "The boy ______ in the corner is my cousin.",
+     "opts": [
+      [
+       "A",
+       "stand"
+      ],
+      [
+       "B",
+       "stood"
+      ],
+      [
+       "C",
+       "standing"
+      ],
+      [
+       "D",
+       "to stand"
+      ]
+     ],
+     "ans": "C",
+     "exp": "boy 与 stand 是主动关系，用现在分词 standing 作后置定语。"
+    },
+    {
+     "stem": "I'll call you as soon as I ______ at the station.",
+     "opts": [
+      [
+       "A",
+       "arrive"
+      ],
+      [
+       "B",
+       "will arrive"
+      ],
+      [
+       "C",
+       "arrived"
+      ],
+      [
+       "D",
+       "am arriving"
+      ]
+     ],
+     "ans": "A",
+     "exp": "as soon as 引导时间状语从句，主句用一般将来时，从句用一般现在时表将来。"
+    },
+    {
+     "stem": "The movie was ______ boring that I fell asleep halfway.",
+     "opts": [
+      [
+       "A",
+       "so"
+      ],
+      [
+       "B",
+       "such"
+      ],
+      [
+       "C",
+       "too"
+      ],
+      [
+       "D",
+       "very"
+      ]
+     ],
+     "ans": "A",
+     "exp": "so + 形容词 + that 从句，表示“如此……以至于……”。"
+    },
+    {
+     "stem": "He didn't go to the party, ______ he was feeling ill.",
+     "opts": [
+      [
+       "A",
+       "because"
+      ],
+      [
+       "B",
+       "so"
+      ],
+      [
+       "C",
+       "though"
+      ],
+      [
+       "D",
+       "unless"
+      ]
+     ],
+     "ans": "A",
+     "exp": "前后是原因关系：因为身体不舒服所以没去聚会，用 because。"
+    },
+    {
+     "stem": "The old couple ______ married for forty years by next month.",
+     "opts": [
+      [
+       "A",
+       "have been"
+      ],
+      [
+       "B",
+       "will have been"
+      ],
+      [
+       "C",
+       "had been"
+      ],
+      [
+       "D",
+       "are"
+      ]
+     ],
+     "ans": "B",
+     "exp": "by next month 与将来完成时连用，表示到下个月已经结婚四十年，用 will have been。"
+    },
+    {
+     "stem": "— Must I finish the work today?\n— No, you ______. You may finish it tomorrow.",
+     "opts": [
+      [
+       "A",
+       "mustn't"
+      ],
+      [
+       "B",
+       "needn't"
+      ],
+      [
+       "C",
+       "can't"
+      ],
+      [
+       "D",
+       "shouldn't"
+      ]
+     ],
+     "ans": "B",
+     "exp": "Must I...? 的否定回答用 needn't / don't have to，表示“不必”。"
+    },
+    {
+     "stem": "The teacher asked us ______ too much noise in the library.",
+     "opts": [
+      [
+       "A",
+       "not make"
+      ],
+      [
+       "B",
+       "don't make"
+      ],
+      [
+       "C",
+       "not to make"
+      ],
+      [
+       "D",
+       "not making"
+      ]
+     ],
+     "ans": "C",
+     "exp": "ask sb not to do sth 要求某人不要做某事，用不定式的否定式。"
+    },
+    {
+     "stem": "The book, ______ cover is red, belongs to Lily.",
+     "opts": [
+      [
+       "A",
+       "which"
+      ],
+      [
+       "B",
+       "whose"
+      ],
+      [
+       "C",
+       "that"
+      ],
+      [
+       "D",
+       "of which"
+      ]
+     ],
+     "ans": "B",
+     "exp": "关系代词 whose 作 cover 的定语，表示“那本书的封面是红色的”。"
+    },
+    {
+     "stem": "Hardly ______ the classroom when the bell rang.",
+     "opts": [
+      [
+       "A",
+       "he had entered"
+      ],
+      [
+       "B",
+       "had he entered"
+      ],
+      [
+       "C",
+       "he entered"
+      ],
+      [
+       "D",
+       "did he enter"
+      ]
+     ],
+     "ans": "B",
+     "exp": "hardly 位于句首，主句用过去完成时部分倒装 had he entered；hardly...when... 一……就……。"
+    },
+    {
+     "stem": "It's high time we ______ something to protect the environment.",
+     "opts": [
+      [
+       "A",
+       "do"
+      ],
+      [
+       "B",
+       "did"
+      ],
+      [
+       "C",
+       "will do"
+      ],
+      [
+       "D",
+       "have done"
+      ]
+     ],
+     "ans": "B",
+     "exp": "It's high time (that) + 主语 + 过去式，表示“该做某事了”，用 did。"
+    },
+    {
+     "stem": "The price of vegetables ______ risen a lot recently.",
+     "opts": [
+      [
+       "A",
+       "have"
+      ],
+      [
+       "B",
+       "has"
+      ],
+      [
+       "C",
+       "is"
+      ],
+      [
+       "D",
+       "are"
+      ]
+     ],
+     "ans": "B",
+     "exp": "the price of... 作主语，中心词是 price，谓语用单数；recently 与现在完成时连用，选 has。"
+    },
+    {
+     "stem": "We had no difficulty ______ the problem by ourselves.",
+     "opts": [
+      [
+       "A",
+       "solve"
+      ],
+      [
+       "B",
+       "solving"
+      ],
+      [
+       "C",
+       "to solve"
+      ],
+      [
+       "D",
+       "solved"
+      ]
+     ],
+     "ans": "B",
+     "exp": "have no difficulty (in) doing sth 做某事没有困难，用动名词 solving。"
+    },
+    {
+     "stem": "The more carefully you check your answers, ______ mistakes you will make.",
+     "opts": [
+      [
+       "A",
+       "the fewer"
+      ],
+      [
+       "B",
+       "fewer"
+      ],
+      [
+       "C",
+       "the fewest"
+      ],
+      [
+       "D",
+       "fewest"
+      ]
+     ],
+     "ans": "A",
+     "exp": "the + 比较级..., the + 比较级... 越……越……；mistakes 可数复数，用 the fewer。"
+    },
+    {
+     "stem": "Only after the meeting ______ that he had made a serious mistake.",
+     "opts": [
+      [
+       "A",
+       "he realized"
+      ],
+      [
+       "B",
+       "did he realize"
+      ],
+      [
+       "C",
+       "realized he"
+      ],
+      [
+       "D",
+       "he did realize"
+      ]
+     ],
+     "ans": "B",
+     "exp": "only + 状语位于句首，主句用部分倒装；一般过去时助动词 did 提前，选 did he realize。"
+    },
+    {
+     "stem": "If it ______ tomorrow, we would put off the sports meeting.",
+     "opts": [
+      [
+       "A",
+       "rains"
+      ],
+      [
+       "B",
+       "rained"
+      ],
+      [
+       "C",
+       "will rain"
+      ],
+      [
+       "D",
+       "would rain"
+      ]
+     ],
+     "ans": "B",
+     "exp": "与将来情况相反的虚拟条件句：If + 主语 + 过去式（或 should/ were to），主句 would + 动词原形，选 rained。"
+    },
+    {
+     "stem": "The film is well worth ______ a second time.",
+     "opts": [
+      [
+       "A",
+       "see"
+      ],
+      [
+       "B",
+       "seeing"
+      ],
+      [
+       "C",
+       "to see"
+      ],
+      [
+       "D",
+       "seen"
+      ]
+     ],
+     "ans": "B",
+     "exp": "be well worth doing 很值得做，用动名词 seeing。"
+    },
+    {
+     "stem": "He spoke louder ______ everyone could hear him.",
+     "opts": [
+      [
+       "A",
+       "so that"
+      ],
+      [
+       "B",
+       "because"
+      ],
+      [
+       "C",
+       "as if"
+      ],
+      [
+       "D",
+       "even if"
+      ]
+     ],
+     "ans": "A",
+     "exp": "so that 引导目的状语从句，表示“为了让大家都能听见”，选 A。"
+    }
+   ]
+  },
+  "sections": [
+   {
+    "part": "Part I 词汇与语法结构",
+    "score": 20,
+    "rule": "20题×1分",
+    "groups": [
+     "mock2_grammar"
+    ],
+    "per": 1
+   },
+   {
+    "part": "Part II 阅读理解",
+    "score": 40,
+    "rule": "4篇×5题×2分",
+    "groups": [
+     "reading5",
+     "reading6",
+     "reading3",
+     "reading4"
+    ],
+    "per": 2
+   },
+   {
+    "part": "Part III 完形填空",
+    "score": 30,
+    "rule": "2篇共20空×1.5分",
+    "groups": [
+     "cloze2",
+     "cloze1"
+    ],
+    "per": 1.5
+   },
+   {
+    "part": "Part IV 补全对话",
+    "score": 10,
+    "rule": "5空×2分",
+    "groups": [
+     "dialogue4"
+    ],
+    "per": 2
+   },
+   {
+    "part": "Part V 选词填空",
+    "score": 10,
+    "rule": "10空×1分",
+    "groups": [
+     "banked3"
+    ],
+    "per": 1
+   }
+  ],
+  "translations": [
+   {
+    "type": "英译汉",
+    "q": "A good plan is the first step to success.",
+    "a": "好的计划是成功的第一步。",
+    "note": "the first step to success 成功的第一步。"
+   },
+   {
+    "type": "英译汉",
+    "q": "It is important to learn from mistakes instead of being afraid of them.",
+    "a": "重要的是从错误中学习，而不是害怕错误。",
+    "note": "learn from mistakes 从错误中学习；instead of 而不是；be afraid of 害怕。"
+   },
+   {
+    "type": "英译汉",
+    "q": "Volunteering not only helps others but also makes us feel happier.",
+    "a": "志愿服务不仅帮助别人，也让我们自己更快乐。",
+    "note": "not only...but also... 不仅……而且……；volunteering 动名词作主语。"
+   },
+   {
+    "type": "汉译英",
+    "q": "我每天花二十分钟朗读英语，这提高了我的语感。",
+    "a": "I spend twenty minutes reading English aloud every day, which improves my sense of language.",
+    "note": "spend time doing sth 花时间做某事；which 引导非限制性定语从句；sense of language 语感。"
+   },
+   {
+    "type": "汉译英",
+    "q": "只要你坚持下去，就一定能实现自己的目标。",
+    "a": "As long as you keep on, you will surely achieve your goal.",
+    "note": "as long as 只要；keep on 坚持下去；achieve one's goal 实现目标。"
+   }
+  ],
+  "writing": {
+   "title": "The Person Who Encouraged Me Most",
+   "requirement": "Write a short essay of about 100 words on the topic “The Person Who Encouraged Me Most”. You should include: 1) who the person is; 2) how he or she encouraged you when you were in trouble; 3) what you learned from the experience.",
+   "words": 100,
+   "outline": [
+    "第一段：点明人物身份和与你的关系（2–3句）。",
+    "第二段：用具体事例写他/她如何鼓励你（时间、事件、对方说的话，4–5句）。",
+    "第三段：写你从这件事学到什么 + 感谢/总结（2–3句）。"
+   ]
+  }
+ },
  "sources": {
   "official": "四川省教育厅《四川省普通高校专升本考试要求 大学英语》（2024年起统一命题的依据）",
   "officialUrl": "https://edu.sc.gov.cn/scedu/c100495/2021/8/5/0fb9140b78414a36899ae0faf30c30de/files/1cb1516ec04244ba8e3259df8ecf30cb.pdf",
@@ -9230,5 +10464,5 @@ window.ENG_DATA = {
    }
   ]
  },
- "quizCount": 215
+ "quizCount": 270
 };

@@ -18,26 +18,28 @@
   D.grammar.forEach(function (g) {
     ALL_GROUPS.push({ id: g.id, part: g.part, kind: 'single', title: g.title, questions: g.quiz, grammar: true, kuke: g.kuke });
   });
-  if (D.mock && D.mock.grammar) ALL_GROUPS.push(D.mock.grammar);
   if (D.exam2024) ALL_GROUPS.push(D.exam2024);
   ALL_GROUPS.push(D.exam2025);
   if (D.exam2026) ALL_GROUPS.push(D.exam2026);
   D.groups.forEach(function (g) { ALL_GROUPS.push(g); });
-  if (D.mock) {
-    D.mock.sections.forEach(function (sec) {
+  var MOCKS = [D.mock, D.mock2].filter(Boolean);
+  MOCKS.forEach(function (M, mi) {
+    M.route = M.id === 'mock2' ? '#/mock/mock2' : '#/mock';
+    if (M.grammar) { M.grammar.mockRoute = M.route; ALL_GROUPS.push(M.grammar); }
+    M.sections.forEach(function (sec) {
       sec.groups = sec.groups.map(function (gid) {
-        if (gid === D.mock.grammar.id) return gid;
+        if (gid === M.grammar.id) return gid;
         var orig = null;
         ALL_GROUPS.forEach(function (x) { if (x.id === gid) orig = x; });
         if (!orig || orig.mock) return gid;
         var mg = {};
         Object.keys(orig).forEach(function (k) { mg[k] = orig[k]; });
-        mg.id = 'mock_' + gid; mg.part = '全真模考'; mg.mock = true;
+        mg.id = 'mockclone' + (mi + 1) + '_' + gid; mg.part = '全真模考'; mg.mock = true; mg.mockRoute = M.route;
         ALL_GROUPS.push(mg);
         return mg.id;
       });
     });
-  }
+  });
   ALL_GROUPS.forEach(function (g) {
     GMAP[g.id] = g;
     g.questions.forEach(function (q, i) {
@@ -47,7 +49,7 @@
   });
 
   function loadState() {
-    var base = { ans: {}, wrong: {}, plan: {}, vocab: {}, draft: {}, kuke: {}, mock: {} };
+    var base = { ans: {}, wrong: {}, plan: {}, vocab: {}, draft: {}, kuke: {}, mocks: {} };
     try {
       var raw = JSON.parse(localStorage.getItem(LS) || '{}');
       Object.keys(base).forEach(function (k) { if (raw[k] && typeof raw[k] === 'object') base[k] = raw[k]; });
@@ -63,9 +65,9 @@
     return esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>');
   }
   function backLink(g) {
+    if (g.mockRoute) return g.mockRoute;
     if (g.grammar) return '#/grammar/' + g.id;
     if (['s24', 's25', 's26'].indexOf(g.id) >= 0) return '#/exam2025';
-    if (g.id === 'mock1_grammar' || g.mock) return '#/mock';
     var map = { '补全对话': '#/practice/dialogue', '阅读理解': '#/practice/reading', '完形填空': '#/practice/cloze', '选词填空': '#/practice/banked', '选句填空': '#/practice/optional' };
     return map[g.part] || '#/practice/optional';
   }
@@ -235,7 +237,7 @@
       '<div class="kicker">' + kicker + '</div><h1>' + title + '</h1><p>' + desc + '</p></div></header>';
   }
   function renderHome() {
-    var ansKeys = Object.keys(state.ans).filter(function (k) { return k.indexOf('mock_') !== 0; });
+    var ansKeys = Object.keys(state.ans).filter(function (k) { return k.indexOf('mockclone') !== 0; });
     var corr = ansKeys.filter(function (k) { return state.ans[k].ok; }).length;
     var rate = ansKeys.length ? Math.round(corr * 100 / ansKeys.length) : 0;
     var tasks = allTasks().length, done = doneTasks();
@@ -263,7 +265,7 @@
       '<a class="qcard-link" href="#/grammar"><b>① 语法 16 讲</b><span>词法 7 讲 + 句法 9 讲，每讲配 3–4 道随堂题</span><em>先补地基 →</em></a>' +
       '<a class="qcard-link" href="#/vocab"><b>② 高频词汇</b><span>动词短语、易混词、形容词副词辨析、写作词块</span><em>每天滚动背 →</em></a>' +
       '<a class="qcard-link" href="#/exam2025"><b>③ 2024–2026 真题 Part I</b><span>连续三年各20道真题回忆版，答案核对+逐题解析</span><em>摸清真题难度 →</em></a>' +
-      '<a class="qcard-link" href="#/mock"><b>④ 全真模考</b><span>150分/120分钟，7部分整套练，客观题自动判分</span><em>按考试节奏做一套 →</em></a>' +
+      '<a class="qcard-link" href="#/mock"><b>④ 全真模考</b><span>两套150分/120分钟整卷，独立计时，客观题自动判分</span><em>按考试节奏做一套 →</em></a>' +
       '<a class="qcard-link" href="#/practice/dialogue"><b>题型专项</b><span>补全对话、阅读、完形、选词填空、翻译</span><em>学一型练一型 →</em></a>' +
       '<a class="qcard-link" href="#/skills"><b>题型技巧</b><span>10 类考纲题型的步骤、信号词和避坑</span><em>做题前先看 →</em></a>' +
       '<a class="qcard-link" href="#/writing"><b>写作模板</b><span>4 篇范文 + 3 个万能框架 + 高分句型</span><em>背框架，不背整篇 →</em></a>' +
@@ -400,8 +402,8 @@
       var partMap = { dialogue: '补全对话', reading: '阅读理解', cloze: '完形填空', banked: '选词填空' };
       var gs = D.groups.filter(function (g) { return g.part === partMap[tab]; });
       content = gs.map(function (g) { return quizBlockHTML(g); }).join('');
-      if (tab === 'dialogue') content += '<p class="note">实考补全对话为一段长对话、5个空、7个选项（2项多余）。本站目前做了3组共15空；做完对照解析看“问句—答句”和场景词。</p>';
-      if (tab === 'reading') content += '<p class="note">实考阅读共4篇、40分。这里放了4篇原创训练（说明文+记叙文），重点练“回原文找依据句”，不要凭感觉选。</p>';
+      if (tab === 'dialogue') content += '<p class="note">实考补全对话为一段长对话、5个空、7个选项（2项多余）。本站目前做了4组共20空；做完对照解析看“问句—答句”和场景词。</p>';
+      if (tab === 'reading') content += '<p class="note">实考阅读共4篇、40分。这里放了6篇原创训练（说明文+记叙文），重点练“回原文找依据句”，不要凭感觉选。</p>';
       if (tab === 'cloze') content += '<p class="note">实考完形20空、30分；本站用10空短篇帮你练“先读首句—找上下文复现—看逻辑”。</p>';
       if (tab === 'banked') content += '<p class="note">实考选词填空10空、10分；做题顺序：标词性 → 看空格成分 → 固定搭配 → 排除已用。</p>';
     }
@@ -410,9 +412,16 @@
   }
 
   /* ---------- mock exam ---------- */
-  function mockScoreData() {
+  var activeMock = D.mock || (MOCKS[0] || null);
+  function mockState(M) {
+    if (!state.mocks) state.mocks = {};
+    if (!state.mocks[M.id]) state.mocks[M.id] = {};
+    return state.mocks[M.id];
+  }
+  function mockDraftKey(M) { return M.id === 'mock2' ? 'mockwriting2' : 'mockwriting'; }
+  function mockScoreData(M) {
     var got = 0, total = 0, answered = 0, totalQ = 0;
-    D.mock.sections.forEach(function (sec) {
+    M.sections.forEach(function (sec) {
       sec.groups.forEach(function (gid) {
         var g = GMAP[gid]; if (!g) return;
         g.questions.forEach(function (q, i) {
@@ -424,8 +433,8 @@
     });
     return {got: Math.round(got * 10) / 10, total: total, answered: answered, totalQ: totalQ};
   }
-  function mockScoreHTML() {
-    var s = mockScoreData();
+  function mockScoreHTML(M) {
+    var s = mockScoreData(M);
     return '客观题：已答 <b>' + s.answered + ' / ' + s.totalQ + '</b> 题 · 自动得分 <b>' + s.got + ' / ' + s.total + '</b>（翻译15分 + 写作25分共40分请对照参考答案自评）';
   }
   function mockTimeText(sec) {
@@ -433,20 +442,20 @@
     var m = Math.floor(sec / 60), r = sec % 60;
     return m + ':' + (r < 10 ? '0' : '') + r;
   }
-  function mockLeftSec() {
-    var m = D.mock, st = state.mock || {};
+  function mockLeftSec(M) {
+    var st = (state.mocks && state.mocks[M.id]) || {};
     if (st.submitted) return 0;
-    if (!st.start) return m.minutes * 60;
-    return Math.max(0, m.minutes * 60 - Math.floor((Date.now() - st.start) / 1000));
+    if (!st.start) return M.minutes * 60;
+    return Math.max(0, M.minutes * 60 - Math.floor((Date.now() - st.start) / 1000));
   }
   function updateMockScore() {
     var el = document.getElementById('mockScore');
-    if (el) el.innerHTML = mockScoreHTML();
+    if (el && activeMock) el.innerHTML = mockScoreHTML(activeMock);
   }
   function mockTick() {
-    if (document.body.getAttribute('data-page') !== 'mock') return;
+    if (document.body.getAttribute('data-page') !== 'mock' || !activeMock) return;
     var el = document.getElementById('mockTimer'); if (!el) return;
-    var st = state.mock || {}, total = D.mock.minutes * 60;
+    var st = (state.mocks && state.mocks[activeMock.id]) || {}, total = activeMock.minutes * 60;
     if (!st.start || st.submitted) return;
     var left = total - Math.floor((Date.now() - st.start) / 1000);
     if (left <= 0) {
@@ -454,26 +463,32 @@
     }
     el.textContent = mockTimeText(left);
   }
-  function renderMock() {
-    var m = D.mock, st = state.mock || {}, left = mockLeftSec();
+  function renderMock(which) {
+    var M = (which === 'mock2' && D.mock2) ? D.mock2 : D.mock;
+    activeMock = M;
+    var st = (state.mocks && state.mocks[M.id]) || {}, left = mockLeftSec(M);
     var timer = st.submitted ? '00:00' : mockTimeText(left);
+    var tabs = MOCKS.map(function (x) {
+      var href = x.id === 'mock2' ? '#/mock/mock2' : '#/mock';
+      return '<a href="' + href + '" class="' + (x.id === M.id ? 'on' : '') + '">' + (x.id === 'mock2' ? '模拟卷（二）' : '模拟卷（一）') + '</a>';
+    }).join('');
     var status = st.submitted
-      ? '<div class="callout" style="border-left:4px solid #c96b84"><b>本卷已交卷。</b>客观题自动得分见下方；翻译和写作请展开参考答案/对照清单自评，两题共40分。想再练一次可点“重置本卷”。</div>'
+      ? '<div class="callout" style="border-left:4px solid #c96b84"><b>本卷已交卷。</b>客观题自动得分见上方；翻译和写作请展开参考答案/对照清单自评，两题共40分。想再练一次可点“重置本卷”。</div>'
       : (st.start ? '<div class="note">计时进行中：剩余时间到 0 会自动交卷；中途刷新页面会继续计时。</div>' : '<div class="note">点“开始计时”后按 120 分钟整套做；也可以先不计时直接做题。</div>');
     var btns = (st.start && !st.submitted ? '' : '<button type="button" class="btn" id="mockStart">' + (st.submitted ? '重新计时（保留答案）' : '开始计时') + '</button> ') +
       (!st.submitted ? '<button type="button" class="btn ghost" id="mockSubmit">交卷统计</button> ' : '') +
       '<button type="button" class="btn ghost" id="mockReset">重置本卷</button>';
-    var sections = m.sections.map(function (sec) {
+    var sections = M.sections.map(function (sec) {
       var gs = sec.groups.map(function (gid) { return GMAP[gid] ? quizBlockHTML(GMAP[gid]) : ''; }).join('');
       return '<div class="section"><div class="sec-h"><h2>' + esc(sec.part) + '</h2><span class="sub">' + esc(sec.rule) + ' · ' + sec.score + '分</span></div>' + gs + '</div>';
     }).join('');
-    var trans = m.translations.map(function (t) {
+    var trans = M.translations.map(function (t) {
       return '<div class="card" style="margin:9px 0"><span class="tag ' + (t.type === '英译汉' ? 'pink' : 'blue') + '">' + esc(t.type) + '</span><div class="qstem" style="margin:7px 0">' + esc(t.q) + '</div><details class="model"><summary>查看参考答案与要点（每题3分，自评）</summary><div class="model-essay">' + esc(t.a) + '</div><div class="note">' + esc(t.note) + '</div></details></div>';
     }).join('');
-    var w = m.writing, draft = state.draft.mockwriting || '';
-    var writing = '<div class="prompt"><div><span class="tag pink">短文写作</span> <span class="small muted">25分 · 约 ' + w.words + ' 词</span></div><h3 style="margin-top:6px">' + esc(w.title) + '</h3><div class="req">' + esc(w.requirement) + '</div><ul class="notes" style="color:var(--ink2);font-size:13px">' + w.outline.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul><textarea class="draft" data-draft="mockwriting" placeholder="限时 25 分钟，先列提纲再写 100 词左右；草稿自动保存…">' + esc(draft) + '</textarea><div class="draft-meta"><span>草稿自动保存在本机</span><span id="wc-mockwriting">' + wordCount(draft) + ' 词</span></div><div class="note">自评标准：内容覆盖三个要点 9 分；结构清晰、衔接自然 8 分；语法与词汇准确 6 分；字数与卷面 2 分。写完后对照 <a href="#/writing">写作模板</a> 修改。</div></div>';
-    return hero(esc(m.title), 'FULL MOCK · 150分 · 120分钟', esc(m.intro), '<a href="#/home">← 返回总览</a>') +
-      '<div class="wrap"><div class="card"><div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><div style="font-size:26px;font-weight:800;color:#b8466f" id="mockTimer">' + timer + '</div><div class="small muted">剩余时间（分:秒）</div><div style="margin-left:auto;display:flex;gap:8px;flex-wrap:wrap">' + btns + '</div></div><div id="mockScore" class="small" style="margin-top:8px">' + mockScoreHTML() + '</div>' + status + '</div>' +
+    var w = M.writing, dk = mockDraftKey(M), draft = state.draft[dk] || '';
+    var writing = '<div class="prompt"><div><span class="tag pink">短文写作</span> <span class="small muted">25分 · 约 ' + w.words + ' 词</span></div><h3 style="margin-top:6px">' + esc(w.title) + '</h3><div class="req">' + esc(w.requirement) + '</div><ul class="notes" style="color:var(--ink2);font-size:13px">' + w.outline.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul><textarea class="draft" data-draft="' + dk + '" placeholder="限时 25 分钟，先列提纲再写 100 词左右；草稿自动保存…">' + esc(draft) + '</textarea><div class="draft-meta"><span>草稿自动保存在本机</span><span id="wc-' + dk + '">' + wordCount(draft) + ' 词</span></div><div class="note">自评标准：内容覆盖三个要点 9 分；结构清晰、衔接自然 8 分；语法与词汇准确 6 分；字数与卷面 2 分。写完后对照 <a href="#/writing">写作模板</a> 修改。</div></div>';
+    return hero(esc(M.title), 'FULL MOCK · 150分 · 120分钟', esc(M.intro), '<a href="#/home">← 返回总览</a>') +
+      '<div class="wrap"><div class="subnav">' + tabs + '</div><div class="card"><div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><div style="font-size:26px;font-weight:800;color:#b8466f" id="mockTimer">' + timer + '</div><div class="small muted">剩余时间（分:秒）</div><div style="margin-left:auto;display:flex;gap:8px;flex-wrap:wrap">' + btns + '</div></div><div id="mockScore" class="small" style="margin-top:8px">' + mockScoreHTML(M) + '</div>' + status + '</div>' +
       sections +
       '<div class="section"><div class="sec-h"><h2>Part VI 翻译</h2><span class="sub">5句×3分 · 共15分 · 自评</span></div>' + trans + '</div>' +
       '<div class="section"><div class="sec-h"><h2>Part VII 短文写作</h2><span class="sub">25分 · 自评</span></div>' + writing + '</div>' +
@@ -615,7 +630,7 @@
     else if (page === 'vocab') html = renderVocab();
     else if (page === 'practice') html = renderPractice(arg || 'dialogue');
     else if (page === 'exam2025') html = renderExam2025();
-    else if (page === 'mock') html = renderMock();
+    else if (page === 'mock') html = renderMock(arg);
     else if (page === 'writing') html = renderWriting();
     else if (page === 'wrong') html = renderWrong();
     else if (page === 'kuke') html = renderKuke(arg || 'forms');
@@ -632,12 +647,13 @@
       vocab: '高频词汇｜小野寺英语提分站',
       practice: '专项训练｜小野寺英语提分站',
       exam2025: '真题 Part I 2024-2026｜小野寺英语提分站',
-      mock: '全真模拟卷（一）｜小野寺英语提分站',
+      mock: '全真模拟卷｜小野寺英语提分站',
       writing: '写作模板｜小野寺英语提分站',
       wrong: '错题本｜小野寺英语提分站',
       kuke: '库课讲义资料库｜小野寺英语提分站',
       syllabus: '考纲与课程｜小野寺英语提分站'
     })[page] || '小野寺 · 英语提分站';
+    if (page === 'mock') document.title = (arg === 'mock2' ? '全真模拟卷（二）' : '全真模拟卷（一）') + '｜小野寺英语提分站';
     if (page === 'vocab') updateVocabList();
     window.scrollTo(0, 0);
   }
@@ -648,23 +664,25 @@
     var opt = t.closest ? t.closest('.opt') : null;
     if (opt) { handleOpt(opt); return; }
     if (t.id === 'mockStart') {
-      if (!state.mock) state.mock = {};
-      state.mock.start = Date.now(); state.mock.submitted = false; state.mock.used = 0; saveState(); render(); return;
+      var mStart = activeMock || D.mock; var stStart = mockState(mStart);
+      stStart.start = Date.now(); stStart.submitted = false; stStart.used = 0; saveState(); render(); return;
     }
     if (t.id === 'mockSubmit') {
       if (confirm('确定交卷吗？交卷后会停止计时并显示客观题得分。')) {
-        if (!state.mock) state.mock = {};
-        if (state.mock.start) state.mock.used = Math.min(D.mock.minutes * 60, Math.floor((Date.now() - state.mock.start) / 1000));
-        state.mock.submitted = true; saveState(); render();
+        var mSub = activeMock || D.mock; var stSub = mockState(mSub);
+        if (stSub.start) stSub.used = Math.min(mSub.minutes * 60, Math.floor((Date.now() - stSub.start) / 1000));
+        stSub.submitted = true; saveState(); render();
       }
       return;
     }
     if (t.id === 'mockReset') {
       if (confirm('确定重置本卷吗？本卷所有题目答案和作文草稿会清空，其他练习不受影响。')) {
-        D.mock.sections.forEach(function (sec) { sec.groups.forEach(function (gid) {
+        var mRst = activeMock || D.mock;
+        mRst.sections.forEach(function (sec) { sec.groups.forEach(function (gid) {
           var g = GMAP[gid]; if (!g) return; g.questions.forEach(function (q, i) { var qid = gid + ':' + (i + 1); delete state.ans[qid]; delete state.wrong[qid]; });
         }); });
-        delete state.mock; delete state.draft.mockwriting; saveState(); render();
+        if (state.mocks) delete state.mocks[mRst.id];
+        delete state.draft[mockDraftKey(mRst)]; saveState(); render();
       }
       return;
     }
