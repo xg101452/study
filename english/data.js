@@ -26043,6 +26043,132 @@ window.ENG_DATA = {
      "exp": "stay calm 后说深呼吸、相信自己；E“过度担心只会让事情更糟”与 calm 对应。"
     }
    ]
+  },
+  {
+   "id": "reading2025",
+   "part": "阅读理解",
+   "kind": "reading",
+   "title": "2025真题阅读 Passage Three 原文 · 5题原创练习",
+   "intro": "阅读库课公开的2025真题 Passage Three 原文，完成5道原创理解题。注意：原卷该篇题目未公开，以下题目由本站据原文命制，不是原题。",
+   "source": "原文：库课《2025年四川省专升本大学英语真题（回忆版）》Part II Passage Three；题目：本站原创",
+   "passage": "One day, a professor entered the classroom and asked his students to prepare for a surprise test. They waited anxiously at their desks for the test to begin. The professor handed out the question paper, with the text facing down as usual. Once he handed them all out, he asked his students to turn the page and begin. To everyone's surprise, there were no questions but a black dot in the center of the page. The professor, seeing the expression on everyone's face, told them the following, \"I want you to write what you see there.\"\n\nThe students were confused and got started on the inexplicable (令人不解的) task.\n\nAt the end of the class the professor took all the answer papers and started reading each one of them aloud in front of all the students. All of them, with no exceptions, described the black dot, explained its position in the middle of the sheet, imagined what the black dot stood for and so on.\n\nAfter all had been read, the classroom was silent.\n\nThe professor began to explain, \"I am not going to grade you this time. I just want to give you something to think about. No one wrote about the white part of the paper. Everyone focused on the black dot and the same happens in our lives. We have a white paper to observe and enjoy, but we always focus on the dark spots. Our life is filled with love and care, and we always have reasons to celebrate—nature renewing itself every day, our friends around us, the job that provides our livelihood, the miracles we see every day...\"\n\nIn fact, we insist on focusing only on the dark spots—the health issues that bother us, the lack of money, the complicated relationship with a family member, the disappointment with a friend, etc. Take your eyes away from the black spots in your life. The dark spots are very small compared to everything we have in our lives, so enjoy each moment that life gives you.",
+   "questions": [
+    {
+     "stem": "What did the students see when they turned over the question paper?",
+     "opts": [
+      [
+       "A",
+       "A list of questions about a test."
+      ],
+      [
+       "B",
+       "A black dot in the center of the page."
+      ],
+      [
+       "C",
+       "A picture of a classroom."
+      ],
+      [
+       "D",
+       "A blank piece of paper with a white dot."
+      ]
+     ],
+     "ans": "B",
+     "exp": "第二段原文：there were no questions but a black dot in the center of the page，故选 B。"
+    },
+    {
+     "stem": "What did all the students write about?",
+     "opts": [
+      [
+       "A",
+       "The white part of the paper."
+      ],
+      [
+       "B",
+       "Their favourite teacher."
+      ],
+      [
+       "C",
+       "The black dot and what it stood for."
+      ],
+      [
+       "D",
+       "Their own future plans."
+      ]
+     ],
+     "ans": "C",
+     "exp": "第四段说 all of them, with no exceptions, described the black dot, explained its position... imagined what the black dot stood for，故选 C。"
+    },
+    {
+     "stem": "Why did the professor give the students this unusual test?",
+     "opts": [
+      [
+       "A",
+       "To give them a grade for the term."
+      ],
+      [
+       "B",
+       "To make them think about what they focus on in life."
+      ],
+      [
+       "C",
+       "To teach them how to draw a dot."
+      ],
+      [
+       "D",
+       "To find out who had studied the hardest."
+      ]
+     ],
+     "ans": "B",
+     "exp": "教授明确说 I am not going to grade you this time. I just want to give you something to think about，并用白纸与黑点比喻生活，故选 B。"
+    },
+    {
+     "stem": "The word \"inexplicable\" in Paragraph 3 is closest in meaning to ______.",
+     "opts": [
+      [
+       "A",
+       "difficult to understand"
+      ],
+      [
+       "B",
+       "easy to finish"
+      ],
+      [
+       "C",
+       "bright and clear"
+      ],
+      [
+       "D",
+       "full of questions"
+      ]
+     ],
+     "ans": "A",
+     "exp": "第三段说学生 were confused，且任务只有黑点却要写所见，说明任务令人不解；inexplicable 意为“难以解释的、令人费解的”，选 A。"
+    },
+    {
+     "stem": "What is the best title for the passage?",
+     "opts": [
+      [
+       "A",
+       "A Surprise Test About a Black Dot"
+      ],
+      [
+       "B",
+       "How to Grade Students Fairly"
+      ],
+      [
+       "C",
+       "The Importance of White Paper"
+      ],
+      [
+       "D",
+       "A Professor's Own Life Story"
+      ]
+     ],
+     "ans": "A",
+     "exp": "全文围绕教授用“黑点测试”引导学生不要只盯着生活中的 dark spots 展开，A 最能概括文章内容。"
+    }
+   ]
   }
  ],
  "sichuanDiag": {
@@ -28157,5 +28283,5 @@ window.ENG_DATA = {
    }
   ]
  },
- "quizCount": 321
+ "quizCount": 326
 };
