@@ -50,7 +50,7 @@
   });
 
   function loadState() {
-    var base = { ans: {}, wrong: {}, plan: {}, vocab: {}, draft: {}, kuke: {}, mocks: {} };
+    var base = { ans: {}, wrong: {}, plan: {}, vocab: {}, draft: {}, kuke: {}, mocks: {}, kukePlan: {} };
     try {
       var raw = JSON.parse(localStorage.getItem(LS) || '{}');
       Object.keys(base).forEach(function (k) { if (raw[k] && typeof raw[k] === 'object') base[k] = raw[k]; });
@@ -595,7 +595,7 @@
     return hero('考纲与课程对照', 'SYLLABUS · 只学四川专升本范围', '本站严格按四川省普通高校专升本《大学英语》考试要求（2024年起统一命题依据）和库课《2027年-四川-大学英语》145课目录组织内容；不混入外省题型、不编造考点。', '<a href="#/home">← 返回总览</a>') +
       '<div class="wrap"><div class="card"><h3>官方考试基本信息</h3><p class="small" style="margin:0;color:var(--ink2)">考试时间 120 分钟，满分 150 分（客观题约70%，主观题约30%）；要求掌握约3500个常用单词及搭配、考纲附录语法项目；题型从下列10类中选择部分题型组卷：</p><div class="subnav" style="margin:9px 0 0">' + officialTypes.map(function (t) { return '<span class="tag gray">' + t + '</span>'; }).join('') + '</div></div>' +
       '<div class="section"><div class="sec-h"><h2>2024–2025 实考组卷结构（7部分 · 150分）</h2><span class="sub">2025真题 Part I/III/IV/V/VI/VII 明确标分；2024同型</span></div><div class="tablewrap"><table><thead><tr><th>部分</th><th>题型</th><th class="c">分值</th><th>说明</th></tr></thead><tbody>' + struct + '</tbody></table></div><p class="note">说明：官方考纲是“从10类题型中选择部分组卷”，所以每年题型可能有微调；2024–2025实考采用以上7部分。选句填空、短文改错、汉译英仍在考纲内，本站“题型技巧/专项训练”已做基础覆盖，但优先级低于实考7类。</p></div>' +
-      '<div class="section"><div class="sec-h"><h2>库课《2027年-四川-大学英语》课程结构（145课时）</h2><a href="' + D.sources.kukeUrl + '" target="_blank" rel="noopener" class="small">打开库课课程页 →</a></div><div class="tablewrap"><table><thead><tr><th class="c">序</th><th>课程小节</th><th>内容</th></tr></thead><tbody>' + secs + '</tbody></table></div><p class="note">本站把库课的零基础入门+词法+句法压缩为17个语法专题（含零基础入门），把9类题型拆成解题步骤、专项练习和2024–2026真题Part I；库课视频里逐条展开的例句不可能全文照搬，但考点范围与题型结构一一对应。</p></div>' +
+      '<div class="section"><div class="sec-h"><h2>库课《2027年-四川-大学英语》课程结构（145课时）</h2><a href="' + D.sources.kukeUrl + '" target="_blank" rel="noopener" class="small">打开库课课程页 →</a></div><div class="tablewrap"><table><thead><tr><th class="c">序</th><th>课程小节</th><th>内容</th></tr></thead><tbody>' + secs + '</tbody></table></div><p class="note">本站把库课的零基础入门+词法+句法压缩为17个语法专题（含零基础入门），把9类题型拆成解题步骤、专项练习和2024–2026真题Part I；库课视频里逐条展开的例句不可能全文照搬，但考点范围与题型结构一一对应。</p><p style="margin:8px 0 0"><a class="btn ghost small" href="#/kukeplan">打开145课逐课学习进度表 →</a></p></div>' +
       '<div class="section"><div class="sec-h"><h2>资料来源</h2></div><div class="card srcs"><p style="margin:0 0 6px">① ' + esc(D.sources.official) + '：<a href="' + D.sources.officialUrl + '" target="_blank" rel="noopener">查看官方 PDF</a></p><p style="margin:0 0 6px">② ' + esc(D.sources.kukeTitle) + '：<a href="' + D.sources.kukeUrl + '" target="_blank" rel="noopener">查看课程页</a></p><p style="margin:0">③ ' + esc(D.sources.exam2025Note) + '</p></div></div>' +
       '<div class="callout"><b>怎么用本站：</b>先看 <a href="#/plan">16周计划</a> 确定阶段 → 按 <a href="#/grammar">语法17讲</a> 学规则并做随堂题 → 用 <a href="#/vocab">高频词汇</a> 每天滚动背 → 按 <a href="#/skills">题型技巧</a> 去 <a href="#/practice/dialogue">专项训练</a> → 用 <a href="#/exam2025">2024–2026真题Part I</a>、<a href="#/mock">全真模考</a> 和 <a href="#/writing">写作模板</a> 收口。错题会自动进 <a href="#/wrong">错题本</a>。</div></div>';
   }
@@ -650,11 +650,30 @@
     var tabs = KUKE_TABS.map(function (t) { return '<a href="#/kuke/' + t[0] + '" class="' + (t[0] === tab ? 'on' : '') + '">' + t[1] + '</a>'; }).join('');
     var desc = '内容取自库课《2027年-四川-大学英语》第一章赠品讲义 PDF：400组高频易错变形词、近5年真题必背高频短语（120个词头，讲义标注632个短语）、100个写作万能高分句型、语法必背公式（PDF正文可提取64条编号公式）和30条考前提分急救秘籍。原始讲义的文字和顺序保留，只清理了页码与排版符号。';
     return hero('库课讲义资料库', 'KUKE · 库课赠品讲义原文整理', desc, '<a href="#/home">← 返回总览</a>') +
-      '<div class="wrap"><div class="callout"><b>怎么用：</b>词汇页的 88 条是“高频核心词块”，库课400组变形词也已并入词汇页，这里把库课整套赠品讲义也放进来了。建议：易错变形词每天看 1 个 Group（约30组）；高频短语按词头背；写作句型每天抄2句；语法公式学完对应语法专题后回来查；考前最后两周背 30 条提分秘籍。</div>' +
+      '<div class="wrap"><div class="callout"><b>怎么用：</b>词汇页的 88 条是“高频核心词块”，库课400组变形词也已并入词汇页，这里把库课整套赠品讲义也放进来了。建议：易错变形词每天看 1 个 Group（约30组）；看视频课时可在 <a href="#/kukeplan">145课进度表</a> 逐课打勾；高频短语按词头背；写作句型每天抄2句；语法公式学完对应语法专题后回来查；考前最后两周背 30 条提分秘籍。</div>' +
       '<div class="subnav" style="margin-top:12px">' + tabs + '</div>' +
       '<div class="vocab-tools"><input id="kukeSearch" type="search" placeholder="搜索单词、短语、句型或公式，例如：absorb / whether / 建议"><span class="small muted">搜索会显示全部匹配项</span></div>' +
       '<div id="kukeList">' + kukeListHTML() + '</div>' +
       '<p class="note" style="margin-top:12px">来源：库课《2027年-四川-大学英语》第一章赠品资料（课时1–4、30–34讲义）。讲义封面标注“400组/632个/100个/86个/30个”，其中语法公式 PDF 可直接提取64条编号公式，其余以正文实际条目为准；本站未改写原意。</p></div>';
+  }
+
+  function kukePlanCount() {
+    var total = 0, done = 0;
+    (D.kukePlan || []).forEach(function (sec) { sec.lessons.forEach(function (l) { total++; if (state.kukePlan[l.n]) done++; }); });
+    return {total: total, done: done};
+  }
+  function renderKukePlan() {
+    var c = kukePlanCount();
+    var pct = c.total ? Math.round(c.done * 100 / c.total) : 0;
+    var secs = (D.kukePlan || []).map(function (sec) {
+      var rows = sec.lessons.map(function (l) {
+        var on = !!state.kukePlan[l.n];
+        return '<label class="task' + (on ? ' done' : '') + '"><input type="checkbox" class="kplan-check" data-klid="' + l.n + '"' + (on ? ' checked' : '') + '><span><b>课时' + l.n + '</b> ' + esc(l.t) + '</span></label>';
+      }).join('');
+      return '<div class="section"><div class="sec-h"><h2>' + esc(sec.title) + ' <span class="small muted">' + esc(sec.range) + '</span></h2><a class="small" href="' + sec.link + '">' + esc(sec.linkName) + ' →</a></div><div class="card"><div class="grid grid-2" style="gap:4px 14px">' + rows + '</div></div></div>';
+    }).join('');
+    return hero('库课145课学习进度表', 'KUKE 145 LESSONS · 逐课打勾 + 对应站内页', '按库课《2027年-四川-大学英语》145课时目录逐课列出，每一节都给出对应的站内语法专题、题型技巧或专项练习。看视频前先定位站点页，看完打勾；进度保存在本机浏览器。', '<a href="#/syllabus">← 返回考纲与课程</a>') +
+      '<div class="wrap"><div class="card"><div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><b style="font-size:22px;color:#b8466f" id="kplanDone">' + c.done + ' / ' + c.total + '</b><span class="small muted">已看完课时</span><div style="flex:1;min-width:160px"><div class="bar"><i id="kplanBar" style="width:' + pct + '%"></i></div></div><a class="btn ghost small" href="' + D.sources.kukeUrl + '" target="_blank" rel="noopener">打开库课课程页</a></div><p class="note" style="margin:8px 0 0">说明：本页是145课目录与学习进度表，具体知识点已整理进对应语法专题/题型页；视频主讲内容没有逐句转写，不把进度表冒充成视频字幕。</p></div>' + secs + '</div>';
   }
 
   function render() {
@@ -676,6 +695,7 @@
     else if (page === 'wrong') html = renderWrong();
     else if (page === 'kuke') html = renderKuke(arg || 'forms');
     else if (page === 'syllabus') html = renderSyllabus();
+    else if (page === 'kukeplan') html = renderKukePlan();
     else { html = renderHome(); page = 'home'; navPage = 'home'; }
     document.body.setAttribute('data-page', navPage);
     document.getElementById('app').innerHTML = html;
@@ -693,7 +713,8 @@
       writing: '写作模板｜小野寺英语提分站',
       wrong: '错题本｜小野寺英语提分站',
       kuke: '库课讲义资料库｜小野寺英语提分站',
-      syllabus: '考纲与课程｜小野寺英语提分站'
+      syllabus: '考纲与课程｜小野寺英语提分站',
+      kukeplan: '库课145课进度表｜小野寺英语提分站'
     })[page] || '小野寺 · 英语提分站';
     if (page === 'mock') document.title = (arg === 'mock2' ? '全真模拟卷（二）' : '全真模拟卷（一）') + '｜小野寺英语提分站';
     if (page === 'vocab') updateVocabList();
@@ -789,6 +810,16 @@
       var tasks = allTasks().length, done = doneTasks(), pct = tasks ? Math.round(done * 100 / tasks) : 0;
       var pd = document.getElementById('planDone'); if (pd) pd.textContent = done + ' / ' + tasks;
       var pb = document.getElementById('planBar'); if (pb) pb.style.width = pct + '%';
+      return;
+    }
+    if (t.classList && t.classList.contains('kplan-check')) {
+      var kl = t.getAttribute('data-klid');
+      if (t.checked) state.kukePlan[kl] = true; else delete state.kukePlan[kl];
+      saveState();
+      var lab = t.closest('label'); if (lab) lab.classList.toggle('done', t.checked);
+      var kc = kukePlanCount(), kp = kc.total ? Math.round(kc.done * 100 / kc.total) : 0;
+      var kd = document.getElementById('kplanDone'); if (kd) kd.textContent = kc.done + ' / ' + kc.total;
+      var kb = document.getElementById('kplanBar'); if (kb) kb.style.width = kp + '%';
       return;
     }
     if (t.id === 'vocabHide') {
