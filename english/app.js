@@ -257,7 +257,7 @@
       '<div class="section"><div class="sec-h"><h2>直接开始</h2><span class="sub">点开就学</span></div><div class="grid grid-3">' +
       '<a class="qcard-link" href="#/grammar"><b>语法 17 讲</b><span>规则 + 例题 + 每讲5题以上</span><em>开始学 →</em></a>' +
       '<a class="qcard-link" href="#/vocab"><b>高频词汇</b><span>488核心词块 + 400组变形词 + 3016条大纲词表</span><em>去背词 →</em></a>' +
-      '<a class="qcard-link" href="#/exam2025"><b>2024–2026 真题 Part I</b><span>三年60题，逐题解析</span><em>做真题 →</em></a>' +
+      '<a class="qcard-link" href="#/exam2025"><b>2024–2026 真题 Part I</b><span>三年60题 + 考点频次统计</span><em>做真题 →</em></a>' +
       '<a class="qcard-link" href="#/mock"><b>全真模考</b><span>两套150分/120分钟，自动判客观题</span><em>去模考 →</em></a>' +
       '<a class="qcard-link" href="#/practice/dialogue"><b>题型专项</b><span>阅读、完形、对话、选词、翻译、改错</span><em>去刷题 →</em></a>' +
       '<a class="qcard-link" href="#/writing"><b>写作模板</b><span>9篇范文 + 框架 + 高分句型</span><em>看范文 →</em></a>' +
@@ -525,11 +525,40 @@
       '</div>';
   }
 
+  var SICHUAN_GROUPS = [
+    {name: '虚拟语气', tags: ['虚拟语气', '虚拟倒装'], link: '#/grammar/g13'},
+    {name: '词义辨析', tags: ['词义辨析', '名词辨析', '形容词辨析', '副词辨析'], link: '#/grammar/g07'},
+    {name: '固定搭配/句型/短语', tags: ['固定句型', '固定搭配', '固定短语', '动词短语'], link: '#/grammar/g07'},
+    {name: '定语从句', tags: ['定语从句'], link: '#/grammar/g10'},
+    {name: '倒装句', tags: ['倒装句'], link: '#/grammar/g15'},
+    {name: '时态与语态', tags: ['时态', '时态语态'], link: '#/grammar/g08'},
+    {name: '主谓一致', tags: ['主谓一致'], link: '#/grammar/g09'},
+    {name: '从句综合', tags: ['同位语从句', '主语从句', '状语从句', '目的状语从句', '结果状语从句', '连词'], link: '#/grammar/g12'},
+    {name: '非谓语动词', tags: ['非谓语动词', '使役动词'], link: '#/grammar/g14'},
+    {name: '冠词/介词/代词', tags: ['冠词', '介词', '介词短语', '代词'], link: '#/grammar/g06'},
+    {name: '情态动词', tags: ['情态动词推测'], link: '#/grammar/g03'},
+    {name: '强调/疑问/倍数', tags: ['强调句', '反意疑问句', '特殊疑问句', '倍数表达'], link: '#/grammar/g15'},
+    {name: '形式宾语', tags: ['形式宾语'], link: '#/grammar/g11'}
+  ];
+  function sichuanFocusHTML() {
+    var exams = [['2024', D.exam2024], ['2025', D.exam2025], ['2026', D.exam2026]];
+    var rows = SICHUAN_GROUPS.map(function (g) {
+      var c = {'2024': 0, '2025': 0, '2026': 0};
+      exams.forEach(function (y) { y[1].questions.forEach(function (q) { if (g.tags.indexOf(q.tag) >= 0) c[y[0]]++; }); });
+      return {name: g.name, link: g.link, c: c, total: c['2024'] + c['2025'] + c['2026']};
+    });
+    rows.sort(function (a, b) { return b.total - a.total; });
+    var body = rows.map(function (r) {
+      return '<tr><td><a href="' + r.link + '"><b>' + esc(r.name) + '</b></a></td><td class="c num">' + r.c['2024'] + '</td><td class="c num">' + r.c['2025'] + '</td><td class="c num">' + r.c['2026'] + '</td><td class="c num"><b>' + r.total + '</b></td><td><a href="' + r.link + '">去学 →</a></td></tr>';
+    }).join('');
+    return '<div class="section"><div class="sec-h"><h2>四川考向：Part I 考点统计</h2><span class="sub">2024–2026 共60题</span></div><div class="tablewrap"><table><thead><tr><th>考点</th><th class="c">2024</th><th class="c">2025</th><th class="c">2026</th><th class="c">合计</th><th>对应专题</th></tr></thead><tbody>' + body + '</tbody></table></div><p class="note">优先学：词义辨析、虚拟语气、固定搭配/句型、从句、冠词/介词/代词、定语从句。</p></div>';
+  }
   function renderExam2025() {
     var g24 = D.exam2024 ? quizBlockHTML(D.exam2024) : '';
     var g26 = D.exam2026 ? quizBlockHTML(D.exam2026) : '';
     return hero('2024–2026 真题 · Part I', '三年共60题', '2024、2025按库课公开页核对；2026为公开回忆版。', '<a href="#/home">← 返回总览</a>') +
       '<div class="wrap"><div class="callout">2026翻译在 <a href="#/practice/translate">翻译专项</a>；专项训练里的阅读、完形为原创/回忆版练习。</div>' +
+      sichuanFocusHTML() +
       '<div class="section"><div class="sec-h"><h2>2024 年真题回忆版 · Part I</h2><span class="sub">题目、答案核对自库课公开真题页；解析为本站补充</span></div>' + g24 + '</div>' +
       '<div class="section"><div class="sec-h"><h2>2025 年真题回忆版 · Part I</h2><span class="sub">题目、答案核对自库课公开真题页；解析为本站补充</span></div>' + quizBlockHTML(D.exam2025) + '</div>' +
       '<div class="section"><div class="sec-h"><h2>2026 年真题回忆版 · Part I</h2><span class="sub">来源为公开回忆版，非官方原卷；答案与解析供练习参考</span></div>' + g26 + '</div>' +
