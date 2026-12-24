@@ -6,6 +6,10 @@
   var vocabCat = '全部';
   var vocabQuery = '';
   var vocabHide = false;
+  var K = window.KUKE_DATA || { forms: [], phrases: [], w100: [], formulas: [], tips: [] };
+  var kukeTab = 'forms';
+  var kukeQuery = '';
+  var kukeLimit = 80;
 
   var ALL_GROUPS = [];
   var GMAP = {};
@@ -25,7 +29,7 @@
   });
 
   function loadState() {
-    var base = { ans: {}, wrong: {}, plan: {}, vocab: {}, draft: {} };
+    var base = { ans: {}, wrong: {}, plan: {}, vocab: {}, draft: {}, kuke: {} };
     try {
       var raw = JSON.parse(localStorage.getItem(LS) || '{}');
       Object.keys(base).forEach(function (k) { if (raw[k] && typeof raw[k] === 'object') base[k] = raw[k]; });
@@ -66,7 +70,7 @@
 
   var NAV = [
     ['home', '总', '学习总览'], ['plan', '计', '90→120 计划'], ['grammar', '法', '语法 16 讲'],
-    ['skills', '题', '题型技巧'], ['vocab', '词', '高频词汇'], ['practice', '练', '专项训练'],
+    ['skills', '题', '题型技巧'], ['vocab', '词', '高频词汇'], ['kuke', '库', '库课资料'], ['practice', '练', '专项训练'],
     ['exam2025', '真', '2025 真题'], ['writing', '写', '写作模板'], ['wrong', '错', '错题本'], ['syllabus', '纲', '考纲与课程']
   ];
   function navHTML() {
@@ -235,6 +239,7 @@
       '<a class="qcard-link" href="#/practice/dialogue"><b>④ 题型专项</b><span>补全对话、阅读、完形、选词填空、翻译</span><em>学一型练一型 →</em></a>' +
       '<a class="qcard-link" href="#/skills"><b>题型技巧</b><span>10 类考纲题型的步骤、信号词和避坑</span><em>做题前先看 →</em></a>' +
       '<a class="qcard-link" href="#/writing"><b>写作模板</b><span>4 篇范文 + 3 个万能框架 + 高分句型</span><em>背框架，不背整篇 →</em></a>' +
+      '<a class="qcard-link" href="#/kuke/forms"><b>⑤ 库课资料库</b><span>400组变形词、632短语、100写作句型、64条语法公式、30条秘籍</span><em>库课讲义原文 →</em></a>' +
       '<a class="qcard-link" href="#/wrong"><b>错题本</b><span>做错的题自动收进来，按错因复盘</span><em>反复错的才是重点 →</em></a>' +
       '<a class="qcard-link" href="#/syllabus"><b>考纲与课程对照</b><span>官方考纲 + 库课145课目录，确认不跑偏</span><em>知道范围再学 →</em></a>' +
       '</div></div>' +
@@ -265,7 +270,7 @@
       return '<a class="topic" href="#/grammar/' + g.id + '"><div class="top"><b>' + esc(g.title) + '</b><span class="tag ' + (g.part === '词法' ? 'pink' : 'blue') + '">' + esc(g.part) + '</span></div><div class="meta">' + esc(g.kuke) + '</div><div class="prog">随堂题 ' + s.n + ' 道 · 已答 ' + s.answered + ' · 答对 ' + s.correct + '（' + p + '%）</div></a>';
     }).join('');
     return hero('语法 16 讲', 'GRAMMAR · 词法 7 讲 + 句法 9 讲', '按库课《2027年-四川-大学英语》词法、句法目录压缩而成：每讲只留考试最常考的核心规则、例句、易错点和随堂题。先看规则，马上做题，错题回错题本。', '<a href="#/home">← 返回总览</a>') +
-      '<div class="wrap"><div class="callout">学习顺序建议：词法 7 讲（g01–g07）→ 句法 9 讲（g08–g16）。如果你基础特别弱，先看第1–7讲，再进入第8讲时态语态；每讲做完随堂题再学下一讲。</div><div class="topic-grid" style="margin-top:14px">' + cards + '</div></div>';
+      '<div class="wrap"><div class="callout">学习顺序建议：词法 7 讲（g01–g07）→ 句法 9 讲（g08–g16）。如果你基础特别弱，先看第1–7讲，再进入第8讲时态语态；每讲做完随堂题再学下一讲。需要速查公式时，打开 <a href="#/kuke/formulas"><b>库课语法必背公式 →</b></a></div><div class="topic-grid" style="margin-top:14px">' + cards + '</div></div>';
   }
   function renderGrammarDetail(id) {
     var idx = -1;
@@ -296,7 +301,7 @@
     var cards = D.skills.map(function (s) {
       return '<a class="topic" href="#/skills/' + s.id + '"><div class="top"><b>' + esc(s.name) + '</b><span class="tag ' + (s.tag === '实考题型' ? 'green' : (s.tag === '备选题型' ? 'gold' : (s.tag === '考纲要求' ? 'blue' : 'pink'))) + '">' + esc(s.tag) + '</span></div><div class="meta">' + esc(s.score) + '</div><div class="prog">' + esc(s.intro) + '</div></a>';
     }).join('');
-    return hero('四川专升本英语题型技巧', 'SKILLS · 9 类考纲题型 + 考纲对比', '2024–2025 年四川专升本《大学英语》实考组卷为 7 部分：词汇与语法结构、阅读理解、完形填空、补全对话、选词填空、翻译（英译汉）、短文写作。官方考纲另外列有选句填空、短文改错、汉译英，本站按“实考优先、备选覆盖”整理。', '<a href="#/home">← 返回总览</a>') +
+    return hero('四川专升本英语题型技巧', 'SKILLS · 9 类考纲题型 + 考纲对比', '2024–2025 年四川专升本《大学英语》实考组卷为 7 部分：词汇与语法结构、阅读理解、完形填空、补全对话、选词填空、翻译（英译汉）、短文写作。官方考纲另外列有选句填空、短文改错、汉译英，本站按“实考优先、备选覆盖”整理。考前急救可看 <a href="#/kuke/tips">库课30条提分秘籍 →</a>。', '<a href="#/home">← 返回总览</a>') +
       '<div class="wrap"><div class="topic-grid">' + cards + '</div></div>';
   }
   function renderSkillsDetail(id) {
@@ -346,7 +351,7 @@
     return hero('高频词汇与词块', 'VOCAB · 按考纲 3500 词范围精选', '高考 90 分最常见的缺口是“认识但用不对、看到短语反应慢”。这里先收 88 条最常考的动词短语、易混词、形容词副词辨析和写作词块；每天背 20 个，滚动复习。', '<a href="#/home">← 返回总览</a>') +
       '<div class="wrap"><div class="vocab-tools"><input id="vocabSearch" type="search" placeholder="搜词、释义或例句，例如：look / affect / 影响"><label class="small muted" style="display:flex;align-items:center;gap:4px"><input type="checkbox" id="vocabHide"> 遮住释义自测</label><span id="vocabCount" class="small muted"></span></div>' +
       '<div class="subnav" id="vocabCats">' + cats + '</div><div id="vocabList" class="vocab-list' + (vocabHide ? ' hidemean' : '') + '">' + vocabListHTML() + '</div>' +
-      '<p class="note" style="margin-top:12px">背法：先看英文想中文 → 点“遮住释义”自测 → 能说出中文和例句里的用法才算掌握。标记状态保存在本机浏览器。</p></div>';
+      '<p class="note" style="margin-top:12px">背法：先看英文想中文 → 点“遮住释义”自测 → 能说出中文和例句里的用法才算掌握。标记状态保存在本机浏览器。需要更多词形变化和短语时，去 <a href="#/kuke/forms">库课400组易错变形词</a> 和 <a href="#/kuke/phrases">632个高频短语</a>。</p></div>';
   }
 
   function renderPractice(tab) {
@@ -399,7 +404,7 @@
     }).join('');
     return hero('短文写作模板与范文', 'WRITING · 25 分 · 100 词以上', '作文不需要华丽词藻，先做到“不跑题、结构清、语法对、字数够”。看结构 → 背句型 → 自己写 → 对照范文改。下面4个题目含2025真题，范文为本站原创参考。', '<a href="#/home">← 返回总览</a>') +
       '<div class="wrap"><div class="grid grid-2"><div class="card"><h3>评分自查清单</h3><ul class="notes" style="color:var(--ink2);font-size:13.2px">' + grading + '</ul></div><div class="card"><h3>30 分钟时间分配</h3><p class="small muted" style="margin:0">审题 3 分钟 → 列提纲 4 分钟 → 写作 18 分钟 → 检查 5 分钟。先保证写完，再求句式变化；不确定的高级句型不要硬塞。</p></div></div>' +
-      '<div class="section"><div class="sec-h"><h2>三个万能框架</h2></div><div class="grid grid-3">' + tmpl + '</div></div>' +
+      '<div class="section"><div class="sec-h"><h2>三个万能框架</h2><a class="small" href="#/kuke/sentences">库课100个写作高分句型 →</a></div><div class="grid grid-3">' + tmpl + '</div></div>' +
       '<div class="section"><div class="sec-h"><h2>高分句型（用对才加分）</h2></div><div class="tablewrap"><table><thead><tr><th>句型</th><th>例句</th></tr></thead><tbody>' + patterns + '</tbody></table></div></div>' +
       '<div class="section"><div class="sec-h"><h2>题目与参考范文</h2><span class="sub">先写草稿，再看范文</span></div>' + prompts + '</div></div>';
   }
@@ -437,6 +442,63 @@
       '<div class="callout"><b>怎么用本站：</b>先看 <a href="#/plan">16周计划</a> 确定阶段 → 按 <a href="#/grammar">语法16讲</a> 学规则并做随堂题 → 用 <a href="#/vocab">高频词汇</a> 每天滚动背 → 按 <a href="#/skills">题型技巧</a> 去 <a href="#/practice/dialogue">专项训练</a> → 用 <a href="#/exam2025">2025真题</a> 和 <a href="#/writing">写作模板</a> 收口。错题会自动进 <a href="#/wrong">错题本</a>。</div></div>';
   }
 
+  /* ---------- Kuke materials ---------- */
+  var KUKE_TABS = [
+    ['forms', '易错变形词 400组'], ['phrases', '高频短语 632'], ['sentences', '写作句型 100'],
+    ['formulas', '语法公式 64'], ['tips', '提分秘籍 30']
+  ];
+  function kukeDefaultLimit(tab) { return tab === 'forms' ? 80 : (tab === 'phrases' ? 40 : (tab === 'sentences' ? 30 : (tab === 'formulas' ? 30 : 99))); }
+  function kukeItems(tab) {
+    if (tab === 'forms') return K.forms.map(function (x, i) { return { n: i + 1, text: x, key: 'f' + (i + 1) }; });
+    if (tab === 'phrases') return K.phrases.map(function (x) { return { n: x.n, head: x.head, text: x.body, key: 'p' + x.n }; });
+    if (tab === 'sentences') return K.w100.map(function (x) { return { n: x.n, text: x.text, key: 'w' + x.n }; });
+    if (tab === 'formulas') return K.formulas.map(function (x) { return { n: x.n, text: x.text, key: 'u' + x.n }; });
+    return K.tips.map(function (x) { return { n: x.n, text: x.text, key: 't' + x.n }; });
+  }
+  function kukeListHTML() {
+    var tab = kukeTab;
+    var all = kukeItems(tab);
+    var q = kukeQuery.trim().toLowerCase();
+    var list = all.filter(function (it) {
+      if (!q) return true;
+      return ((it.head || '') + ' ' + it.text).toLowerCase().indexOf(q) >= 0;
+    });
+    var total = list.length;
+    var shown = list.slice(0, kukeLimit);
+    var mastered = 0;
+    all.forEach(function (it) { if (state.kuke[it.key]) mastered++; });
+    var cards = shown.map(function (it) {
+      var on = !!state.kuke[it.key];
+      var btn = tab === 'tips' ? '' : '<button type="button" class="vbtn kbtn' + (on ? ' on' : '') + '" data-key="' + it.key + '">' + (on ? '已会 ✓' : '标记已会') + '</button>';
+      if (tab === 'phrases') {
+        return '<div class="kcard"><div class="vtop"><div><span class="knum">' + it.n + '</span> <b class="khead">' + esc(it.head || '') + '</b></div>' + btn + '</div><div class="kbody">' + esc(it.text) + '</div></div>';
+      }
+      return '<div class="kcard"><div class="vtop"><div class="ktext"><span class="knum">' + it.n + '</span> ' + esc(it.text) + '</div>' + btn + '</div></div>';
+    }).join('');
+    if (!cards) cards = '<div class="empty">没有找到匹配内容，换个关键词试试。</div>';
+    var more = list.length > shown.length ? '<div style="text-align:center;margin:12px 0"><button type="button" class="btn ghost" id="kukeMore">加载更多（已显示 ' + shown.length + ' / ' + total + '）</button></div>' : '';
+    return '<div class="kcount">当前显示 ' + shown.length + ' / ' + total + ' 条 · 全部 ' + all.length + ' 条 · 已标记已会 ' + mastered + ' 条</div><div class="klist">' + cards + '</div>' + more;
+  }
+  function updateKukeList() {
+    var el = document.getElementById('kukeList');
+    if (el) el.innerHTML = kukeListHTML();
+  }
+  function renderKuke(tab) {
+    var valid = KUKE_TABS.some(function (t) { return t[0] === tab; });
+    if (!valid) tab = 'forms';
+    if (kukeTab !== tab) { kukeQuery = ''; }
+    kukeTab = tab;
+    kukeLimit = kukeDefaultLimit(tab);
+    var tabs = KUKE_TABS.map(function (t) { return '<a href="#/kuke/' + t[0] + '" class="' + (t[0] === tab ? 'on' : '') + '">' + t[1] + '</a>'; }).join('');
+    var desc = '内容取自库课《2027年-四川-大学英语》第一章赠品讲义 PDF：400组高频易错变形词、近5年真题必背高频短语（120个词头，讲义标注632个短语）、100个写作万能高分句型、语法必背公式（PDF正文可提取64条编号公式）和30条考前提分急救秘籍。原始讲义的文字和顺序保留，只清理了页码与排版符号。';
+    return hero('库课讲义资料库', 'KUKE · 库课赠品讲义原文整理', desc, '<a href="#/home">← 返回总览</a>') +
+      '<div class="wrap"><div class="callout"><b>怎么用：</b>词汇页的 88 条是“高频核心”，这里把库课整套赠品讲义也放进来了。建议：易错变形词每天看 1 个 Group（约30组）；高频短语按词头背；写作句型每天抄2句；语法公式学完对应语法专题后回来查；考前最后两周背 30 条提分秘籍。</div>' +
+      '<div class="subnav" style="margin-top:12px">' + tabs + '</div>' +
+      '<div class="vocab-tools"><input id="kukeSearch" type="search" placeholder="搜索单词、短语、句型或公式，例如：absorb / whether / 建议"><span class="small muted">搜索会显示全部匹配项</span></div>' +
+      '<div id="kukeList">' + kukeListHTML() + '</div>' +
+      '<p class="note" style="margin-top:12px">来源：库课《2027年-四川-大学英语》第一章赠品资料（课时1–4、30–34讲义）。讲义封面标注“400组/632个/100个/86个/30个”，其中语法公式 PDF 可直接提取64条编号公式，其余以正文实际条目为准；本站未改写原意。</p></div>';
+  }
+
   function render() {
     if (!location.hash) { try { history.replaceState(null, '', '#/home'); } catch (e) { location.hash = '#/home'; } }
     var route = (location.hash || '#/home').replace(/^#\/?/, '').split('/');
@@ -452,6 +514,7 @@
     else if (page === 'exam2025') html = renderExam2025();
     else if (page === 'writing') html = renderWriting();
     else if (page === 'wrong') html = renderWrong();
+    else if (page === 'kuke') html = renderKuke(arg || 'forms');
     else if (page === 'syllabus') html = renderSyllabus();
     else { html = renderHome(); page = 'home'; navPage = 'home'; }
     document.body.setAttribute('data-page', navPage);
@@ -467,6 +530,7 @@
       exam2025: '2025真题 Part I｜小野寺英语提分站',
       writing: '写作模板｜小野寺英语提分站',
       wrong: '错题本｜小野寺英语提分站',
+      kuke: '库课讲义资料库｜小野寺英语提分站',
       syllabus: '考纲与课程｜小野寺英语提分站'
     })[page] || '小野寺 · 英语提分站';
     if (page === 'vocab') updateVocabList();
@@ -490,7 +554,7 @@
       return;
     }
     var vk = t.closest ? t.closest('.vocab-know') : null;
-    if (!vk) vk = t.classList && t.classList.contains('vbtn') ? t : null;
+    if (!vk) vk = (t.classList && t.classList.contains('vbtn') && !t.classList.contains('kbtn')) ? t : null;
     if (vk) {
       var term = vk.getAttribute('data-term');
       if (state.vocab[term]) delete state.vocab[term]; else state.vocab[term] = true;
@@ -502,10 +566,21 @@
       Array.prototype.forEach.call(document.querySelectorAll('#vocabCats button'), function (b) { b.classList.toggle('on', b.getAttribute('data-vcat') === vocabCat); });
       updateVocabList(); return;
     }
+    var kb = t.closest ? t.closest('.kbtn') : null;
+    if (kb) {
+      var key = kb.getAttribute('data-key');
+      if (state.kuke[key]) delete state.kuke[key]; else state.kuke[key] = true;
+      saveState(); updateKukeList(); return;
+    }
+    if (t.id === 'kukeMore') {
+      kukeLimit += kukeTab === 'forms' ? 80 : 40;
+      updateKukeList(); return;
+    }
   });
   document.addEventListener('input', function (e) {
     var t = e.target;
     if (t.id === 'vocabSearch') { vocabQuery = t.value; updateVocabList(); return; }
+    if (t.id === 'kukeSearch') { kukeQuery = t.value; kukeLimit = 999; updateKukeList(); return; }
     if (t.classList && t.classList.contains('draft')) {
       var id = t.getAttribute('data-draft');
       state.draft[id] = t.value; saveState();

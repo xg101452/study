@@ -222,3 +222,12 @@ details.model summary{cursor:pointer;font-size:13.2px;font-weight:700;color:var(
   th,td{padding:6px 7px}
   .scan{overflow-x:auto}
 }
+/* Kuke materials */
+.kcount{font-size:12.5px;color:var(--muted);margin:0 0 9px}
+.klist{display:flex;flex-direction:column;gap:8px}
+.kcard{background:#fff;border:1px solid var(--line);border-radius:11px;padding:10px 13px}
+.kcard .vtop{align-items:flex-start}
+.knum{display:inline-block;min-width:28px;font-size:12px;font-weight:800;color:var(--pinkdeep);background:var(--pinkbg);border-radius:6px;padding:0 6px;text-align:center;margin-right:4px}
+.khead{font-size:15px;color:#3a2430}
+.kbody{font-size:13.5px;line-height:1.85;color:var(--ink2);margin-top:4px;word-break:break-word}
+.ktext{font-size:13.8px;line-height:1.85;color:var(--ink2);word-break:break-word}
