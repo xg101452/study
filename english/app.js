@@ -269,7 +269,7 @@
       '<a class="qcard-link" href="#/mock"><b>④ 全真模考</b><span>两套150分/120分钟整卷，独立计时，客观题自动判分</span><em>按考试节奏做一套 →</em></a>' +
       '<a class="qcard-link" href="#/practice/dialogue"><b>题型专项</b><span>补全对话、阅读、完形、选词填空、翻译</span><em>学一型练一型 →</em></a>' +
       '<a class="qcard-link" href="#/skills"><b>题型技巧</b><span>10 类考纲题型的步骤、信号词和避坑</span><em>做题前先看 →</em></a>' +
-      '<a class="qcard-link" href="#/writing"><b>写作模板</b><span>4 篇范文 + 3 个万能框架 + 高分句型</span><em>背框架，不背整篇 →</em></a>' +
+      '<a class="qcard-link" href="#/writing"><b>写作模板</b><span>9 篇范文（含图表/演讲稿/申请信/概要/续写）+ 3 个万能框架</span><em>背框架，不背整篇 →</em></a>' +
       '<a class="qcard-link" href="#/kuke/forms"><b>⑤ 库课资料库</b><span>400组变形词、632短语、100写作句型、64条语法公式、30条秘籍</span><em>库课讲义原文 →</em></a>' +
       '<a class="qcard-link" href="#/wrong"><b>错题本</b><span>做错的题自动收进来，按错因复盘</span><em>反复错的才是重点 →</em></a>' +
       '<a class="qcard-link" href="#/syllabus"><b>考纲与课程对照</b><span>官方考纲 + 库课145课目录，确认不跑偏</span><em>知道范围再学 →</em></a>' +
