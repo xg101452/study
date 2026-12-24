@@ -8600,6 +8600,575 @@ window.ENG_DATA = {
    "exp": "although 与 but 不能同时使用。"
   }
  ],
+ "mock": {
+  "id": "mock1",
+  "title": "2027 四川专升本大学英语全真模拟卷（一）",
+  "minutes": 120,
+  "intro": "按2025四川实考7部分组卷：Part I 词汇语法20题20分，Part II 阅读4篇20题40分，Part III 完形2篇20空30分，Part IV 补全对话5空10分，Part V 选词填空10空10分，Part VI 翻译5句15分，Part VII 写作25分，满分150分。客观题110分系统自动判分；翻译15分和写作25分请对照参考答案与评分清单自评。阅读、完形、对话、选词使用本站原创题组卷，方便你练整套时间分配，不冒充真题。",
+  "grammar": {
+   "id": "mock1_grammar",
+   "part": "全真模考",
+   "kind": "single",
+   "type": "single",
+   "title": "Part I 词汇与语法结构（20题 · 20分）",
+   "intro": "每题1分，共20分。",
+   "questions": [
+    {
+     "stem": "By the end of this term, we ______ over 2,000 English words.",
+     "opts": [
+      [
+       "A",
+       "will learn"
+      ],
+      [
+       "B",
+       "will have learned"
+      ],
+      [
+       "C",
+       "have learned"
+      ],
+      [
+       "D",
+       "learned"
+      ]
+     ],
+     "ans": "B",
+     "exp": "By the end of + 将来时间，主句用将来完成时 will have learned。"
+    },
+    {
+     "stem": "The old man lives ______, but he never feels ______.",
+     "opts": [
+      [
+       "A",
+       "alone; lonely"
+      ],
+      [
+       "B",
+       "lonely; alone"
+      ],
+      [
+       "C",
+       "alone; alone"
+      ],
+      [
+       "D",
+       "lonely; lonely"
+      ]
+     ],
+     "ans": "A",
+     "exp": "live alone 独自居住（客观）；feel lonely 感到孤独（主观）。"
+    },
+    {
+     "stem": "It was in the small village ______ he spent his childhood.",
+     "opts": [
+      [
+       "A",
+       "where"
+      ],
+      [
+       "B",
+       "which"
+      ],
+      [
+       "C",
+       "that"
+      ],
+      [
+       "D",
+       "when"
+      ]
+     ],
+     "ans": "C",
+     "exp": "强调句型 It was + 被强调部分 + that...，此处强调地点状语 in the small village，用 that。"
+    },
+    {
+     "stem": "______ hard he tried, he couldn't open the door.",
+     "opts": [
+      [
+       "A",
+       "However"
+      ],
+      [
+       "B",
+       "Whatever"
+      ],
+      [
+       "C",
+       "No matter"
+      ],
+      [
+       "D",
+       "Although"
+      ]
+     ],
+     "ans": "A",
+     "exp": "However + 形容词/副词 + 主语 + 谓语，表示“无论多么……”，选 However。"
+    },
+    {
+     "stem": "The teacher insisted that the homework ______ on time.",
+     "opts": [
+      [
+       "A",
+       "hand in"
+      ],
+      [
+       "B",
+       "be handed in"
+      ],
+      [
+       "C",
+       "handed in"
+      ],
+      [
+       "D",
+       "was handed in"
+      ]
+     ],
+     "ans": "B",
+     "exp": "insist 表“坚持要求”时从句用 (should) + 动词原形；homework 与 hand in 是被动关系，用 be handed in。"
+    },
+    {
+     "stem": "I don't think he will come, ______?",
+     "opts": [
+      [
+       "A",
+       "do I"
+      ],
+      [
+       "B",
+       "don't I"
+      ],
+      [
+       "C",
+       "will he"
+      ],
+      [
+       "D",
+       "won't he"
+      ]
+     ],
+     "ans": "C",
+     "exp": "I think/believe 后接宾语从句，反意疑问句看从句；从句是否定（I don't think...），反意部分用肯定 will he。"
+    },
+    {
+     "stem": "The film was so ______ that many audience were moved to tears.",
+     "opts": [
+      [
+       "A",
+       "move"
+      ],
+      [
+       "B",
+       "moved"
+      ],
+      [
+       "C",
+       "moving"
+      ],
+      [
+       "D",
+       "to move"
+      ]
+     ],
+     "ans": "C",
+     "exp": "修饰事物 film 用 moving“令人感动的”；moved 多形容人“感到感动的”。"
+    },
+    {
+     "stem": "He is the only one of the students who ______ to the party.",
+     "opts": [
+      [
+       "A",
+       "have been invited"
+      ],
+      [
+       "B",
+       "has been invited"
+      ],
+      [
+       "C",
+       "have invited"
+      ],
+      [
+       "D",
+       "has invited"
+      ]
+     ],
+     "ans": "B",
+     "exp": "the only one of + 复数名词时，定语从句先行词是 the only one，谓语用单数；学生被邀请，用 has been invited。"
+    },
+    {
+     "stem": "You ______ have told me earlier; I would have prepared everything.",
+     "opts": [
+      [
+       "A",
+       "must"
+      ],
+      [
+       "B",
+       "should"
+      ],
+      [
+       "C",
+       "need"
+      ],
+      [
+       "D",
+       "can"
+      ]
+     ],
+     "ans": "B",
+     "exp": "should have done 表示“本应该做而没做”，含责备语气。"
+    },
+    {
+     "stem": "The reason ______ he was late is ______ he missed the bus.",
+     "opts": [
+      [
+       "A",
+       "why; because"
+      ],
+      [
+       "B",
+       "that; why"
+      ],
+      [
+       "C",
+       "why; that"
+      ],
+      [
+       "D",
+       "because; that"
+      ]
+     ],
+     "ans": "C",
+     "exp": "The reason why... is that... 是固定结构，why 引导定语从句，that 引导表语从句。"
+    },
+    {
+     "stem": "With a lot of work ______, she had to stay up late.",
+     "opts": [
+      [
+       "A",
+       "do"
+      ],
+      [
+       "B",
+       "doing"
+      ],
+      [
+       "C",
+       "done"
+      ],
+      [
+       "D",
+       "to do"
+      ]
+     ],
+     "ans": "D",
+     "exp": "with + 名词 + to do 表示“有……要做（还没做）”，选 to do。"
+    },
+    {
+     "stem": "Not until he lost his job ______ the importance of saving money.",
+     "opts": [
+      [
+       "A",
+       "he realized"
+      ],
+      [
+       "B",
+       "realized he"
+      ],
+      [
+       "C",
+       "did he realize"
+      ],
+      [
+       "D",
+       "he did realize"
+      ]
+     ],
+     "ans": "C",
+     "exp": "Not until... 位于句首，主句用部分倒装；一般过去时助动词 did 提前，选 did he realize。"
+    },
+    {
+     "stem": "The book is ______ worth reading; I have read it twice.",
+     "opts": [
+      [
+       "A",
+       "very"
+      ],
+      [
+       "B",
+       "well"
+      ],
+      [
+       "C",
+       "quite"
+      ],
+      [
+       "D",
+       "too"
+      ]
+     ],
+     "ans": "B",
+     "exp": "be well worth doing 很值得做，well 修饰 worth，不用 very。"
+    },
+    {
+     "stem": "Tom as well as his parents ______ interested in Chinese history.",
+     "opts": [
+      [
+       "A",
+       "are"
+      ],
+      [
+       "B",
+       "is"
+      ],
+      [
+       "C",
+       "have"
+      ],
+      [
+       "D",
+       "were"
+      ]
+     ],
+     "ans": "B",
+     "exp": "as well as 连接主语时，谓语与前面的主语 Tom 保持一致，用单数 is。"
+    },
+    {
+     "stem": "The house ______ we lived ten years ago has been pulled down.",
+     "opts": [
+      [
+       "A",
+       "where"
+      ],
+      [
+       "B",
+       "which"
+      ],
+      [
+       "C",
+       "that"
+      ],
+      [
+       "D",
+       "when"
+      ]
+     ],
+     "ans": "A",
+     "exp": "先行词 the house 是地点，从句 we lived 不缺主语/宾语，缺地点状语，用 where。"
+    },
+    {
+     "stem": "I would rather you ______ me the truth yesterday.",
+     "opts": [
+      [
+       "A",
+       "tell"
+      ],
+      [
+       "B",
+       "told"
+      ],
+      [
+       "C",
+       "had told"
+      ],
+      [
+       "D",
+       "would tell"
+      ]
+     ],
+     "ans": "C",
+     "exp": "would rather + 从句，表示对过去情况的愿望用过去完成时 had told。"
+    },
+    {
+     "stem": "The number of tourists to Chengdu ______ greatly in the past few years.",
+     "opts": [
+      [
+       "A",
+       "have increased"
+      ],
+      [
+       "B",
+       "has increased"
+      ],
+      [
+       "C",
+       "increased"
+      ],
+      [
+       "D",
+       "is increasing"
+      ]
+     ],
+     "ans": "B",
+     "exp": "the number of + 复数名词作主语，谓语用单数；in the past few years 与现在完成时连用，选 has increased。"
+    },
+    {
+     "stem": "______ from the top of the mountain, the city looks very beautiful.",
+     "opts": [
+      [
+       "A",
+       "Seeing"
+      ],
+      [
+       "B",
+       "Seen"
+      ],
+      [
+       "C",
+       "To see"
+      ],
+      [
+       "D",
+       "See"
+      ]
+     ],
+     "ans": "B",
+     "exp": "the city 与 see 是被动关系，用过去分词 Seen 作状语。"
+    },
+    {
+     "stem": "She spoke at the meeting ______ she were the manager.",
+     "opts": [
+      [
+       "A",
+       "as if"
+      ],
+      [
+       "B",
+       "even though"
+      ],
+      [
+       "C",
+       "in case"
+      ],
+      [
+       "D",
+       "as long as"
+      ]
+     ],
+     "ans": "A",
+     "exp": "as if 引导方式状语从句，从句用 were 表示与事实相反的虚拟。"
+    },
+    {
+     "stem": "The more you practice, ______ progress you will make.",
+     "opts": [
+      [
+       "A",
+       "the greater"
+      ],
+      [
+       "B",
+       "greater"
+      ],
+      [
+       "C",
+       "the greatest"
+      ],
+      [
+       "D",
+       "greatest"
+      ]
+     ],
+     "ans": "A",
+     "exp": "the + 比较级..., the + 比较级... 表示“越……越……”，选 the greater。"
+    }
+   ]
+  },
+  "sections": [
+   {
+    "part": "Part I 词汇与语法结构",
+    "score": 20,
+    "rule": "20题×1分",
+    "groups": [
+     "mock1_grammar"
+    ],
+    "per": 1
+   },
+   {
+    "part": "Part II 阅读理解",
+    "score": 40,
+    "rule": "4篇×5题×2分",
+    "groups": [
+     "reading1",
+     "reading2",
+     "reading3",
+     "reading4"
+    ],
+    "per": 2
+   },
+   {
+    "part": "Part III 完形填空",
+    "score": 30,
+    "rule": "2篇共20空×1.5分",
+    "groups": [
+     "cloze1",
+     "cloze2026"
+    ],
+    "per": 1.5
+   },
+   {
+    "part": "Part IV 补全对话",
+    "score": 10,
+    "rule": "5空×2分",
+    "groups": [
+     "dialogue1"
+    ],
+    "per": 2
+   },
+   {
+    "part": "Part V 选词填空",
+    "score": 10,
+    "rule": "10空×1分",
+    "groups": [
+     "banked1"
+    ],
+    "per": 1
+   }
+  ],
+  "translations": [
+   {
+    "type": "英译汉",
+    "q": "Good habits are formed little by little in daily life.",
+    "a": "好习惯是在日常生活中一点一点养成的。",
+    "note": "little by little 一点一点地；be formed 被养成。"
+   },
+   {
+    "type": "英译汉",
+    "q": "The teacher encouraged us to express our ideas bravely in class.",
+    "a": "老师鼓励我们在课堂上勇敢表达自己的想法。",
+    "note": "encourage sb to do sth 鼓励某人做某事；express one's ideas 表达想法。"
+   },
+   {
+    "type": "英译汉",
+    "q": "Reading widely can open our eyes and enrich our minds.",
+    "a": "广泛阅读可以开阔视野、丰富思想。",
+    "note": "reading widely 广泛阅读（动名词作主语）；open one's eyes 开阔视野；enrich 丰富。"
+   },
+   {
+    "type": "汉译英",
+    "q": "如果有任何问题，请及时联系我们的客户服务人员。",
+    "a": "If you have any questions, please contact our customer service staff in time.",
+    "note": "if 条件状语从句；contact sb 联系某人；in time 及时。"
+   },
+   {
+    "type": "汉译英",
+    "q": "坚持锻炼比偶尔剧烈运动更有益于健康。",
+    "a": "Regular exercise is more beneficial to health than occasional intense exercise.",
+    "note": "regular exercise 规律锻炼；be beneficial to 对……有益；occasional 偶尔的；intense 剧烈的。"
+   }
+  ],
+  "writing": {
+   "title": "Good Habits Make a Difference",
+   "requirement": "Write a short essay of about 100 words on the topic “Good Habits Make a Difference”. You should include: 1) why good habits are important; 2) one good habit you have formed and how it helps you; 3) your advice to classmates.",
+   "words": 100,
+   "outline": [
+    "第一段：点题，说明好习惯的重要性（2–3句）。",
+    "第二段：写一个自己养成的好习惯及具体作用（4–5句，用 First/For example 等衔接）。",
+    "第三段：给同学的建议 + 总结（2–3句，用 In my opinion/Let's...）。"
+   ]
+  }
+ },
  "sources": {
   "official": "四川省教育厅《四川省普通高校专升本考试要求 大学英语》（2024年起统一命题的依据）",
   "officialUrl": "https://edu.sc.gov.cn/scedu/c100495/2021/8/5/0fb9140b78414a36899ae0faf30c30de/files/1cb1516ec04244ba8e3259df8ecf30cb.pdf",
@@ -8661,5 +9230,5 @@ window.ENG_DATA = {
    }
   ]
  },
- "quizCount": 195
+ "quizCount": 215
 };

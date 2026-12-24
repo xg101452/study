@@ -18,10 +18,26 @@
   D.grammar.forEach(function (g) {
     ALL_GROUPS.push({ id: g.id, part: g.part, kind: 'single', title: g.title, questions: g.quiz, grammar: true, kuke: g.kuke });
   });
+  if (D.mock && D.mock.grammar) ALL_GROUPS.push(D.mock.grammar);
   if (D.exam2024) ALL_GROUPS.push(D.exam2024);
   ALL_GROUPS.push(D.exam2025);
   if (D.exam2026) ALL_GROUPS.push(D.exam2026);
   D.groups.forEach(function (g) { ALL_GROUPS.push(g); });
+  if (D.mock) {
+    D.mock.sections.forEach(function (sec) {
+      sec.groups = sec.groups.map(function (gid) {
+        if (gid === D.mock.grammar.id) return gid;
+        var orig = null;
+        ALL_GROUPS.forEach(function (x) { if (x.id === gid) orig = x; });
+        if (!orig || orig.mock) return gid;
+        var mg = {};
+        Object.keys(orig).forEach(function (k) { mg[k] = orig[k]; });
+        mg.id = 'mock_' + gid; mg.part = '全真模考'; mg.mock = true;
+        ALL_GROUPS.push(mg);
+        return mg.id;
+      });
+    });
+  }
   ALL_GROUPS.forEach(function (g) {
     GMAP[g.id] = g;
     g.questions.forEach(function (q, i) {
@@ -31,7 +47,7 @@
   });
 
   function loadState() {
-    var base = { ans: {}, wrong: {}, plan: {}, vocab: {}, draft: {}, kuke: {} };
+    var base = { ans: {}, wrong: {}, plan: {}, vocab: {}, draft: {}, kuke: {}, mock: {} };
     try {
       var raw = JSON.parse(localStorage.getItem(LS) || '{}');
       Object.keys(base).forEach(function (k) { if (raw[k] && typeof raw[k] === 'object') base[k] = raw[k]; });
@@ -45,6 +61,13 @@
   }
   function fmt(s) {
     return esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>');
+  }
+  function backLink(g) {
+    if (g.grammar) return '#/grammar/' + g.id;
+    if (['s24', 's25', 's26'].indexOf(g.id) >= 0) return '#/exam2025';
+    if (g.id === 'mock1_grammar' || g.mock) return '#/mock';
+    var map = { '补全对话': '#/practice/dialogue', '阅读理解': '#/practice/reading', '完形填空': '#/practice/cloze', '选词填空': '#/practice/banked', '选句填空': '#/practice/optional' };
+    return map[g.part] || '#/practice/optional';
   }
   function optsOf(g, q) { return q.opts && q.opts.length ? q.opts : (g.bank || []); }
   function qidOf(g, i) { return g.id + ':' + (i + 1); }
@@ -73,7 +96,7 @@
   var NAV = [
     ['home', '总', '学习总览'], ['plan', '计', '90→120 计划'], ['grammar', '法', '语法 16 讲'],
     ['skills', '题', '题型技巧'], ['vocab', '词', '高频词汇'], ['kuke', '库', '库课资料'], ['practice', '练', '专项训练'],
-    ['exam2025', '真', '真题 24-26'], ['writing', '写', '写作模板'], ['wrong', '错', '错题本'], ['syllabus', '纲', '考纲与课程']
+    ['exam2025', '真', '真题 24-26'], ['mock', '模', '全真模考'], ['writing', '写', '写作模板'], ['wrong', '错', '错题本'], ['syllabus', '纲', '考纲与课程']
   ];
   function navHTML() {
     return NAV.map(function (n) {
@@ -152,6 +175,7 @@
       var g = GMAP[el.getAttribute('data-score')];
       if (g) el.textContent = scoreText(g);
     });
+    updateMockScore();
   }
 
   function handleOpt(btn) {
@@ -200,6 +224,7 @@
     });
     saveState();
     refreshGroup(gid);
+    updateMockScore();
     updateNav(document.body.getAttribute('data-page'));
   }
 
@@ -210,7 +235,7 @@
       '<div class="kicker">' + kicker + '</div><h1>' + title + '</h1><p>' + desc + '</p></div></header>';
   }
   function renderHome() {
-    var ansKeys = Object.keys(state.ans);
+    var ansKeys = Object.keys(state.ans).filter(function (k) { return k.indexOf('mock_') !== 0; });
     var corr = ansKeys.filter(function (k) { return state.ans[k].ok; }).length;
     var rate = ansKeys.length ? Math.round(corr * 100 / ansKeys.length) : 0;
     var tasks = allTasks().length, done = doneTasks();
@@ -238,7 +263,8 @@
       '<a class="qcard-link" href="#/grammar"><b>① 语法 16 讲</b><span>词法 7 讲 + 句法 9 讲，每讲配 3–4 道随堂题</span><em>先补地基 →</em></a>' +
       '<a class="qcard-link" href="#/vocab"><b>② 高频词汇</b><span>动词短语、易混词、形容词副词辨析、写作词块</span><em>每天滚动背 →</em></a>' +
       '<a class="qcard-link" href="#/exam2025"><b>③ 2024–2026 真题 Part I</b><span>连续三年各20道真题回忆版，答案核对+逐题解析</span><em>摸清真题难度 →</em></a>' +
-      '<a class="qcard-link" href="#/practice/dialogue"><b>④ 题型专项</b><span>补全对话、阅读、完形、选词填空、翻译</span><em>学一型练一型 →</em></a>' +
+      '<a class="qcard-link" href="#/mock"><b>④ 全真模考</b><span>150分/120分钟，7部分整套练，客观题自动判分</span><em>按考试节奏做一套 →</em></a>' +
+      '<a class="qcard-link" href="#/practice/dialogue"><b>题型专项</b><span>补全对话、阅读、完形、选词填空、翻译</span><em>学一型练一型 →</em></a>' +
       '<a class="qcard-link" href="#/skills"><b>题型技巧</b><span>10 类考纲题型的步骤、信号词和避坑</span><em>做题前先看 →</em></a>' +
       '<a class="qcard-link" href="#/writing"><b>写作模板</b><span>4 篇范文 + 3 个万能框架 + 高分句型</span><em>背框架，不背整篇 →</em></a>' +
       '<a class="qcard-link" href="#/kuke/forms"><b>⑤ 库课资料库</b><span>400组变形词、632短语、100写作句型、64条语法公式、30条秘籍</span><em>库课讲义原文 →</em></a>' +
@@ -383,6 +409,77 @@
       '<div class="wrap">' + sub + content + '</div>';
   }
 
+  /* ---------- mock exam ---------- */
+  function mockScoreData() {
+    var got = 0, total = 0, answered = 0, totalQ = 0;
+    D.mock.sections.forEach(function (sec) {
+      sec.groups.forEach(function (gid) {
+        var g = GMAP[gid]; if (!g) return;
+        g.questions.forEach(function (q, i) {
+          total += sec.per; totalQ++;
+          var sv = state.ans[gid + ':' + (i + 1)];
+          if (sv) { answered++; if (sv.ok) got += sec.per; }
+        });
+      });
+    });
+    return {got: Math.round(got * 10) / 10, total: total, answered: answered, totalQ: totalQ};
+  }
+  function mockScoreHTML() {
+    var s = mockScoreData();
+    return '客观题：已答 <b>' + s.answered + ' / ' + s.totalQ + '</b> 题 · 自动得分 <b>' + s.got + ' / ' + s.total + '</b>（翻译15分 + 写作25分共40分请对照参考答案自评）';
+  }
+  function mockTimeText(sec) {
+    sec = Math.max(0, Math.floor(sec));
+    var m = Math.floor(sec / 60), r = sec % 60;
+    return m + ':' + (r < 10 ? '0' : '') + r;
+  }
+  function mockLeftSec() {
+    var m = D.mock, st = state.mock || {};
+    if (st.submitted) return 0;
+    if (!st.start) return m.minutes * 60;
+    return Math.max(0, m.minutes * 60 - Math.floor((Date.now() - st.start) / 1000));
+  }
+  function updateMockScore() {
+    var el = document.getElementById('mockScore');
+    if (el) el.innerHTML = mockScoreHTML();
+  }
+  function mockTick() {
+    if (document.body.getAttribute('data-page') !== 'mock') return;
+    var el = document.getElementById('mockTimer'); if (!el) return;
+    var st = state.mock || {}, total = D.mock.minutes * 60;
+    if (!st.start || st.submitted) return;
+    var left = total - Math.floor((Date.now() - st.start) / 1000);
+    if (left <= 0) {
+      st.used = total; st.submitted = true; saveState(); render(); return;
+    }
+    el.textContent = mockTimeText(left);
+  }
+  function renderMock() {
+    var m = D.mock, st = state.mock || {}, left = mockLeftSec();
+    var timer = st.submitted ? '00:00' : mockTimeText(left);
+    var status = st.submitted
+      ? '<div class="callout" style="border-left:4px solid #c96b84"><b>本卷已交卷。</b>客观题自动得分见下方；翻译和写作请展开参考答案/对照清单自评，两题共40分。想再练一次可点“重置本卷”。</div>'
+      : (st.start ? '<div class="note">计时进行中：剩余时间到 0 会自动交卷；中途刷新页面会继续计时。</div>' : '<div class="note">点“开始计时”后按 120 分钟整套做；也可以先不计时直接做题。</div>');
+    var btns = (st.start && !st.submitted ? '' : '<button type="button" class="btn" id="mockStart">' + (st.submitted ? '重新计时（保留答案）' : '开始计时') + '</button> ') +
+      (!st.submitted ? '<button type="button" class="btn ghost" id="mockSubmit">交卷统计</button> ' : '') +
+      '<button type="button" class="btn ghost" id="mockReset">重置本卷</button>';
+    var sections = m.sections.map(function (sec) {
+      var gs = sec.groups.map(function (gid) { return GMAP[gid] ? quizBlockHTML(GMAP[gid]) : ''; }).join('');
+      return '<div class="section"><div class="sec-h"><h2>' + esc(sec.part) + '</h2><span class="sub">' + esc(sec.rule) + ' · ' + sec.score + '分</span></div>' + gs + '</div>';
+    }).join('');
+    var trans = m.translations.map(function (t) {
+      return '<div class="card" style="margin:9px 0"><span class="tag ' + (t.type === '英译汉' ? 'pink' : 'blue') + '">' + esc(t.type) + '</span><div class="qstem" style="margin:7px 0">' + esc(t.q) + '</div><details class="model"><summary>查看参考答案与要点（每题3分，自评）</summary><div class="model-essay">' + esc(t.a) + '</div><div class="note">' + esc(t.note) + '</div></details></div>';
+    }).join('');
+    var w = m.writing, draft = state.draft.mockwriting || '';
+    var writing = '<div class="prompt"><div><span class="tag pink">短文写作</span> <span class="small muted">25分 · 约 ' + w.words + ' 词</span></div><h3 style="margin-top:6px">' + esc(w.title) + '</h3><div class="req">' + esc(w.requirement) + '</div><ul class="notes" style="color:var(--ink2);font-size:13px">' + w.outline.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul><textarea class="draft" data-draft="mockwriting" placeholder="限时 25 分钟，先列提纲再写 100 词左右；草稿自动保存…">' + esc(draft) + '</textarea><div class="draft-meta"><span>草稿自动保存在本机</span><span id="wc-mockwriting">' + wordCount(draft) + ' 词</span></div><div class="note">自评标准：内容覆盖三个要点 9 分；结构清晰、衔接自然 8 分；语法与词汇准确 6 分；字数与卷面 2 分。写完后对照 <a href="#/writing">写作模板</a> 修改。</div></div>';
+    return hero(esc(m.title), 'FULL MOCK · 150分 · 120分钟', esc(m.intro), '<a href="#/home">← 返回总览</a>') +
+      '<div class="wrap"><div class="card"><div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><div style="font-size:26px;font-weight:800;color:#b8466f" id="mockTimer">' + timer + '</div><div class="small muted">剩余时间（分:秒）</div><div style="margin-left:auto;display:flex;gap:8px;flex-wrap:wrap">' + btns + '</div></div><div id="mockScore" class="small" style="margin-top:8px">' + mockScoreHTML() + '</div>' + status + '</div>' +
+      sections +
+      '<div class="section"><div class="sec-h"><h2>Part VI 翻译</h2><span class="sub">5句×3分 · 共15分 · 自评</span></div>' + trans + '</div>' +
+      '<div class="section"><div class="sec-h"><h2>Part VII 短文写作</h2><span class="sub">25分 · 自评</span></div>' + writing + '</div>' +
+      '<div class="card" style="margin-top:12px"><h3>交卷后怎么复盘</h3><p class="small muted" style="margin:0">① 先看客观题失分：语法/阅读/完形/对话/选词各丢多少分；② 阅读错题回原文找依据句；③ 翻译对照要点，写作按“内容9+结构8+语言6+字数2”自评；④ 把错题收进错题本，隔天只重做错题。</p></div></div>';
+  }
+
   function renderExam2025() {
     var g24 = D.exam2024 ? quizBlockHTML(D.exam2024) : '';
     var g26 = D.exam2026 ? quizBlockHTML(D.exam2026) : '';
@@ -419,14 +516,14 @@
     var keys = Object.keys(state.wrong);
     var content;
     if (!keys.length) {
-      content = '<div class="empty">还没有错题。去 <a href="#/exam2025">2025真题</a> 或 <a href="#/practice/dialogue">专项训练</a> 做几组题，做错的会自动收进来。</div>';
+      content = '<div class="empty">还没有错题。去 <a href="#/exam2025">真题 Part I</a>、<a href="#/mock">全真模考</a> 或 <a href="#/practice/dialogue">专项训练</a> 做几组题，做错的会自动收进来。</div>';
     } else {
       content = '<div class="subnav"><button type="button" class="btn ghost small" id="wrongClear">清空错题本</button></div>' + keys.map(function (qid) {
         var it = QINDEX[qid]; if (!it) return '';
         var q = it.q, g = it.g, saved = state.wrong[qid];
         var opts = optsOf(g, q).map(function (o) { return '<div>' + esc(o[0]) + '. ' + esc(o[1]) + '</div>'; }).join('');
         var stem = q.stem ? q.stem : (g.title + ' ' + q.q);
-        return '<div class="wrongcard"><div class="wq"><span class="qno">' + esc(g.title) + '</span> ' + esc(stem) + '</div><div class="small muted" style="margin-top:5px;display:grid;gap:2px">' + opts + '</div><div class="wa">你的答案：<b style="color:var(--red)">' + esc(saved && saved.picked ? saved.picked : '未答') + '</b> · 正确答案：<b style="color:var(--green)">' + esc(q.ans) + '</b></div><div class="note" style="margin-top:4px">' + esc(q.exp || '') + '</div><div style="margin-top:7px"><button type="button" class="btn ghost small wrong-remove" data-qid="' + qid + '">移出错题本</button> <a class="btn ghost small" href="' + (g.grammar ? '#/grammar/' + g.id : (['s24','s25','s26'].indexOf(g.id) >= 0 ? '#/exam2025' : '#/practice/dialogue')) + '">回到练习</a></div></div>';
+        return '<div class="wrongcard"><div class="wq"><span class="qno">' + esc(g.title) + '</span> ' + esc(stem) + '</div><div class="small muted" style="margin-top:5px;display:grid;gap:2px">' + opts + '</div><div class="wa">你的答案：<b style="color:var(--red)">' + esc(saved && saved.picked ? saved.picked : '未答') + '</b> · 正确答案：<b style="color:var(--green)">' + esc(q.ans) + '</b></div><div class="note" style="margin-top:4px">' + esc(q.exp || '') + '</div><div style="margin-top:7px"><button type="button" class="btn ghost small wrong-remove" data-qid="' + qid + '">移出错题本</button> <a class="btn ghost small" href="' + backLink(g) + '">回到练习</a></div></div>';
       }).join('');
     }
     return hero('错题本', 'WRONG BOOK · 反复错的才是重点', '这里只保存你做错的题，做对后会自动移出。复盘不是抄题，而是写清“我为什么错、下次看什么信号”。', '<a href="#/home">← 返回总览</a>') + '<div class="wrap">' + content + '</div>';
@@ -443,9 +540,9 @@
     return hero('考纲与课程对照', 'SYLLABUS · 只学四川专升本范围', '本站严格按四川省普通高校专升本《大学英语》考试要求（2024年起统一命题依据）和库课《2027年-四川-大学英语》145课目录组织内容；不混入外省题型、不编造考点。', '<a href="#/home">← 返回总览</a>') +
       '<div class="wrap"><div class="card"><h3>官方考试基本信息</h3><p class="small" style="margin:0;color:var(--ink2)">考试时间 120 分钟，满分 150 分（客观题约70%，主观题约30%）；要求掌握约3500个常用单词及搭配、考纲附录语法项目；题型从下列10类中选择部分题型组卷：</p><div class="subnav" style="margin:9px 0 0">' + officialTypes.map(function (t) { return '<span class="tag gray">' + t + '</span>'; }).join('') + '</div></div>' +
       '<div class="section"><div class="sec-h"><h2>2024–2025 实考组卷结构（7部分 · 150分）</h2><span class="sub">2025真题 Part I/III/IV/V/VI/VII 明确标分；2024同型</span></div><div class="tablewrap"><table><thead><tr><th>部分</th><th>题型</th><th class="c">分值</th><th>说明</th></tr></thead><tbody>' + struct + '</tbody></table></div><p class="note">说明：官方考纲是“从10类题型中选择部分组卷”，所以每年题型可能有微调；2024–2025实考采用以上7部分。选句填空、短文改错、汉译英仍在考纲内，本站“题型技巧/专项训练”已做基础覆盖，但优先级低于实考7类。</p></div>' +
-      '<div class="section"><div class="sec-h"><h2>库课《2027年-四川-大学英语》课程结构（145课时）</h2><a href="' + D.sources.kukeUrl + '" target="_blank" rel="noopener" class="small">打开库课课程页 →</a></div><div class="tablewrap"><table><thead><tr><th class="c">序</th><th>课程小节</th><th>内容</th></tr></thead><tbody>' + secs + '</tbody></table></div><p class="note">本站把库课的零基础入门+词法+句法压缩为16个语法专题，把9类题型拆成解题步骤、专项练习和2025真题Part I；库课视频里逐条展开的例句不可能全文照搬，但考点范围与题型结构一一对应。</p></div>' +
+      '<div class="section"><div class="sec-h"><h2>库课《2027年-四川-大学英语》课程结构（145课时）</h2><a href="' + D.sources.kukeUrl + '" target="_blank" rel="noopener" class="small">打开库课课程页 →</a></div><div class="tablewrap"><table><thead><tr><th class="c">序</th><th>课程小节</th><th>内容</th></tr></thead><tbody>' + secs + '</tbody></table></div><p class="note">本站把库课的零基础入门+词法+句法压缩为16个语法专题，把9类题型拆成解题步骤、专项练习和2024–2026真题Part I；库课视频里逐条展开的例句不可能全文照搬，但考点范围与题型结构一一对应。</p></div>' +
       '<div class="section"><div class="sec-h"><h2>资料来源</h2></div><div class="card srcs"><p style="margin:0 0 6px">① ' + esc(D.sources.official) + '：<a href="' + D.sources.officialUrl + '" target="_blank" rel="noopener">查看官方 PDF</a></p><p style="margin:0 0 6px">② ' + esc(D.sources.kukeTitle) + '：<a href="' + D.sources.kukeUrl + '" target="_blank" rel="noopener">查看课程页</a></p><p style="margin:0">③ ' + esc(D.sources.exam2025Note) + '</p></div></div>' +
-      '<div class="callout"><b>怎么用本站：</b>先看 <a href="#/plan">16周计划</a> 确定阶段 → 按 <a href="#/grammar">语法16讲</a> 学规则并做随堂题 → 用 <a href="#/vocab">高频词汇</a> 每天滚动背 → 按 <a href="#/skills">题型技巧</a> 去 <a href="#/practice/dialogue">专项训练</a> → 用 <a href="#/exam2025">2025真题</a> 和 <a href="#/writing">写作模板</a> 收口。错题会自动进 <a href="#/wrong">错题本</a>。</div></div>';
+      '<div class="callout"><b>怎么用本站：</b>先看 <a href="#/plan">16周计划</a> 确定阶段 → 按 <a href="#/grammar">语法16讲</a> 学规则并做随堂题 → 用 <a href="#/vocab">高频词汇</a> 每天滚动背 → 按 <a href="#/skills">题型技巧</a> 去 <a href="#/practice/dialogue">专项训练</a> → 用 <a href="#/exam2025">2024–2026真题Part I</a>、<a href="#/mock">全真模考</a> 和 <a href="#/writing">写作模板</a> 收口。错题会自动进 <a href="#/wrong">错题本</a>。</div></div>';
   }
 
   /* ---------- Kuke materials ---------- */
@@ -518,6 +615,7 @@
     else if (page === 'vocab') html = renderVocab();
     else if (page === 'practice') html = renderPractice(arg || 'dialogue');
     else if (page === 'exam2025') html = renderExam2025();
+    else if (page === 'mock') html = renderMock();
     else if (page === 'writing') html = renderWriting();
     else if (page === 'wrong') html = renderWrong();
     else if (page === 'kuke') html = renderKuke(arg || 'forms');
@@ -534,6 +632,7 @@
       vocab: '高频词汇｜小野寺英语提分站',
       practice: '专项训练｜小野寺英语提分站',
       exam2025: '真题 Part I 2024-2026｜小野寺英语提分站',
+      mock: '全真模拟卷（一）｜小野寺英语提分站',
       writing: '写作模板｜小野寺英语提分站',
       wrong: '错题本｜小野寺英语提分站',
       kuke: '库课讲义资料库｜小野寺英语提分站',
@@ -548,6 +647,27 @@
     var t = e.target;
     var opt = t.closest ? t.closest('.opt') : null;
     if (opt) { handleOpt(opt); return; }
+    if (t.id === 'mockStart') {
+      if (!state.mock) state.mock = {};
+      state.mock.start = Date.now(); state.mock.submitted = false; state.mock.used = 0; saveState(); render(); return;
+    }
+    if (t.id === 'mockSubmit') {
+      if (confirm('确定交卷吗？交卷后会停止计时并显示客观题得分。')) {
+        if (!state.mock) state.mock = {};
+        if (state.mock.start) state.mock.used = Math.min(D.mock.minutes * 60, Math.floor((Date.now() - state.mock.start) / 1000));
+        state.mock.submitted = true; saveState(); render();
+      }
+      return;
+    }
+    if (t.id === 'mockReset') {
+      if (confirm('确定重置本卷吗？本卷所有题目答案和作文草稿会清空，其他练习不受影响。')) {
+        D.mock.sections.forEach(function (sec) { sec.groups.forEach(function (gid) {
+          var g = GMAP[gid]; if (!g) return; g.questions.forEach(function (q, i) { var qid = gid + ':' + (i + 1); delete state.ans[qid]; delete state.wrong[qid]; });
+        }); });
+        delete state.mock; delete state.draft.mockwriting; saveState(); render();
+      }
+      return;
+    }
     var submit = t.closest ? t.closest('.pick-submit') : null;
     if (submit) { handlePick(submit); return; }
     var wr = t.closest ? t.closest('.wrong-remove') : null;
@@ -616,4 +736,5 @@
 
   document.getElementById('nav').innerHTML = navHTML();
   render();
+  setInterval(mockTick, 1000);
 })();
