@@ -1016,7 +1016,17 @@ window.ENG_DATA = {
      "exp": "系动词 is 的肯定句，反意疑问部分用 isn't he。"
     }
    ],
-   "demos": []
+   "demos": [
+    {
+     "q": "Which sentence has the structure SVOO (主+谓+双宾)?\nA. She is happy.  B. He gave me a book.  C. The sun rises.  D. We made him happy.",
+     "steps": [
+      "先找谓语：gave。再问“谁给了什么”：He 是主语，me 是间接宾语（人），a book 是直接宾语（物）。",
+      "能改成 give sb sth，两个宾语都指人/物，是双宾结构 SVOO。",
+      "A 是 SVP（主+系+表），C 是 SV（主+谓），D 是 SVOC（宾语+宾补），选 B。"
+     ],
+     "ans": "B"
+    }
+   ]
   },
   {
    "id": "g01",
@@ -1136,7 +1146,17 @@ window.ENG_DATA = {
      "exp": "much of the 后接不可数名词 water；谓语 has been polluted 也提示主语视为单数。"
     }
    ],
-   "demos": []
+   "demos": [
+    {
+     "q": "There are three ______ and two ______ in the meeting room.\nA. women doctors; men teachers  B. woman doctors; man teachers  C. women doctors; man teachers  D. woman doctors; men teachers",
+     "steps": [
+      "找名词词组：women/men 修饰 doctors/teachers，是“名词作定语”。",
+      "规则：man / woman 修饰名词变复数时，两个词都要变复数。",
+      "three women doctors；two men teachers，选 A。"
+     ],
+     "ans": "A"
+    }
+   ]
   },
   {
    "id": "g02",
@@ -1256,7 +1276,17 @@ window.ENG_DATA = {
      "exp": "比较对象是“天气”，不可数名词在比较结构中用 that 替代，避免重复 the weather。"
     }
    ],
-   "demos": []
+   "demos": [
+    {
+     "q": "The weather in Chengdu is warmer than ______ in Beijing.\nA. it  B. this  C. that  D. one",
+     "steps": [
+      "比较对象：The weather in Chengdu 与“北京天气”比较，避免重复用 the weather。",
+      "指代前面提到过的不可数名词 weather，且表特指“北京的天气”，用 that。",
+      "one 替代可数名词单数，it 指同一事物，this 不作这种替代，选 C。"
+     ],
+     "ans": "C"
+    }
+   ]
   },
   {
    "id": "g03",
@@ -1372,7 +1402,17 @@ window.ENG_DATA = {
      "exp": "“本没有必要买却买了”用 needn't have done；shouldn't have done 是“本不该做却做了”，语义偏责备。"
     }
    ],
-   "demos": []
+   "demos": [
+    {
+     "q": "He ______ have finished his homework, for the light in his room is still on.\nA. must  B. can't  C. should  D. need",
+     "steps": [
+      "看后半句证据：房间的灯还亮着 → 推测“他还没写完/不可能写完了”。",
+      "情态动词 + have done 表对过去的推测：must have done 肯定推测，can't have done 否定推测“不可能已经……”。",
+      "句意需要否定推测，选 B；should have done 是“本应该做”，need 不接 have done 表推测。"
+     ],
+     "ans": "B"
+    }
+   ]
   },
   {
    "id": "g04",
@@ -1488,7 +1528,17 @@ window.ENG_DATA = {
      "exp": "work hard 是“努力工作”；hardly 是“几乎不”；此处没有比较对象，用原级副词 hard。"
     }
    ],
-   "demos": []
+   "demos": [
+    {
+     "q": "This year our school has ______ students as last year.\nA. as twice many  B. twice as many  C. as many twice  D. twice many as",
+     "steps": [
+      "识别倍数比较：倍数 + as + 形容词原级 + as。",
+      "many 的比较结构是 as many ... as；twice 放在最前面。",
+      "twice as many students as last year，选 B。"
+     ],
+     "ans": "B"
+    }
+   ]
   },
   {
    "id": "g05",
@@ -1604,7 +1654,17 @@ window.ENG_DATA = {
      "exp": "look forward to 中的 to 是介词，后接动名词 seeing。"
     }
    ],
-   "demos": []
+   "demos": [
+    {
+     "q": "The accident happened ______ his carelessness.\nA. because  B. because of  C. although  D. so",
+     "steps": [
+      "看空格后：his carelessness 是名词短语，不是完整句子。",
+      "because 后接从句；because of 后接名词/代词/doing，表原因。",
+      "选 B；although 表让步，so 表结果，都不合句意和结构。"
+     ],
+     "ans": "B"
+    }
+   ]
   },
   {
    "id": "g06",
@@ -1716,7 +1776,17 @@ window.ENG_DATA = {
      "exp": "the Great Wall 是专有名词，定冠词 the；one of the + 最高级 + 复数名词。"
     }
    ],
-   "demos": []
+   "demos": [
+    {
+     "q": "He lives on ______ second floor and goes to ______ school by bike.\nA. the; /  B. a; the  C. the; the  D. a; /",
+     "steps": [
+      "第一空：序数词 second 前通常加定冠词 the，the second floor 第二层楼。",
+      "第二空：go to school 是固定短语“去上学”，school 前不加冠词。",
+      "选 A。"
+     ],
+     "ans": "A"
+    }
+   ]
   },
   {
    "id": "g07",
@@ -1836,7 +1906,17 @@ window.ENG_DATA = {
      "exp": "look up the new word in the dictionary 查词典；look after 照顾，look for 寻找，look at 看。"
     }
    ],
-   "demos": []
+   "demos": [
+    {
+     "q": "It took us two hours to ______ the problem.\nA. work out  B. put off  C. give up  D. break down",
+     "steps": [
+      "看搭配：work out the problem 解决问题/算出；put off 推迟；give up 放弃；break down 出故障/分解。",
+      "句意：我们花了两小时把问题解决出来，work out 最合适。",
+      "选 A。"
+     ],
+     "ans": "A"
+    }
+   ]
   },
   {
    "id": "g08",
