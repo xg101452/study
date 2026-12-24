@@ -19,6 +19,7 @@
   D.grammar.forEach(function (g) {
     ALL_GROUPS.push({ id: g.id, part: g.part, kind: 'single', title: g.title, questions: g.quiz, grammar: true, kuke: g.kuke });
   });
+  if (D.exam2023) ALL_GROUPS.push(D.exam2023);
   if (D.exam2024) ALL_GROUPS.push(D.exam2024);
   ALL_GROUPS.push(D.exam2025);
   if (D.exam2026) ALL_GROUPS.push(D.exam2026);
@@ -70,7 +71,7 @@
     if (g.mockRoute) return g.mockRoute;
     if (g.grammar) return '#/grammar/' + g.id;
     if (g.id === 'sichuan_diag') return '#/sichuan';
-    if (['s24', 's25', 's26'].indexOf(g.id) >= 0) return '#/exam2025';
+    if (['s24', 's25', 's26', 'exam2023'].indexOf(g.id) >= 0) return '#/exam2025';
     var map = { '补全对话': '#/practice/dialogue', '阅读理解': '#/practice/reading', '完形填空': '#/practice/cloze', '选词填空': '#/practice/banked', '选句填空': '#/practice/optional' };
     return map[g.part] || '#/practice/optional';
   }
@@ -101,7 +102,7 @@
   var NAV = [
     ['home', '总', '学习总览'], ['plan', '计', '90→120 计划'], ['grammar', '法', '语法 17 讲'],
     ['skills', '题', '题型技巧'], ['vocab', '词', '高频词汇'], ['kuke', '库', '库课资料'], ['practice', '练', '专项训练'],
-    ['exam2025', '真', '真题 24-26'], ['sichuan', '向', '四川定向'], ['mock', '模', '全真模考'], ['writing', '写', '写作模板'], ['wrong', '错', '错题本'], ['syllabus', '纲', '考纲与课程']
+    ['exam2025', '真', '真题 23-26'], ['sichuan', '向', '四川定向'], ['mock', '模', '全真模考'], ['writing', '写', '写作模板'], ['wrong', '错', '错题本'], ['syllabus', '纲', '考纲与课程']
   ];
   function navHTML() {
     return NAV.map(function (n) {
@@ -260,7 +261,7 @@
       '<div class="section"><div class="sec-h"><h2>直接开始</h2><span class="sub">点开就学</span></div><div class="grid grid-3">' +
       '<a class="qcard-link" href="#/grammar"><b>语法 17 讲</b><span>规则 + 例题 + 每讲5题以上</span><em>开始学 →</em></a>' +
       '<a class="qcard-link" href="#/vocab"><b>高频词汇</b><span>488核心词块 + 400组变形词 + 3016条大纲词表</span><em>去背词 →</em></a>' +
-      '<a class="qcard-link" href="#/exam2025"><b>2024–2026 真题 Part I</b><span>三年60题 + 考点频次统计</span><em>做真题 →</em></a>' +
+      '<a class="qcard-link" href="#/exam2025"><b>2024–2026 真题 Part I</b><span>四年90题 + 考点频次统计</span><em>做真题 →</em></a>' +
       '<a class="qcard-link" href="#/mock"><b>全真模考</b><span>两套150分/120分钟，自动判客观题</span><em>去模考 →</em></a>' +
       '<a class="qcard-link" href="#/practice/dialogue"><b>题型专项</b><span>阅读、完形、对话、选词、翻译、改错</span><em>去刷题 →</em></a>' +
       '<a class="qcard-link" href="#/writing"><b>写作模板</b><span>9篇范文 + 框架 + 高分句型</span><em>看范文 →</em></a>' +
@@ -588,10 +589,12 @@
       '<div class="wrap">' + quiz + '<div style="margin:4px 0 8px"><button type="button" class="btn ghost small" id="diagReset">重置诊断</button></div><div id="diagSummary">' + diagSummaryHTML() + '</div>' + sichuanFocusHTML() + '</div>';
   }
   function renderExam2025() {
+    var g23 = D.exam2023 ? quizBlockHTML(D.exam2023) : '';
     var g24 = D.exam2024 ? quizBlockHTML(D.exam2024) : '';
     var g26 = D.exam2026 ? quizBlockHTML(D.exam2026) : '';
-    return hero('2024–2026 真题 · Part I', '三年共60题', '2024、2025按库课公开页核对；2026为公开回忆版。', '<a href="#/home">← 返回总览</a>') +
+    return hero('2023–2026 真题 · Part I', '四年共90题', '2023–2025按公开真题页/PDF核对；2026为公开回忆版。', '<a href="#/home">← 返回总览</a>') +
       '<div class="wrap"><div class="callout">2026翻译在 <a href="#/practice/translate">翻译专项</a>；考向诊断在 <a href="#/sichuan">四川定向</a>；真题讲解视频在 <a href="#/examvideos">历年真题讲解课</a>。</div>' +
+      '<div class="section"><div class="sec-h"><h2>2023 年真题 · Part I</h2><span class="sub">30题 · 题目按公开PDF整理，答案本站核对</span></div>' + g23 + '</div>' +
       '<div class="section"><div class="sec-h"><h2>2024 年真题回忆版 · Part I</h2><span class="sub">题目、答案核对自库课公开真题页；解析为本站补充</span></div>' + g24 + '</div>' +
       '<div class="section"><div class="sec-h"><h2>2025 年真题回忆版 · Part I</h2><span class="sub">题目、答案核对自库课公开真题页；解析为本站补充</span></div>' + quizBlockHTML(D.exam2025) + '</div>' +
       '<div class="section"><div class="sec-h"><h2>2026 年真题回忆版 · Part I</h2><span class="sub">来源为公开回忆版，非官方原卷；答案与解析供练习参考</span></div>' + g26 + '</div>' +

@@ -22013,6 +22013,706 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   }
  ],
+ "exam2023": {
+  "id": "exam2023",
+  "part": "历年真题",
+  "kind": "single",
+  "title": "2023年四川专升本《大学英语》真题 · Part I",
+  "intro": "共30题，每题0.5分，共15分。题目按华腾资源公开《四川省2023年普通高校专升本招生统一考试·大学英语》PDF整理；答案与解析由本站核对。",
+  "source": "题目：华腾资源公开PDF《四川省2023年普通高校专升本招生统一考试·大学英语》；答案：本站核对",
+  "questions": [
+   {
+    "stem": "I'm leaving in ___ minute. In ___ fact, I'll leave when I turn off the lights.",
+    "opts": [
+     [
+      "A",
+      "/; the"
+     ],
+     [
+      "B",
+      "a; /"
+     ],
+     [
+      "C",
+      "a; a"
+     ],
+     [
+      "D",
+      "the; the"
+     ]
+    ],
+    "ans": "B",
+    "exp": "in a minute 意为“马上”；in fact 意为“事实上”，固定搭配均用 a/零冠词。"
+   },
+   {
+    "stem": "Please turn to Page ___, and look at the ___ picture.",
+    "opts": [
+     [
+      "A",
+      "Two; second"
+     ],
+     [
+      "B",
+      "Two; two"
+     ],
+     [
+      "C",
+      "second; two"
+     ],
+     [
+      "D",
+      "second; second"
+     ]
+    ],
+    "ans": "A",
+    "exp": "page + 基数词表示“第几页”；第二张图片用序数词 second。"
+   },
+   {
+    "stem": "The kids learned that light ___ faster than sound.",
+    "opts": [
+     [
+      "A",
+      "travel"
+     ],
+     [
+      "B",
+      "traveled"
+     ],
+     [
+      "C",
+      "travels"
+     ],
+     [
+      "D",
+      "has traveled"
+     ]
+    ],
+    "ans": "C",
+    "exp": "客观真理用一般现在时；light 不可数，谓语用 third person singular travels。"
+   },
+   {
+    "stem": "The photo exhibition was held to ___ people's environmental awareness.",
+    "opts": [
+     [
+      "A",
+      "rise"
+     ],
+     [
+      "B",
+      "give"
+     ],
+     [
+      "C",
+      "arise"
+     ],
+     [
+      "D",
+      "raise"
+     ]
+    ],
+    "ans": "D",
+    "exp": "raise 及物动词，意为“提高（意识）”；rise/arise 为不及物动词。"
+   },
+   {
+    "stem": "The famous lawyer made a speech ___ education law.",
+    "opts": [
+     [
+      "A",
+      "in"
+     ],
+     [
+      "B",
+      "on"
+     ],
+     [
+      "C",
+      "at"
+     ],
+     [
+      "D",
+      "for"
+     ]
+    ],
+    "ans": "B",
+    "exp": "make a speech on... 表示“作关于……的演讲”。"
+   },
+   {
+    "stem": "—We need a drink. —___! Let's have one.",
+    "opts": [
+     [
+      "A",
+      "Greatly"
+     ],
+     [
+      "B",
+      "Simply"
+     ],
+     [
+      "C",
+      "Possibly"
+     ],
+     [
+      "D",
+      "Exactly"
+     ]
+    ],
+    "ans": "D",
+    "exp": "Exactly 表示“确实如此、正是”，符合语境。"
+   },
+   {
+    "stem": "Neither you nor I am the expert on this issue, ___?",
+    "opts": [
+     [
+      "A",
+      "are we"
+     ],
+     [
+      "B",
+      "aren't we"
+     ],
+     [
+      "C",
+      "do we"
+     ],
+     [
+      "D",
+      "don't we"
+     ]
+    ],
+    "ans": "A",
+    "exp": "neither 是否定词，反意疑问句前否后肯；谓语是 be 动词，用 are we。"
+   },
+   {
+    "stem": "The hall was named after the professor ___ had made a great contribution to the university.",
+    "opts": [
+     [
+      "A",
+      "which"
+     ],
+     [
+      "B",
+      "who"
+     ],
+     [
+      "C",
+      "whose"
+     ],
+     [
+      "D",
+      "whom"
+     ]
+    ],
+    "ans": "B",
+    "exp": "先行词 professor 是人，从句缺主语，用 who。"
+   },
+   {
+    "stem": "Hardly had I put down my cellphone ___ it rang again.",
+    "opts": [
+     [
+      "A",
+      "as"
+     ],
+     [
+      "B",
+      "than"
+     ],
+     [
+      "C",
+      "after"
+     ],
+     [
+      "D",
+      "when"
+     ]
+    ],
+    "ans": "D",
+    "exp": "Hardly...when... 固定句型，意为“一……就……”。"
+   },
+   {
+    "stem": "Peter won first prize in the Chinese Speech Competition. He ___ have studied very hard.",
+    "opts": [
+     [
+      "A",
+      "may"
+     ],
+     [
+      "B",
+      "should"
+     ],
+     [
+      "C",
+      "must"
+     ],
+     [
+      "D",
+      "could"
+     ]
+    ],
+    "ans": "C",
+    "exp": "must have done 表示对过去情况的肯定推测。"
+   },
+   {
+    "stem": "The AI engineer, as well as his team members, ___ to attend the seminar on ChatGPT last month.",
+    "opts": [
+     [
+      "A",
+      "was invited"
+     ],
+     [
+      "B",
+      "were invited"
+     ],
+     [
+      "C",
+      "have been invited"
+     ],
+     [
+      "D",
+      "has been invited"
+     ]
+    ],
+    "ans": "A",
+    "exp": "as well as 连接主语时谓语与前面主语 the AI engineer 一致；last month 用一般过去时被动 was invited。"
+   },
+   {
+    "stem": "The teacher explained it again ___ he could make himself better understood.",
+    "opts": [
+     [
+      "A",
+      "now that"
+     ],
+     [
+      "B",
+      "such that"
+     ],
+     [
+      "C",
+      "so that"
+     ],
+     [
+      "D",
+      "in that"
+     ]
+    ],
+    "ans": "C",
+    "exp": "so that 引导目的状语从句，意为“以便”。"
+   },
+   {
+    "stem": "The ___ of blood always makes her frightened.",
+    "opts": [
+     [
+      "A",
+      "sight"
+     ],
+     [
+      "B",
+      "view"
+     ],
+     [
+      "C",
+      "look"
+     ],
+     [
+      "D",
+      "glance"
+     ]
+    ],
+    "ans": "A",
+    "exp": "the sight of blood 意为“看见血”。"
+   },
+   {
+    "stem": "As we arrived too early, ___ of the rooms were ready.",
+    "opts": [
+     [
+      "A",
+      "all"
+     ],
+     [
+      "B",
+      "none"
+     ],
+     [
+      "C",
+      "any"
+     ],
+     [
+      "D",
+      "both"
+     ]
+    ],
+    "ans": "B",
+    "exp": "none of the rooms 表示“没有一个房间”，谓语用 were。"
+   },
+   {
+    "stem": "When he was a child, the scientist was ___ about how life on earth began.",
+    "opts": [
+     [
+      "A",
+      "curious"
+     ],
+     [
+      "B",
+      "anxious"
+     ],
+     [
+      "C",
+      "careful"
+     ],
+     [
+      "D",
+      "hopeful"
+     ]
+    ],
+    "ans": "A",
+    "exp": "be curious about 对……好奇。"
+   },
+   {
+    "stem": "—Have you completed your report yet? —No, but I ___ on it all day yesterday.",
+    "opts": [
+     [
+      "A",
+      "would work"
+     ],
+     [
+      "B",
+      "had worked"
+     ],
+     [
+      "C",
+      "have worked"
+     ],
+     [
+      "D",
+      "was working"
+     ]
+    ],
+    "ans": "D",
+    "exp": "all day yesterday 表示过去某段时间持续进行的动作，用过去进行时。"
+   },
+   {
+    "stem": "___ I know, they will go to Chengdu to watch the World University Games this summer.",
+    "opts": [
+     [
+      "A",
+      "As though"
+     ],
+     [
+      "B",
+      "Even if"
+     ],
+     [
+      "C",
+      "As soon as"
+     ],
+     [
+      "D",
+      "As far as"
+     ]
+    ],
+    "ans": "D",
+    "exp": "As far as I know 意为“据我所知”。"
+   },
+   {
+    "stem": "Never in my life ___ such a wonderful lion dance.",
+    "opts": [
+     [
+      "A",
+      "have I seen"
+     ],
+     [
+      "B",
+      "I have seen"
+     ],
+     [
+      "C",
+      "did I see"
+     ],
+     [
+      "D",
+      "I saw"
+     ]
+    ],
+    "ans": "A",
+    "exp": "Never 位于句首引起部分倒装；结合语境用现在完成时 have I seen。"
+   },
+   {
+    "stem": "The school ___ great importance to students' mental health.",
+    "opts": [
+     [
+      "A",
+      "attaches"
+     ],
+     [
+      "B",
+      "takes"
+     ],
+     [
+      "C",
+      "pays"
+     ],
+     [
+      "D",
+      "offers"
+     ]
+    ],
+    "ans": "A",
+    "exp": "attach great importance to 意为“高度重视”。"
+   },
+   {
+    "stem": "They were ___ in the middle of their telephone conversation.",
+    "opts": [
+     [
+      "A",
+      "cut away"
+     ],
+     [
+      "B",
+      "cut up"
+     ],
+     [
+      "C",
+      "cut down"
+     ],
+     [
+      "D",
+      "cut off"
+     ]
+    ],
+    "ans": "D",
+    "exp": "cut off 意为“中断（电话）”。"
+   },
+   {
+    "stem": "It was only 5 p.m., ___ the street lights in the northeast of the city were already on.",
+    "opts": [
+     [
+      "A",
+      "Although"
+     ],
+     [
+      "B",
+      "However"
+     ],
+     [
+      "C",
+      "Since"
+     ],
+     [
+      "D",
+      "For"
+     ]
+    ],
+    "ans": "A",
+    "exp": "前后为让步关系：虽然才下午5点，路灯已经亮了。"
+   },
+   {
+    "stem": "They gave a(n) ___ broadcast while the talent show was going on.",
+    "opts": [
+     [
+      "A",
+      "living"
+     ],
+     [
+      "B",
+      "live"
+     ],
+     [
+      "C",
+      "alive"
+     ],
+     [
+      "D",
+      "lively"
+     ]
+    ],
+    "ans": "B",
+    "exp": "live broadcast 意为“现场直播”。"
+   },
+   {
+    "stem": "Lily has made an ___ to meet her science teacher next Monday.",
+    "opts": [
+     [
+      "A",
+      "attention"
+     ],
+     [
+      "B",
+      "approval"
+     ],
+     [
+      "C",
+      "agreement"
+     ],
+     [
+      "D",
+      "appointment"
+     ]
+    ],
+    "ans": "D",
+    "exp": "make an appointment 意为“预约”。"
+   },
+   {
+    "stem": "It is high time you ___ smoking.",
+    "opts": [
+     [
+      "A",
+      "give up"
+     ],
+     [
+      "B",
+      "gave up"
+     ],
+     [
+      "C",
+      "must give up"
+     ],
+     [
+      "D",
+      "will give up"
+     ]
+    ],
+    "ans": "B",
+    "exp": "It is high time + 主语 + 过去式，表示“该做某事了”。"
+   },
+   {
+    "stem": "Weather ___, the foreign guests will visit the Panda Base.",
+    "opts": [
+     [
+      "A",
+      "permits"
+     ],
+     [
+      "B",
+      "permitted"
+     ],
+     [
+      "C",
+      "permitting"
+     ],
+     [
+      "D",
+      "is permitted"
+     ]
+    ],
+    "ans": "C",
+    "exp": "Weather permitting 为独立主格结构，意为“天气允许的话”。"
+   },
+   {
+    "stem": "The manager had his assistant ___ a presentation for the meeting with the clients.",
+    "opts": [
+     [
+      "A",
+      "preparing"
+     ],
+     [
+      "B",
+      "to prepare"
+     ],
+     [
+      "C",
+      "prepared"
+     ],
+     [
+      "D",
+      "prepare"
+     ]
+    ],
+    "ans": "D",
+    "exp": "have sb do sth 表示“让某人做某事”，用动词原形。"
+   },
+   {
+    "stem": "___ finds the lost car will get a gift as a reward.",
+    "opts": [
+     [
+      "A",
+      "Whomever"
+     ],
+     [
+      "B",
+      "No matter whom"
+     ],
+     [
+      "C",
+      "Whoever"
+     ],
+     [
+      "D",
+      "No matter who"
+     ]
+    ],
+    "ans": "C",
+    "exp": "主语从句缺主语，用 Whoever 引导，意为“无论谁”。"
+   },
+   {
+    "stem": "We were excited to learn Prof. Tu Youyou became the ___ scientist that won the Nobel Prize.",
+    "opts": [
+     [
+      "A",
+      "Chinese woman first"
+     ],
+     [
+      "B",
+      "first Chinese woman"
+     ],
+     [
+      "C",
+      "Chinese first woman"
+     ],
+     [
+      "D",
+      "first woman Chinese"
+     ]
+    ],
+    "ans": "B",
+    "exp": "多个形容词排序：first 在前，Chinese 表国籍，woman 表性别，选 first Chinese woman。"
+   },
+   {
+    "stem": "I'd like to take ___ of this opportunity to thank you for your support.",
+    "opts": [
+     [
+      "A",
+      "rise"
+     ],
+     [
+      "B",
+      "care"
+     ],
+     [
+      "C",
+      "advantage"
+     ],
+     [
+      "D",
+      "notice"
+     ]
+    ],
+    "ans": "C",
+    "exp": "take advantage of 意为“利用”。"
+   },
+   {
+    "stem": "Traveling is becoming ___ popular in China as more and more people have their own cars.",
+    "opts": [
+     [
+      "A",
+      "importantly"
+     ],
+     [
+      "B",
+      "successfully"
+     ],
+     [
+      "C",
+      "increasingly"
+     ],
+     [
+      "D",
+      "mostly"
+     ]
+    ],
+    "ans": "C",
+    "exp": "increasingly popular 意为“越来越受欢迎”。"
+   }
+  ]
+ },
  "exam2024": {
   "id": "s24",
   "part": "真题",
@@ -26336,7 +27036,7 @@ window.ENG_DATA = {
     "name": "2023年真题",
     "duration": "3:09:15",
     "year": "2023",
-    "site": ""
+    "site": "#/exam2025"
    },
    {
     "id": "ev37",
@@ -28301,5 +29001,5 @@ window.ENG_DATA = {
    }
   ]
  },
- "quizCount": 325
+ "quizCount": 355
 };
