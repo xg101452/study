@@ -687,6 +687,55 @@ window.ENG_DATA = {
    "q": "他的家乡发生了很大的变化，这一点让他很惊讶。",
    "a": "Great changes have taken place in his hometown, which makes him very surprised. / He is very surprised at the great changes that have taken place in his hometown.",
    "note": "take place 发生（无被动）；which 引导非限制性定语从句指代前面整件事。"
+  },
+  {
+   "id": "t26-1",
+   "type": "2026真题·英译汉",
+   "q": "With the development of technology, more and more people can work from home.",
+   "a": "随着技术的发展，越来越多的人可以在家工作。",
+   "note": "with the development of 随着……的发展；work from home 居家办公。"
+  },
+  {
+   "id": "t26-2",
+   "type": "2026真题·英译汉",
+   "q": "It is never too late to develop a new habit.",
+   "a": "培养新习惯永远不嫌晚。",
+   "note": "It is never too late to do sth 做某事永远不晚；develop a habit 养成习惯。"
+  },
+  {
+   "id": "t26-3",
+   "type": "2026真题·英译汉",
+   "q": "The more you practice, the more confident you will become.",
+   "a": "你练得越多，就会变得越自信。",
+   "note": "the + 比较级..., the + 比较级... 越……越……。"
+  },
+  {
+   "id": "t26-4",
+   "type": "2026真题·英译汉",
+   "q": "Online education has both advantages and disadvantages.",
+   "a": "在线教育既有优点，也有缺点。",
+   "note": "both...and... 既……又……；advantages and disadvantages 优缺点。"
+  },
+  {
+   "id": "t26-5",
+   "type": "2026真题·英译汉",
+   "q": "Many college students take part-time jobs to reduce the financial burden on their families.",
+   "a": "许多大学生做兼职工作，以减轻家庭的财务负担。",
+   "note": "take part-time jobs 做兼职；reduce the financial burden on... 减轻……的财务负担。"
+  },
+  {
+   "id": "t26-6",
+   "type": "2026真题·汉译英",
+   "q": "如果有任何问题，请及时联系我们的客户服务人员。",
+   "a": "If you have any questions, please contact our customer service staff in time.",
+   "note": "if 条件状语从句；contact sb 联系某人；in time 及时。"
+  },
+  {
+   "id": "t26-7",
+   "type": "2026真题·汉译英",
+   "q": "坚持锻炼比偶尔剧烈运动更有益于健康。",
+   "a": "Regular exercise is more beneficial to health than occasional intense exercise.",
+   "note": "regular exercise 坚持/规律锻炼；be beneficial to 对……有益；occasional 偶尔的；intense 剧烈的。"
   }
  ],
  "grammar": [
@@ -3724,6 +3773,477 @@ window.ENG_DATA = {
    }
   ]
  },
+ "exam2026": {
+  "id": "s26",
+  "part": "真题",
+  "kind": "single",
+  "type": "single",
+  "title": "2026年四川专升本《大学英语》真题回忆版 · Part I 词汇与语法结构",
+  "intro": "共20题，每题1分，共20分。题目按公开的《2026普通高等学校专升本英语考试真题回忆版》整理，答案与解析供练习参考；回忆版不等于官方原卷，以当年正式试卷为准。",
+  "source": "人人文库《2026普通高等学校专升本英语考试真题回忆版》（2026-09-23上传）；仅用于真题风格训练，不冒充官方原卷。",
+  "questions": [
+   {
+    "stem": "It is essential that every student ______ the safety rules in the laboratory.",
+    "opts": [
+     [
+      "A",
+      "follows"
+     ],
+     [
+      "B",
+      "followed"
+     ],
+     [
+      "C",
+      "follow"
+     ],
+     [
+      "D",
+      "will follow"
+     ]
+    ],
+    "ans": "C",
+    "exp": "It is essential that... 句型中从句谓语用 (should) + 动词原形，should 可省略，选 follow。"
+   },
+   {
+    "stem": "The new policy will come into ______ on the first day of next month.",
+    "opts": [
+     [
+      "A",
+      "effect"
+     ],
+     [
+      "B",
+      "effort"
+     ],
+     [
+      "C",
+      "affect"
+     ],
+     [
+      "D",
+      "afford"
+     ]
+    ],
+    "ans": "A",
+    "exp": "come into effect 固定短语“生效”；effort 努力，affect v. 影响，afford 负担得起。"
+   },
+   {
+    "stem": "Hardly had she sat down ______ the phone rang again.",
+    "opts": [
+     [
+      "A",
+      "than"
+     ],
+     [
+      "B",
+      "when"
+     ],
+     [
+      "C",
+      "as"
+     ],
+     [
+      "D",
+      "while"
+     ]
+    ],
+    "ans": "B",
+    "exp": "hardly...when... 表示“一……就……”，hardly 位于句首时主句用过去完成时部分倒装。"
+   },
+   {
+    "stem": "The number of students majoring in engineering ______ increased rapidly in recent years.",
+    "opts": [
+     [
+      "A",
+      "have"
+     ],
+     [
+      "B",
+      "has"
+     ],
+     [
+      "C",
+      "are"
+     ],
+     [
+      "D",
+      "were"
+     ]
+    ],
+    "ans": "B",
+    "exp": "the number of + 复数名词作主语，谓语用单数；in recent years 与现在完成时连用，选 has。"
+   },
+   {
+    "stem": "I’d rather you ______ anything about it for the time being.",
+    "opts": [
+     [
+      "A",
+      "don’t do"
+     ],
+     [
+      "B",
+      "didn’t do"
+     ],
+     [
+      "C",
+      "won’t do"
+     ],
+     [
+      "D",
+      "haven’t done"
+     ]
+    ],
+    "ans": "B",
+    "exp": "would rather 后接从句，表示对现在或将来的愿望用过去式，故选 didn’t do。"
+   },
+   {
+    "stem": "______ the heavy rain, the football match was postponed to next week.",
+    "opts": [
+     [
+      "A",
+      "Because"
+     ],
+     [
+      "B",
+      "In spite of"
+     ],
+     [
+      "C",
+      "Due to"
+     ],
+     [
+      "D",
+      "Even if"
+     ]
+    ],
+    "ans": "C",
+    "exp": "due to 后接名词短语表原因“由于大雨”；because/even if 后接从句，in spite of 表让步。"
+   },
+   {
+    "stem": "The manager required that the report ______ before 5 p.m.",
+    "opts": [
+     [
+      "A",
+      "be finished"
+     ],
+     [
+      "B",
+      "finished"
+     ],
+     [
+      "C",
+      "will be finished"
+     ],
+     [
+      "D",
+      "is finished"
+     ]
+    ],
+    "ans": "A",
+    "exp": "require 后 that 从句用 (should) + 动词原形；report 与 finish 是被动关系，故用 be finished。"
+   },
+   {
+    "stem": "This is the very book ______ I have been looking for.",
+    "opts": [
+     [
+      "A",
+      "which"
+     ],
+     [
+      "B",
+      "what"
+     ],
+     [
+      "C",
+      "that"
+     ],
+     [
+      "D",
+      "as"
+     ]
+    ],
+    "ans": "C",
+    "exp": "先行词被 the very 修饰时，定语从句关系代词用 that。"
+   },
+   {
+    "stem": "There is no point ______ about the result now.",
+    "opts": [
+     [
+      "A",
+      "to worry"
+     ],
+     [
+      "B",
+      "worrying"
+     ],
+     [
+      "C",
+      "worry"
+     ],
+     [
+      "D",
+      "worried"
+     ]
+    ],
+    "ans": "B",
+    "exp": "There is no point (in) doing sth 表示“做某事没有意义”，用动名词 worrying。"
+   },
+   {
+    "stem": "Scarcely had they reached the station ______ the train pulled out.",
+    "opts": [
+     [
+      "A",
+      "when"
+     ],
+     [
+      "B",
+      "than"
+     ],
+     [
+      "C",
+      "as"
+     ],
+     [
+      "D",
+      "that"
+     ]
+    ],
+    "ans": "A",
+    "exp": "scarcely...when... 表示“一……就……”，固定搭配选 when。"
+   },
+   {
+    "stem": "The committee ______ divided in their opinions on this issue.",
+    "opts": [
+     [
+      "A",
+      "is"
+     ],
+     [
+      "B",
+      "are"
+     ],
+     [
+      "C",
+      "was"
+     ],
+     [
+      "D",
+      "has been"
+     ]
+    ],
+    "ans": "B",
+    "exp": "committee 强调整体成员时谓语用复数；their opinions 提示这里强调成员个体，用 are。"
+   },
+   {
+    "stem": "By the time you arrive in Beijing, I ______ there for three days.",
+    "opts": [
+     [
+      "A",
+      "have been"
+     ],
+     [
+      "B",
+      "had been"
+     ],
+     [
+      "C",
+      "will have been"
+     ],
+     [
+      "D",
+      "am"
+     ]
+    ],
+    "ans": "C",
+    "exp": "by the time 从句用一般现在表将来，主句表示“到那时已经待了三天”，用将来完成时 will have been。"
+   },
+   {
+    "stem": "______ more careful, the accident could have been avoided.",
+    "opts": [
+     [
+      "A",
+      "Had she been"
+     ],
+     [
+      "B",
+      "If she was"
+     ],
+     [
+      "C",
+      "Were she"
+     ],
+     [
+      "D",
+      "Should she be"
+     ]
+    ],
+    "ans": "A",
+    "exp": "与过去事实相反，原句 If she had been more careful；省略 if 后把 had 提前，选 Had she been。"
+   },
+   {
+    "stem": "It was not until midnight ______ he finished the report.",
+    "opts": [
+     [
+      "A",
+      "when"
+     ],
+     [
+      "B",
+      "that"
+     ],
+     [
+      "C",
+      "while"
+     ],
+     [
+      "D",
+      "as"
+     ]
+    ],
+    "ans": "B",
+    "exp": "It was not until...that... 为 not...until 的强调句结构，用 that。"
+   },
+   {
+    "stem": "The professor spoke in such a low voice ______ few students could hear him clearly.",
+    "opts": [
+     [
+      "A",
+      "as"
+     ],
+     [
+      "B",
+      "that"
+     ],
+     [
+      "C",
+      "so"
+     ],
+     [
+      "D",
+      "which"
+     ]
+    ],
+    "ans": "B",
+    "exp": "such + 名词短语 + that 从句引导结果状语从句“如此……以至于……”。"
+   },
+   {
+    "stem": "We all think ______ necessary to practice speaking English every day.",
+    "opts": [
+     [
+      "A",
+      "that"
+     ],
+     [
+      "B",
+      "this"
+     ],
+     [
+      "C",
+      "it"
+     ],
+     [
+      "D",
+      "what"
+     ]
+    ],
+    "ans": "C",
+    "exp": "think it + adj. + to do sth，it 作形式宾语，真正宾语是后面的不定式。"
+   },
+   {
+    "stem": "I’ll never forget the day ______ I first met my English teacher.",
+    "opts": [
+     [
+      "A",
+      "that"
+     ],
+     [
+      "B",
+      "where"
+     ],
+     [
+      "C",
+      "when"
+     ],
+     [
+      "D",
+      "which"
+     ]
+    ],
+    "ans": "C",
+    "exp": "先行词 the day 是时间，从句 I first met my English teacher 成分完整，缺时间状语，用 when。"
+   },
+   {
+    "stem": "The new bridge is ______ the old one in both length and width.",
+    "opts": [
+     [
+      "A",
+      "twice as long as"
+     ],
+     [
+      "B",
+      "twice longer as"
+     ],
+     [
+      "C",
+      "as twice long as"
+     ],
+     [
+      "D",
+      "twice long and"
+     ]
+    ],
+    "ans": "A",
+    "exp": "倍数表达法：倍数 + as + 形容词原级 + as，twice as long as。"
+   },
+   {
+    "stem": "______ his help, we would not have completed the project on time.",
+    "opts": [
+     [
+      "A",
+      "But for"
+     ],
+     [
+      "B",
+      "If only"
+     ],
+     [
+      "C",
+      "In case"
+     ],
+     [
+      "D",
+      "Even though"
+     ]
+    ],
+    "ans": "A",
+    "exp": "But for “要不是”，后接名词短语，常与过去事实相反的虚拟语气连用。"
+   },
+   {
+    "stem": "Only when he came back home yesterday ______ the truth.",
+    "opts": [
+     [
+      "A",
+      "did he know"
+     ],
+     [
+      "B",
+      "he knew"
+     ],
+     [
+      "C",
+      "he did know"
+     ],
+     [
+      "D",
+      "knows he"
+     ]
+    ],
+    "ans": "A",
+    "exp": "only + 时间状语从句位于句首，主句用部分倒装；yesterday 提示一般过去时，助动词 did 提前。"
+   }
+  ]
+ },
  "groups": [
   {
    "id": "dialogue1",
@@ -4515,6 +5035,246 @@ window.ENG_DATA = {
      "exp": "本段主题是 be yourself，E“不需要改变性格去取悦别人”与此一致；F 无关。"
     }
    ]
+  },
+  {
+   "id": "cloze2026",
+   "part": "完形填空",
+   "kind": "reading",
+   "title": "2026真题回忆版 · 完形填空（10空）",
+   "intro": "按公开的《2026普通高等学校专升本英语考试真题回忆版》整理，用于熟悉2026完形风格；回忆版非官方原卷。",
+   "passage": "Until recently, most people thought that intelligence was fixed at birth. (1)______, research has shown that the brain can continue to develop (2)______ life. Scientists now believe that learning new skills can actually (3)______ the brain's structure. Many studies have focused on London taxi drivers, who must pass a difficult test (4)______ requires them to memorize thousands of streets and landmarks. Brain scans showed that these drivers had a larger hippocampus—the area of the brain involved (5)______ memory and spatial navigation—compared with other people.\n\nThe research suggests that the brain can change and adapt in response to (6)______. This process is known as “neuroplasticity”. It means that (7)______ you exercise your brain, the stronger it becomes, just like a muscle. However, experts (8)______ that the brain's ability to change is not unlimited. Neuroplasticity may slow down with age, (9)______ it does not stop entirely. Even older adults can benefit from mentally stimulating activities such as reading, playing musical instruments, and learning new languages. To improve cognitive health, experts recommend regular physical exercise, a balanced diet, adequate sleep, and continuous learning. (10)______ engaging in these activities may help maintain brain function and delay age-related decline.",
+   "questions": [
+    {
+     "stem": "第(1)空",
+     "opts": [
+      [
+       "A",
+       "Therefore"
+      ],
+      [
+       "B",
+       "However"
+      ],
+      [
+       "C",
+       "Besides"
+      ],
+      [
+       "D",
+       "Meanwhile"
+      ]
+     ],
+     "ans": "B",
+     "exp": "前文说过去认为智力固定，后文说新研究发现大脑能继续发育，前后转折，用 However。"
+    },
+    {
+     "stem": "第(2)空",
+     "opts": [
+      [
+       "A",
+       "through"
+      ],
+      [
+       "B",
+       "along"
+      ],
+      [
+       "C",
+       "throughout"
+      ],
+      [
+       "D",
+       "over"
+      ]
+     ],
+     "ans": "C",
+     "exp": "throughout life 表示“贯穿一生、终生”，符合大脑终生可发育的语境。"
+    },
+    {
+     "stem": "第(3)空",
+     "opts": [
+      [
+       "A",
+       "remain"
+      ],
+      [
+       "B",
+       "alter"
+      ],
+      [
+       "C",
+       "delay"
+      ],
+      [
+       "D",
+       "maintain"
+      ]
+     ],
+     "ans": "B",
+     "exp": "alter the brain's structure 改变大脑结构；remain 保持，delay 延迟，maintain 维持。"
+    },
+    {
+     "stem": "第(4)空",
+     "opts": [
+      [
+       "A",
+       "who"
+      ],
+      [
+       "B",
+       "what"
+      ],
+      [
+       "C",
+       "which"
+      ],
+      [
+       "D",
+       "whom"
+      ]
+     ],
+     "ans": "C",
+     "exp": "定语从句先行词是 a difficult test（物），关系词在从句中作主语，用 which。"
+    },
+    {
+     "stem": "第(5)空",
+     "opts": [
+      [
+       "A",
+       "in"
+      ],
+      [
+       "B",
+       "on"
+      ],
+      [
+       "C",
+       "to"
+      ],
+      [
+       "D",
+       "with"
+      ]
+     ],
+     "ans": "A",
+     "exp": "be involved in 是固定搭配“涉及、参与”。"
+    },
+    {
+     "stem": "第(6)空",
+     "opts": [
+      [
+       "A",
+       "experience"
+      ],
+      [
+       "B",
+       "reaction"
+      ],
+      [
+       "C",
+       "exercise"
+      ],
+      [
+       "D",
+       "response"
+      ]
+     ],
+     "ans": "A",
+     "exp": "in response to experience 表示“对经验作出反应”，与上文学习新技能改变大脑相符。"
+    },
+    {
+     "stem": "第(7)空",
+     "opts": [
+      [
+       "A",
+       "the more"
+      ],
+      [
+       "B",
+       "the less"
+      ],
+      [
+       "C",
+       "as far as"
+      ],
+      [
+       "D",
+       "no matter"
+      ]
+     ],
+     "ans": "A",
+     "exp": "the more...the stronger... 表示“越……越……”，大脑越锻炼越强壮。"
+    },
+    {
+     "stem": "第(8)空",
+     "opts": [
+      [
+       "A",
+       "complain"
+      ],
+      [
+       "B",
+       "convince"
+      ],
+      [
+       "C",
+       "warn"
+      ],
+      [
+       "D",
+       "confirm"
+      ]
+     ],
+     "ans": "C",
+     "exp": "专家提醒/警告大脑改变的能力并非无限，warn 符合语境；confirm 证实与后文 but 语义不符。"
+    },
+    {
+     "stem": "第(9)空",
+     "opts": [
+      [
+       "A",
+       "for"
+      ],
+      [
+       "B",
+       "but"
+      ],
+      [
+       "C",
+       "or"
+      ],
+      [
+       "D",
+       "until"
+      ]
+     ],
+     "ans": "B",
+     "exp": "“可能随年龄减慢，但不会完全停止”，前后转折用 but。"
+    },
+    {
+     "stem": "第(10)空",
+     "opts": [
+      [
+       "A",
+       "Regularly"
+      ],
+      [
+       "B",
+       "Possibly"
+      ],
+      [
+       "C",
+       "Eventually"
+      ],
+      [
+       "D",
+       "Exactly"
+      ]
+     ],
+     "ans": "A",
+     "exp": "Regularly engaging in these activities 定期参与这些活动，符合专家建议的语境。"
+    }
+   ]
   }
  ],
  "proofreading": [
@@ -4605,5 +5365,5 @@ window.ENG_DATA = {
    }
   ]
  },
- "quizCount": 120
+ "quizCount": 150
 };

@@ -19,6 +19,7 @@
     ALL_GROUPS.push({ id: g.id, part: g.part, kind: 'single', title: g.title, questions: g.quiz, grammar: true, kuke: g.kuke });
   });
   ALL_GROUPS.push(D.exam2025);
+  if (D.exam2026) ALL_GROUPS.push(D.exam2026);
   D.groups.forEach(function (g) { ALL_GROUPS.push(g); });
   ALL_GROUPS.forEach(function (g) {
     GMAP[g.id] = g;
@@ -71,7 +72,7 @@
   var NAV = [
     ['home', '总', '学习总览'], ['plan', '计', '90→120 计划'], ['grammar', '法', '语法 16 讲'],
     ['skills', '题', '题型技巧'], ['vocab', '词', '高频词汇'], ['kuke', '库', '库课资料'], ['practice', '练', '专项训练'],
-    ['exam2025', '真', '2025 真题'], ['writing', '写', '写作模板'], ['wrong', '错', '错题本'], ['syllabus', '纲', '考纲与课程']
+    ['exam2025', '真', '真题 25/26'], ['writing', '写', '写作模板'], ['wrong', '错', '错题本'], ['syllabus', '纲', '考纲与课程']
   ];
   function navHTML() {
     return NAV.map(function (n) {
@@ -235,7 +236,7 @@
       '<div class="section"><div class="sec-h"><h2>先从哪里学</h2><span class="sub">按优先级排序，点开就能用</span></div><div class="grid grid-4">' +
       '<a class="qcard-link" href="#/grammar"><b>① 语法 16 讲</b><span>词法 7 讲 + 句法 9 讲，每讲配 3–4 道随堂题</span><em>先补地基 →</em></a>' +
       '<a class="qcard-link" href="#/vocab"><b>② 高频词汇</b><span>动词短语、易混词、形容词副词辨析、写作词块</span><em>每天滚动背 →</em></a>' +
-      '<a class="qcard-link" href="#/exam2025"><b>③ 2025 真题 Part I</b><span>20 道真题，答案已核对，配逐题解析</span><em>摸清真题难度 →</em></a>' +
+      '<a class="qcard-link" href="#/exam2025"><b>③ 2025 / 2026 真题 Part I</b><span>近两年各20道真题回忆版，答案核对+逐题解析</span><em>摸清真题难度 →</em></a>' +
       '<a class="qcard-link" href="#/practice/dialogue"><b>④ 题型专项</b><span>补全对话、阅读、完形、选词填空、翻译</span><em>学一型练一型 →</em></a>' +
       '<a class="qcard-link" href="#/skills"><b>题型技巧</b><span>10 类考纲题型的步骤、信号词和避坑</span><em>做题前先看 →</em></a>' +
       '<a class="qcard-link" href="#/writing"><b>写作模板</b><span>4 篇范文 + 3 个万能框架 + 高分句型</span><em>背框架，不背整篇 →</em></a>' +
@@ -382,10 +383,12 @@
   }
 
   function renderExam2025() {
-    return hero('2025 年四川专升本英语真题 · Part I', 'REAL EXAM · 词汇与语法结构 20 分', '先限时 15 分钟独立做完，再看解析。这 20 题是2025年真题回忆版，答案来自库课真题答案页，解析由本站补充。做完后重点看：你错的是时态、从句、非谓语，还是固定搭配？', '<a href="#/exam2025">← 真题页</a>') +
-      '<div class="wrap"><div class="callout"><b>使用方式：</b>这一页只收2025真题的 Part I（词汇与语法结构），因为其他题型（阅读/完形等）的完整原文在公开回忆版中缺失，不编造。真题写作题在 <a href="#/writing">写作模板</a> 中有原题与范文。专项训练里的阅读、完形等是依据四川题型编写的原创练习，不冒充真题。</div>' +
-      quizBlockHTML(D.exam2025) +
-      '<div class="card" style="margin-top:12px"><h3>做完后怎么复盘</h3><p class="small muted" style="margin:0">① 把错题按原因归类：时态/语态、非谓语、从句、情态动词、固定搭配、词义辨析。② 回到对应语法专题看规则，再重做。③ 把题干里不认识的词抄进词汇本，不要只背选项。</p></div></div>';
+    var g26 = D.exam2026 ? quizBlockHTML(D.exam2026) : '';
+    return hero('2025 & 2026 真题 · Part I 词汇与语法结构', 'REAL EXAM · 两年各20题 · 共40分', '先限时做，再看解析。2025真题 Part I 的题目和答案按库课公开真题页核对；2026真题 Part I 按公开的《2026普通高等学校专升本英语考试真题回忆版》整理。做完重点看：错的是时态、从句、非谓语、虚拟，还是固定搭配？', '<a href="#/home">← 返回总览</a>') +
+      '<div class="wrap"><div class="callout"><b>使用方式：</b>这一页只收近年真题的 Part I（词汇与语法结构），因为其他题型的完整原文在公开回忆版中不完整，不编造。2026的翻译题已放在 <a href="#/practice/translate">翻译专项</a>，写作题在 <a href="#/writing">写作模板</a>；专项训练里的阅读、完形等是原创练习，不冒充真题。</div>' +
+      '<div class="section"><div class="sec-h"><h2>2025 年真题回忆版 · Part I</h2><span class="sub">题目、答案核对自库课公开真题页；解析为本站补充</span></div>' + quizBlockHTML(D.exam2025) + '</div>' +
+      '<div class="section"><div class="sec-h"><h2>2026 年真题回忆版 · Part I</h2><span class="sub">来源为公开回忆版，非官方原卷；答案与解析供练习参考</span></div>' + g26 + '</div>' +
+      '<div class="card" style="margin-top:12px"><h3>做完后怎么复盘</h3><p class="small muted" style="margin:0">① 把错题按原因归类：时态/语态、非谓语、从句、虚拟、情态动词、固定搭配、词义辨析。② 回到对应语法专题看规则，再重做。③ 把题干里不认识的词抄进词汇本，不要只背选项。④ 两年都错的考点，就是你的第一优先级。</p></div></div>';
   }
 
   function renderWriting() {
@@ -420,7 +423,7 @@
         var q = it.q, g = it.g, saved = state.wrong[qid];
         var opts = optsOf(g, q).map(function (o) { return '<div>' + esc(o[0]) + '. ' + esc(o[1]) + '</div>'; }).join('');
         var stem = q.stem ? q.stem : (g.title + ' ' + q.q);
-        return '<div class="wrongcard"><div class="wq"><span class="qno">' + esc(g.title) + '</span> ' + esc(stem) + '</div><div class="small muted" style="margin-top:5px;display:grid;gap:2px">' + opts + '</div><div class="wa">你的答案：<b style="color:var(--red)">' + esc(saved && saved.picked ? saved.picked : '未答') + '</b> · 正确答案：<b style="color:var(--green)">' + esc(q.ans) + '</b></div><div class="note" style="margin-top:4px">' + esc(q.exp || '') + '</div><div style="margin-top:7px"><button type="button" class="btn ghost small wrong-remove" data-qid="' + qid + '">移出错题本</button> <a class="btn ghost small" href="' + (g.grammar ? '#/grammar/' + g.id : (g.id === 's25' ? '#/exam2025' : '#/practice/dialogue')) + '">回到练习</a></div></div>';
+        return '<div class="wrongcard"><div class="wq"><span class="qno">' + esc(g.title) + '</span> ' + esc(stem) + '</div><div class="small muted" style="margin-top:5px;display:grid;gap:2px">' + opts + '</div><div class="wa">你的答案：<b style="color:var(--red)">' + esc(saved && saved.picked ? saved.picked : '未答') + '</b> · 正确答案：<b style="color:var(--green)">' + esc(q.ans) + '</b></div><div class="note" style="margin-top:4px">' + esc(q.exp || '') + '</div><div style="margin-top:7px"><button type="button" class="btn ghost small wrong-remove" data-qid="' + qid + '">移出错题本</button> <a class="btn ghost small" href="' + (g.grammar ? '#/grammar/' + g.id : ((g.id === 's25' || g.id === 's26') ? '#/exam2025' : '#/practice/dialogue')) + '">回到练习</a></div></div>';
       }).join('');
     }
     return hero('错题本', 'WRONG BOOK · 反复错的才是重点', '这里只保存你做错的题，做对后会自动移出。复盘不是抄题，而是写清“我为什么错、下次看什么信号”。', '<a href="#/home">← 返回总览</a>') + '<div class="wrap">' + content + '</div>';
@@ -527,7 +530,7 @@
       skills: '题型技巧｜小野寺英语提分站',
       vocab: '高频词汇｜小野寺英语提分站',
       practice: '专项训练｜小野寺英语提分站',
-      exam2025: '2025真题 Part I｜小野寺英语提分站',
+      exam2025: '真题 Part I 2025/2026｜小野寺英语提分站',
       writing: '写作模板｜小野寺英语提分站',
       wrong: '错题本｜小野寺英语提分站',
       kuke: '库课讲义资料库｜小野寺英语提分站',
