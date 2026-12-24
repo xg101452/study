@@ -3941,27 +3941,27 @@ window.ENG_DATA = {
     },
     {
      "type": "single",
-     "stem": "The new movie directed by Jia Ling is quite inspiring, ______?",
+     "stem": "There is little water in the bottle, ______?",
      "opts": [
       [
        "A",
-       "isn't it"
+       "is there"
       ],
       [
        "B",
-       "is it"
+       "isn't there"
       ],
       [
        "C",
-       "did she"
+       "is it"
       ],
       [
        "D",
-       "didn't she"
+       "isn't it"
       ]
      ],
      "ans": "A",
-     "exp": "主语是 The new movie，用 it 替代；前肯后否，谓语 is，所以用 isn't it。"
+     "exp": "little 表否定，前否后肯；there be 句型的反意疑问部分用 there，故选 is there。"
     },
     {
      "type": "single",
