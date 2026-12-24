@@ -688,6 +688,76 @@ window.ENG_DATA = {
      "理由用 First / Second / Third + 举例。",
      "结尾用 Only in this way can we... 倒装句型加分（用对才算）。"
     ]
+   },
+   {
+    "id": "w5",
+    "type": "图表作文（柱状图）",
+    "title": "Mobile Phone Use in Study",
+    "requirement": "The chart shows the percentage of students at a college who use mobile phones to study from 2022 to 2026: 2022—35%; 2023—48%; 2024—62%; 2025—75%; 2026—86%. Write an essay of about 100 words describing the chart and explaining the reasons.",
+    "model": "The chart shows the percentage of students at a college who use mobile phones to study from 2022 to 2026. In 2022, only 35% of the students did so. Since then, the figure has risen steadily, reaching 62% in 2024 and 86% in 2026.\n\nThere are several reasons for this change. First, mobile phones have become cheaper and more powerful, so students can easily use them to look up words and watch online courses. Second, many teachers now share learning materials through apps, which makes phones a useful study tool. Finally, students are more willing to accept new ways of learning.\n\nIn my opinion, mobile phones can be helpful if we use them properly. We should set clear goals and avoid spending too much time on games or short videos.",
+    "words": 120,
+    "notes": [
+     "第一段描述图表：起点 35% → 中间 62% → 终点 86%，用 has risen steadily 写趋势。",
+     "第二段分析原因：First / Second / Finally 三条，每条一句观点+一句展开。",
+     "第三段表态：can be helpful if...，再补一句建议，避免绝对化。",
+     "图表作文不要罗列所有数据，抓首尾和中间关键点即可。"
+    ]
+   },
+   {
+    "id": "w6",
+    "type": "演讲稿",
+    "title": "How to Deal with Stress",
+    "requirement": "You are going to give a speech at the English Club on how to deal with stress. Write a speech of about 100 words. You should include: 1) the causes of stress; 2) two ways to deal with it; 3) a short ending.",
+    "model": "Good morning, everyone! Today I'd like to talk about how to deal with stress.\n\nAs college students, we often feel stressed because of exams, part-time jobs and future plans. Too much stress can make us tired and worried. So what can we do?\n\nFirst, make a clear plan and break a big task into small steps. When we finish one small step, we will feel more confident. Second, take regular exercise. Running or playing basketball for half an hour can help us relax both body and mind. Besides, talking with friends is also a good choice.\n\nStress is not always bad. Let's learn to face it in a positive way and enjoy our college life. Thank you!",
+    "words": 125,
+    "notes": [
+     "演讲稿开头要有称呼和主题句：Good morning, everyone! Today I'd like to talk about...",
+     "正文用 First / Second / Besides 分层，每条给具体做法而不是空话。",
+     "结尾用 Let's... 收束并致谢 Thank you!。",
+     "语气口语化，句子不要过长。"
+    ]
+   },
+   {
+    "id": "w7",
+    "type": "申请信（志愿者）",
+    "title": "A Volunteer for the Sichuan Museum",
+    "requirement": "The Sichuan Museum is looking for student volunteers for the summer. Write a letter of about 100 words to apply. Include: 1) your reason; 2) your advantages; 3) what you hope to gain.",
+    "model": "Dear Sir or Madam,\n\nI am writing to apply to be a volunteer at the Sichuan Museum this summer.\n\nI am a college student who is very interested in Chinese history and culture. I have visited the museum many times and would like to help more visitors learn about Sichuan. Besides, I am good at English and communication. I get along well with others and can work for at least three days a week.\n\nIf I have the chance, I hope to improve my ability and make more friends. I am sure I will do my best.\n\nThank you for your consideration.\n\nYours sincerely,\nLi Hua",
+    "words": 110,
+    "notes": [
+     "申请信格式：Dear Sir or Madam, 开头；Yours sincerely, 结尾；署名 Li Hua。",
+     "第一段直接说明写信目的：I am writing to apply to be...",
+     "第二段写优势：be interested in / be good at / get along well with，每条对应岗位需求。",
+     "第三段写希望收获并表决心；Thank you for your consideration 收尾。"
+    ]
+   },
+   {
+    "id": "w8",
+    "type": "概要写作（考纲备选）",
+    "title": "Summary: Learn from Mistakes",
+    "requirement": "Read the following passage and write a summary of about 60 words. Do not copy the original sentences; use your own words.\n\nEveryone makes mistakes. What matters is how we deal with them. Some people feel embarrassed and try to forget what happened. Others take time to think about the cause. They ask themselves what they could do differently next time, and then they change their plan. In this way, a mistake becomes a lesson. Teachers also believe that students learn more from correcting their own errors than from being told the right answer. So don't be afraid of making mistakes. Face them, study them, and use them to improve yourself.",
+    "model": "Mistakes are a natural part of life, and the key is how we deal with them. Instead of feeling embarrassed or trying to forget them, we should find out the cause and change our actions. In this way, mistakes can become useful lessons and help us improve. Therefore, we should not be afraid of mistakes but learn from them.",
+    "words": 65,
+    "notes": [
+     "概要写作只写原文主旨和要点，不加自己的例子或新观点。",
+     "不能整句照抄原文，要换词、换句式。",
+     "60词左右，结构：现象 → 正确做法 → 结论。",
+     "本题要点：犯错正常；不要逃避；找原因、改做法；错误变经验；别怕犯错。"
+    ]
+   },
+   {
+    "id": "w9",
+    "type": "读后续写（考纲备选）",
+    "title": "The Lost Wallet",
+    "requirement": "Read the beginning and write two paragraphs to complete the story.\n\nParagraph 1: On my way home, I found a wallet lying on the ground.\nParagraph 2: The next day, the owner came to our school to thank me.",
+    "model": "On my way home, I found a wallet lying on the ground. I picked it up and looked around, but nobody was there. When I opened it, I saw some money and a student card. The name on the card showed that it belonged to a boy from a nearby middle school. Without thinking twice, I took the wallet to the school gate and gave it to the guard.\n\nThe next day, the owner came to our school to thank me. The boy said the money was for his sick mother's medicine. He kept saying “Thank you” with tears in his eyes. I felt proud and happy. That day I learned that honesty brings more joy than money.",
+    "words": 108,
+    "notes": [
+     "续写必须接住给出的首句，时态用一般过去时。",
+     "第一段写发现钱包后的动作和心理：picked up / looked around / without thinking twice。",
+     "第二段要有人物互动和结尾升华：感谢、感动、学到道理。",
+     "尽量用简单句+并列句，保证语法正确；不要突然加入无关人物。"
+    ]
    }
   ],
   "patterns": [

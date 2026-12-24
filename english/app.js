@@ -562,7 +562,7 @@
         '<textarea class="draft" data-draft="' + p.id + '" placeholder="先自己写 100 词左右，再展开参考范文对照…">' + esc(draft) + '</textarea><div class="draft-meta"><span>草稿自动保存在本机</span><span id="wc-' + p.id + '">' + wordCount(draft) + ' 词</span></div>' +
         '<details class="model"><summary>查看参考范文与亮点解析</summary><div class="model-essay">' + esc(p.model) + '</div><ul class="notes">' + p.notes.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('') + '</ul></details></div>';
     }).join('');
-    return hero('短文写作模板与范文', 'WRITING · 25 分 · 100 词以上', '作文不需要华丽词藻，先做到“不跑题、结构清、语法对、字数够”。看结构 → 背句型 → 自己写 → 对照范文改。下面4个题目含2025真题，范文为本站原创参考。', '<a href="#/home">← 返回总览</a>') +
+    return hero('短文写作模板与范文', 'WRITING · 25 分 · 100 词以上', '作文不需要华丽词藻，先做到“不跑题、结构清、语法对、字数够”。看结构 → 背句型 → 自己写 → 对照范文改。下面共 ' + D.writing.prompts.length + ' 个题目，含2025真题、图表作文、演讲稿、申请信及考纲备选的概要/读后续写，范文为本站原创参考。', '<a href="#/home">← 返回总览</a>') +
       '<div class="wrap"><div class="grid grid-2"><div class="card"><h3>评分自查清单</h3><ul class="notes" style="color:var(--ink2);font-size:13.2px">' + grading + '</ul></div><div class="card"><h3>30 分钟时间分配</h3><p class="small muted" style="margin:0">审题 3 分钟 → 列提纲 4 分钟 → 写作 18 分钟 → 检查 5 分钟。先保证写完，再求句式变化；不确定的高级句型不要硬塞。</p></div></div>' +
       '<div class="section"><div class="sec-h"><h2>三个万能框架</h2><a class="small" href="#/kuke/sentences">库课100个写作高分句型 →</a></div><div class="grid grid-3">' + tmpl + '</div></div>' +
       '<div class="section"><div class="sec-h"><h2>高分句型（用对才加分）</h2></div><div class="tablewrap"><table><thead><tr><th>句型</th><th>例句</th></tr></thead><tbody>' + patterns + '</tbody></table></div></div>' +
