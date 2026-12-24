@@ -7163,7 +7163,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "advenlure",
+   "term": "adventure",
    "meaning": "n.1.冒险，冒险活动2.奇遇 advertisey.1.登广告2.宣扬",
    "cat": "大纲3400词"
   },
@@ -7348,7 +7348,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "alphabct",
+   "term": "alphabet",
    "meaning": "n，字母表",
    "cat": "大纲3400词"
   },
@@ -7428,7 +7428,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "amusc",
+   "term": "amuse",
    "meaning": "v.1.逗乐，逗笑2.给.....提供娱乐",
    "cat": "大纲3400词"
   },
@@ -7553,7 +7553,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "appealn./",
+   "term": "appeal",
    "meaning": "v.（to）1.息请，呼呼2．吸引3.上诉 appear 1.出现.显露，2.看来好像，似习",
    "cat": "大纲3400词"
   },
@@ -7573,7 +7573,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "appelizing",
+   "term": "appetizing",
    "meaning": "a.1.并胃的2.刺激欲望的",
    "cat": "大纲3400词"
   },
@@ -7683,7 +7683,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "arrestn./",
+   "term": "arrest",
    "meaning": "v逮捕，拘留",
    "cat": "大纲3400词"
   },
@@ -7808,7 +7808,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "atlractive",
+   "term": "attractive",
    "meaning": "a.有吸引力的，引起注意的",
    "cat": "大纲3400词"
   },
@@ -7858,7 +7858,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "autum",
+   "term": "autumn",
    "meaning": "n秋天，秋季",
    "cat": "大纲3400词"
   },
@@ -7903,12 +7903,12 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "wful",
+   "term": "awful",
    "meaning": "a.1.令人敬畏的，可怕的2.极度的，极坏的",
    "cat": "大纲3400词"
   },
   {
-   "term": "wkward",
+   "term": "awkward",
    "meaning": "a.l.粗笨的，笨拙的2.尴尬的，棘手的",
    "cat": "大纲3400词"
   },
@@ -7928,7 +7928,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "hackground",
+   "term": "background",
    "meaning": "n.背景",
    "cat": "大纲3400词"
   },
@@ -7963,7 +7963,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "banang",
+   "term": "banana",
    "meaning": "n.香蕉",
    "cat": "大纲3400词"
   },
@@ -8313,7 +8313,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "bodv",
+   "term": "body",
    "meaning": "n.1.身体2.户体3.物体 4.大量 boil 沸腾，煮沸",
    "cat": "大纲3400词"
   },
@@ -8493,7 +8493,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "broadcastn./",
+   "term": "broadcast",
    "meaning": "v.广播，播放",
    "cat": "大纲3400词"
   },
@@ -8518,7 +8518,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "brownn./",
+   "term": "brown",
    "meaning": "a.棕色（的）.褐色（的",
    "cat": "大纲3400词"
   },
@@ -8618,7 +8618,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "ealendar",
+   "term": "calendar",
    "meaning": "n.日历，月历",
    "cat": "大纲3400词"
   },
@@ -8633,7 +8633,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "eamera",
+   "term": "camera",
    "meaning": "n.照相机，摄像机",
    "cat": "大纲3400词"
   },
@@ -8648,7 +8648,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "eampus",
+   "term": "campus",
    "meaning": "n.校园",
    "cat": "大纲3400词"
   },
@@ -8683,7 +8683,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "eandidate",
+   "term": "candidate",
    "meaning": "n.1.候选人，申请者 2.报考者，申请求职者 cap B。1，帽子，便帽，2.帽状物，盖，套，罩",
    "cat": "大纲3400词"
   },
@@ -8728,7 +8728,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "eareless",
+   "term": "careless",
    "meaning": "a.粗心的，疏忽的",
    "cat": "大纲3400词"
   },
@@ -8843,7 +8843,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "eentral",
+   "term": "central",
    "meaning": "a.1.中央的，中心的2.主要的，起支配作用的",
    "cat": "大纲3400词"
   },
@@ -8858,7 +8858,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "cerlain",
+   "term": "certain",
    "meaning": "a1.确实的，无疑的2.肯定的，必然的 3.某，某一",
    "cat": "大纲3400词"
   },
@@ -9053,7 +9053,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "cilizen",
+   "term": "citizen",
    "meaning": "n.1.公民2.市民。城镇居民",
    "cat": "大纲3400词"
   },
@@ -9063,7 +9063,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "civilizatio",
+   "term": "civilization",
    "meaning": "n/civilisationZ.文明，文化",
    "cat": "大纲3400词"
   },
@@ -9083,7 +9083,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "classif",
+   "term": "classify",
    "meaning": "v.把......分类.把..... 分级",
    "cat": "大纲3400词"
   },
@@ -9198,7 +9198,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "eode",
+   "term": "code",
    "meaning": "n1.准则，法则2，密码.电码，代码",
    "cat": "大纲3400词"
   },
@@ -9373,7 +9373,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "compctitive",
+   "term": "competitive",
    "meaning": "a，竞争的 complainc.1.抱怨.发牢骚2.投诉",
    "cat": "大纲3400词"
   },
@@ -9433,7 +9433,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "concetn",
+   "term": "concern",
    "meaning": "n.l.关心，挂念2.关系，关联 1.涉及，有关2.关心，挂念",
    "cat": "大纲3400词"
   },
@@ -9443,7 +9443,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "concerl",
+   "term": "concert",
    "meaning": "n.音乐会，演奏会",
    "cat": "大纲3400词"
   },
@@ -9458,7 +9458,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "eondition",
+   "term": "condition",
    "meaning": "n.1.状况.状态2.[pl.]环境3.条件",
    "cat": "大纲3400词"
   },
@@ -9498,7 +9498,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "confinc",
+   "term": "confine",
    "meaning": "v.限制，使局限",
    "cat": "大纲3400词"
   },
@@ -9508,7 +9508,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "conflictn./",
+   "term": "conflict",
    "meaning": "v.冲突，抵触，战斗",
    "cat": "大纲3400词"
   },
@@ -9523,7 +9523,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "eonfuse",
+   "term": "confuse",
    "meaning": "v.使混乱，混滑",
    "cat": "大纲3400词"
   },
@@ -9578,7 +9578,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "eonsideration",
+   "term": "consideration",
    "meaning": "n.1.考虑2.要考虑的事 consist 1.（of）组成，构成2.（in）在于，存在于",
    "cat": "大纲3400词"
   },
@@ -9603,7 +9603,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "eonsulate",
+   "term": "consulate",
    "meaning": "n,领事馆 consult.1.请教，问····.·咨询，找......商量 2.查阅，查看",
    "cat": "大纲3400词"
   },
@@ -9683,7 +9683,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "controln./",
+   "term": "control",
    "meaning": "v.1，控制，支配2.克制，抑制",
    "cat": "大纲3400词"
   },
@@ -9803,7 +9803,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "coughv./",
+   "term": "cough",
    "meaning": "n.咳嗽",
    "cat": "大纲3400词"
   },
@@ -9863,7 +9863,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "eover",
+   "term": "cover",
    "meaning": "v.1.盖，覆盖2.包括，涉及 （书的）封面，盖子，套子",
    "cat": "大纲3400词"
   },
@@ -10003,7 +10003,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "curlain",
+   "term": "curtain",
    "meaning": "n.窗帘，幕布",
    "cat": "大纲3400词"
   },
@@ -10038,7 +10038,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "damagen./",
+   "term": "damage",
    "meaning": "v.毁坏，损害",
    "cat": "大纲3400词"
   },
@@ -10138,7 +10138,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "debaten./",
+   "term": "debate",
    "meaning": "v.辩论，争论，讨论",
    "cat": "大纲3400词"
   },
@@ -10178,7 +10178,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "decreasen./",
+   "term": "decrease",
    "meaning": "v.减小，减少",
    "cat": "大纲3400词"
   },
@@ -10223,7 +10223,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "delayn./",
+   "term": "delay",
    "meaning": "v.1.推迟、2.耽拥，延误",
    "cat": "大纲3400词"
   },
@@ -10263,7 +10263,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "densc",
+   "term": "dense",
    "meaning": "a，密集的，稠密的，浓密的",
    "cat": "大纲3400词"
   },
@@ -10283,7 +10283,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "deparlment",
+   "term": "department",
    "meaning": "n.部门，系科",
    "cat": "大纲3400词"
   },
@@ -10373,7 +10373,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "delect",
+   "term": "detect",
    "meaning": "v.1.察觉.发现2.侦察",
    "cat": "大纲3400词"
   },
@@ -10483,7 +10483,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "imension",
+   "term": "dimension",
    "meaning": "n1.尺寸，长（宽厚、漆）用 2.（常作[pl.]）面积，大小，规模 dine 就餐",
    "cat": "大纲3400词"
   },
@@ -10598,7 +10598,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "disliken./",
+   "term": "dislike",
    "meaning": "v不喜爱，厌恶",
    "cat": "大纲3400词"
   },
@@ -10613,7 +10613,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "isplayn./",
+   "term": "display",
    "meaning": "v.1.陈列，展览2，显示",
    "cat": "大纲3400词"
   },
@@ -10673,7 +10673,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "doaux.",
+   "term": "do",
    "meaning": "v.「构成疑问句和否定句11.做，干，办，从事 2.引起，产生3.学习，研究4.算出，解答 5.适合，对……足够",
    "cat": "大纲3400词"
   },
@@ -10838,7 +10838,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "runk",
+   "term": "drunk",
    "meaning": "a.（酒）醉的",
    "cat": "大纲3400词"
   },
@@ -10948,7 +10948,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "easlern",
+   "term": "eastern",
    "meaning": "a.东方的，东部的",
    "cat": "大纲3400词"
   },
@@ -11008,7 +11008,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "cffect",
+   "term": "effect",
    "meaning": "n.1.结果2.效果，作用，影响",
    "cat": "大纲3400词"
   },
@@ -11038,7 +11038,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "eightee",
+   "term": "eighteen",
    "meaning": "n 我um，十八",
    "cat": "大纲3400词"
   },
@@ -11293,7 +11293,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "entertai",
+   "term": "entertain",
    "meaning": "n.1.使欢乐，使娱乐2.招待，款待 3.考虑",
    "cat": "大纲3400词"
   },
@@ -11423,7 +11423,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "evervday",
+   "term": "everyday",
    "meaning": "a.每天的，日常的",
    "cat": "大纲3400词"
   },
@@ -11508,7 +11508,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "exchangen./",
+   "term": "exchange",
    "meaning": "v.1.交换，调换2.（简短）交谈",
    "cat": "大纲3400词"
   },
@@ -11548,7 +11548,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "xert",
+   "term": "exert",
    "meaning": "v.1.运用.行使.发挥，施加 2.用（力），尽（力） exhaust.1.使精疲力尽 2.用尽，耗尽 n.1.排气装置 2.废气",
    "cat": "大纲3400词"
   },
@@ -11588,7 +11588,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "expcctation",
+   "term": "expectation",
    "meaning": "n.期待，预料",
    "cat": "大纲3400词"
   },
@@ -11613,7 +11613,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "cxpcriment",
+   "term": "experiment",
    "meaning": "n.实验，试验 v.（on,with）进行试验",
    "cat": "大纲3400词"
   },
@@ -11623,7 +11623,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "cxplai",
+   "term": "explain",
    "meaning": "n .解释，说明",
    "cat": "大纲3400词"
   },
@@ -11663,7 +11663,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "exlend",
+   "term": "extend",
    "meaning": "v.1.延长，延伸2.扩大，伸展3.致，给子",
    "cat": "大纲3400词"
   },
@@ -11798,7 +11798,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "fara./",
+   "term": "far",
    "meaning": "ad远，遮远，久远 ad到...程度.......得多",
    "cat": "大纲3400词"
   },
@@ -11833,7 +11833,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "faste",
+   "term": "fasten",
    "meaning": "n.扎牢，使固定",
    "cat": "大纲3400词"
   },
@@ -11963,7 +11963,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "ierce",
+   "term": "fierce",
    "meaning": "a.1.凶猛的，残酷的2.狂热的，极度的 3.猛烈的.激烈的",
    "cat": "大纲3400词"
   },
@@ -11978,7 +11978,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "fightv./",
+   "term": "fight",
    "meaning": "n.战斗，搏斗，斗争，打架",
    "cat": "大纲3400词"
   },
@@ -12103,12 +12103,12 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "flowet",
+   "term": "flower",
    "meaning": "n.花 .开花",
    "cat": "大纲3400词"
   },
   {
-   "term": "fuent",
+   "term": "fluent",
    "meaning": "a，流利的，流畅的",
    "cat": "大纲3400词"
   },
@@ -12133,7 +12133,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "ollow",
+   "term": "follow",
    "meaning": "v.l.跟随2.接着3.结果是 4.沿着...··行进5.遵照，采用，仿效",
    "cat": "大纲3400词"
   },
@@ -12248,7 +12248,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "forlnight",
+   "term": "fortnight",
    "meaning": "n.两星期",
    "cat": "大纲3400词"
   },
@@ -12508,7 +12508,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "genc",
+   "term": "gene",
    "meaning": "n.遗传基因",
    "cat": "大纲3400词"
   },
@@ -12678,7 +12678,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "goodbyei",
+   "term": "goodbye",
    "meaning": "n再见",
    "cat": "大纲3400词"
   },
@@ -12763,7 +12763,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "graspn./",
+   "term": "grasp",
    "meaning": "v.1．抓紧，抓牢2.理解，领会 grass.草",
    "cat": "大纲3400词"
   },
@@ -12818,7 +12818,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "gTOSS",
+   "term": "gross",
    "meaning": "a.1.总的，毛的2.严重的，显著的",
    "cat": "大纲3400词"
   },
@@ -12848,7 +12848,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "guessv./",
+   "term": "guess",
    "meaning": "n.猜（测），推测",
    "cat": "大纲3400词"
   },
@@ -12938,7 +12938,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "happe",
+   "term": "happen",
    "meaning": "n 初1.（偶然）发生，2.上后接不定式了碰巧 恰好",
    "cat": "大纲3400词"
   },
@@ -13018,7 +13018,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "headlinc",
+   "term": "headline",
    "meaning": "n.1.大字标题2.[pl.]新闻提要",
    "cat": "大纲3400词"
   },
@@ -13028,7 +13028,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "headquarlets",
+   "term": "headquarters",
    "meaning": "n.1.司令部，指挥部2.总部",
    "cat": "大纲3400词"
   },
@@ -13073,7 +13073,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "helpv./",
+   "term": "help",
    "meaning": "n，帮助，援助，资助",
    "cat": "大纲3400词"
   },
@@ -13203,7 +13203,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "homeworkn",
+   "term": "homework",
    "meaning": "a课外应预习或练习的功课，家庭作业",
    "cat": "大纲3400词"
   },
@@ -13218,12 +13218,12 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "hopen./",
+   "term": "hope",
    "meaning": "v.希望，期望",
    "cat": "大纲3400词"
   },
   {
-   "term": "hopcful",
+   "term": "hopeful",
    "meaning": "a.有希望的",
    "cat": "大纲3400词"
   },
@@ -13343,7 +13343,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "huntn./",
+   "term": "hunt",
    "meaning": "v.1.打猎，猎取2.搜寻，寻找 hurrym.匆忙，赶紧，催促 n.急忙，匆忙",
    "cat": "大纲3400词"
   },
@@ -13463,7 +13463,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "imporlancen",
+   "term": "importance",
    "meaning": "a重要（性）",
    "cat": "大纲3400词"
   },
@@ -13493,7 +13493,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "mprovement",
+   "term": "improvement",
    "meaning": "n1.改进，增进2.改进之处",
    "cat": "大纲3400词"
   },
@@ -13528,7 +13528,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "increasen./",
+   "term": "increase",
    "meaning": "v.增加，增长，增强",
    "cat": "大纲3400词"
   },
@@ -13588,7 +13588,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "infeclious",
+   "term": "infectious",
    "meaning": "a感染的，传染的",
    "cat": "大纲3400词"
   },
@@ -13813,7 +13813,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "interesled",
+   "term": "interested",
    "meaning": "a.感兴趣的 interfere.（with，in）1.干涉，介人2.妨碍，干扰",
    "cat": "大纲3400词"
   },
@@ -13833,7 +13833,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "inlernal",
+   "term": "internal",
    "meaning": "a.1.内的，内部的2.国内的3.内政的",
    "cat": "大纲3400词"
   },
@@ -13863,7 +13863,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "inlerview",
+   "term": "interview",
    "meaning": "n.1.接见，会见2.面谈，面试，采访 v.接见，会见，采访",
    "cat": "大纲3400词"
   },
@@ -14073,7 +14073,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "jumpv./",
+   "term": "jump",
    "meaning": "n.1.跳跃2.猛长，激增",
    "cat": "大纲3400词"
   },
@@ -14123,7 +14123,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "kickn./",
+   "term": "kick",
    "meaning": "v.踢",
    "cat": "大纲3400词"
   },
@@ -14158,7 +14158,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "kissv./",
+   "term": "kiss",
    "meaning": "n吻",
    "cat": "大纲3400词"
   },
@@ -14263,7 +14263,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "laster",
+   "term": "later",
    "meaning": "ad1.后来2，过一会儿",
    "cat": "大纲3400词"
   },
@@ -14318,7 +14318,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "azy",
+   "term": "lazy",
    "meaning": "a懒悟的，懒散的",
    "cat": "大纲3400词"
   },
@@ -14383,7 +14383,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "lecturen./",
+   "term": "lecture",
    "meaning": "v.演讲，讲课",
    "cat": "大纲3400词"
   },
@@ -14558,7 +14558,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "liule",
+   "term": "little",
    "meaning": "a1.矮小的2.幼小的3.不多的 n，表示否定微小，几平没有的 ad.1.表示否定微少，几乎没有，2.多用在 know，think，imagine，realize等动词之前或用在 句首]毫不 livew1.居住2.活，生存（过）生活 a.1.活的，有生命的2.现场直播的",
    "cat": "大纲3400词"
   },
@@ -14758,7 +14758,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "maintenancc",
+   "term": "maintenance",
    "meaning": "n.1.维持.保持、2.维修，保养",
    "cat": "大纲3400词"
   },
@@ -14943,7 +14943,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "mcasure",
+   "term": "measure",
    "meaning": "v.量，测量 n，1，分量，尺寸2.「常l1措施，办法",
    "cat": "大纲3400词"
   },
@@ -15008,7 +15008,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "mentionv./",
+   "term": "mention",
    "meaning": "n提及，说起",
    "cat": "大纲3400词"
   },
@@ -15103,7 +15103,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "militay",
+   "term": "military",
    "meaning": "a.军事的，军用的",
    "cat": "大纲3400词"
   },
@@ -15173,7 +15173,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "misle",
+   "term": "mislead",
    "meaning": "ad答，使误人歧途",
    "cat": "大纲3400词"
   },
@@ -15333,7 +15333,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "morlgage",
+   "term": "mortgage",
    "meaning": "n，抵押贷款",
    "cat": "大纲3400词"
   },
@@ -15403,7 +15403,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "multile",
+   "term": "multiple",
    "meaning": "a.复合的，多样的，多重的，多部的 n.倍数 multiply 1.1.增加.繁殖、2.乘，使相乘",
    "cat": "大纲3400词"
   },
@@ -15443,7 +15443,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "mustaux.",
+   "term": "must",
    "meaning": "v.1.必须，应该，务必2.必定，一定 n.必须做、看、听等的事",
    "cat": "大纲3400词"
   },
@@ -15588,7 +15588,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "neitherconj./",
+   "term": "neither",
    "meaning": "ad也不 a，两者不",
    "cat": "大纲3400词"
   },
@@ -15728,7 +15728,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "norconj./",
+   "term": "nor",
    "meaning": "ad也不，也没有",
    "cat": "大纲3400词"
   },
@@ -15848,7 +15848,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "objection.",
+   "term": "objection",
    "meaning": "n.反对，异议",
    "cat": "大纲3400词"
   },
@@ -15958,7 +15958,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "oflen",
+   "term": "often",
    "meaning": "ad.常常，经常 ohinl.哦：哎呀",
    "cat": "大纲3400词"
   },
@@ -16053,7 +16053,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "oppositeprep./",
+   "term": "opposite",
    "meaning": "ad在对面 a.1.对面的2.相反的，对立的 n.对立面，对立物",
    "cat": "大纲3400词"
   },
@@ -16208,7 +16208,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "wner",
+   "term": "owner",
    "meaning": "n，物主，所有人",
    "cat": "大纲3400词"
   },
@@ -16318,7 +16318,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "paramcter",
+   "term": "parameter",
    "meaning": "n.参数",
    "cat": "大纲3400词"
   },
@@ -16418,7 +16418,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "patv./",
+   "term": "pat",
    "meaning": "n.轻拍，轻打",
    "cat": "大纲3400词"
   },
@@ -16493,7 +16493,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "petceive",
+   "term": "perceive",
    "meaning": "v.1.察觉，感知2.认识到，意识到，理解",
    "cat": "大纲3400词"
   },
@@ -16688,7 +16688,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "pipcn",
+   "term": "pipe",
    "meaning": "n1.管子，导管2.烟斗",
    "cat": "大纲3400词"
   },
@@ -16808,7 +16808,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "poct",
+   "term": "poet",
    "meaning": "n诗人",
    "cat": "大纲3400词"
   },
@@ -16963,12 +16963,12 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "poslage",
+   "term": "postage",
    "meaning": "n.邮资",
    "cat": "大纲3400词"
   },
   {
-   "term": "posteard",
+   "term": "postcard",
    "meaning": "n.明信片",
    "cat": "大纲3400词"
   },
@@ -16983,7 +16983,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "postponc",
+   "term": "postpone",
    "meaning": "v.推迟，延期",
    "cat": "大纲3400词"
   },
@@ -17223,7 +17223,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "prisoncr",
+   "term": "prisoner",
    "meaning": "n.因徒",
    "cat": "大纲3400词"
   },
@@ -17308,7 +17308,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "progressv./",
+   "term": "progress",
    "meaning": "n前进，进步，进展",
    "cat": "大纲3400词"
   },
@@ -17398,7 +17398,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "protestv./",
+   "term": "protest",
    "meaning": "n抗议，反对",
    "cat": "大纲3400词"
   },
@@ -17463,7 +17463,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "puil",
+   "term": "pupil",
    "meaning": "n.1.学生，小学生2.瞳孔",
    "cat": "大纲3400词"
   },
@@ -17748,7 +17748,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "receptionistn",
+   "term": "receptionist",
    "meaning": "a招待员",
    "cat": "大纲3400词"
   },
@@ -17763,12 +17763,12 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "ecommendation",
+   "term": "recommendation",
    "meaning": "n.1.推荐2.建议，劝告",
    "cat": "大纲3400词"
   },
   {
-   "term": "tecord",
+   "term": "record",
    "meaning": "n.1.记录，记载，2.最高纪录，最佳成绩 3.履历，经历，4.唱片 .1.记录.登记“2.录音",
    "cat": "大纲3400词"
   },
@@ -17793,7 +17793,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "referencea",
+   "term": "reference",
    "meaning": "n.1.提及，涉及 2.参考参考书 3.证明书（或人），推荐信（或人 refiney.精练，精制，提纯",
    "cat": "大纲3400词"
   },
@@ -17808,12 +17808,12 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "reformn./",
+   "term": "reform",
    "meaning": "v，改革，改造，改良 refresh.（使）精神振作，（使）精力恢复",
    "cat": "大纲3400词"
   },
   {
-   "term": "tefreshment",
+   "term": "refreshment",
    "meaning": "n.[pl.]点心，饮料",
    "cat": "大纲3400词"
   },
@@ -17823,7 +17823,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "refundablc",
+   "term": "refundable",
    "meaning": "a.可归还的，可偿还的",
    "cat": "大纲3400词"
   },
@@ -17853,7 +17853,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "regretv./",
+   "term": "regret",
    "meaning": "n，遗，澳悔，抱歉",
    "cat": "大纲3400词"
   },
@@ -17863,7 +17863,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "tegulate",
+   "term": "regulate",
    "meaning": "v.1.使有条理/秩序，整顿2.调整，调节",
    "cat": "大纲3400词"
   },
@@ -17928,7 +17928,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "remai",
+   "term": "remain",
    "meaning": "n 2.1.下，余留2.留待，尚须3.仍然是 依旧是 n.[常pl.]1.残余，余额2.遗迹",
    "cat": "大纲3400词"
   },
@@ -18073,7 +18073,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "tespond",
+   "term": "respond",
    "meaning": "v.1.回答，答复2.（to）响应，反应",
    "cat": "大纲3400词"
   },
@@ -18133,7 +18133,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "teveal",
+   "term": "reveal",
    "meaning": "v.1.展现，显示，揭示，2．揭露，泄露.透露",
    "cat": "大纲3400词"
   },
@@ -18178,7 +18178,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "rideV./",
+   "term": "ride",
    "meaning": "n骑，乘",
    "cat": "大纲3400词"
   },
@@ -18533,7 +18533,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "search.u./",
+   "term": "search",
    "meaning": "n，搜索，寻我，操查",
    "cat": "大纲3400词"
   },
@@ -18558,7 +18558,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "sectet",
+   "term": "secret",
    "meaning": "a秘密的.机密的 n.秘密",
    "cat": "大纲3400词"
   },
@@ -18633,7 +18633,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "senale",
+   "term": "senate",
    "meaning": "n.参议院，上院",
    "cat": "大纲3400词"
   },
@@ -18753,12 +18753,12 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "shaken./",
+   "term": "shake",
    "meaning": "v.1.摇动，摇、2.颜抖，震动",
    "cat": "大纲3400词"
   },
   {
-   "term": "shallaux.",
+   "term": "shall",
    "meaning": "v.1．将（要），会2.必须，应该",
    "cat": "大纲3400词"
   },
@@ -18868,7 +18868,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "shorl",
+   "term": "short",
    "meaning": "a.1.短的，矮的2.短暂的，短促的，简短的 3.（of）缺乏，不足 n.[pl.]短裤",
    "cat": "大纲3400词"
   },
@@ -18893,7 +18893,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "shouldaux.",
+   "term": "should",
    "meaning": "n.1.[shall的过去式]2.[义务，责任]应 当，应该3.[假设]万一，竟然4.[推测]可能",
    "cat": "大纲3400词"
   },
@@ -18903,7 +18903,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "shoutv./",
+   "term": "shout",
    "meaning": "n呼喊，喊叫 show2.1.显出，显示 2.出示，展出3.表明，证明 4.指示.引领 n.1.展览（会）2.演出",
    "cat": "大纲3400词"
   },
@@ -18988,7 +18988,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "silvr",
+   "term": "silver",
    "meaning": "n银，银器，银币",
    "cat": "大纲3400词"
   },
@@ -19013,7 +19013,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "sincec",
+   "term": "since",
    "meaning": "prep.自……以来，从……以后 conj.1.自......以来2.因为，既然 ad.后来，从那以后",
    "cat": "大纲3400词"
   },
@@ -19178,7 +19178,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "smilen./",
+   "term": "smile",
    "meaning": "v微笑",
    "cat": "大纲3400词"
   },
@@ -19368,7 +19368,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "southemn",
+   "term": "southern",
    "meaning": "a南方的，南部的",
    "cat": "大纲3400词"
   },
@@ -19418,7 +19418,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "spccialist",
+   "term": "specialist",
    "meaning": "n.专家",
    "cat": "大纲3400词"
   },
@@ -19448,7 +19448,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "specch",
+   "term": "speech",
    "meaning": "n1.演说.讲话2.说话，言语",
    "cat": "大纲3400词"
   },
@@ -19528,7 +19528,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "slaff",
+   "term": "staff",
    "meaning": "n.全体职员，全体人员 为……配备人员",
    "cat": "大纲3400词"
   },
@@ -19548,7 +19548,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "slamp",
+   "term": "stamp",
    "meaning": "n.1.邮票，印花2.印，图章 3.踩脚，踩踏 v.1.踩脚，踩踏2.盖章，盖印",
    "cat": "大纲3400词"
   },
@@ -19568,7 +19568,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "slare",
+   "term": "stare",
    "meaning": "v.凝视.注视",
    "cat": "大纲3400词"
   },
@@ -19593,7 +19593,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "slation",
+   "term": "station",
    "meaning": "n.（车）站.所，后",
    "cat": "大纲3400词"
   },
@@ -19623,12 +19623,12 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "sleel",
+   "term": "steel",
    "meaning": "n.钢，钢铁",
    "cat": "大纲3400词"
   },
   {
-   "term": "stee",
+   "term": "steep",
    "meaning": "a.陡哨的，陡直的",
    "cat": "大纲3400词"
   },
@@ -19783,12 +19783,12 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "slructure",
+   "term": "structure",
    "meaning": "n.1.结构，构造2.建筑物 ）.建筑，建造",
    "cat": "大纲3400词"
   },
   {
-   "term": "strugglen./",
+   "term": "struggle",
    "meaning": "v.斗争，搏斗，奋斗，努力",
    "cat": "大纲3400词"
   },
@@ -20013,7 +20013,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "surveyn./",
+   "term": "survey",
    "meaning": "v1.测量，勘测2.全面审视，调查 survivec.l.幸免于.幸存2.比.....活得长 suspectc.怀疑，疑有 n，嫌疑犯，可疑分子",
    "cat": "大纲3400词"
   },
@@ -20048,7 +20048,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "swimn./",
+   "term": "swim",
    "meaning": "v.游泳",
    "cat": "大纲3400词"
   },
@@ -20063,7 +20063,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "sworde",
+   "term": "sword",
    "meaning": "n，剑.刀",
    "cat": "大纲3400词"
   },
@@ -20093,7 +20093,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "syslem",
+   "term": "system",
    "meaning": "n.1.系统，体系2.制度，体制",
    "cat": "大纲3400词"
   },
@@ -20213,7 +20213,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "lechnique",
+   "term": "technique",
    "meaning": "n.i.技术.技能，2，技巧，手艺",
    "cat": "大纲3400词"
   },
@@ -20313,12 +20313,12 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "lerritory",
+   "term": "territory",
    "meaning": "n.1.领王，版图2.领域，范围",
    "cat": "大纲3400词"
   },
   {
-   "term": "testn./",
+   "term": "test",
    "meaning": "v,1.测试，试验2.检验，考验 3.化验",
    "cat": "大纲3400词"
   },
@@ -20483,12 +20483,12 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "threal",
+   "term": "threat",
    "meaning": "n.1.威胁，恐吓，2.凶兆.征兆",
    "cat": "大纲3400词"
   },
   {
-   "term": "threate",
+   "term": "threaten",
    "meaning": "n动1.威胁，恐吓，2.预示（危险）快要来临 是..的征兆",
    "cat": "大纲3400词"
   },
@@ -20563,11 +20563,6 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "illprep./",
-   "meaning": "conj.直到（......为止）",
-   "cat": "大纲3400词"
-  },
-  {
    "term": "time",
    "meaning": "n.1.时间,时候，时刻2.次，回3.时机，机 会4.倍5.常p时代历史时期",
    "cat": "大纲3400词"
@@ -20588,7 +20583,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "tissuc",
+   "term": "tissue",
    "meaning": "n.1.（生物的）组织2.薄的织物，薄纱，薄纸",
    "cat": "大纲3400词"
   },
@@ -20698,7 +20693,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "tourn./",
+   "term": "tour",
    "meaning": "v，旅行，旅游，观光",
    "cat": "大纲3400词"
   },
@@ -20768,7 +20763,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "transfern./",
+   "term": "transfer",
    "meaning": "v.1.迁移，转移2.转让，过户3.调 动，转职，转学",
    "cat": "大纲3400词"
   },
@@ -20803,7 +20798,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "travely./",
+   "term": "travel",
    "meaning": "n旅行,游历",
    "cat": "大纲3400词"
   },
@@ -20933,7 +20928,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "welve.",
+   "term": "twelve",
    "meaning": "num.十二，十二个",
    "cat": "大纲3400词"
   },
@@ -20943,7 +20938,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "lwenty",
+   "term": "twenty",
    "meaning": "num.二十，二十个",
    "cat": "大纲3400词"
   },
@@ -20958,12 +20953,12 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "twin.",
+   "term": "twi",
    "meaning": "n.李生儿之一，两个非常相像的人或物之一 a.1.李生的2.成双的",
    "cat": "大纲3400词"
   },
   {
-   "term": "twistn./",
+   "term": "twist",
    "meaning": "v.1.抢，搓2.扭，拧3.扭转，扭弯",
    "cat": "大纲3400词"
   },
@@ -21003,7 +20998,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "umbrclla",
+   "term": "umbrella",
    "meaning": "n，伞，雨伞",
    "cat": "大纲3400词"
   },
@@ -21043,7 +21038,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "uncxpccted",
+   "term": "unexpected",
    "meaning": "a.想不到的，意外的",
    "cat": "大纲3400词"
   },
@@ -21113,17 +21108,17 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "unpreeedented",
+   "term": "unprecedented",
    "meaning": "a，空前的，无前例的",
    "cat": "大纲3400词"
   },
   {
-   "term": "untilprep./",
+   "term": "until",
    "meaning": "conj.1.直到（·+...为止）2.用于否定 句]到......之前，直到.....",
    "cat": "大纲3400词"
   },
   {
-   "term": "inusual",
+   "term": "unusual",
    "meaning": "a.1.不平常的少有的，2.与众不同的，独特的",
    "cat": "大纲3400词"
   },
@@ -21163,7 +21158,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "rgent",
+   "term": "urgent",
    "meaning": "a.急迫的，紧要的，紧急的",
    "cat": "大纲3400词"
   },
@@ -21268,7 +21263,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "vegelable",
+   "term": "vegetable",
    "meaning": "n.蔬菜，植物 a蔬菜的，植物的",
    "cat": "大纲3400词"
   },
@@ -21293,12 +21288,12 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "vetsus",
+   "term": "versus",
    "meaning": "prep.对，相对",
    "cat": "大纲3400词"
   },
   {
-   "term": "vellical",
+   "term": "vertical",
    "meaning": "a，垂直的.竖的",
    "cat": "大纲3400词"
   },
@@ -21348,7 +21343,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "violencc",
+   "term": "violence",
    "meaning": "n,1.暴力（行为），强暴（行为）2.猛烈，剧 烈强烈",
    "cat": "大纲3400词"
   },
@@ -21398,7 +21393,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "visitv./",
+   "term": "visit",
    "meaning": "n.1.参观，游览2.访问，作客",
    "cat": "大纲3400词"
   },
@@ -21418,7 +21413,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "ivid",
+   "term": "vivid",
    "meaning": "a.1.鲜艳的，2.生动的，翻树如生的",
    "cat": "大纲3400词"
   },
@@ -21563,7 +21558,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "weckly",
+   "term": "weekly",
    "meaning": "a，每周的，一周一次的 ad一周一次地 n.周报，周刊",
    "cat": "大纲3400词"
   },
@@ -21583,7 +21578,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "welcomev./n/i",
+   "term": "welcome",
    "meaning": "n.欢迎 a.受欢迎的",
    "cat": "大纲3400词"
   },
@@ -21608,7 +21603,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "whatdel./pro",
+   "term": "what",
    "meaning": "n.l.什么2.多么的，何等的 3.…东西，…….事情",
    "cat": "大纲3400词"
   },
@@ -21648,12 +21643,12 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "whichdet./pro",
+   "term": "which",
    "meaning": "n,l.哪一个，哪一些 2.指代前面提到的事物",
    "cat": "大纲3400词"
   },
   {
-   "term": "whicheverdel./pro",
+   "term": "whichever",
    "meaning": "n无论哪个，无论哪些",
    "cat": "大纲3400词"
   },
@@ -21668,7 +21663,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "whispern./",
+   "term": "whisper",
    "meaning": "v.低语，耳语，私语，密谈",
    "cat": "大纲3400词"
   },
@@ -21678,7 +21673,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "whodet./pro",
+   "term": "who",
    "meaning": "n.1.谁，什么人2.[指代先行词",
    "cat": "大纲3400词"
   },
@@ -21723,7 +21718,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "willaux.",
+   "term": "will",
    "meaning": "v.1.将，会2.要，愿意 n.1.意志，毅力，2.意，心愿，欲望3.决心 主见4、遗听",
    "cat": "大纲3400词"
   },
@@ -21878,7 +21873,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "worshipn./",
+   "term": "worship",
    "meaning": "v.1.崇拜，崇敬2.敬奉，信奉 worst 9.最坏的，最差的 ad最坏，最差",
    "cat": "大纲3400词"
   },
@@ -21953,7 +21948,7 @@ window.ENG_DATA = {
    "cat": "大纲3400词"
   },
   {
-   "term": "yllow",
+   "term": "yellow",
    "meaning": "a.黄的 n.黄色",
    "cat": "大纲3400词"
   },

@@ -264,7 +264,7 @@
       '<div class="section"><div class="sec-h"><h2>你的 16 周提分路线</h2><a href="#/plan" class="small">查看完整每日任务 →</a></div><div class="grid grid-3">' + stages + '</div></div>' +
       '<div class="section"><div class="sec-h"><h2>先从哪里学</h2><span class="sub">按优先级排序，点开就能用</span></div><div class="grid grid-4">' +
       '<a class="qcard-link" href="#/grammar"><b>① 语法 17 讲</b><span>零基础 1 讲 + 词法 7 讲 + 句法 9 讲，每讲配随堂题</span><em>先补地基 →</em></a>' +
-      '<a class="qcard-link" href="#/vocab"><b>② 高频词汇</b><span>488条核心词块 + 大纲3400词表（3017条）</span><em>每天滚动背 →</em></a>' +
+      '<a class="qcard-link" href="#/vocab"><b>② 高频词汇</b><span>488条核心词块 + 大纲3400词表（' + (D.vocab3400 || []).length + '条）</span><em>每天滚动背 →</em></a>' +
       '<a class="qcard-link" href="#/exam2025"><b>③ 2024–2026 真题 Part I</b><span>连续三年各20道真题回忆版，答案核对+逐题解析</span><em>摸清真题难度 →</em></a>' +
       '<a class="qcard-link" href="#/mock"><b>④ 全真模考</b><span>两套150分/120分钟整卷，独立计时，客观题自动判分</span><em>按考试节奏做一套 →</em></a>' +
       '<a class="qcard-link" href="#/practice/dialogue"><b>题型专项</b><span>补全对话、阅读、完形、选词填空、翻译</span><em>学一型练一型 →</em></a>' +
