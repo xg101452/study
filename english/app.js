@@ -345,6 +345,7 @@
       '<div class="article"><h3>解题步骤</h3><ol class="body">' + s.steps.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol></div>' +
       '<div class="article"><h3>提分技巧 / 信号词</h3><ul class="body">' + s.tips.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>' +
       '<div class="traps"><h3>常见失分点</h3><ul>' + s.traps.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>' +
+      (s.demos || []).map(function (d) { return '<div class="article"><h3>例题精讲</h3><div class="qstem" style="margin:8px 0">' + fmt(d.q) + '</div><ol class="body">' + d.steps.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol><div class="note"><b>答案：</b>' + esc(d.ans) + '</div></div>'; }).join('') +
       '<div style="margin-top:12px"><a class="btn" href="' + skillPracticeLink(s.id) + '">去做对应练习 →</a> <a class="btn ghost" href="#/skills">返回题型列表</a></div></div>';
   }
 

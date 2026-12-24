@@ -278,6 +278,17 @@ window.ENG_DATA = {
     "只看到相同单词就选，忽略语境和逻辑。",
     "忘记每个选项只能用一次，把同一项用了两次。",
     "忽略时态：过去时问句要配过去时答语。"
+   ],
+   "demos": [
+    {
+     "q": "A: Good morning. (1)______\nB: I'd like to book a room for two nights.\nA: Sure. (2)______\nB: A double room, please.",
+     "steps": [
+      "第(1)空在问候之后，B 回答“我想订两晚的房间”，说明 A 在问需求、提供帮助，应选 What can I do for you?",
+      "第(2)空 A 说 Sure 后继续问，B 回答 A double room（一间双人房），说明问的是房型，应选 What kind of room would you like?",
+      "检查：两空都是问句，疑问词与答语信息一一对应，没有重复用选项。"
+     ],
+     "ans": "(1) What can I do for you?  (2) What kind of room would you like?"
+    }
    ]
   },
   {
@@ -302,6 +313,17 @@ window.ENG_DATA = {
     "动词短语辨析靠平时积累：work out / turn out / take out / leave out 要成组记。",
     "主谓一致先找真正主语，别看 with / as well as 后面的词。",
     "虚拟语气注意“与过去相反：had done + would have done”。"
+   ],
+   "demos": [
+    {
+     "q": "The teacher insisted that the homework ______ on time.\nA. hand in  B. be handed in  C. handed in  D. was handed in",
+     "steps": [
+      "找信号词：insisted that 表示“坚持要求”，从句谓语用 (should) + 动词原形，should 可省略。",
+      "看语态：homework 与 hand in 是被动关系，要用 be handed in。",
+      "should 省略后只剩 be handed in，选 B；不要因为有过去式 insisted 就误选 was handed in。"
+     ],
+     "ans": "B"
+    }
    ]
   },
   {
@@ -327,6 +349,17 @@ window.ENG_DATA = {
     "凭记忆或常识选，不回原文定位。",
     "看到原文有相同单词就选，忽略同义改写才是答案。",
     "过度推断：原文只说“可能”，选项说“一定”。"
+   ],
+   "demos": [
+    {
+     "q": "原文：Staying up late to review may seem helpful, but a tired brain cannot remember or think well.\n题目：Why is staying up late to review NOT a good idea?\nA. It makes you feel more confident.  B. A tired brain cannot remember or think well.  C. It helps you finish your study plan earlier.  D. It makes you sleep too much the next day.",
+     "steps": [
+      "圈题干关键词 staying up late to review，回原文定位到第二段这一句。",
+      "原文 but 后面是作者真正想强调的内容：a tired brain cannot remember or think well。",
+      "选项 B 与原文同义重现；A、C 与原文相反，D 是无中生有。阅读题必须回原文找依据句，不凭感觉选。"
+     ],
+     "ans": "B"
+    }
    ]
   },
   {
@@ -351,6 +384,17 @@ window.ENG_DATA = {
     "不判断词性，凭中文意思乱填。",
     "忽略“每词只用一次”的要求。",
     "看到自己熟悉的词就选，不看句子成分。"
+   ],
+   "demos": [
+    {
+     "q": "Many families like to keep a pet. A pet can bring a lot of (1)______ to our life.\n备选：A. joy  B. lonely  C. patience  D. make",
+     "steps": [
+      "看空格前 a lot of 和空格后 to our life：这里缺一个名词作 bring 的宾语。",
+      "标词性：joy 名词“快乐”，lonely 形容词，patience 名词“耐心”，make 动词。",
+      "代入句意：宠物能给生活带来很多快乐，joy 最合适；patience 与 bring...to our life 搭配不合语境。"
+     ],
+     "ans": "A"
+    }
    ]
   },
   {
@@ -373,6 +417,17 @@ window.ENG_DATA = {
    "traps": [
     "只凭一个相同单词就选，忽略整体逻辑。",
     "忘记多余选项不填。"
+   ],
+   "demos": [
+    {
+     "q": "Many students feel nervous before exams. (1)______ For example, they cannot sleep well and forget what they have reviewed.\nA. A little stress can help you stay focused.  B. Too much anxiety can cause problems.  C. Exams are not important at all.",
+     "steps": [
+      "看空格后：For example 后面列举“睡不好、忘内容”等负面表现，说明前句应是“过度焦虑会带来问题”的总述。",
+      "选项 B Too much anxiety can cause problems 与下文例子构成“总—分”关系；A 说适度压力有帮助，与负面例子矛盾；C 太绝对且与上下文无关。",
+      "检查指代：they 指代 students，B 放入后衔接自然。"
+     ],
+     "ans": "B"
+    }
    ]
   },
   {
@@ -397,6 +452,17 @@ window.ENG_DATA = {
     "只读空格所在句，不联系上下文。",
     "被形近词、同根词干扰：adapt/adopt, affect/effect, rise/raise。",
     "忽略文章首尾的情感转折。"
+   ],
+   "demos": [
+    {
+     "q": "Last term, I took part in an English speech contest for the first time. I was so (1)______ that I could not sleep the night before.\nA. excited  B. nervous  C. bored  D. lazy",
+     "steps": [
+      "抓主线：第一次参加英语演讲比赛，赛前睡不着。",
+      "看后文复现：hands were shaking, forgot the first sentence → 情绪是紧张，不是兴奋或无聊。",
+      "nervous 紧张，符合上下文；excited 虽也可能睡不着，但与后文“手抖、忘词”不符。"
+     ],
+     "ans": "B"
+    }
    ]
   },
   {
@@ -418,6 +484,17 @@ window.ENG_DATA = {
    "traps": [
     "改动太多，把正确的地方改错。",
     "只改语法不看逻辑。"
+   ],
+   "demos": [
+    {
+     "q": "One of my friend likes playing basketball after school.\n找出并改正其中的错误。",
+     "steps": [
+      "找主语：One of my friend，one of 后接复数名词，friend 应改为 friends。",
+      "看谓语：likes 与 one 保持一致，用单数正确；playing basketball 和 after school 搭配正确。",
+      "改法：friend → friends。改错先查主谓一致、单复数、时态、固定搭配。"
+     ],
+     "ans": "friend → friends"
+    }
    ]
   },
   {
@@ -441,6 +518,17 @@ window.ENG_DATA = {
     "逐字直译，语序生硬。",
     "漏译否定词、时态或“的/地/得”的修饰关系。",
     "时态混乱：叙述过去用一般过去时，客观事实用一般现在时。"
+   ],
+   "demos": [
+    {
+     "q": "It is never too late to develop a new habit.",
+     "steps": [
+      "断句：It is never too late / to develop a new habit. 主干是“永远不会太晚”，to do 表示“做某事”。",
+      "定主语：中文可说“培养新习惯永远不会太晚”，不必硬译“它”。",
+      "检查：never too late 译“永远不会太晚/永远不嫌晚”；develop a habit 译“培养习惯”。"
+     ],
+     "ans": "培养新习惯永远不会太晚。"
+    }
    ]
   },
   {
@@ -466,6 +554,18 @@ window.ENG_DATA = {
     "字数不够100词。",
     "通篇简单句堆砌，缺少连接词。",
     "时态混乱、主谓不一致、拼写错误多。"
+   ],
+   "demos": [
+    {
+     "q": "题目：One Day Without a Mobile Phone\n你校英语协会举办以“没有手机的一天”为题的写作比赛，请写一篇短文描述没有手机的一天，100词左右。",
+     "steps": [
+      "审题：记叙文，写一天的经历和感受，时态以一般过去时为主。",
+      "列提纲：开头点题（我决定尝试一天不用手机）→ 上午用读书代替刷手机 → 晚上和家人聊天 → 结尾写感受。",
+      "套框架：Last Sunday, I decided to... / In the morning, instead of..., I... / In the evening, I... / This day taught me that...",
+      "检查：三个要点都覆盖、字数100词左右、时态统一、主谓一致。"
+     ],
+     "ans": "结构：开头1段 + 主体2段 + 结尾1段；不要写成“手机的好处”议论文。"
+    }
    ]
   },
   {
@@ -485,6 +585,17 @@ window.ENG_DATA = {
    ],
    "traps": [
     "不要拿外省题型或考研英语难度的题目当复习重点。"
+   ],
+   "demos": [
+    {
+     "q": "官方考纲列了10类题型，为什么实考复习优先补全对话、阅读、完形、选词、翻译、写作？",
+     "steps": [
+      "看实考：2024–2025四川卷按7部分组卷——词汇语法、阅读、完形、补全对话、选词填空、翻译、写作。",
+      "看考纲：选句填空、短文改错、汉译英也在考纲内，但属于备选或低频题型。",
+      "定顺序：先把实考7类练熟（占分大头），再用选句填空、改错、汉译英做基础覆盖，防题型变化。"
+     ],
+     "ans": "实考7类优先，备选3类基础覆盖。"
+    }
    ]
   }
  ],
