@@ -1144,6 +1144,54 @@ window.ENG_DATA = {
      ],
      "ans": "B",
      "exp": "much of the 后接不可数名词 water；谓语 has been polluted 也提示主语视为单数。"
+    },
+    {
+     "type": "single",
+     "stem": "There is a lot of ______ on the table; we need two ______.",
+     "opts": [
+      [
+       "A",
+       "breads; pieces of bread"
+      ],
+      [
+       "B",
+       "bread; pieces of bread"
+      ],
+      [
+       "C",
+       "bread; piece of breads"
+      ],
+      [
+       "D",
+       "breads; piece of bread"
+      ]
+     ],
+     "ans": "B",
+     "exp": "bread 是不可数名词，复数数量靠量词：two pieces of bread。"
+    },
+    {
+     "type": "single",
+     "stem": "My sister bought two ______ yesterday.",
+     "opts": [
+      [
+       "A",
+       "pair of shoes"
+      ],
+      [
+       "B",
+       "pairs of shoes"
+      ],
+      [
+       "C",
+       "pairs of shoe"
+      ],
+      [
+       "D",
+       "pair of shoe"
+      ]
+     ],
+     "ans": "B",
+     "exp": "two 后量词 pair 用复数 pairs，of 后名词也用复数 shoes。"
     }
    ],
    "demos": [
@@ -1274,6 +1322,54 @@ window.ENG_DATA = {
      ],
      "ans": "A",
      "exp": "比较对象是“天气”，不可数名词在比较结构中用 that 替代，避免重复 the weather。"
+    },
+    {
+     "type": "single",
+     "stem": "— How many students are there in the classroom?\n— ______.",
+     "opts": [
+      [
+       "A",
+       "None"
+      ],
+      [
+       "B",
+       "No one"
+      ],
+      [
+       "C",
+       "Nothing"
+      ],
+      [
+       "D",
+       "Neither"
+      ]
+     ],
+     "ans": "A",
+     "exp": "How many 问数量，回答用 none（一个也没有）；no one 只指人但不回答 how many 的数量。"
+    },
+    {
+     "type": "single",
+     "stem": "I have two brothers. ______ of them are doctors.",
+     "opts": [
+      [
+       "A",
+       "All"
+      ],
+      [
+       "B",
+       "Both"
+      ],
+      [
+       "C",
+       "Either"
+      ],
+      [
+       "D",
+       "Neither"
+      ]
+     ],
+     "ans": "B",
+     "exp": "指两者都用 both；all 用于三者及以上，either 用于单数，neither 表两者都不。"
     }
    ],
    "demos": [
@@ -1400,6 +1496,54 @@ window.ENG_DATA = {
      ],
      "ans": "A",
      "exp": "“本没有必要买却买了”用 needn't have done；shouldn't have done 是“本不该做却做了”，语义偏责备。"
+    },
+    {
+     "type": "single",
+     "stem": "You ______ be tired after such a long trip. Let me carry the bag for you.",
+     "opts": [
+      [
+       "A",
+       "must"
+      ],
+      [
+       "B",
+       "can't"
+      ],
+      [
+       "C",
+       "needn't"
+      ],
+      [
+       "D",
+       "mustn't"
+      ]
+     ],
+     "ans": "A",
+     "exp": "must 表肯定推测“一定”；根据“长途旅行之后”推断对方一定累了。"
+    },
+    {
+     "type": "single",
+     "stem": "The light is off. He ______ be at home.",
+     "opts": [
+      [
+       "A",
+       "must"
+      ],
+      [
+       "B",
+       "can't"
+      ],
+      [
+       "C",
+       "should"
+      ],
+      [
+       "D",
+       "needn't"
+      ]
+     ],
+     "ans": "B",
+     "exp": "灯关着，推测“他不可能在家”，用 can't。"
     }
    ],
    "demos": [
@@ -1526,6 +1670,54 @@ window.ENG_DATA = {
      ],
      "ans": "B",
      "exp": "work hard 是“努力工作”；hardly 是“几乎不”；此处没有比较对象，用原级副词 hard。"
+    },
+    {
+     "type": "single",
+     "stem": "The harder you work, ______ you will make.",
+     "opts": [
+      [
+       "A",
+       "the more progress"
+      ],
+      [
+       "B",
+       "more progress"
+      ],
+      [
+       "C",
+       "the greatest progress"
+      ],
+      [
+       "D",
+       "greatest progress"
+      ]
+     ],
+     "ans": "A",
+     "exp": "the + 比较级..., the + 比较级... 越……越……；progress 不可数，用 the more progress。"
+    },
+    {
+     "type": "single",
+     "stem": "This question is ______ easier than that one.",
+     "opts": [
+      [
+       "A",
+       "very"
+      ],
+      [
+       "B",
+       "much"
+      ],
+      [
+       "C",
+       "quite"
+      ],
+      [
+       "D",
+       "too"
+      ]
+     ],
+     "ans": "B",
+     "exp": "much 可以修饰比较级 easier；very/quite/too 一般修饰原级。"
     }
    ],
    "demos": [
@@ -1652,6 +1844,54 @@ window.ENG_DATA = {
      ],
      "ans": "B",
      "exp": "look forward to 中的 to 是介词，后接动名词 seeing。"
+    },
+    {
+     "type": "single",
+     "stem": "______ it was raining heavily, they went on working outside.",
+     "opts": [
+      [
+       "A",
+       "Although"
+      ],
+      [
+       "B",
+       "Because"
+      ],
+      [
+       "C",
+       "If"
+      ],
+      [
+       "D",
+       "Unless"
+      ]
+     ],
+     "ans": "A",
+     "exp": "前后是让步关系：虽然雨下得很大，他们仍继续在外面工作，用 Although。"
+    },
+    {
+     "type": "single",
+     "stem": "The library is open ______ Monday to Friday.",
+     "opts": [
+      [
+       "A",
+       "from"
+      ],
+      [
+       "B",
+       "in"
+      ],
+      [
+       "C",
+       "at"
+      ],
+      [
+       "D",
+       "on"
+      ]
+     ],
+     "ans": "A",
+     "exp": "from...to... 从……到……，固定搭配。"
     }
    ],
    "demos": [
@@ -1774,6 +2014,54 @@ window.ENG_DATA = {
      ],
      "ans": "C",
      "exp": "the Great Wall 是专有名词，定冠词 the；one of the + 最高级 + 复数名词。"
+    },
+    {
+     "type": "single",
+     "stem": "______ sun rises in ______ east.",
+     "opts": [
+      [
+       "A",
+       "The; the"
+      ],
+      [
+       "B",
+       "A; the"
+      ],
+      [
+       "C",
+       "The; /"
+      ],
+      [
+       "D",
+       "A; /"
+      ]
+     ],
+     "ans": "A",
+     "exp": "太阳 sun 是世上独一无二的事物，前加 the；in the east 在东方，固定搭配。"
+    },
+    {
+     "type": "single",
+     "stem": "There are ______ students in our class; ______ of them are girls.",
+     "opts": [
+      [
+       "A",
+       "forty; two thirds"
+      ],
+      [
+       "B",
+       "forty; two third"
+      ],
+      [
+       "C",
+       "fortieth; two thirds"
+      ],
+      [
+       "D",
+       "forty; second thirds"
+      ]
+     ],
+     "ans": "A",
+     "exp": "基数词 forty 表数量；分数“三分之二”用 two thirds，分子大于1分母加 s。"
     }
    ],
    "demos": [
@@ -1904,6 +2192,54 @@ window.ENG_DATA = {
      ],
      "ans": "A",
      "exp": "look up the new word in the dictionary 查词典；look after 照顾，look for 寻找，look at 看。"
+    },
+    {
+     "type": "single",
+     "stem": "Please ______ the light when you leave the room.",
+     "opts": [
+      [
+       "A",
+       "turn on"
+      ],
+      [
+       "B",
+       "turn off"
+      ],
+      [
+       "C",
+       "turn up"
+      ],
+      [
+       "D",
+       "turn down"
+      ]
+     ],
+     "ans": "B",
+     "exp": "离开房间要关灯，turn off 关闭；turn on 打开，turn up 调高，turn down 调低/拒绝。"
+    },
+    {
+     "type": "single",
+     "stem": "— Would you mind ______ the window?\n— Of course not.",
+     "opts": [
+      [
+       "A",
+       "to open"
+      ],
+      [
+       "B",
+       "opening"
+      ],
+      [
+       "C",
+       "open"
+      ],
+      [
+       "D",
+       "opened"
+      ]
+     ],
+     "ans": "B",
+     "exp": "mind doing sth 介意做某事，用动名词 opening。"
     }
    ],
    "demos": [
@@ -2058,6 +2394,54 @@ window.ENG_DATA = {
      ],
      "ans": "A",
      "exp": "if 引导条件状语从句，遵循“主将从现”，从句用一般现在时 rains。"
+    },
+    {
+     "type": "single",
+     "stem": "The bridge ______ now, so we have to take another road.",
+     "opts": [
+      [
+       "A",
+       "is repaired"
+      ],
+      [
+       "B",
+       "is being repaired"
+      ],
+      [
+       "C",
+       "has repaired"
+      ],
+      [
+       "D",
+       "repairs"
+      ]
+     ],
+     "ans": "B",
+     "exp": "now 与现在进行时连用；bridge 与 repair 是被动关系，用 is being repaired。"
+    },
+    {
+     "type": "single",
+     "stem": "She ______ in the library when I called her.",
+     "opts": [
+      [
+       "A",
+       "studies"
+      ],
+      [
+       "B",
+       "studied"
+      ],
+      [
+       "C",
+       "was studying"
+      ],
+      [
+       "D",
+       "has studied"
+      ]
+     ],
+     "ans": "C",
+     "exp": "when I called 是过去时间点，表示那时正在进行的动作，用过去进行时 was studying。"
     }
    ],
    "demos": [
@@ -2180,6 +2564,54 @@ window.ENG_DATA = {
      ],
      "ans": "C",
      "exp": "together with 后面的成分不影响谓语，真正主语是 The teacher（单数），且 now 提示现在进行时，用 is。"
+    },
+    {
+     "type": "single",
+     "stem": "Neither the teacher nor the students ______ late for the meeting.",
+     "opts": [
+      [
+       "A",
+       "is"
+      ],
+      [
+       "B",
+       "was"
+      ],
+      [
+       "C",
+       "are"
+      ],
+      [
+       "D",
+       "has been"
+      ]
+     ],
+     "ans": "C",
+     "exp": "neither...nor... 连接主语时用就近原则，students 是复数，用 are。"
+    },
+    {
+     "type": "single",
+     "stem": "Ten years ______ passed since he left his hometown.",
+     "opts": [
+      [
+       "A",
+       "has"
+      ],
+      [
+       "B",
+       "have"
+      ],
+      [
+       "C",
+       "is"
+      ],
+      [
+       "D",
+       "are"
+      ]
+     ],
+     "ans": "A",
+     "exp": "时间、距离等作主语视为一个整体，谓语用单数 has。"
     }
    ],
    "demos": [
@@ -2310,6 +2742,54 @@ window.ENG_DATA = {
      ],
      "ans": "C",
      "exp": "spend 是及物动词，spent the days 缺宾语，用关系代词 which/that，不用 when。"
+    },
+    {
+     "type": "single",
+     "stem": "This is the most interesting book ______ I have ever read.",
+     "opts": [
+      [
+       "A",
+       "which"
+      ],
+      [
+       "B",
+       "that"
+      ],
+      [
+       "C",
+       "who"
+      ],
+      [
+       "D",
+       "what"
+      ]
+     ],
+     "ans": "B",
+     "exp": "先行词被最高级 the most interesting 修饰，关系代词只用 that。"
+    },
+    {
+     "type": "single",
+     "stem": "The reason ______ he gave us was not believable.",
+     "opts": [
+      [
+       "A",
+       "why"
+      ],
+      [
+       "B",
+       "which"
+      ],
+      [
+       "C",
+       "when"
+      ],
+      [
+       "D",
+       "where"
+      ]
+     ],
+     "ans": "B",
+     "exp": "从句 he gave us 缺 gave 的直接宾语，用关系代词 which/that；why 只作原因状语。"
     }
    ],
    "demos": [
@@ -2464,6 +2944,30 @@ window.ENG_DATA = {
      ],
      "ans": "C",
      "exp": "表语从句成分完整，句意“问题是我们能否按时完成”，用 whether。"
+    },
+    {
+     "type": "single",
+     "stem": "It is not clear ______ he will come to the meeting.",
+     "opts": [
+      [
+       "A",
+       "that"
+      ],
+      [
+       "B",
+       "whether"
+      ],
+      [
+       "C",
+       "what"
+      ],
+      [
+       "D",
+       "which"
+      ]
+     ],
+     "ans": "B",
+     "exp": "It 是形式主语，真正主语是“他是否来开会”，表“是否”用 whether。"
     }
    ],
    "demos": [
@@ -2610,6 +3114,30 @@ window.ENG_DATA = {
      ],
      "ans": "B",
      "exp": "unless = if...not，“除非你更努力，否则你会不及格”。"
+    },
+    {
+     "type": "single",
+     "stem": "______ you work harder, you will not pass the exam.",
+     "opts": [
+      [
+       "A",
+       "If"
+      ],
+      [
+       "B",
+       "Unless"
+      ],
+      [
+       "C",
+       "Because"
+      ],
+      [
+       "D",
+       "Although"
+      ]
+     ],
+     "ans": "B",
+     "exp": "Unless = if not“除非”，除非你更努力，否则考试过不了。"
     }
    ],
    "demos": [
@@ -2760,6 +3288,30 @@ window.ENG_DATA = {
      ],
      "ans": "B",
      "exp": "It is necessary that... 句型中用 (should) + 动词原形，every student 后用原形 obey。"
+    },
+    {
+     "type": "single",
+     "stem": "I wish I ______ taller so that I could join the basketball team.",
+     "opts": [
+      [
+       "A",
+       "am"
+      ],
+      [
+       "B",
+       "was"
+      ],
+      [
+       "C",
+       "were"
+      ],
+      [
+       "D",
+       "will be"
+      ]
+     ],
+     "ans": "C",
+     "exp": "wish 后与现在事实相反的虚拟，be 动词统一用 were。"
     }
    ],
    "demos": [
@@ -2914,6 +3466,30 @@ window.ENG_DATA = {
      ],
      "ans": "C",
      "exp": "keep doing sth 表示“一直做某事”，用动名词 waiting。"
+    },
+    {
+     "type": "single",
+     "stem": "The teacher entered the classroom, ______ by several students.",
+     "opts": [
+      [
+       "A",
+       "following"
+      ],
+      [
+       "B",
+       "followed"
+      ],
+      [
+       "C",
+       "to follow"
+      ],
+      [
+       "D",
+       "follow"
+      ]
+     ],
+     "ans": "B",
+     "exp": "teacher 与 follow 是被动关系，用过去分词 followed 作伴随状语。"
     }
    ],
    "demos": [
@@ -3068,6 +3644,30 @@ window.ENG_DATA = {
      ],
      "ans": "A",
      "exp": "as 引导让步状语从句时，把形容词/副词提前，但主语和谓语不倒装：Hard as he tried。"
+    },
+    {
+     "type": "single",
+     "stem": "It was in the library ______ I met my English teacher yesterday.",
+     "opts": [
+      [
+       "A",
+       "where"
+      ],
+      [
+       "B",
+       "when"
+      ],
+      [
+       "C",
+       "that"
+      ],
+      [
+       "D",
+       "which"
+      ]
+     ],
+     "ans": "C",
+     "exp": "强调句型 It was + 被强调部分 + that...，强调地点状语 in the library 仍用 that。"
     }
    ],
    "demos": [
@@ -3222,6 +3822,30 @@ window.ENG_DATA = {
      ],
      "ans": "A",
      "exp": "主语是 The new movie，用 it 替代；前肯后否，谓语 is，所以用 isn't it。"
+    },
+    {
+     "type": "single",
+     "stem": "Let's go to the park tomorrow, ______?",
+     "opts": [
+      [
+       "A",
+       "will you"
+      ],
+      [
+       "B",
+       "shall we"
+      ],
+      [
+       "C",
+       "do we"
+      ],
+      [
+       "D",
+       "don't we"
+      ]
+     ],
+     "ans": "B",
+     "exp": "Let's... 的反意疑问句固定用 shall we。"
     }
    ],
    "demos": [
@@ -26702,5 +27326,5 @@ window.ENG_DATA = {
    }
   ]
  },
- "quizCount": 275
+ "quizCount": 301
 };
