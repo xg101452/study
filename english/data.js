@@ -3300,6 +3300,2406 @@ window.ENG_DATA = {
    "term": "It takes time and patience to do sth.",
    "meaning": "做某事需要时间和耐心",
    "eg": "It takes time and patience to learn a foreign language."
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "able",
+   "meaning": "能够的，有能力的；n. ability（能力）→v. enable（使能够）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "absent",
+   "meaning": "缺席的，不在场的；n. absence（缺席，不在）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "absolute",
+   "meaning": "绝对的，完全的；adv. absolutely（绝对地，完全地）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "absorb",
+   "meaning": "吸收；使专注；n. absorption（吸收；专注）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "academy",
+   "meaning": "学院，研究院；adj. academic（学术的；学院的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "accept",
+   "meaning": "接受；认可；adj. acceptable（可接受的）→n. acceptance（接受，认可）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "access",
+   "meaning": "进入；使用权；adj. accessible（可进入的；易接近的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "accident",
+   "meaning": "事故，意外；adj. accidental（意外的，偶然的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "accommodate",
+   "meaning": "容纳；提供住宿；n. accommodation（住宿；住处）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "account",
+   "meaning": "账户；描述；n. accountant（会计）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "accurate",
+   "meaning": "准确的，精确的；n. accuracy（准确性，精确性）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "achieve",
+   "meaning": "实现，达到；n. achievement（成就，成绩）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "acknowledge",
+   "meaning": "承认；感谢；n. acknowledg(e) ment（承认；感谢）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "acquire",
+   "meaning": "获得，取得；n. acquisition（获得，习得）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "active",
+   "meaning": "积极的，活跃的；n. activity（活动）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "adapt",
+   "meaning": "适应；改编；adj. adaptable（能适应的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "addition",
+   "meaning": "加，增加；adj. additional（额外的，附加的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "adequate",
+   "meaning": "足够的，适当的；(opposite) inadequate（不足的，不适当的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "adjust",
+   "meaning": "调整，适应；n. adjustment（调整，适应）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "admire",
+   "meaning": "钦佩，赞赏；n. admiration（钦佩，赞赏）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "admit",
+   "meaning": "承认；允许进入；n. admission（承认；入场费）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "adore",
+   "meaning": "热爱，爱慕；adj. adorable（可爱的，讨人喜欢的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "advertise",
+   "meaning": "做广告；n. advertisement（广告）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "advice",
+   "meaning": "建议，忠告；v. advise（建议，劝告）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "affect",
+   "meaning": "影响；打动；adj. affective（情感的，情绪的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "agree",
+   "meaning": "同意，赞成；n. agreement（同意；协议）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "agriculture",
+   "meaning": "农业；adj. agricultural（农业的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "allow",
+   "meaning": "允许，准许；n. allowance（津贴；允许）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "amaze",
+   "meaning": "使惊奇，使惊愕；n. amazement（惊奇，惊愕）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "ambition",
+   "meaning": "雄心，抱负；adj. ambitious（有雄心的，有抱负的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "amuse",
+   "meaning": "使发笑，使娱乐；n. amusement（娱乐，消遣）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "analyse/analyze",
+   "meaning": "分析；n. analysis（分析）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "angry",
+   "meaning": "生气的，愤怒的；n. anger（愤怒）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "annoy",
+   "meaning": "使恼怒，使烦恼；n. annoyance（恼怒，烦恼）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "anxious",
+   "meaning": "焦虑的，担忧的；n. anxiety（焦虑，担忧）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "apology",
+   "meaning": "道歉；v. apologize/apologise（道歉）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "appear",
+   "meaning": "出现；似乎；n. appearance（外观；出现）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "apply",
+   "meaning": "申请；应用；n. application（申请；应用）/applicant（申请人）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "appoint",
+   "meaning": "任命；约定；n. appointment（任命；约会）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "appropriate",
+   "meaning": "适当的，合适的；(opposite) inappropriate（不适当的，不合适的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "approve",
+   "meaning": "批准；赞成；n. approval（批准；赞成）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "argue",
+   "meaning": "争论；主张；n. argument（争论；论点）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "arise",
+   "meaning": "出现；产生；(pt) arose（出现，产生- 过去式）→(pp) arisen（出现，产生- 过去分词）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "arm",
+   "meaning": "手臂；武装；adj. armed（武装的，携带武器的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "arrive",
+   "meaning": "到达；n. arrival（到达）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "assess",
+   "meaning": "评估，评价；n. assessment（评估，评价）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "assign",
+   "meaning": "分配；指派；n. assignment（任务；分配）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "assist",
+   "meaning": "帮助，协助；n. assistance（帮助，协助）/assistant（助手）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "associate",
+   "meaning": "联系；联想；n. association（协会；联系）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "assume",
+   "meaning": "假定；承担；n. assumption（假定；假设）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "athlete",
+   "meaning": "运动员；adj. athletic（运动的；健壮的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "attend",
+   "meaning": "参加；照顾；n. attention（注意）/attendance（出席）/attendant（服务员）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "attract",
+   "meaning": "吸引；adj. attractive（有吸引力的）→n. attraction（吸引力；景点）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "available",
+   "meaning": "可获得的；有空的；n. availability（可获得性；可用性）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "avoid",
+   "meaning": "避免，避开；adj. avoidable（可避免的）→n. avoidance（避免）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "awake",
+   "meaning": "醒着的；唤醒；(pt) awoke（醒来- 过去式）→(pp) awoken（醒来- 过去分 词）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "aware",
+   "meaning": "意识到的，知道的；n. awareness（意识，认识）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "bake",
+   "meaning": "烘烤；n. bakery（面包店）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "base",
+   "meaning": "基础；以…… 为基础；adj. basic（基本的）→adv. basically（基本上）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "bath",
+   "meaning": "洗澡；浴室；v. bathe（洗澡；沐浴）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "beach",
+   "meaning": "海滩；pl. beaches（海滩- 复数）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "bear",
+   "meaning": "忍受；熊；adj. bearable（可忍受的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "bear",
+   "meaning": "忍受；生育；(pt) bore（忍受；使厌烦- 过去式）→(pp) born（出生- 过去分词） /borne（忍受；生孩子- 过去分词）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "beat",
+   "meaning": "打；击败；心跳；(pt) beat（打；击败- 过去式）→(pp) beaten（打；击败- 过去 分词）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "beautiful",
+   "meaning": "美丽的；n. beauty（美丽；美人）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "beg",
+   "meaning": "乞求，恳求；n. beggar（乞丐）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "begin",
+   "meaning": "开始；n. beginning（开始；开端）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "behave",
+   "meaning": "表现；举止；n. behavio(u) r（行为，举止）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "believe",
+   "meaning": "相信；认为；n. belief（信仰；相信）→adj. believable（可信的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "benefit",
+   "meaning": "好处；有益于；adj. beneficial（有益的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "bite",
+   "meaning": "咬；叮咬；(pt) bit（咬- 过去式）→(pp) bitten（咬- 过去分词）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "bleed",
+   "meaning": "流血；(pt) bled（流血- 过去式）→(pp) bled（流血- 过去分词）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "blow",
+   "meaning": "吹；刮风；(pt) blew（吹- 过去式）→(pp) blown（吹- 过去分词）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "bore",
+   "meaning": "使厌烦；钻孔；adj. bored（感到厌烦的）/boring（令人厌烦的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "botany",
+   "meaning": "植物学；adj. botanical（植物学的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "bow",
+   "meaning": "鞠躬；弓；(pt) bowed（鞠躬- 过去式）→(pp) bowed（鞠躬- 过去分词）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "brave",
+   "meaning": "勇敢的；n. bravery（勇敢）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "breath",
+   "meaning": "呼吸；气息；v. breathe（呼吸）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "broad",
+   "meaning": "宽阔的；广泛的；v. broaden（拓宽；扩大）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "broadcast",
+   "meaning": "广播；播放；(pt) broadcast（广播- 过去式）→(pp) broadcast（广播- 过去分词）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "burn",
+   "meaning": "燃烧；烧毁；(pt) burned/burnt（燃烧- 过去式）→(pp) burned/burnt（燃烧- 过去分词）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "calculate",
+   "meaning": "计算；估计；n. calculation（计算；估计）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "camp",
+   "meaning": "露营；营地；n. camping（露营）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "cancel",
+   "meaning": "取消；(pt) cancel(l) ed（取消- 过去式）→(pp) cancel(l) ed（取消- 过去分 词）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "capable",
+   "meaning": "有能力的；n. capability（能力）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "care",
+   "meaning": "关心；照顾；adj. careful（仔细的，小心的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "cast",
+   "meaning": "投掷；铸造；(pt) cast（投掷- 过去式）→(pp) cast（投掷- 过去分词）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "casual",
+   "meaning": "随意的；偶然的；adv. casually（随意地；偶然地）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "cause",
+   "meaning": "导致；原因；adj. causal（因果的，原因的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "caution",
+   "meaning": "谨慎；警告；adj. cautious（谨慎的，小心的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "celebrate",
+   "meaning": "庆祝；n. celebration（庆祝；庆典）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "center/centre",
+   "meaning": "中心；adj. central（中心的；主要的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "certain",
+   "meaning": "确定的；某个；n. certainty（确定性；必然的事）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "challenge",
+   "meaning": "挑战；质疑；adj. challenging（有挑战性的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "champion",
+   "meaning": "冠军；n. championship（锦标赛；冠军头衔）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "change",
+   "meaning": "改变；变化；adj. changeable（易变的，多变的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "character",
+   "meaning": "性格；角色；adj. characteristic（典型的；特有的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "cheer",
+   "meaning": "欢呼；喝彩；adj. cheerful（愉快的，高兴的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "chef",
+   "meaning": "厨师；pl. chefs（厨师- 复数）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "chemistry",
+   "meaning": "化学；adj. chemical（化学的；化学品）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "chief",
+   "meaning": "主要的；首领；pl. chiefs（首领- 复数）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "choose",
+   "meaning": "选择；n. choice（选择；选择项）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "choose",
+   "meaning": "选择；(pt) chose（选择- 过去式）→(pp) chosen（选择- 过去分词）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "circulate",
+   "meaning": "循环；传播；n. circulation（循环；传播）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "civil",
+   "meaning": "公民的；民事的；n. civilian（平民）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "class",
+   "meaning": "班级；等级；adj. classic（经典的）/classical（古典的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "cloud",
+   "meaning": "云；使模糊；adj. cloudy（多云的；模糊的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "collect",
+   "meaning": "收集；聚集；n. collection（收集；收藏品）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "combine",
+   "meaning": "结合；联合；n. combination（结合；组合）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "comfort",
+   "meaning": "安慰；舒适；adj. comfortable（舒适的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "commerce",
+   "meaning": "商业，贸易；adj. commercial（商业的；广告）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "commit",
+   "meaning": "犯罪；承诺；n. commitment（承诺；投入）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "communicate",
+   "meaning": "交流；沟通；n. communication（交流；沟通）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "company",
+   "meaning": "公司；陪伴；n. companion（同伴；伙伴）→v. accompany（陪伴，陪 同）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "compare",
+   "meaning": "比较；对比；adj. comparable（可比较的）→n. comparison（比较；对 比）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "compete",
+   "meaning": "竞争；比赛；adj. competitive（竞争的；有竞争力的）→n. competition （竞争；比赛）/competitor（竞争者；选手）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "complain",
+   "meaning": "抱怨；投诉；n. complaint（抱怨；投诉）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "complex",
+   "meaning": "复杂的；复合体；n. complexity（复杂性）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "compose",
+   "meaning": "组成；创作；n. composition（作文；组成）/composer（作曲家）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "concentrate",
+   "meaning": "集中；专注；n. concentration（集中；专注）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "conclude",
+   "meaning": "得出结论；结束；n. conclusion（结论；结束）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "conduct",
+   "meaning": "实施；引导；行为；n. conductor（导体；售票员）/conduction（传导）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "conscious",
+   "meaning": "有意识的；清醒的；(opposite) unconscious（无意识的；昏迷的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "consequence",
+   "meaning": "结果；后果；adj. consequent（随之发生的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "consider",
+   "meaning": "考虑；认为；adj. considerate（体贴的）/considerable（相当大的；重要 的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "construct",
+   "meaning": "建造；构建；n. construction（建造；建筑）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "consult",
+   "meaning": "咨询；查阅；n. consultant（顾问）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "consume",
+   "meaning": "消耗；消费；n. consumption（消耗；消费）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "contradictory",
+   "meaning": "矛盾的；对立的；n. contradiction（矛盾；对立）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "control",
+   "meaning": "控制；管理；(pt) controlled（控制- 过去式）→(pp) controlled（控制- 过去 分词）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "convenient",
+   "meaning": "方便的；n. convenience（方便；便利）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "convey",
+   "meaning": "传达；运输；(pt) conveyed（传达- 过去式）→(pp) conveyed（传达- 过去 分词）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "convince",
+   "meaning": "说服；使确信；adj. convinced（确信的；信服的）/convincing（有说服力 的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "create",
+   "meaning": "创造；创作；n. creation（创造；作品）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "creative",
+   "meaning": "有创造力的；n. creativity（创造力）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "crime",
+   "meaning": "犯罪；罪行；n. criminal（罪犯；犯罪的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "criticize/criticise",
+   "meaning": "批评；评论；adj. critical（批评的；关键的）→n. criticism（批评； 评论）/critic（批评家；评论家）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "crowd",
+   "meaning": "人群；拥挤；adj. crowded（拥挤的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "cruel",
+   "meaning": "残忍的，残酷的；n. cruelty（残忍，残酷）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "culture",
+   "meaning": "文化；培养；adj. cultural（文化的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "curious",
+   "meaning": "好奇的；n. curiosity（好奇心）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "danger",
+   "meaning": "危险；adj. dangerous（危险的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "dead",
+   "meaning": "死的；去世的；n. death（死亡）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "decide",
+   "meaning": "决定；n. decision（决定）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "declare",
+   "meaning": "宣布；声明；n. declaration（宣布；声明）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "decorate",
+   "meaning": "装饰；装潢；n. decoration（装饰；装饰品）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "deep",
+   "meaning": "深的；深入的；n. depth（深度；深处）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "defend",
+   "meaning": "保卫；辩护；n. defence/defense（保卫；辩护）→adj. defensive（防御的； 辩护的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "define",
+   "meaning": "定义；明确；n. definition（定义；释义）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "deliver",
+   "meaning": "交付；递送；分娩；n. delivery（交付；递送；分娩）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "demand",
+   "meaning": "要求；需求；adj. demanding（要求高的；费力的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "deny",
+   "meaning": "否认；拒绝给予；n. denial（否认；拒绝）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "depart",
+   "meaning": "离开；出发；n. departure（离开；出发）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "depress",
+   "meaning": "使沮丧；压低；n. depression（沮丧；抑郁；萧条）→adj. depressed（沮丧 的；抑郁的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "describe",
+   "meaning": "描述；描绘；n. description（描述；描绘）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "deserve",
+   "meaning": "应得；值得；adj. deserving（应得的；值得的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "destroy",
+   "meaning": "摧毁；破坏；adj. destructive（破坏性的）→n. destruction（摧毁；破坏）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "detail",
+   "meaning": "细节；详细说明；adj. detailed（详细的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "detect",
+   "meaning": "察觉；探测；n. detective（侦探）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "determine",
+   "meaning": "决定；确定；n. determination（决心；决定）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "devote",
+   "meaning": "致力于；奉献；n. devotion（奉献；热爱）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "differ",
+   "meaning": "不同；有差异；n. difference（差异；不同）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "dig",
+   "meaning": "挖；挖掘；(pt) dug（挖- 过去式）→(pp) dug（挖- 过去分词）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "disabled",
+   "meaning": "残疾的；n. disability（残疾；障碍）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "disagree",
+   "meaning": "不同意；有分歧；n. disagreement（不同意；分歧）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "disappear",
+   "meaning": "消失；不见；n. disappearance（消失；不见）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "disappoint",
+   "meaning": "使失望；n. disappointment（失望；沮丧）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "discover",
+   "meaning": "发现；发觉；n. discovery（发现；发觉）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "discuss",
+   "meaning": "讨论；探讨；n. discussion（讨论；探讨）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "distance",
+   "meaning": "距离；远处；adj. distant（遥远的；疏远的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "distinct",
+   "meaning": "明显的；独特的；n. distinction（区别；差异）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "distribute",
+   "meaning": "分配；分发；n. distribution（分配；分发）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "disturb",
+   "meaning": "打扰；扰乱；adj. disturbing（令人不安的；烦扰的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "dive",
+   "meaning": "潜水；跳水；(pt) dived（潜水- 过去式）→(pp) dived（潜水- 过去分词）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "diverse",
+   "meaning": "多样的；不同的；n. diversity（多样性；差异）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "divide",
+   "meaning": "划分；分开；n. division（划分；部门）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "donate",
+   "meaning": "捐赠；捐献；n. donation（捐赠；捐献）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "dramatic",
+   "meaning": "戏剧的；戏剧性的；adv. dramatically（戏剧性地；显著地）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "draw",
+   "meaning": "画；拉；吸引；(pt) drew（画- 过去式）→(pp) drawn（画- 过去分词）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "drink",
+   "meaning": "喝；饮料；(pt) drank（喝- 过去式）→(pp) drunk（喝- 过去分词）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "drive",
+   "meaning": "驾驶；驱使；(pt) drove（过去式，驾驶；驱使）→(pp) driven（过去分词，驾 驶；驱使）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "dry",
+   "meaning": "干燥的；使干燥；n. dryness（干燥，干旱）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "dust",
+   "meaning": "灰尘；掸灰；adj. dusty（布满灰尘的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "eager",
+   "meaning": "渴望的，热切的；n. eagerness（渴望，热切）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "easy",
+   "meaning": "容易的；舒适的；n. ease（容易；舒适）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "eat",
+   "meaning": "吃，进食；(pt) ate（过去式，吃，进食）→(pp) eaten（过去分词，吃，进食）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "economy",
+   "meaning": "经济；节约；adj. economic（经济的；经济学的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "edit",
+   "meaning": "编辑，校订；n. editor（编辑）/edition（版本）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "effect",
+   "meaning": "影响；效果；adj. effective（有效的，起作用的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "efficient",
+   "meaning": "高效的，有能力的；n. efficiency（效率，效能）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "elect",
+   "meaning": "选举；选择；n. election（选举，推选）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "electric",
+   "meaning": "电的，电动的；n. electricity（电，电力）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "emotion",
+   "meaning": "情感，情绪；adj. emotional（情感的，情绪的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "emphasize/emphasise",
+   "meaning": "强调，着重；n. emphasis（强调，重点）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "employ",
+   "meaning": "雇佣；使用；n. employment（雇佣；工作）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "endanger",
+   "meaning": "危及，使遭受危险；adj. endangered（濒临灭绝的，有危险的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "energy",
+   "meaning": "能量；精力；adj. energetic（精力充沛的，充满活力的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "enjoy",
+   "meaning": "享受；喜爱；adj. enjoyable（令人愉快的，有趣的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "inquire",
+   "meaning": "询问，打听；n. inquiry（询问，调查）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "enter",
+   "meaning": "进入；参加；n. entry（进入；条目）/entrance（入口；进入）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "entertain",
+   "meaning": "娱乐；招待；n. entertainment（娱乐；娱乐活动）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "enthusiastic",
+   "meaning": "热情的，热心的；n. enthusiasm（热情，热忱）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "environment",
+   "meaning": "环境；adj. environmental（环境的，有关环境的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "equal",
+   "meaning": "平等的；等于；n. equality（平等，相等）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "equip",
+   "meaning": "装备，配备；n. equipment（设备，装备）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "erupt",
+   "meaning": "爆发；喷发；n. eruption（爆发，喷发）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "Europe",
+   "meaning": "欧洲；adj. European（欧洲的；欧洲人）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "evaluate",
+   "meaning": "评估，评价；n. evaluation（评估，评价）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "evidence",
+   "meaning": "证据；证明；adj. evident（明显的，显然的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "evolve",
+   "meaning": "进化；发展；n. evolution（进化；发展）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "examine",
+   "meaning": "检查；考试；n. examination（检查；考试）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "except",
+   "meaning": "除…… 之外；n. exception（例外，除外）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "exhibit",
+   "meaning": "展览；展示；n. exhibition（展览，展览会）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "exist",
+   "meaning": "存在；生存；n. existence（存在；生存）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "expand",
+   "meaning": "扩大；膨胀；n. expansion（扩大；膨胀）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "expect",
+   "meaning": "期待；预料；n. expectation（期待；期望）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "expense",
+   "meaning": "费用；花费；adj. expensive（昂贵的，花钱多的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "experience",
+   "meaning": "经历；经验；adj. experienced（有经验的，熟练的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "explain",
+   "meaning": "解释；说明；n. explanation（解释；说明）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "explode",
+   "meaning": "爆炸；爆发；n. explosion（爆炸；爆发）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "explore",
+   "meaning": "探索；考察；n. exploration（探索；考察）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "expose",
+   "meaning": "暴露；揭露；n. exposure（暴露；曝光）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "express",
+   "meaning": "表达；表示；n. expression（表达；表情）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "extend",
+   "meaning": "延伸；延长；n. extension（延伸；延期）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "extinct",
+   "meaning": "灭绝的；绝种的；n. extinction（灭绝，绝种）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "face",
+   "meaning": "脸；面对；adj. facial（面部的，脸部的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "fail",
+   "meaning": "失败；未能；n. failure（失败；失败者）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "faith",
+   "meaning": "信仰；信任；adj. faithful（忠诚的；忠实的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "familiar",
+   "meaning": "熟悉的；常见的；(opposite) unfamiliar（不熟悉的，陌生的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "fantasy",
+   "meaning": "幻想；想象；adj. fantastic（极好的；幻想的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "fascinate",
+   "meaning": "使着迷；吸引；adj. fascinating（迷人的，有吸引力的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "fashion",
+   "meaning": "时尚；时装；adj. fashionable（时尚的，流行的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "fault",
+   "meaning": "过错；缺点；adj. faulty（有错误的，有缺陷的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "favo",
+   "meaning": "u；r（喜爱；恩惠）→adj. favo(u) rable（有利的；赞成的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "fear",
+   "meaning": "害怕；恐惧；adj. fearful（害怕的，恐惧的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "feed",
+   "meaning": "喂养；供给；(pt) fed（过去式，喂养；供给）→(pp) fed（过去分词，喂养； 供给）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "feel",
+   "meaning": "感觉；触摸；(pt) felt（过去式，感觉；触摸）→(pp) felt（过去分词，感觉；触 摸）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "feel",
+   "meaning": "感觉；情感；n. feeling（感觉；情感）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "fight",
+   "meaning": "打架；战斗；(pt) fought（过去式，打架；战斗）→(pp) fought（过去分词， 打架；战斗）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "finance",
+   "meaning": "金融；财政；adj. financial（金融的；财政的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "fit",
+   "meaning": "适合；健康的；n. fitness（健康；适合）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "flee",
+   "meaning": "逃跑；逃离；(pt) fled（过去式，逃跑；逃离）→(pp) fled（过去分词，逃跑；逃 离）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "flexible",
+   "meaning": "灵活的；可弯曲的；n. flexibility（灵活性；柔韧性）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "fluent",
+   "meaning": "流利的；流畅的；n. fluency（流利，流畅）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "flush",
+   "meaning": "脸红；冲洗；adj. flushed（脸红的；发红的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "fly",
+   "meaning": "飞；飞行；(pt) flew（过去式，飞；飞行）→(pp) flown（过去分词，飞；飞行）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "fog",
+   "meaning": "雾；雾气；adj. foggy（有雾的；模糊的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "fold",
+   "meaning": "折叠；对折；adj. folding（可折叠的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "fold",
+   "meaning": "折叠；对折；(opposite) unfold（展开，打开）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "fool",
+   "meaning": "傻瓜；愚弄；adj. foolish（愚蠢的，傻的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "forget",
+   "meaning": "忘记；遗忘；adj. forgetful（健忘的）/forgettable（容易遗忘的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "forgive",
+   "meaning": "原谅；宽恕；adj. forgiving（宽容的，宽恕的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "formal",
+   "meaning": "正式的；正规的；(opposite) informal（非正式的，随意的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "fortunate",
+   "meaning": "幸运的，侥幸的；(opposite) unfortunate（不幸的，倒霉的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "fortune",
+   "meaning": "运气；财富；(opposite) misfortune（不幸，灾祸）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "found",
+   "meaning": "建立；创办；n. foundation（基础；基金会）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "free",
+   "meaning": "自由的；免费的；n. freedom（自由，自主）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "frequent",
+   "meaning": "频繁的；经常的；n. frequency（频率，频繁）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "friend",
+   "meaning": "朋友；adj. friendly（友好的）→n. friendship（友谊，友情）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "fright",
+   "meaning": "惊吓；恐惧；v. frighten（使惊吓，使害怕）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "fruit",
+   "meaning": "水果；成果；adj. fruitful（多产的；有成效的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "frustrate",
+   "meaning": "使沮丧；挫败；n. frustration（沮丧；挫败）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "fun",
+   "meaning": "乐趣；有趣的事；adj. funny（有趣的；滑稽的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "furnish",
+   "meaning": "配备家具；提供；adj. furnished（带家具的）→n. furniture（家具）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "generous",
+   "meaning": "慷慨的；大方的；n. generosity（慷慨，大方）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "gentle",
+   "meaning": "温和的；轻柔的；adv. gently（温和地；轻柔地）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "gift",
+   "meaning": "礼物；天赋；adj. gifted（有天赋的，有才华的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "globe",
+   "meaning": "地球仪；地球；adj. global（全球的，全世界的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "glory",
+   "meaning": "光荣；辉煌；adj. glorious（光荣的；辉煌的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "goose",
+   "meaning": "鹅；pl. geese（复数，鹅）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "govern",
+   "meaning": "统治；管理；n. government（政府；管理）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "grace",
+   "meaning": "优雅；恩惠；adj. graceful（优雅的，优美的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "graduate",
+   "meaning": "毕业；毕业生；n. graduation（毕业，毕业典礼）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "grateful",
+   "meaning": "感激的，感谢的；n. gratitude（感激，感谢）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "grave",
+   "meaning": "严重的；坟墓；n. gravity（重力；严重性）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "Greek",
+   "meaning": "希腊的；希腊人；n. Greece（希腊）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "grow",
+   "meaning": "生长；种植；n. growth（生长；增长）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "guide",
+   "meaning": "引导；指南；n. guidance（指导，引导）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "guilt",
+   "meaning": "内疚；罪恶；adj. guilty（内疚的；有罪的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "hand",
+   "meaning": "手；传递；adj. handy（方便的；手边的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "happy",
+   "meaning": "快乐的；幸福的；n. happiness（快乐，幸福）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "hard",
+   "meaning": "困难的；努力地；n. hardship（困难，艰难）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "harm",
+   "meaning": "伤害；损害；adj. harmful（有害的，致伤的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "harmony",
+   "meaning": "和谐；融洽；adj. harmonious（和谐的，融洽的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "hate",
+   "meaning": "憎恨；讨厌；(同义词) dislike（不喜欢，厌恶）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "head",
+   "meaning": "头；带头；adv. ahead（在前面；提前）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "health",
+   "meaning": "健康；卫生；adj. healthy（健康的；有益健康的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "help",
+   "meaning": "帮助；帮忙；adj. helpful（有帮助的，有益的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "hesitate",
+   "meaning": "犹豫；迟疑；n. hesitation（犹豫，迟疑）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "high",
+   "meaning": "高的；高度；n. height（高度；身高）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "hill",
+   "meaning": "小山；丘陵；adj. hilly（多小山的，丘陵起伏的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "hit",
+   "meaning": "击打；击中；(pt) hit（过去式，击打；击中）→(pp) hit（过去分词，击打；击 中）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "honest",
+   "meaning": "诚实的；正直的；n. honesty（诚实，正直）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "hono",
+   "meaning": "u；r（荣誉；尊敬）→adj. hono(u) rable（光荣的；可敬的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "hope",
+   "meaning": "希望；期望；adj. hopeful（有希望的，充满希望的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "horror",
+   "meaning": "恐惧；恐怖；adj. horrible（可怕的，恐怖的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "humor",
+   "meaning": "幽默；幽默感；adj. humorous（幽默的，风趣的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "hungry",
+   "meaning": "饥饿的；渴望的；n. hunger（饥饿；渴望）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "hurry",
+   "meaning": "匆忙；催促；adj. hurried（匆忙的，仓促的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "identify",
+   "meaning": "识别；确认；n. identification（识别，确认）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "ignore",
+   "meaning": "忽视，不理睬；adj. ignorant（无知的，愚昧的）→n. ignorance（无知，愚 昧）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "imagine",
+   "meaning": "想象，设想；adj. imaginative（富有想象力的）→n. imagination（想象力， 想象）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "immigrate",
+   "meaning": "移民，移居入境；n. immigration（移民，移居）/immigrant（移民者）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "important",
+   "meaning": "重要的；n. importance（重要性）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "impress",
+   "meaning": "给…… 留下深刻印象；adj. impressive（令人印象深刻的）→n. impression （印象）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "improve",
+   "meaning": "改善，提高；n. improvement（改善，提高）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "independence",
+   "meaning": "独立，自主；adj. independent（独立的，自主的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "indicate",
+   "meaning": "表明，暗示；n. indication（表明，暗示）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "industry",
+   "meaning": "工业，行业；adj. industrial（工业的，产业的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "infect",
+   "meaning": "传染，感染；adj. infectious（传染的，有感染力的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "infer",
+   "meaning": "推断，推论；n. inference（推断，推论）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "influence",
+   "meaning": "影响，影响力；adj. influential（有影响力的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "injure",
+   "meaning": "伤害，使受伤；adj. injured（受伤的）→n. injury（伤害，损伤）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "innovate",
+   "meaning": "创新，革新；adj. innovative（创新的，革新的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "inspire",
+   "meaning": "激励，鼓舞；n. inspiration（激励，灵感）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "instruct",
+   "meaning": "指导，指示；n. instruction（指导，说明）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "insure",
+   "meaning": "给…… 投保，确保；n. insurance（保险，保障）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "intelligence",
+   "meaning": "智力，智慧；adj. intelligent（聪明的，有智力的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "intend",
+   "meaning": "打算，计划；n. intention（意图，打算）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "interact",
+   "meaning": "互动，相互作用；n. interaction（互动，相互作用）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "interfere",
+   "meaning": "干涉，干扰；n. interference（干涉，干扰）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "introduce",
+   "meaning": "介绍，引入；n. introduction（介绍，引入）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "invest",
+   "meaning": "投资，投入；n. investment（投资，投入）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "investigate",
+   "meaning": "调查，研究；n. investigation（调查，研究）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "involve",
+   "meaning": "涉及，使卷入；n. involvement（涉及，参与）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "joy",
+   "meaning": "欢乐，快乐；adj. joyful（欢乐的，快乐的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "kind",
+   "meaning": "善良的；种类；n. kindness（善良，好意）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "knee",
+   "meaning": "膝盖；v. kneel（跪下，屈膝）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "know",
+   "meaning": "知道，了解；n. knowledge（知识，了解）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "late",
+   "meaning": "迟的，晚的；(比较级) later（更迟的，后来）→(最高级) latest（最迟的，最新 的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "laugh",
+   "meaning": "笑，发笑；n. laughter（笑声）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "lay",
+   "meaning": "放置，下蛋；(pt) laid（过去式，放置，下蛋）→(pp) laid（过去分词，放置，下 蛋）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "leaf",
+   "meaning": "叶子；pl. leaves（复数，叶子）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "legal",
+   "meaning": "合法的，法律的；(opposite) illegal（非法的，违法的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "liberty",
+   "meaning": "自由，自由权；adj. liberal（自由的，开明的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "library",
+   "meaning": "图书馆；n. librarian（图书管理员）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "lie",
+   "meaning": "说谎；（说谎）→(pt) lied（过去式，说谎）→(pp) lied（过去分词，说谎）；lie(躺) （躺，平放）→(pt) lay（过去式，躺，平放）→(pp) lain（过去分词，躺，平放）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "like",
+   "meaning": "喜欢；像；adv. alike（相似地，同样地）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "limit",
+   "meaning": "限制，限定；adj. limited（有限的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "literary",
+   "meaning": "文学的，书面的；n. literature（文学，文学作品）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "live",
+   "meaning": "居住；活的；adj. alive（活着的，有活力的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "loaf",
+   "meaning": "一条面包；pl. loaves（复数，一条面包）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "locate",
+   "meaning": "定位，查找…… 的位置；n. location（位置，地点）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "lock",
+   "meaning": "锁上，锁住；(opposite) unlock（解锁，打开）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "logic",
+   "meaning": "逻辑，逻辑性；adj. logical（逻辑的，合理的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "long",
+   "meaning": "长的；渴望；n. length（长度）→v. lengthen（使变长，延长）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "loose",
+   "meaning": "松散的，宽松的；v. loosen（使松散，放松）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "loose",
+   "meaning": "松散的，宽松的；(opposite) tight（紧的，紧身的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "lose",
+   "meaning": "失去，丢失；n. loss（失去，损失）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "lose",
+   "meaning": "失去，丢失；(pt) lost（过去式，失去，丢失）→(pp) lost（过去分词，失去， 丢失）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "lucky",
+   "meaning": "幸运的；adv. luckily（幸运地）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "luxury",
+   "meaning": "奢侈，奢侈品；adj. luxurious（奢侈的，豪华的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "major",
+   "meaning": "主要的；专业；(opposite) minor（次要的；辅修专业）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "marry",
+   "meaning": "结婚，嫁，娶；adj. married（已婚的）→n. marriage（婚姻）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "mature",
+   "meaning": "成熟的；使成熟；n. maturity（成熟，成熟期）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "maximum",
+   "meaning": "最大的；最大值；v. maximize/maximise（使最大化）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "mean",
+   "meaning": "意思是；意味着；n. meaning（意思，含义）→adj. meaningful（有意义 的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "mean",
+   "meaning": "意思是；意味着；(pt) meant（过去式，意思是；意味着）→(pp) meant（过 去分词，意思是；意味着）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "media",
+   "meaning": "媒体，媒介；sing. medium（单数，媒介，手段）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "medicine",
+   "meaning": "药；医学；adj. medical（医学的，医疗的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "memory",
+   "meaning": "记忆，记忆力；v. memorize/memorise（记忆，记住）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "mercy",
+   "meaning": "仁慈，怜悯；adj. merciful（仁慈的，怜悯的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "mess",
+   "meaning": "混乱，脏乱；adj. messy（混乱的，脏乱的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "migrate",
+   "meaning": "迁移，迁徙；n. migration（迁移，迁徙）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "minimize/minimise",
+   "meaning": "使最小化，减少；n. minimum（最小值，最低限度）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "minor",
+   "meaning": "次要的；辅修专业；n. minority（少数，少数民族）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "misery",
+   "meaning": "痛苦，苦难；adj. miserable（痛苦的，悲惨的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "mistake",
+   "meaning": "错误，弄错；adj. mistaken（错误的，弄错的）→adv. mistakenly（错误 地）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "mix",
+   "meaning": "混合，搅拌；adj. mixed（混合的）→n. mixture（混合物）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "moral",
+   "meaning": "道德的；道德准则；n. morality（道德，道德规范）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "motivate",
+   "meaning": "激励，激发；n. motivation（激励，动机）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "mountain",
+   "meaning": "山，山脉；adj. mountainous（多山的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "mouse",
+   "meaning": "老鼠；鼠标；pl. mice（复数，老鼠；鼠标）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "move",
+   "meaning": "移动；感动；n. movement（移动，活动）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "mud",
+   "meaning": "泥，泥浆；adj. muddy（泥泞的，多泥的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "music",
+   "meaning": "音乐；adj. musical（音乐的，爱好音乐的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "mystery",
+   "meaning": "神秘，谜；adj. mysterious（神秘的，难解的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "nation",
+   "meaning": "国家，民族；adj. national（国家的，民族的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "nature",
+   "meaning": "自然；天性；adj. natural（自然的，天生的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "necessary",
+   "meaning": "必要的，必需的；n. necessity（必要，必需品）→adv. necessarily（必 要地，必然地）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "negative",
+   "meaning": "消极的；否定的；(opposite) positive（积极的；肯定的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "noise",
+   "meaning": "噪音，声响；adj. noisy（吵闹的，有噪音的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "normal",
+   "meaning": "正常的，平常的；(opposite) abnormal（不正常的，反常的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "novel",
+   "meaning": "小说；新奇的；n. novelist（小说家）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "nutrition",
+   "meaning": "营养；adj. nutritious（有营养的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "object",
+   "meaning": "反对；物体；n. objection（反对，异议）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "observe",
+   "meaning": "观察；遵守；n. observation（观察，观测）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "occasion",
+   "meaning": "场合，时机；adj. occasional（偶尔的，偶然的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "occupy",
+   "meaning": "占据；使忙碌；n. occupation（职业；占据）→adj. occupied（忙碌的；被 占据的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "occur",
+   "meaning": "发生；出现；(pt) occurred（过去式，发生；出现）→(pp) occurred（过去分 词，发生；出现）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "ocean",
+   "meaning": "海洋；adj. oceanic（海洋的，海洋产生的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "offend",
+   "meaning": "冒犯，得罪；n. offence/offense（冒犯，过错）→adj. offensive（冒犯的，攻 击性的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "office",
+   "meaning": "办公室；职务；adj. official（官方的，正式的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "operate",
+   "meaning": "操作；运转；n. operation（操作，手术）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "oppose",
+   "meaning": "反对，反抗；n. opposition（反对，反抗）→adj. opposed（反对的） /opposite（相反的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "optimistic",
+   "meaning": "乐观的，乐观主义的；n. optimism（乐观，乐观主义）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "option",
+   "meaning": "选择，选项；adj. optional（可选择的，非强制的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "organize/organise",
+   "meaning": "组织，安排；n. organization/organisation（组织，机构）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "origin",
+   "meaning": "起源，根源；adj. original（原始的，最初的）",
+   "eg": ""
+  },
+  {
+   "cat": "库课400组变形词",
+   "term": "pain",
+   "meaning": "疼痛；痛苦；adj. painful（疼痛的，痛苦的）",
+   "eg": ""
   }
  ],
  "exam2024": {
@@ -5746,6 +8146,431 @@ window.ENG_DATA = {
      "exp": "Regularly engaging in these activities 定期参与这些活动，符合专家建议的语境。"
     }
    ]
+  },
+  {
+   "id": "dialogue3",
+   "part": "补全对话",
+   "kind": "pick",
+   "title": "补全对话专项 3 · 看病（5空）",
+   "intro": "从下列7个选项中选出能填入空白处的最佳选项，有两项多余，每个选项只能用一次。",
+   "passage": "Doctor: Good morning. (1)______\nPatient: I've had a stomachache since yesterday evening.\nDoctor: I see. (2)______\nPatient: I ate some cold noodles and a lot of ice cream at a friend's party.\nDoctor: (3)______\nPatient: Yes, I also feel a little sick.\nDoctor: Let me examine you. ... It's not serious. You probably ate something that upset your stomach.\nPatient: (4)______\nDoctor: Take this medicine three times a day and drink plenty of warm water. (5)______\nPatient: Thank you, doctor.",
+   "bank": [
+    [
+     "A",
+     "What's wrong with you?"
+    ],
+    [
+     "B",
+     "What did you eat yesterday?"
+    ],
+    [
+     "C",
+     "Do you have any other symptoms?"
+    ],
+    [
+     "D",
+     "Does it hurt when you press here?"
+    ],
+    [
+     "E",
+     "What should I do?"
+    ],
+    [
+     "F",
+     "You'd better rest and avoid cold food these days."
+    ],
+    [
+     "G",
+     "How long have you been like this?"
+    ]
+   ],
+   "questions": [
+    {
+     "stem": "第(1)空",
+     "ans": "A",
+     "exp": "下文病人回答 I've had a stomachache...，说明医生在问“哪里不舒服”，选 A。"
+    },
+    {
+     "stem": "第(2)空",
+     "ans": "B",
+     "exp": "病人回答吃了冷面和冰淇淋，说明医生问“昨天吃了什么”，选 B。"
+    },
+    {
+     "stem": "第(3)空",
+     "ans": "C",
+     "exp": "病人回答 Yes, I also feel a little sick，说明医生问“还有其他症状吗”，选 C。"
+    },
+    {
+     "stem": "第(4)空",
+     "ans": "E",
+     "exp": "下文医生给出吃药、喝水、休息等建议，说明病人问“我该怎么办”，选 E。"
+    },
+    {
+     "stem": "第(5)空",
+     "ans": "F",
+     "exp": "医生叮嘱休息、避免生冷食物，与前面吃药、多喝温水并列，选 F。"
+    }
+   ]
+  },
+  {
+   "id": "banked2",
+   "part": "选词填空",
+   "kind": "pick",
+   "title": "选词填空专项 2 · 校园文化节（10空）",
+   "intro": "从方框中选择合适的词填入空白处，每个词只能用一次，有两项多余。",
+   "passage": "Last month, our college held a cultural festival to (1)______ the coming of the new year. Students from different departments worked together to make it a success. The main (2)______ of the festival was a performance in the school hall. Before the show, volunteers spent several days (3)______ the stage with paper lanterns and traditional paintings.\n\nThe program began with a music performance. A group of students played traditional Chinese instruments, (4)______ the audience a taste of Chinese culture. Then came a short play about a student who overcame his fear of speaking in public. The actors' (5)______ was so natural that many people in the audience laughed and cried with them.\n\nBesides the performance, there were also many booths. Visitors could try paper-cutting, enjoy local food and learn about the history of Sichuan. One booth attracted a lot of attention because it showed how to make a simple robot. Children waited in line for a chance to (6)______ it themselves. The festival not only brought us fun, (7)______ also helped us understand each other better. Many students volunteered to (8)______ a hand during the event. Without their hard work, the festival could not have been so (9)______. We are already looking forward to the next one, and we hope more students will (10)______ part in it.",
+   "bank": [
+    [
+     "A",
+     "celebrate"
+    ],
+    [
+     "B",
+     "attraction"
+    ],
+    [
+     "C",
+     "decorating"
+    ],
+    [
+     "D",
+     "giving"
+    ],
+    [
+     "E",
+     "performance"
+    ],
+    [
+     "F",
+     "try"
+    ],
+    [
+     "G",
+     "but"
+    ],
+    [
+     "H",
+     "lend"
+    ],
+    [
+     "I",
+     "successful"
+    ],
+    [
+     "J",
+     "take"
+    ],
+    [
+     "K",
+     "cancel"
+    ],
+    [
+     "L",
+     "expensive"
+    ]
+   ],
+   "questions": [
+    {
+     "stem": "第(1)空",
+     "ans": "A",
+     "exp": "to 后接动词原形 celebrate the coming of the new year 庆祝新年到来。"
+    },
+    {
+     "stem": "第(2)空",
+     "ans": "B",
+     "exp": "the main attraction 意为“最大的亮点/最吸引人的项目”，指学校礼堂的演出。"
+    },
+    {
+     "stem": "第(3)空",
+     "ans": "C",
+     "exp": "spend time doing sth 花时间做某事；decorate the stage with... 用……装饰舞台。"
+    },
+    {
+     "stem": "第(4)空",
+     "ans": "D",
+     "exp": "逗号后作伴随状语，giving the audience a taste of... 让观众感受一下中国文化。"
+    },
+    {
+     "stem": "第(5)空",
+     "ans": "E",
+     "exp": "The actors' performance 演员的表演自然；后文观众又笑又哭，说明表演打动人。"
+    },
+    {
+     "stem": "第(6)空",
+     "ans": "F",
+     "exp": "try it themselves 亲自试一试；a chance to do sth 做某事的机会。"
+    },
+    {
+     "stem": "第(7)空",
+     "ans": "G",
+     "exp": "not only...but also... 不仅……而且……，固定搭配。"
+    },
+    {
+     "stem": "第(8)空",
+     "ans": "H",
+     "exp": "lend a hand 帮忙，固定短语。"
+    },
+    {
+     "stem": "第(9)空",
+     "ans": "I",
+     "exp": "so successful 如此成功；系动词 been 后接形容词作表语。"
+    },
+    {
+     "stem": "第(10)空",
+     "ans": "J",
+     "exp": "take part in 参加，固定短语；will 后接动词原形。"
+    }
+   ]
+  },
+  {
+   "id": "reading3",
+   "part": "阅读理解",
+   "kind": "reading",
+   "title": "阅读理解专项 3 · 社区志愿者的收获（记叙文）",
+   "intro": "阅读短文，从每题所给的四个选项中选出最佳选项。",
+   "passage": "When Li Ming entered a community center in Chengdu last summer, he did not expect to learn anything important. He was only looking for a quiet place to do his homework. There, however, he met a group of older volunteers who were teaching children from nearby villages to read.\n\nAt first, Li Ming just watched. The children were shy and seldom spoke. One day, a girl named Xiaoyu sat alone, staring at a storybook. Li Ming sat down beside her and began to read the story aloud. Slowly, Xiaoyu looked up and pointed at the pictures. By the end of the afternoon, she was able to retell the story in her own words.\n\nAfter that, Li Ming came to the center twice a week. He found that the children did not need expensive gifts; what they wanted most was someone who was willing to listen. He also discovered that helping others made him feel happier and more confident.\n\nHowever, balancing volunteer work and study was not easy. Li Ming sometimes stayed at the center too long and had less time for his own lessons. His teacher advised him to make a weekly plan. Following the advice, he set aside two afternoons for volunteering and kept the evenings for study.\n\nToday, Li Ming is still a volunteer, but he no longer sees it as “wasting time”. As he puts it, “When you teach a child to read a story, you are also learning how to be patient and how to understand another person's world.”",
+   "questions": [
+    {
+     "stem": "What is the passage mainly about?",
+     "opts": [
+      [
+       "A",
+       "Why village children cannot go to school."
+      ],
+      [
+       "B",
+       "How Li Ming grew through volunteering."
+      ],
+      [
+       "C",
+       "How to find a quiet place to study."
+      ],
+      [
+       "D",
+       "Why college students should avoid part-time jobs."
+      ]
+     ],
+     "ans": "B",
+     "exp": "全文围绕李明在社区中心教孩子读书的经历展开，最后一段点明他学会了耐心和理解别人，B最全面。"
+    },
+    {
+     "stem": "Why did Li Ming go to the community center at first?",
+     "opts": [
+      [
+       "A",
+       "To look for a quiet place to do his homework."
+      ],
+      [
+       "B",
+       "To teach children how to draw pictures."
+      ],
+      [
+       "C",
+       "To meet his teacher for advice."
+      ],
+      [
+       "D",
+       "To take part in a singing competition."
+      ]
+     ],
+     "ans": "A",
+     "exp": "第一段明确说 He was only looking for a quiet place to do his homework，故选 A。"
+    },
+    {
+     "stem": "What change happened to Xiaoyu?",
+     "opts": [
+      [
+       "A",
+       "She refused to look at any storybook."
+      ],
+      [
+       "B",
+       "She asked Li Ming for an expensive gift."
+      ],
+      [
+       "C",
+       "She went from being shy to retelling a story in her own words."
+      ],
+      [
+       "D",
+       "She left the center before the afternoon ended."
+      ]
+     ],
+     "ans": "C",
+     "exp": "第二段开头说孩子害羞，结尾说 By the end of the afternoon, she was able to retell the story in her own words，故选 C。"
+    },
+    {
+     "stem": "What problem did Li Ming have after he became a volunteer?",
+     "opts": [
+      [
+       "A",
+       "He had difficulty balancing volunteer work and study."
+      ],
+      [
+       "B",
+       "He could not get along with the older volunteers."
+      ],
+      [
+       "C",
+       "He forgot how to do his homework."
+      ],
+      [
+       "D",
+       "He lost interest in reading stories."
+      ]
+     ],
+     "ans": "A",
+     "exp": "第四段第一句 However, balancing volunteer work and study was not easy 直接点明问题，选 A。"
+    },
+    {
+     "stem": "What can we learn from Li Ming's story?",
+     "opts": [
+      [
+       "A",
+       "Children only need expensive gifts."
+      ],
+      [
+       "B",
+       "Volunteering is a waste of college time."
+      ],
+      [
+       "C",
+       "Helping others can help us grow as well."
+      ],
+      [
+       "D",
+       "Students should spend all their evenings volunteering."
+      ]
+     ],
+     "ans": "C",
+     "exp": "文章说助人让他更快乐、更自信，最后学会耐心和理解他人，说明帮助别人也能促进自己成长，选 C。"
+    }
+   ]
+  },
+  {
+   "id": "reading4",
+   "part": "阅读理解",
+   "kind": "reading",
+   "title": "阅读理解专项 4 · 大学生如何使用AI工具（说明文）",
+   "intro": "阅读短文，从每题所给的四个选项中选出最佳选项。",
+   "passage": "AI tools are now common on college campuses. Students use them to check grammar, translate difficult sentences and search for background information. Some teachers worry that students will rely on AI too much and stop thinking for themselves. Others believe that AI can save time and help students focus on deeper questions.\n\nThe key, many educators say, is how students use the tool. A student who copies an AI-written essay without checking facts has learned little. A student who asks AI to explain a difficult idea, then checks the answer in a textbook, is learning actively. In other words, AI should be a helper, not a replacement for thinking.\n\nA recent survey of 300 students at a vocational college found that most of them had used AI for study, but fewer than half had checked whether the answers were correct. The results worried the researchers. They suggested that students should follow three rules: first, treat AI answers as suggestions rather than truth; second, compare important information with books or official websites; third, write down their own questions before asking AI.\n\nAs one teacher said, “Technology itself is neither good nor bad. What matters is whether we stay curious and keep questioning.” College is a place to learn how to learn, and no tool can replace that.",
+   "questions": [
+    {
+     "stem": "What is the passage mainly about?",
+     "opts": [
+      [
+       "A",
+       "Why AI tools should be banned at college."
+      ],
+      [
+       "B",
+       "How college students should use AI tools properly."
+      ],
+      [
+       "C",
+       "How to write an essay with AI in five minutes."
+      ],
+      [
+       "D",
+       "Why teachers know less than AI tools."
+      ]
+     ],
+     "ans": "B",
+     "exp": "文章先谈AI在校园的普及，再强调关键在“怎么用”，最后给出三条使用建议，选 B。"
+    },
+    {
+     "stem": "What do some teachers worry about?",
+     "opts": [
+      [
+       "A",
+       "Students may depend too much on AI and think less."
+      ],
+      [
+       "B",
+       "AI tools may make computers run more slowly."
+      ],
+      [
+       "C",
+       "Students may spend too much money on AI tools."
+      ],
+      [
+       "D",
+       "AI tools may disappear from college campuses."
+      ]
+     ],
+     "ans": "A",
+     "exp": "第一段 Some teachers worry that students will rely on AI too much and stop thinking for themselves，选 A。"
+    },
+    {
+     "stem": "What worried the researchers in the survey?",
+     "opts": [
+      [
+       "A",
+       "Most students had never heard of AI tools."
+      ],
+      [
+       "B",
+       "Only a few students used AI for study."
+      ],
+      [
+       "C",
+       "Fewer than half of the students had checked whether AI answers were correct."
+      ],
+      [
+       "D",
+       "Students spent too much time reading textbooks."
+      ]
+     ],
+     "ans": "C",
+     "exp": "第三段明确说 fewer than half had checked whether the answers were correct，研究者因此担忧，选 C。"
+    },
+    {
+     "stem": "Which of the following is NOT one of the three rules mentioned in Paragraph 3?",
+     "opts": [
+      [
+       "A",
+       "Treat AI answers as suggestions rather than truth."
+      ],
+      [
+       "B",
+       "Compare important information with books or official websites."
+      ],
+      [
+       "C",
+       "Write down your own questions before asking AI."
+      ],
+      [
+       "D",
+       "Never use AI for any school work."
+      ]
+     ],
+     "ans": "D",
+     "exp": "第三段列了三条规则，D“绝不在学习中使用AI”并未提及，文章主张合理使用，选 D。"
+    },
+    {
+     "stem": "What can we infer from the teacher's words in the last paragraph?",
+     "opts": [
+      [
+       "A",
+       "AI is always harmful to college students."
+      ],
+      [
+       "B",
+       "Students should stop using AI in class."
+      ],
+      [
+       "C",
+       "We should keep curious and questioning when using technology."
+      ],
+      [
+       "D",
+       "Technology can replace teachers completely."
+      ]
+     ],
+     "ans": "C",
+     "exp": "老师说不在于技术本身好坏，而在于我们是否保持好奇和提问，C符合文意。"
+    }
+   ]
   }
  ],
  "proofreading": [
@@ -5836,5 +8661,5 @@ window.ENG_DATA = {
    }
   ]
  },
- "quizCount": 170
+ "quizCount": 195
 };

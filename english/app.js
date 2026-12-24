@@ -329,7 +329,7 @@
     return D.vocab.filter(function (v) {
       if (vocabCat !== '全部' && v.cat !== vocabCat) return false;
       if (!q) return true;
-      return (v.term + ' ' + v.meaning + ' ' + v.eg).toLowerCase().indexOf(q) >= 0;
+      return (v.term + ' ' + v.meaning + ' ' + (v.eg || '')).toLowerCase().indexOf(q) >= 0;
     });
   }
   function vocabListHTML() {
@@ -337,7 +337,7 @@
     if (!list.length) return '<div class="empty">没有找到匹配的词汇，换个关键词试试。</div>';
     return list.map(function (v) {
       var known = !!state.vocab[v.term];
-      return '<div class="vcard"><div class="vtop"><div><div class="vterm">' + esc(v.term) + '</div><div class="small muted">' + esc(v.cat) + '</div></div><button type="button" class="vbtn' + (known ? ' on' : '') + '" data-term="' + esc(v.term) + '">' + (known ? '已掌握 ✓' : '标记掌握') + '</button></div><div class="vmean">' + esc(v.meaning) + '</div><div class="veg">' + esc(v.eg) + '</div></div>';
+      return '<div class="vcard"><div class="vtop"><div><div class="vterm">' + esc(v.term) + '</div><div class="small muted">' + esc(v.cat) + '</div></div><button type="button" class="vbtn' + (known ? ' on' : '') + '" data-term="' + esc(v.term) + '">' + (known ? '已掌握 ✓' : '标记掌握') + '</button></div><div class="vmean">' + esc(v.meaning) + '</div>' + (v.eg ? '<div class="veg">' + esc(v.eg) + '</div>' : '') + '</div>';
     }).join('');
   }
   function updateVocabList() {
@@ -350,10 +350,10 @@
     var cats = vocabCats().map(function (c) {
       return '<button type="button" data-vcat="' + esc(c) + '" class="' + (c === vocabCat ? 'on' : '') + '">' + esc(c) + '</button>';
     }).join('');
-    return hero('高频词汇与词块', 'VOCAB · 按考纲 3500 词范围精选', '高考 90 分最常见的缺口是“认识但用不对、看到短语反应慢”。这里先收 88 条最常考的动词短语、易混词、形容词副词辨析和写作词块；每天背 20 个，滚动复习。', '<a href="#/home">← 返回总览</a>') +
+    return hero('高频词汇与词块', 'VOCAB · 88 条核心词块 + 400 组库课变形词', '高考 90 分最常见的缺口是“认识但用不对、看到短语反应慢”。这里收 88 条最常考的动词短语、易混词、形容词副词辨析和写作词块，已把库课400组高频易错变形词并入词库，共 ' + D.vocab.length + ' 条；每天背 20 个，滚动复习。', '<a href="#/home">← 返回总览</a>') +
       '<div class="wrap"><div class="vocab-tools"><input id="vocabSearch" type="search" placeholder="搜词、释义或例句，例如：look / affect / 影响"><label class="small muted" style="display:flex;align-items:center;gap:4px"><input type="checkbox" id="vocabHide"> 遮住释义自测</label><span id="vocabCount" class="small muted"></span></div>' +
       '<div class="subnav" id="vocabCats">' + cats + '</div><div id="vocabList" class="vocab-list' + (vocabHide ? ' hidemean' : '') + '">' + vocabListHTML() + '</div>' +
-      '<p class="note" style="margin-top:12px">背法：先看英文想中文 → 点“遮住释义”自测 → 能说出中文和例句里的用法才算掌握。标记状态保存在本机浏览器。需要更多词形变化和短语时，去 <a href="#/kuke/forms">库课400组易错变形词</a> 和 <a href="#/kuke/phrases">632个高频短语</a>。</p></div>';
+      '<p class="note" style="margin-top:12px">背法：先看英文想中文 → 点“遮住释义”自测 → 能说出中文和例句里的用法才算掌握。标记状态保存在本机浏览器。库课变形词已并入上方词库，可按“库课400组变形词”分类筛着背；短语去 <a href="#/kuke/phrases">632个高频短语</a>。</p></div>';
   }
 
   function renderPractice(tab) {
@@ -374,8 +374,8 @@
       var partMap = { dialogue: '补全对话', reading: '阅读理解', cloze: '完形填空', banked: '选词填空' };
       var gs = D.groups.filter(function (g) { return g.part === partMap[tab]; });
       content = gs.map(function (g) { return quizBlockHTML(g); }).join('');
-      if (tab === 'dialogue') content += '<p class="note">实考补全对话为一段长对话、5个空、7个选项（2项多余）。本站目前做了2组共10空；做完对照解析看“问句—答句”和场景词。</p>';
-      if (tab === 'reading') content += '<p class="note">实考阅读共4篇、40分。这里先放2篇原创训练（说明文+记叙文），重点练“回原文找依据句”，不要凭感觉选。</p>';
+      if (tab === 'dialogue') content += '<p class="note">实考补全对话为一段长对话、5个空、7个选项（2项多余）。本站目前做了3组共15空；做完对照解析看“问句—答句”和场景词。</p>';
+      if (tab === 'reading') content += '<p class="note">实考阅读共4篇、40分。这里放了4篇原创训练（说明文+记叙文），重点练“回原文找依据句”，不要凭感觉选。</p>';
       if (tab === 'cloze') content += '<p class="note">实考完形20空、30分；本站用10空短篇帮你练“先读首句—找上下文复现—看逻辑”。</p>';
       if (tab === 'banked') content += '<p class="note">实考选词填空10空、10分；做题顺序：标词性 → 看空格成分 → 固定搭配 → 排除已用。</p>';
     }
@@ -498,7 +498,7 @@
     var tabs = KUKE_TABS.map(function (t) { return '<a href="#/kuke/' + t[0] + '" class="' + (t[0] === tab ? 'on' : '') + '">' + t[1] + '</a>'; }).join('');
     var desc = '内容取自库课《2027年-四川-大学英语》第一章赠品讲义 PDF：400组高频易错变形词、近5年真题必背高频短语（120个词头，讲义标注632个短语）、100个写作万能高分句型、语法必背公式（PDF正文可提取64条编号公式）和30条考前提分急救秘籍。原始讲义的文字和顺序保留，只清理了页码与排版符号。';
     return hero('库课讲义资料库', 'KUKE · 库课赠品讲义原文整理', desc, '<a href="#/home">← 返回总览</a>') +
-      '<div class="wrap"><div class="callout"><b>怎么用：</b>词汇页的 88 条是“高频核心”，这里把库课整套赠品讲义也放进来了。建议：易错变形词每天看 1 个 Group（约30组）；高频短语按词头背；写作句型每天抄2句；语法公式学完对应语法专题后回来查；考前最后两周背 30 条提分秘籍。</div>' +
+      '<div class="wrap"><div class="callout"><b>怎么用：</b>词汇页的 88 条是“高频核心词块”，库课400组变形词也已并入词汇页，这里把库课整套赠品讲义也放进来了。建议：易错变形词每天看 1 个 Group（约30组）；高频短语按词头背；写作句型每天抄2句；语法公式学完对应语法专题后回来查；考前最后两周背 30 条提分秘籍。</div>' +
       '<div class="subnav" style="margin-top:12px">' + tabs + '</div>' +
       '<div class="vocab-tools"><input id="kukeSearch" type="search" placeholder="搜索单词、短语、句型或公式，例如：absorb / whether / 建议"><span class="small muted">搜索会显示全部匹配项</span></div>' +
       '<div id="kukeList">' + kukeListHTML() + '</div>' +
