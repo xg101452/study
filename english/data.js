@@ -25927,6 +25927,67 @@ window.ENG_DATA = {
      "exp": "最后一段说专家怀疑行业会放缓，且需求仍强劲，说明他们认为智能家居会继续发展，选 B。"
     }
    ]
+  },
+  {
+   "id": "insert2",
+   "part": "选句填空",
+   "kind": "pick",
+   "title": "选句填空专项（考纲备选）· 如何备考",
+   "intro": "从方框中选择合适的句子填入空白处，每个选项只能用一次，有一项多余。",
+   "passage": "Exams are part of college life. Here are some ways to prepare for them.\n\nFirst, start early. (1)______ Waiting until the last day will make you nervous.\n\nSecond, make a plan. (2)______ It can help you cover all the topics and leave time for review.\n\nThird, review actively. (3)______ For example, you can make mind maps or test yourself instead of just reading notes.\n\nFourth, take care of yourself. (4)______ A tired brain cannot remember well.\n\nFinally, stay calm. (5)______ Take a deep breath and believe in yourself.",
+   "bank": [
+    [
+     "A",
+     "Don't wait until the day before the exam."
+    ],
+    [
+     "B",
+     "Divide your study into small tasks and set a timetable."
+    ],
+    [
+     "C",
+     "Try to understand and organize what you have learned."
+    ],
+    [
+     "D",
+     "Get enough sleep and eat healthy food."
+    ],
+    [
+     "E",
+     "Worrying too much will only make things worse."
+    ],
+    [
+     "F",
+     "You should always study in a noisy place."
+    ]
+   ],
+   "questions": [
+    {
+     "stem": "第(1)空",
+     "ans": "A",
+     "exp": "本段主题 start early，后文说等到最后一天会紧张，A“不要等到考前一天”衔接自然。"
+    },
+    {
+     "stem": "第(2)空",
+     "ans": "B",
+     "exp": "make a plan 后具体说明：把学习分成小任务、制定时间表，选 B。"
+    },
+    {
+     "stem": "第(3)空",
+     "ans": "C",
+     "exp": "review actively 后举例思维导图、自测，说明要理解和整理所学内容，选 C。"
+    },
+    {
+     "stem": "第(4)空",
+     "ans": "D",
+     "exp": "take care of yourself 后应说保证睡眠、健康饮食，选 D。"
+    },
+    {
+     "stem": "第(5)空",
+     "ans": "E",
+     "exp": "stay calm 后说深呼吸、相信自己；E“过度担心只会让事情更糟”与 calm 对应。"
+    }
+   ]
   }
  ],
  "proofreading": [
@@ -25954,6 +26015,41 @@ window.ENG_DATA = {
    "q": "Although he was tired, but he kept working.",
    "a": "去掉 but",
    "exp": "although 与 but 不能同时使用。"
+  },
+  {
+   "q": "She go to school by bike every day.",
+   "a": "go → goes",
+   "exp": "主语 She 是第三人称单数，一般现在时谓语用 goes。"
+  },
+  {
+   "q": "There are much books on the desk.",
+   "a": "much → many",
+   "exp": "books 是可数名词复数，用 many 修饰；much 修饰不可数名词。"
+  },
+  {
+   "q": "He has lived in Chengdu since five years.",
+   "a": "since → for",
+   "exp": "five years 是时间段，用 for；since 后接时间点。"
+  },
+  {
+   "q": "The boy is enough old to go to school.",
+   "a": "enough old → old enough",
+   "exp": "enough 修饰形容词时应后置：old enough。"
+  },
+  {
+   "q": "We should take care of ourself.",
+   "a": "ourself → ourselves",
+   "exp": "主语是 We，反身代词用 ourselves。"
+  },
+  {
+   "q": "The film was so bored that I fell asleep.",
+   "a": "bored → boring",
+   "exp": "修饰物 film 用 boring“令人无聊的”；bored 形容人“感到无聊的”。"
+  },
+  {
+   "q": "If it will rain tomorrow, we will stay at home.",
+   "a": "will rain → rains",
+   "exp": "if 引导真实条件状语从句，主句将来时，从句用一般现在时表将来（主将从现）。"
   }
  ],
  "mock": {
@@ -27841,5 +27937,5 @@ window.ENG_DATA = {
    }
   ]
  },
- "quizCount": 316
+ "quizCount": 321
 };

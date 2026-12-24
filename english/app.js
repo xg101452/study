@@ -436,7 +436,7 @@
         return '<div class="card" style="margin:9px 0"><span class="tag ' + (t.type === '英译汉' ? 'pink' : 'blue') + '">' + esc(t.type) + '</span><div class="qstem" style="margin:7px 0">' + esc(t.q) + '</div><details class="model"><summary>查看参考答案与要点</summary><div class="model-essay">' + esc(t.a) + '</div><div class="note">' + esc(t.note) + '</div></details></div>';
       }).join('');
     } else if (tab === 'optional') {
-      content = quizBlockHTML(GMAP['insert1']) + '<div class="section"><div class="sec-h"><h2>短文改错专项（考纲备选）</h2><span class="sub">先自己找错并改，再展开答案</span></div>' +
+      content = D.groups.filter(function (g) { return g.part === '选句填空'; }).map(function (g) { return quizBlockHTML(g); }).join('') + '<div class="section"><div class="sec-h"><h2>短文改错专项（考纲备选）</h2><span class="sub">先自己找错并改，再展开答案</span></div>' +
         D.proofreading.map(function (p, i) {
           return '<div class="card" style="margin:9px 0"><div class="qstem">' + (i + 1) + '. ' + esc(p.q) + '</div><details class="model"><summary>查看改法与解析</summary><div class="model-essay"><b>改法：</b>' + esc(p.a) + '</div><div class="note">' + esc(p.exp) + '</div></details></div>';
         }).join('') + '</div>';
