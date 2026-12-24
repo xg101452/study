@@ -3302,6 +3302,477 @@ window.ENG_DATA = {
    "eg": "It takes time and patience to learn a foreign language."
   }
  ],
+ "exam2024": {
+  "id": "s24",
+  "part": "真题",
+  "kind": "single",
+  "type": "single",
+  "title": "2024年四川专升本《大学英语》真题回忆版 · Part I 词汇与语法结构",
+  "intro": "共20题，每题1分，共20分。按库课网校公开的《四川省2024年普通英语专升本考试·考生回忆版》整理；回忆版非官方原卷，题干个别明显笔误已按句意校正。",
+  "source": "库课网校《2024年四川专升本英语考试真题整理汇总》https://sc.kuke99.com/zhenti/15010.html（考生回忆版）",
+  "questions": [
+   {
+    "stem": "Chengdu is ______ city and ______ capital of Sichuan Province.",
+    "opts": [
+     [
+      "A",
+      "a; a"
+     ],
+     [
+      "B",
+      "a; the"
+     ],
+     [
+      "C",
+      "the; the"
+     ],
+     [
+      "D",
+      "the; a"
+     ]
+    ],
+    "ans": "B",
+    "exp": "成都是一座美丽的城市，表泛指用 a；capital 后有 of Sichuan Province 限定，表特指用 the。"
+   },
+   {
+    "stem": "They ______ be at home, for there is no light in the room.",
+    "opts": [
+     [
+      "A",
+      "can't"
+     ],
+     [
+      "B",
+      "mustn't"
+     ],
+     [
+      "C",
+      "needn't"
+     ],
+     [
+      "D",
+      "shouldn't"
+     ]
+    ],
+    "ans": "A",
+    "exp": "can't be at home 表示否定推测“不可能在家”；mustn't 表禁止，needn't 表不需要，shouldn't 表不应该。"
+   },
+   {
+    "stem": "The new movie directed by Jia Ling is quite inspiring, ______?",
+    "opts": [
+     [
+      "A",
+      "isn't it"
+     ],
+     [
+      "B",
+      "is it"
+     ],
+     [
+      "C",
+      "did she"
+     ],
+     [
+      "D",
+      "didn't she"
+     ]
+    ],
+    "ans": "A",
+    "exp": "反义疑问句：主语 the new movie 用 it 指代，前肯后否，谓语 is，故用 isn't it。"
+   },
+   {
+    "stem": "The professor, along with his assistants, ______ on the project day and night to meet deadline.",
+    "opts": [
+     [
+      "A",
+      "work"
+     ],
+     [
+      "B",
+      "working"
+     ],
+     [
+      "C",
+      "is working"
+     ],
+     [
+      "D",
+      "are working"
+     ]
+    ],
+    "ans": "C",
+    "exp": "主语是 the professor，along with his assistants 是插入成分，谓语与 the professor 保持一致，用单数 is working。"
+   },
+   {
+    "stem": "The lion dance team ______ at the British school since 2015.",
+    "opts": [
+     [
+      "A",
+      "perform"
+     ],
+     [
+      "B",
+      "has performed"
+     ],
+     [
+      "C",
+      "had performed"
+     ],
+     [
+      "D",
+      "performed"
+     ]
+    ],
+    "ans": "B",
+    "exp": "since 2015 与现在完成时连用；the lion dance team 视为整体，谓语用单数 has performed。"
+   },
+   {
+    "stem": "The president ordered that all exits ______ kept clear in case of fire.",
+    "opts": [
+     [
+      "A",
+      "are"
+     ],
+     [
+      "B",
+      "were"
+     ],
+     [
+      "C",
+      "would be"
+     ],
+     [
+      "D",
+      "should be"
+     ]
+    ],
+    "ans": "D",
+    "exp": "order 后 that 从句用 (should) + 动词原形；exits 与 keep 是被动关系，用 should be kept。"
+   },
+   {
+    "stem": "I'd like to study civil engineering in university, ______ my cousin prefers computer science.",
+    "opts": [
+     [
+      "A",
+      "though"
+     ],
+     [
+      "B",
+      "as"
+     ],
+     [
+      "C",
+      "while"
+     ],
+     [
+      "D",
+      "for"
+     ]
+    ],
+    "ans": "C",
+    "exp": "while 在此表对比“而”，连接两个并列分句：我想学土木工程，而我表弟更喜欢计算机。"
+   },
+   {
+    "stem": "A college in Sichuan announced a spring break yesterday, ______ caused a heated discussion among students.",
+    "opts": [
+     [
+      "A",
+      "what"
+     ],
+     [
+      "B",
+      "which"
+     ],
+     [
+      "C",
+      "as"
+     ],
+     [
+      "D",
+      "that"
+     ]
+    ],
+    "ans": "B",
+    "exp": "非限制性定语从句指代前面整个主句，用 which，that 不能引导非限制性定语从句。"
+   },
+   {
+    "stem": "News comes ______ video can be easily made with the AI tool.",
+    "opts": [
+     [
+      "A",
+      "when"
+     ],
+     [
+      "B",
+      "which"
+     ],
+     [
+      "C",
+      "because"
+     ],
+     [
+      "D",
+      "that"
+     ]
+    ],
+    "ans": "D",
+    "exp": "that 引导同位语从句，解释 News 的具体内容；从句成分完整，不能用 which。"
+   },
+   {
+    "stem": "Tracy appreciated ______ the opportunity to visit China through the summer camp program.",
+    "opts": [
+     [
+      "A",
+      "having been given"
+     ],
+     [
+      "B",
+      "having given"
+     ],
+     [
+      "C",
+      "to have been given"
+     ],
+     [
+      "D",
+      "to have given"
+     ]
+    ],
+    "ans": "A",
+    "exp": "appreciate 后接动名词；Tracy 与 give 是被动关系且动作先于谓语，用 having been given。"
+   },
+   {
+    "stem": "Jack has been living in Beijing for years, ______, he speaks Chinese quite fluently.",
+    "opts": [
+     [
+      "A",
+      "however"
+     ],
+     [
+      "B",
+      "otherwise"
+     ],
+     [
+      "C",
+      "therefore"
+     ],
+     [
+      "D",
+      "though"
+     ]
+    ],
+    "ans": "C",
+    "exp": "前后是因果关系：在北京住了多年，因此普通话流利；therefore 因此。"
+   },
+   {
+    "stem": "It is necessary to look into the case ______ you take any action.",
+    "opts": [
+     [
+      "A",
+      "before"
+     ],
+     [
+      "B",
+      "though"
+     ],
+     [
+      "C",
+      "unless"
+     ],
+     [
+      "D",
+      "because"
+     ]
+    ],
+    "ans": "A",
+    "exp": "before 引导时间状语从句，表示“在采取任何行动之前先调查这个案件”。"
+   },
+   {
+    "stem": "I can't thank you ______ much for your help. Without it, I couldn't have completed this task on time.",
+    "opts": [
+     [
+      "A",
+      "very"
+     ],
+     [
+      "B",
+      "too"
+     ],
+     [
+      "C",
+      "quite"
+     ],
+     [
+      "D",
+      "so"
+     ]
+    ],
+    "ans": "B",
+    "exp": "can't thank you too much 表示“再怎么感谢也不为过”，固定搭配。"
+   },
+   {
+    "stem": "A good team leader has to know the ______ and weakness of the member and create a harmonious environment for work.",
+    "opts": [
+     [
+      "A",
+      "benefits"
+     ],
+     [
+      "B",
+      "strengths"
+     ],
+     [
+      "C",
+      "interests"
+     ],
+     [
+      "D",
+      "skills"
+     ]
+    ],
+    "ans": "B",
+    "exp": "strengths and weakness 优势与不足；benefits 好处，interests 兴趣，skills 技能。"
+   },
+   {
+    "stem": "— Volunteering is becoming ______ popular in China.\n— Yeah, people are now aware that helping others is helping themselves.",
+    "opts": [
+     [
+      "A",
+      "increasingly"
+     ],
+     [
+      "B",
+      "naturally"
+     ],
+     [
+      "C",
+      "consequently"
+     ],
+     [
+      "D",
+      "successfully"
+     ]
+    ],
+    "ans": "A",
+    "exp": "increasingly popular 越来越受欢迎；naturally 自然地，consequently 因此，successfully 成功地。"
+   },
+   {
+    "stem": "What's the ______ of helping him if he does not want to make any effort himself?",
+    "opts": [
+     [
+      "A",
+      "chance"
+     ],
+     [
+      "B",
+      "theme"
+     ],
+     [
+      "C",
+      "object"
+     ],
+     [
+      "D",
+      "point"
+     ]
+    ],
+    "ans": "D",
+    "exp": "What's the point of doing sth? 做某事有什么意义？固定句型。"
+   },
+   {
+    "stem": "People's health problem is connected with a bad food habit and a ______ of exercise.",
+    "opts": [
+     [
+      "A",
+      "limit"
+     ],
+     [
+      "B",
+      "land"
+     ],
+     [
+      "C",
+      "need"
+     ],
+     [
+      "D",
+      "lack"
+     ]
+    ],
+    "ans": "D",
+    "exp": "a lack of exercise 缺乏锻炼；limit 限制，need 需要。"
+   },
+   {
+    "stem": "Johnson was amazed that it ______ him less than two hours.",
+    "opts": [
+     [
+      "A",
+      "spend"
+     ],
+     [
+      "B",
+      "took"
+     ],
+     [
+      "C",
+      "consumed"
+     ],
+     [
+      "D",
+      "require"
+     ]
+    ],
+    "ans": "B",
+    "exp": "It takes/took sb. + 时间 + to do sth. 做某事花费某人多少时间；spend 的主语是人，consume 消耗。"
+   },
+   {
+    "stem": "It was ______ to know that the foreign guests were so ______ in Sichuan opera.",
+    "opts": [
+     [
+      "A",
+      "surprised; interesting"
+     ],
+     [
+      "B",
+      "surprising; interesting"
+     ],
+     [
+      "C",
+      "surprised; interested"
+     ],
+     [
+      "D",
+      "surprising; interested"
+     ]
+    ],
+    "ans": "D",
+    "exp": "It is surprising to know... 令人惊讶的是；be interested in 对……感兴趣。"
+   },
+   {
+    "stem": "A good poet can ______ his feelings in words, which sound like music and move people to tears.",
+    "opts": [
+     [
+      "A",
+      "convey"
+     ],
+     [
+      "B",
+      "determine"
+     ],
+     [
+      "C",
+      "explain"
+     ],
+     [
+      "D",
+      "transfer"
+     ]
+    ],
+    "ans": "A",
+    "exp": "convey feelings 表达感情；determine 决定，explain 解释，transfer 转移。"
+   }
+  ]
+ },
  "exam2025": {
   "id": "s25",
   "part": "真题",
@@ -5365,5 +5836,5 @@ window.ENG_DATA = {
    }
   ]
  },
- "quizCount": 150
+ "quizCount": 170
 };
