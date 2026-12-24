@@ -320,6 +320,7 @@
     return hero(esc(g.title), '语法第 ' + (idx + 1) + ' / ' + D.grammar.length + ' 讲 · ' + g.part, esc(g.lead), '<a href="#/grammar">← 返回语法 17 讲</a>') +
       '<div class="wrap"><div class="subnav"><span class="tag ' + (g.part === '词法' ? 'pink' : 'blue') + '">' + esc(g.part) + '</span><span class="tag gray">' + esc(g.kuke) + '</span></div>' +
       secs + '<div class="article"><h3>例句（先读英文，再对照中文）</h3>' + exs + '</div>' + traps +
+      (g.demos || []).map(function (d) { return '<div class="article"><h3>例题精讲</h3><div class="qstem" style="margin:8px 0">' + fmt(d.q) + '</div><ol class="body">' + d.steps.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol><div class="note"><b>答案：</b>' + esc(d.ans) + '</div></div>'; }).join('') +
       '<div class="section"><div class="sec-h"><h2>随堂自测</h2><span class="sub">做完看解析，错题自动进错题本</span></div>' + quizBlockHTML(grp) + '</div>' +
       '<div class="subnav" style="justify-content:space-between;margin-top:14px">' + prev + next + '</div></div>';
   }

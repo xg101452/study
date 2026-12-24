@@ -1015,7 +1015,8 @@ window.ENG_DATA = {
      "ans": "B",
      "exp": "系动词 is 的肯定句，反意疑问部分用 isn't he。"
     }
-   ]
+   ],
+   "demos": []
   },
   {
    "id": "g01",
@@ -1134,7 +1135,8 @@ window.ENG_DATA = {
      "ans": "B",
      "exp": "much of the 后接不可数名词 water；谓语 has been polluted 也提示主语视为单数。"
     }
-   ]
+   ],
+   "demos": []
   },
   {
    "id": "g02",
@@ -1253,7 +1255,8 @@ window.ENG_DATA = {
      "ans": "A",
      "exp": "比较对象是“天气”，不可数名词在比较结构中用 that 替代，避免重复 the weather。"
     }
-   ]
+   ],
+   "demos": []
   },
   {
    "id": "g03",
@@ -1368,7 +1371,8 @@ window.ENG_DATA = {
      "ans": "A",
      "exp": "“本没有必要买却买了”用 needn't have done；shouldn't have done 是“本不该做却做了”，语义偏责备。"
     }
-   ]
+   ],
+   "demos": []
   },
   {
    "id": "g04",
@@ -1483,7 +1487,8 @@ window.ENG_DATA = {
      "ans": "B",
      "exp": "work hard 是“努力工作”；hardly 是“几乎不”；此处没有比较对象，用原级副词 hard。"
     }
-   ]
+   ],
+   "demos": []
   },
   {
    "id": "g05",
@@ -1598,7 +1603,8 @@ window.ENG_DATA = {
      "ans": "B",
      "exp": "look forward to 中的 to 是介词，后接动名词 seeing。"
     }
-   ]
+   ],
+   "demos": []
   },
   {
    "id": "g06",
@@ -1709,7 +1715,8 @@ window.ENG_DATA = {
      "ans": "C",
      "exp": "the Great Wall 是专有名词，定冠词 the；one of the + 最高级 + 复数名词。"
     }
-   ]
+   ],
+   "demos": []
   },
   {
    "id": "g07",
@@ -1828,7 +1835,8 @@ window.ENG_DATA = {
      "ans": "A",
      "exp": "look up the new word in the dictionary 查词典；look after 照顾，look for 寻找，look at 看。"
     }
-   ]
+   ],
+   "demos": []
   },
   {
    "id": "g08",
@@ -1971,6 +1979,17 @@ window.ENG_DATA = {
      "ans": "A",
      "exp": "if 引导条件状语从句，遵循“主将从现”，从句用一般现在时 rains。"
     }
+   ],
+   "demos": [
+    {
+     "q": "By the time you arrive in Beijing, I ______ there for three days.\nA. have been  B. had been  C. will have been  D. am",
+     "steps": [
+      "找时间状语：By the time you arrive in Beijing 中，arrive 用一般现在时表将来。",
+      "定时间：到“你到达北京”那个将来时间为止，我已经在那里待了三天，用将来完成时。",
+      "结构：will have + 过去分词 → will have been；for three days 表示持续时间，选 C。"
+     ],
+     "ans": "C"
+    }
    ]
   },
   {
@@ -2081,6 +2100,17 @@ window.ENG_DATA = {
      ],
      "ans": "C",
      "exp": "together with 后面的成分不影响谓语，真正主语是 The teacher（单数），且 now 提示现在进行时，用 is。"
+    }
+   ],
+   "demos": [
+    {
+     "q": "The professor, along with his assistants, ______ on the project day and night to meet the deadline.\nA. work  B. working  C. is working  D. are working",
+     "steps": [
+      "找真正主语：The professor；along with his assistants 是插入语，谓语与前面的 professor 保持一致（就远原则）。",
+      "排除 B：working 是非谓语，不能作谓语。",
+      "单数主语 + 现在进行时 → is working，选 C。"
+     ],
+     "ans": "C"
     }
    ]
   },
@@ -2200,6 +2230,17 @@ window.ENG_DATA = {
      ],
      "ans": "C",
      "exp": "spend 是及物动词，spent the days 缺宾语，用关系代词 which/that，不用 when。"
+    }
+   ],
+   "demos": [
+    {
+     "q": "The house ______ we lived ten years ago has been pulled down.\nA. where  B. which  C. that  D. when",
+     "steps": [
+      "找先行词：the house，指地点。",
+      "分析从句：we 是主语，live 是不及物动词，不缺宾语，缺的是地点状语。",
+      "缺地点状语用关系副词 where；which/that 要在从句中作主语或宾语，选 A。"
+     ],
+     "ans": "A"
     }
    ]
   },
@@ -2344,6 +2385,17 @@ window.ENG_DATA = {
      "ans": "C",
      "exp": "表语从句成分完整，句意“问题是我们能否按时完成”，用 whether。"
     }
+   ],
+   "demos": [
+    {
+     "q": "______ you are coming to the conference is the best news I have heard these days.\nA. What  B. That  C. When  D. Why",
+     "steps": [
+      "看空格后：you are coming to the conference 成分完整，不缺主语、宾语或表语。",
+      "整句缺主语，需要引导主语从句、在从句中不充当成分且无词义的连接词 that。",
+      "句首 That 不能省略；What 要在从句中作成分，When/Why 会改变句意，选 B。"
+     ],
+     "ans": "B"
+    }
    ]
   },
   {
@@ -2478,6 +2530,17 @@ window.ENG_DATA = {
      ],
      "ans": "B",
      "exp": "unless = if...not，“除非你更努力，否则你会不及格”。"
+    }
+   ],
+   "demos": [
+    {
+     "q": "She always puts her medicine on the top of the shelf ______ the children might take them by mistake.\nA. so that  B. such that  C. in order that  D. for fear that",
+     "steps": [
+      "读句意：把药放在高处，是“唯恐/以免孩子误拿”，不是“为了让孩子误拿”。",
+      "so that / in order that 表目的“为了”；such that 不引导这种状语从句；for fear that 表“唯恐、以免”，正好符合语境。",
+      "选 D。"
+     ],
+     "ans": "D"
     }
    ]
   },
@@ -2617,6 +2680,17 @@ window.ENG_DATA = {
      ],
      "ans": "B",
      "exp": "It is necessary that... 句型中用 (should) + 动词原形，every student 后用原形 obey。"
+    }
+   ],
+   "demos": [
+    {
+     "q": "Had he worked harder, he ______ the exams.\nA. must have got through  B. would have got through  C. would get through  D. could get through",
+     "steps": [
+      "识别倒装：Had he worked harder = If he had worked harder，与过去事实相反。",
+      "与过去相反的主句结构：would have + 过去分词。",
+      "选 B；must have done 表示对过去的肯定推测，C/D 不是过去虚拟的完整结构。"
+     ],
+     "ans": "B"
     }
    ]
   },
@@ -2761,6 +2835,17 @@ window.ENG_DATA = {
      "ans": "C",
      "exp": "keep doing sth 表示“一直做某事”，用动名词 waiting。"
     }
+   ],
+   "demos": [
+    {
+     "q": "______ from the top of the mountain, the city looks very beautiful.\nA. Seeing  B. Seen  C. To see  D. See",
+     "steps": [
+      "找逻辑主语：主句主语是 the city。",
+      "判断关系：城市是“被看”，与 see 构成被动关系。",
+      "用过去分词 Seen 作状语；Seeing 表主动，To see 表目的，See 不能作状语，选 B。"
+     ],
+     "ans": "B"
+    }
    ]
   },
   {
@@ -2904,6 +2989,17 @@ window.ENG_DATA = {
      "ans": "A",
      "exp": "as 引导让步状语从句时，把形容词/副词提前，但主语和谓语不倒装：Hard as he tried。"
     }
+   ],
+   "demos": [
+    {
+     "q": "Not until he lost his job ______ the importance of saving money.\nA. he realized  B. realized he  C. did he realize  D. he did realize",
+     "steps": [
+      "识别标志：Not until... 位于句首，主句要用部分倒装。",
+      "定时态：lost 是一般过去时，助动词用 did，主语 he 放在 did 后，实义动词还原 realize。",
+      "结构：did he realize，选 C；A/D 没有倒装，B 是完全倒装语序。"
+     ],
+     "ans": "C"
+    }
    ]
   },
   {
@@ -3046,6 +3142,17 @@ window.ENG_DATA = {
      ],
      "ans": "A",
      "exp": "主语是 The new movie，用 it 替代；前肯后否，谓语 is，所以用 isn't it。"
+    }
+   ],
+   "demos": [
+    {
+     "q": "I don't think he will come, ______?\nA. do I  B. don't I  C. will he  D. won't he",
+     "steps": [
+      "反意疑问句看主句还是从句？主语是 I，谓语是 think，反意部分看宾语从句 he will come。",
+      "主句 I don't think 是否定转移，实际否定的是从句；反意部分用肯定形式。",
+      "从句谓语 will，用人称代词 he → will he，选 C。"
+     ],
+     "ans": "C"
     }
    ]
   }
