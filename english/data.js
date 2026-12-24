@@ -22043,7 +22043,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "B",
-    "exp": "成都是一座美丽的城市，表泛指用 a；capital 后有 of Sichuan Province 限定，表特指用 the。"
+    "exp": "成都是一座美丽的城市，表泛指用 a；capital 后有 of Sichuan Province 限定，表特指用 the。",
+    "tag": "冠词"
    },
    {
     "stem": "They ______ be at home, for there is no light in the room.",
@@ -22066,7 +22067,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "A",
-    "exp": "can't be at home 表示否定推测“不可能在家”；mustn't 表禁止，needn't 表不需要，shouldn't 表不应该。"
+    "exp": "can't be at home 表示否定推测“不可能在家”；mustn't 表禁止，needn't 表不需要，shouldn't 表不应该。",
+    "tag": "情态动词推测"
    },
    {
     "stem": "The new movie directed by Jia Ling is quite inspiring, ______?",
@@ -22089,7 +22091,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "A",
-    "exp": "反义疑问句：主语 the new movie 用 it 指代，前肯后否，谓语 is，故用 isn't it。"
+    "exp": "反义疑问句：主语 the new movie 用 it 指代，前肯后否，谓语 is，故用 isn't it。",
+    "tag": "反意疑问句"
    },
    {
     "stem": "The professor, along with his assistants, ______ on the project day and night to meet deadline.",
@@ -22112,7 +22115,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "C",
-    "exp": "主语是 the professor，along with his assistants 是插入成分，谓语与 the professor 保持一致，用单数 is working。"
+    "exp": "主语是 the professor，along with his assistants 是插入成分，谓语与 the professor 保持一致，用单数 is working。",
+    "tag": "主谓一致"
    },
    {
     "stem": "The lion dance team ______ at the British school since 2015.",
@@ -22135,7 +22139,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "B",
-    "exp": "since 2015 与现在完成时连用；the lion dance team 视为整体，谓语用单数 has performed。"
+    "exp": "since 2015 与现在完成时连用；the lion dance team 视为整体，谓语用单数 has performed。",
+    "tag": "时态"
    },
    {
     "stem": "The president ordered that all exits ______ kept clear in case of fire.",
@@ -22158,7 +22163,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "D",
-    "exp": "order 后 that 从句用 (should) + 动词原形；exits 与 keep 是被动关系，用 should be kept。"
+    "exp": "order 后 that 从句用 (should) + 动词原形；exits 与 keep 是被动关系，用 should be kept。",
+    "tag": "虚拟语气"
    },
    {
     "stem": "I'd like to study civil engineering in university, ______ my cousin prefers computer science.",
@@ -22181,7 +22187,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "C",
-    "exp": "while 在此表对比“而”，连接两个并列分句：我想学土木工程，而我表弟更喜欢计算机。"
+    "exp": "while 在此表对比“而”，连接两个并列分句：我想学土木工程，而我表弟更喜欢计算机。",
+    "tag": "连词"
    },
    {
     "stem": "A college in Sichuan announced a spring break yesterday, ______ caused a heated discussion among students.",
@@ -22204,7 +22211,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "B",
-    "exp": "非限制性定语从句指代前面整个主句，用 which，that 不能引导非限制性定语从句。"
+    "exp": "非限制性定语从句指代前面整个主句，用 which，that 不能引导非限制性定语从句。",
+    "tag": "定语从句"
    },
    {
     "stem": "News comes ______ video can be easily made with the AI tool.",
@@ -22227,7 +22235,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "D",
-    "exp": "that 引导同位语从句，解释 News 的具体内容；从句成分完整，不能用 which。"
+    "exp": "that 引导同位语从句，解释 News 的具体内容；从句成分完整，不能用 which。",
+    "tag": "同位语从句"
    },
    {
     "stem": "Tracy appreciated ______ the opportunity to visit China through the summer camp program.",
@@ -22250,7 +22259,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "A",
-    "exp": "appreciate 后接动名词；Tracy 与 give 是被动关系且动作先于谓语，用 having been given。"
+    "exp": "appreciate 后接动名词；Tracy 与 give 是被动关系且动作先于谓语，用 having been given。",
+    "tag": "非谓语动词"
    },
    {
     "stem": "Jack has been living in Beijing for years, ______, he speaks Chinese quite fluently.",
@@ -22273,7 +22283,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "C",
-    "exp": "前后是因果关系：在北京住了多年，因此普通话流利；therefore 因此。"
+    "exp": "前后是因果关系：在北京住了多年，因此普通话流利；therefore 因此。",
+    "tag": "副词辨析"
    },
    {
     "stem": "It is necessary to look into the case ______ you take any action.",
@@ -22296,7 +22307,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "A",
-    "exp": "before 引导时间状语从句，表示“在采取任何行动之前先调查这个案件”。"
+    "exp": "before 引导时间状语从句，表示“在采取任何行动之前先调查这个案件”。",
+    "tag": "状语从句"
    },
    {
     "stem": "I can't thank you ______ much for your help. Without it, I couldn't have completed this task on time.",
@@ -22319,7 +22331,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "B",
-    "exp": "can't thank you too much 表示“再怎么感谢也不为过”，固定搭配。"
+    "exp": "can't thank you too much 表示“再怎么感谢也不为过”，固定搭配。",
+    "tag": "固定搭配"
    },
    {
     "stem": "A good team leader has to know the ______ and weakness of the member and create a harmonious environment for work.",
@@ -22342,7 +22355,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "B",
-    "exp": "strengths and weakness 优势与不足；benefits 好处，interests 兴趣，skills 技能。"
+    "exp": "strengths and weakness 优势与不足；benefits 好处，interests 兴趣，skills 技能。",
+    "tag": "词义辨析"
    },
    {
     "stem": "— Volunteering is becoming ______ popular in China.\n— Yeah, people are now aware that helping others is helping themselves.",
@@ -22365,7 +22379,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "A",
-    "exp": "increasingly popular 越来越受欢迎；naturally 自然地，consequently 因此，successfully 成功地。"
+    "exp": "increasingly popular 越来越受欢迎；naturally 自然地，consequently 因此，successfully 成功地。",
+    "tag": "副词辨析"
    },
    {
     "stem": "What's the ______ of helping him if he does not want to make any effort himself?",
@@ -22388,7 +22403,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "D",
-    "exp": "What's the point of doing sth? 做某事有什么意义？固定句型。"
+    "exp": "What's the point of doing sth? 做某事有什么意义？固定句型。",
+    "tag": "固定句型"
    },
    {
     "stem": "People's health problem is connected with a bad food habit and a ______ of exercise.",
@@ -22411,7 +22427,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "D",
-    "exp": "a lack of exercise 缺乏锻炼；limit 限制，need 需要。"
+    "exp": "a lack of exercise 缺乏锻炼；limit 限制，need 需要。",
+    "tag": "名词辨析"
    },
    {
     "stem": "Johnson was amazed that it ______ him less than two hours.",
@@ -22434,7 +22451,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "B",
-    "exp": "It takes/took sb. + 时间 + to do sth. 做某事花费某人多少时间；spend 的主语是人，consume 消耗。"
+    "exp": "It takes/took sb. + 时间 + to do sth. 做某事花费某人多少时间；spend 的主语是人，consume 消耗。",
+    "tag": "固定句型"
    },
    {
     "stem": "It was ______ to know that the foreign guests were so ______ in Sichuan opera.",
@@ -22457,7 +22475,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "D",
-    "exp": "It is surprising to know... 令人惊讶的是；be interested in 对……感兴趣。"
+    "exp": "It is surprising to know... 令人惊讶的是；be interested in 对……感兴趣。",
+    "tag": "形容词辨析"
    },
    {
     "stem": "A good poet can ______ his feelings in words, which sound like music and move people to tears.",
@@ -22480,7 +22499,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "A",
-    "exp": "convey feelings 表达感情；determine 决定，explain 解释，transfer 转移。"
+    "exp": "convey feelings 表达感情；determine 决定，explain 解释，transfer 转移。",
+    "tag": "词义辨析"
    }
   ]
  },
@@ -22514,7 +22534,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "C",
-    "exp": "play 后接乐器要加 the（play the piano）；接球类不加冠词（play football）。"
+    "exp": "play 后接乐器要加 the（play the piano）；接球类不加冠词（play football）。",
+    "tag": "冠词"
    },
    {
     "stem": "We invited Linda and Cathy to dinner, but _______ of them came.",
@@ -22537,7 +22558,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "C",
-    "exp": "Linda 和 Cathy 是两个人，but 表转折，表示“两者都不”用 neither。none 用于三者及以上。"
+    "exp": "Linda 和 Cathy 是两个人，but 表转折，表示“两者都不”用 neither。none 用于三者及以上。",
+    "tag": "代词"
    },
    {
     "stem": "The number of new energy vehicles in our country _______ a lot in recent years.",
@@ -22560,7 +22582,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "C",
-    "exp": "in recent years 是现在完成时标志；the number of + 复数名词作主语，谓语用单数 has increased。"
+    "exp": "in recent years 是现在完成时标志；the number of + 复数名词作主语，谓语用单数 has increased。",
+    "tag": "时态"
    },
    {
     "stem": "—Juicy graduated from college at a very young age.\n—She _______ have been a smart student.",
@@ -22583,7 +22606,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "B",
-    "exp": "must have done 表示对过去的肯定推测“一定做过”；“她这么年轻就大学毕业，一定是个聪明的学生”。"
+    "exp": "must have done 表示对过去的肯定推测“一定做过”；“她这么年轻就大学毕业，一定是个聪明的学生”。",
+    "tag": "情态动词推测"
    },
    {
     "stem": "She wondered what effective measures _______ to increase the productivity.",
@@ -22606,7 +22630,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "D",
-    "exp": "wondered 是过去时，宾语从句用过去范畴的时态；measures 与 take 是被动关系，用 would be taken。"
+    "exp": "wondered 是过去时，宾语从句用过去范畴的时态；measures 与 take 是被动关系，用 would be taken。",
+    "tag": "时态语态"
    },
    {
     "stem": "—Have you ever been to Beijing?\n—No, I wish I _______.",
@@ -22629,7 +22654,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "D",
-    "exp": "wish 后表示与过去事实相反的愿望，用过去完成时 had（have been 的省略）。"
+    "exp": "wish 后表示与过去事实相反的愿望，用过去完成时 had（have been 的省略）。",
+    "tag": "虚拟语气"
    },
    {
     "stem": "It is no use _______ about the issue because he will never change his mind.",
@@ -22652,7 +22678,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "D",
-    "exp": "It is no use doing sth 是固定句型，用动名词 arguing。"
+    "exp": "It is no use doing sth 是固定句型，用动名词 arguing。",
+    "tag": "非谓语动词"
    },
    {
     "stem": "We don’t think _______ possible to master a foreign language with not much memory work.",
@@ -22675,7 +22702,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "C",
-    "exp": "think it + adj. + to do sth，it 作形式宾语，真正的宾语是后面的不定式。"
+    "exp": "think it + adj. + to do sth，it 作形式宾语，真正的宾语是后面的不定式。",
+    "tag": "形式宾语"
    },
    {
     "stem": "_______ do you think will be the best employee of the year in your company?",
@@ -22698,7 +22726,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "A",
-    "exp": "do you think 是插入语，后面用陈述语序；will be 前缺主语，指人用 Who。"
+    "exp": "do you think 是插入语，后面用陈述语序；will be 前缺主语，指人用 Who。",
+    "tag": "特殊疑问句"
    },
    {
     "stem": "She always puts her medicine on the top of the shelf _______ the children might take them by mistake.",
@@ -22721,7 +22750,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "D",
-    "exp": "把药放在高处是“唯恐/以免”孩子误拿，for fear that 表示“唯恐，以免”；so that/in order that 表示“以便”。"
+    "exp": "把药放在高处是“唯恐/以免”孩子误拿，for fear that 表示“唯恐，以免”；so that/in order that 表示“以便”。",
+    "tag": "目的状语从句"
    },
    {
     "stem": "The day is bound to come _______ all people in the world shall live in peace.",
@@ -22744,7 +22774,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "A",
-    "exp": "先行词是 The day（时间），从句 all people...shall live in peace 成分完整，缺时间状语，用关系副词 when。"
+    "exp": "先行词是 The day（时间），从句 all people...shall live in peace 成分完整，缺时间状语，用关系副词 when。",
+    "tag": "定语从句"
    },
    {
     "stem": "_______ you are coming to the conference is the best news I have heard these days.",
@@ -22767,7 +22798,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "B",
-    "exp": "主语从句 you are coming to the conference 成分完整，用无词义、不作成分的 That。"
+    "exp": "主语从句 you are coming to the conference 成分完整，用无词义、不作成分的 That。",
+    "tag": "主语从句"
    },
    {
     "stem": "The children were surprised when the teacher had them _______ their books unexpectedly.",
@@ -22790,7 +22822,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "A",
-    "exp": "have sb do sth 表示“让某人做某事”，have 后用不带 to 的不定式 close。"
+    "exp": "have sb do sth 表示“让某人做某事”，have 后用不带 to 的不定式 close。",
+    "tag": "使役动词"
    },
    {
     "stem": "It is more than twenty years _______ Johnson came to Chengdu.",
@@ -22813,7 +22846,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "D",
-    "exp": "It is + 时间段 + since + 一般过去时，表示“自从……以来已经……年了”。"
+    "exp": "It is + 时间段 + since + 一般过去时，表示“自从……以来已经……年了”。",
+    "tag": "固定句型"
    },
    {
     "stem": "The exercise was _______ the abilities of most of the class.",
@@ -22836,7 +22870,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "C",
-    "exp": "beyond one's abilities 表示“超出某人的能力范围”。"
+    "exp": "beyond one's abilities 表示“超出某人的能力范围”。",
+    "tag": "介词"
    },
    {
     "stem": "Don’t bother Tom. He is trying to _______ the problem.",
@@ -22859,7 +22894,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "A",
-    "exp": "work out the problem 解决/算出问题；turn out 结果是，leave out 遗漏。"
+    "exp": "work out the problem 解决/算出问题；turn out 结果是，leave out 遗漏。",
+    "tag": "动词短语"
    },
    {
     "stem": "Had he worked harder, he _______ the exams.",
@@ -22882,7 +22918,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "B",
-    "exp": "Had he worked harder = If he had worked harder，与过去事实相反；主句用 would have done。"
+    "exp": "Had he worked harder = If he had worked harder，与过去事实相反；主句用 would have done。",
+    "tag": "虚拟倒装"
    },
    {
     "stem": "Don’t forget to ask the shop for a _______ after you have paid.",
@@ -22905,7 +22942,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "B",
-    "exp": "receipt 收据；recipe 食谱；receiver 接收者/听筒；reception 接待。"
+    "exp": "receipt 收据；recipe 食谱；receiver 接收者/听筒；reception 接待。",
+    "tag": "名词辨析"
    },
    {
     "stem": "The success of the film Nezha 2 _______ the charm of Chinese traditional culture.",
@@ -22928,7 +22966,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "C",
-    "exp": "reflect 反映、体现；reject 拒绝；recall 回忆起；remind 提醒。"
+    "exp": "reflect 反映、体现；reject 拒绝；recall 回忆起；remind 提醒。",
+    "tag": "词义辨析"
    },
    {
     "stem": "The world market is _______ changing. We must anticipate the changes and make timely adjustments.",
@@ -22951,7 +22990,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "D",
-    "exp": "constantly 不断地、经常地，符合“世界市场不断变化”；steadily 稳定地，regularly 有规律地，scarcely 几乎不。"
+    "exp": "constantly 不断地、经常地，符合“世界市场不断变化”；steadily 稳定地，regularly 有规律地，scarcely 几乎不。",
+    "tag": "副词辨析"
    }
   ]
  },
@@ -22985,7 +23025,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "C",
-    "exp": "It is essential that... 句型中从句谓语用 (should) + 动词原形，should 可省略，选 follow。"
+    "exp": "It is essential that... 句型中从句谓语用 (should) + 动词原形，should 可省略，选 follow。",
+    "tag": "虚拟语气"
    },
    {
     "stem": "The new policy will come into ______ on the first day of next month.",
@@ -23008,7 +23049,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "A",
-    "exp": "come into effect 固定短语“生效”；effort 努力，affect v. 影响，afford 负担得起。"
+    "exp": "come into effect 固定短语“生效”；effort 努力，affect v. 影响，afford 负担得起。",
+    "tag": "固定短语"
    },
    {
     "stem": "Hardly had she sat down ______ the phone rang again.",
@@ -23031,7 +23073,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "B",
-    "exp": "hardly...when... 表示“一……就……”，hardly 位于句首时主句用过去完成时部分倒装。"
+    "exp": "hardly...when... 表示“一……就……”，hardly 位于句首时主句用过去完成时部分倒装。",
+    "tag": "倒装句"
    },
    {
     "stem": "The number of students majoring in engineering ______ increased rapidly in recent years.",
@@ -23054,7 +23097,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "B",
-    "exp": "the number of + 复数名词作主语，谓语用单数；in recent years 与现在完成时连用，选 has。"
+    "exp": "the number of + 复数名词作主语，谓语用单数；in recent years 与现在完成时连用，选 has。",
+    "tag": "主谓一致"
    },
    {
     "stem": "I’d rather you ______ anything about it for the time being.",
@@ -23077,7 +23121,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "B",
-    "exp": "would rather 后接从句，表示对现在或将来的愿望用过去式，故选 didn’t do。"
+    "exp": "would rather 后接从句，表示对现在或将来的愿望用过去式，故选 didn’t do。",
+    "tag": "虚拟语气"
    },
    {
     "stem": "______ the heavy rain, the football match was postponed to next week.",
@@ -23100,7 +23145,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "C",
-    "exp": "due to 后接名词短语表原因“由于大雨”；because/even if 后接从句，in spite of 表让步。"
+    "exp": "due to 后接名词短语表原因“由于大雨”；because/even if 后接从句，in spite of 表让步。",
+    "tag": "介词短语"
    },
    {
     "stem": "The manager required that the report ______ before 5 p.m.",
@@ -23123,7 +23169,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "A",
-    "exp": "require 后 that 从句用 (should) + 动词原形；report 与 finish 是被动关系，故用 be finished。"
+    "exp": "require 后 that 从句用 (should) + 动词原形；report 与 finish 是被动关系，故用 be finished。",
+    "tag": "虚拟语气"
    },
    {
     "stem": "This is the very book ______ I have been looking for.",
@@ -23146,7 +23193,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "C",
-    "exp": "先行词被 the very 修饰时，定语从句关系代词用 that。"
+    "exp": "先行词被 the very 修饰时，定语从句关系代词用 that。",
+    "tag": "定语从句"
    },
    {
     "stem": "There is no point ______ about the result now.",
@@ -23169,7 +23217,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "B",
-    "exp": "There is no point (in) doing sth 表示“做某事没有意义”，用动名词 worrying。"
+    "exp": "There is no point (in) doing sth 表示“做某事没有意义”，用动名词 worrying。",
+    "tag": "固定句型"
    },
    {
     "stem": "Scarcely had they reached the station ______ the train pulled out.",
@@ -23192,7 +23241,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "A",
-    "exp": "scarcely...when... 表示“一……就……”，固定搭配选 when。"
+    "exp": "scarcely...when... 表示“一……就……”，固定搭配选 when。",
+    "tag": "倒装句"
    },
    {
     "stem": "The committee ______ divided in their opinions on this issue.",
@@ -23215,7 +23265,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "B",
-    "exp": "committee 强调整体成员时谓语用复数；their opinions 提示这里强调成员个体，用 are。"
+    "exp": "committee 强调整体成员时谓语用复数；their opinions 提示这里强调成员个体，用 are。",
+    "tag": "主谓一致"
    },
    {
     "stem": "By the time you arrive in Beijing, I ______ there for three days.",
@@ -23238,7 +23289,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "C",
-    "exp": "by the time 从句用一般现在表将来，主句表示“到那时已经待了三天”，用将来完成时 will have been。"
+    "exp": "by the time 从句用一般现在表将来，主句表示“到那时已经待了三天”，用将来完成时 will have been。",
+    "tag": "时态"
    },
    {
     "stem": "______ more careful, the accident could have been avoided.",
@@ -23261,7 +23313,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "A",
-    "exp": "与过去事实相反，原句 If she had been more careful；省略 if 后把 had 提前，选 Had she been。"
+    "exp": "与过去事实相反，原句 If she had been more careful；省略 if 后把 had 提前，选 Had she been。",
+    "tag": "虚拟倒装"
    },
    {
     "stem": "It was not until midnight ______ he finished the report.",
@@ -23284,7 +23337,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "B",
-    "exp": "It was not until...that... 为 not...until 的强调句结构，用 that。"
+    "exp": "It was not until...that... 为 not...until 的强调句结构，用 that。",
+    "tag": "强调句"
    },
    {
     "stem": "The professor spoke in such a low voice ______ few students could hear him clearly.",
@@ -23307,7 +23361,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "B",
-    "exp": "such + 名词短语 + that 从句引导结果状语从句“如此……以至于……”。"
+    "exp": "such + 名词短语 + that 从句引导结果状语从句“如此……以至于……”。",
+    "tag": "结果状语从句"
    },
    {
     "stem": "We all think ______ necessary to practice speaking English every day.",
@@ -23330,7 +23385,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "C",
-    "exp": "think it + adj. + to do sth，it 作形式宾语，真正宾语是后面的不定式。"
+    "exp": "think it + adj. + to do sth，it 作形式宾语，真正宾语是后面的不定式。",
+    "tag": "形式宾语"
    },
    {
     "stem": "I’ll never forget the day ______ I first met my English teacher.",
@@ -23353,7 +23409,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "C",
-    "exp": "先行词 the day 是时间，从句 I first met my English teacher 成分完整，缺时间状语，用 when。"
+    "exp": "先行词 the day 是时间，从句 I first met my English teacher 成分完整，缺时间状语，用 when。",
+    "tag": "定语从句"
    },
    {
     "stem": "The new bridge is ______ the old one in both length and width.",
@@ -23376,7 +23433,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "A",
-    "exp": "倍数表达法：倍数 + as + 形容词原级 + as，twice as long as。"
+    "exp": "倍数表达法：倍数 + as + 形容词原级 + as，twice as long as。",
+    "tag": "倍数表达"
    },
    {
     "stem": "______ his help, we would not have completed the project on time.",
@@ -23399,7 +23457,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "A",
-    "exp": "But for “要不是”，后接名词短语，常与过去事实相反的虚拟语气连用。"
+    "exp": "But for “要不是”，后接名词短语，常与过去事实相反的虚拟语气连用。",
+    "tag": "虚拟语气"
    },
    {
     "stem": "Only when he came back home yesterday ______ the truth.",
@@ -23422,7 +23481,8 @@ window.ENG_DATA = {
      ]
     ],
     "ans": "A",
-    "exp": "only + 时间状语从句位于句首，主句用部分倒装；yesterday 提示一般过去时，助动词 did 提前。"
+    "exp": "only + 时间状语从句位于句首，主句用部分倒装；yesterday 提示一般过去时，助动词 did 提前。",
+    "tag": "倒装句"
    }
   ]
  },

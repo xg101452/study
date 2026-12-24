@@ -133,7 +133,7 @@
       }
       return '<button type="button" class="' + oc + '" data-k="' + esc(k) + '"' + (saved ? ' disabled' : '') + '><span class="k">' + esc(k) + '.</span><span>' + esc(text) + '</span></button>';
     }).join('');
-    return '<div class="' + cls + '" data-qid="' + qid + '"><div class="qhead"><span class="qno">Q' + (i + 1) + '</span><div class="qstem">' + esc(q.stem) + '</div></div><div class="opts">' + optsHTML + '</div>' + feedbackHTML(saved, q) + '</div>';
+    return '<div class="' + cls + '" data-qid="' + qid + '"><div class="qhead"><span class="qno">Q' + (i + 1) + '</span><div class="qstem">' + esc(q.stem) + (q.tag ? ' <span class="tag gray" style="margin-left:4px">' + esc(q.tag) + '</span>' : '') + '</div></div><div class="opts">' + optsHTML + '</div>' + feedbackHTML(saved, q) + '</div>';
   }
   function pickGroupHTML(g) {
     var bankHTML = '<div class="bank">' + (g.bank || []).map(function (b) {
@@ -522,7 +522,7 @@
       sections +
       '<div class="section"><div class="sec-h"><h2>Part VI 翻译</h2><span class="sub">5句×3分 · 共15分 · 自评</span></div>' + trans + '</div>' +
       '<div class="section"><div class="sec-h"><h2>Part VII 短文写作</h2><span class="sub">25分 · 自评</span></div>' + writing + '</div>' +
-      '<div class="card" style="margin-top:12px"><h3>交卷后怎么复盘</h3><p class="small muted" style="margin:0">① 先看客观题失分：语法/阅读/完形/对话/选词各丢多少分；② 阅读错题回原文找依据句；③ 翻译对照要点，写作按“内容9+结构8+语言6+字数2”自评；④ 把错题收进错题本，隔天只重做错题。</p></div></div>';
+      '</div>';
   }
 
   function renderExam2025() {
@@ -533,7 +533,7 @@
       '<div class="section"><div class="sec-h"><h2>2024 年真题回忆版 · Part I</h2><span class="sub">题目、答案核对自库课公开真题页；解析为本站补充</span></div>' + g24 + '</div>' +
       '<div class="section"><div class="sec-h"><h2>2025 年真题回忆版 · Part I</h2><span class="sub">题目、答案核对自库课公开真题页；解析为本站补充</span></div>' + quizBlockHTML(D.exam2025) + '</div>' +
       '<div class="section"><div class="sec-h"><h2>2026 年真题回忆版 · Part I</h2><span class="sub">来源为公开回忆版，非官方原卷；答案与解析供练习参考</span></div>' + g26 + '</div>' +
-      '<div class="card" style="margin-top:12px"><h3>做完后怎么复盘</h3><p class="small muted" style="margin:0">① 把错题按原因归类：时态/语态、非谓语、从句、虚拟、情态动词、固定搭配、词义辨析。② 回到对应语法专题看规则，再重做。③ 把题干里不认识的词抄进词汇本，不要只背选项。④ 三年都错的考点，就是你的第一优先级。</p></div></div>';
+      '</div>';
   }
 
   function renderWriting() {
@@ -640,7 +640,7 @@
     var tabs = KUKE_TABS.map(function (t) { return '<a href="#/kuke/' + t[0] + '" class="' + (t[0] === tab ? 'on' : '') + '">' + t[1] + '</a>'; }).join('');
     var desc = '内容取自库课《2027年-四川-大学英语》第一章赠品讲义 PDF：400组高频易错变形词、近5年真题必背高频短语（120个词头，讲义标注632个短语）、100个写作万能高分句型、语法必背公式（PDF正文可提取64条编号公式）和30条考前提分急救秘籍。原始讲义的文字和顺序保留，只清理了页码与排版符号。';
     return hero('库课讲义资料库', 'KUKE · 库课赠品讲义原文整理', desc, '<a href="#/home">← 返回总览</a>') +
-      '<div class="wrap"><div class="callout"><b>怎么用：</b>词汇页的 88 条是“高频核心词块”，库课400组变形词也已并入词汇页，这里把库课整套赠品讲义也放进来了。建议：易错变形词每天看 1 个 Group（约30组）；看视频课时可在 <a href="#/kukeplan">145课进度表</a> 逐课打勾；高频短语按词头背；写作句型每天抄2句；语法公式学完对应语法专题后回来查；考前最后两周背 30 条提分秘籍。</div>' +
+      '<div class="wrap"><div class="callout">易错变形词每天1组；短语按词头背；视频进度在 <a href="#/kukeplan">145课进度表</a> 打勾。</div>' +
       '<div class="subnav" style="margin-top:12px">' + tabs + '</div>' +
       '<div class="vocab-tools"><input id="kukeSearch" type="search" placeholder="搜索单词、短语、句型或公式，例如：absorb / whether / 建议"><span class="small muted">搜索会显示全部匹配项</span></div>' +
       '<div id="kukeList">' + kukeListHTML() + '</div>' +
@@ -663,7 +663,7 @@
       return '<div class="section"><div class="sec-h"><h2>' + esc(sec.title) + ' <span class="small muted">' + esc(sec.range) + '</span></h2><a class="small" href="' + sec.link + '">' + esc(sec.linkName) + ' →</a></div><div class="card"><div class="grid grid-2" style="gap:4px 14px">' + rows + '</div></div></div>';
     }).join('');
     return hero('库课145课进度表', '145课时', '逐课打勾，每节附对应站内学习页。', '<a href="#/syllabus">← 返回考纲与课程</a>') +
-      '<div class="wrap"><div class="card"><div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><b style="font-size:22px;color:#b8466f" id="kplanDone">' + c.done + ' / ' + c.total + '</b><span class="small muted">已看完课时</span><div style="flex:1;min-width:160px"><div class="bar"><i id="kplanBar" style="width:' + pct + '%"></i></div></div><a class="btn ghost small" href="' + D.sources.kukeUrl + '" target="_blank" rel="noopener">打开库课课程页</a></div><p class="note" style="margin:8px 0 0">说明：本页是145课目录与学习进度表，具体知识点已整理进对应语法专题/题型页；视频主讲内容没有逐句转写，不把进度表冒充成视频字幕。</p></div>' + secs + '</div>';
+      '<div class="wrap"><div class="card"><div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><b style="font-size:22px;color:#b8466f" id="kplanDone">' + c.done + ' / ' + c.total + '</b><span class="small muted">已看完课时</span><div style="flex:1;min-width:160px"><div class="bar"><i id="kplanBar" style="width:' + pct + '%"></i></div></div><a class="btn ghost small" href="' + D.sources.kukeUrl + '" target="_blank" rel="noopener">打开库课课程页</a></div><p class="note" style="margin:8px 0 0">逐课打勾；每节对应站内学习页。视频未逐句转写。</p></div>' + secs + '</div>';
   }
 
   function render() {
