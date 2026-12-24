@@ -26045,6 +26045,171 @@ window.ENG_DATA = {
    ]
   }
  ],
+ "sichuanDiag": {
+  "id": "sichuan_diag",
+  "title": "四川考向诊断（6题）",
+  "part": "四川考向",
+  "intro": "从2024–2026真题Part I抽6道高频考点题；做完看下方诊断结果，答错先补对应专题。",
+  "source": "题目来自本站2024–2026 Part I真题",
+  "questions": [
+   {
+    "stem": "News comes ______ video can be easily made with the AI tool.",
+    "opts": [
+     [
+      "A",
+      "when"
+     ],
+     [
+      "B",
+      "which"
+     ],
+     [
+      "C",
+      "because"
+     ],
+     [
+      "D",
+      "that"
+     ]
+    ],
+    "ans": "D",
+    "exp": "that 引导同位语从句，解释 News 的具体内容；从句成分完整，不能用 which。",
+    "tag": "同位语从句",
+    "cat": "从句综合",
+    "link": "#/grammar/g12"
+   },
+   {
+    "stem": "Chengdu is ______ city and ______ capital of Sichuan Province.",
+    "opts": [
+     [
+      "A",
+      "a; a"
+     ],
+     [
+      "B",
+      "a; the"
+     ],
+     [
+      "C",
+      "the; the"
+     ],
+     [
+      "D",
+      "the; a"
+     ]
+    ],
+    "ans": "B",
+    "exp": "成都是一座美丽的城市，表泛指用 a；capital 后有 of Sichuan Province 限定，表特指用 the。",
+    "tag": "冠词",
+    "cat": "冠词/介词/代词",
+    "link": "#/grammar/g06"
+   },
+   {
+    "stem": "It is more than twenty years _______ Johnson came to Chengdu.",
+    "opts": [
+     [
+      "A",
+      "as"
+     ],
+     [
+      "B",
+      "till"
+     ],
+     [
+      "C",
+      "after"
+     ],
+     [
+      "D",
+      "since"
+     ]
+    ],
+    "ans": "D",
+    "exp": "It is + 时间段 + since + 一般过去时，表示“自从……以来已经……年了”。",
+    "tag": "固定句型",
+    "cat": "固定搭配/句型/短语",
+    "link": "#/grammar/g07"
+   },
+   {
+    "stem": "The success of the film Nezha 2 _______ the charm of Chinese traditional culture.",
+    "opts": [
+     [
+      "A",
+      "rejects"
+     ],
+     [
+      "B",
+      "recalls"
+     ],
+     [
+      "C",
+      "reflects"
+     ],
+     [
+      "D",
+      "reminds"
+     ]
+    ],
+    "ans": "C",
+    "exp": "reflect 反映、体现；reject 拒绝；recall 回忆起；remind 提醒。",
+    "tag": "词义辨析",
+    "cat": "词义辨析",
+    "link": "#/grammar/g07"
+   },
+   {
+    "stem": "It is essential that every student ______ the safety rules in the laboratory.",
+    "opts": [
+     [
+      "A",
+      "follows"
+     ],
+     [
+      "B",
+      "followed"
+     ],
+     [
+      "C",
+      "follow"
+     ],
+     [
+      "D",
+      "will follow"
+     ]
+    ],
+    "ans": "C",
+    "exp": "It is essential that... 句型中从句谓语用 (should) + 动词原形，should 可省略，选 follow。",
+    "tag": "虚拟语气",
+    "cat": "虚拟语气",
+    "link": "#/grammar/g13"
+   },
+   {
+    "stem": "This is the very book ______ I have been looking for.",
+    "opts": [
+     [
+      "A",
+      "which"
+     ],
+     [
+      "B",
+      "what"
+     ],
+     [
+      "C",
+      "that"
+     ],
+     [
+      "D",
+      "as"
+     ]
+    ],
+    "ans": "C",
+    "exp": "先行词被 the very 修饰时，定语从句关系代词用 that。",
+    "tag": "定语从句",
+    "cat": "定语从句",
+    "link": "#/grammar/g10"
+   }
+  ]
+ },
  "proofreading": [
   {
    "q": "I am very interesting in learning English.",

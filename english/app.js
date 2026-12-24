@@ -22,6 +22,7 @@
   if (D.exam2024) ALL_GROUPS.push(D.exam2024);
   ALL_GROUPS.push(D.exam2025);
   if (D.exam2026) ALL_GROUPS.push(D.exam2026);
+  if (D.sichuanDiag) ALL_GROUPS.push(D.sichuanDiag);
   D.groups.forEach(function (g) { ALL_GROUPS.push(g); });
   var MOCKS = [D.mock, D.mock2].filter(Boolean);
   MOCKS.forEach(function (M, mi) {
@@ -68,6 +69,7 @@
   function backLink(g) {
     if (g.mockRoute) return g.mockRoute;
     if (g.grammar) return '#/grammar/' + g.id;
+    if (g.id === 'sichuan_diag') return '#/sichuan';
     if (['s24', 's25', 's26'].indexOf(g.id) >= 0) return '#/exam2025';
     var map = { '补全对话': '#/practice/dialogue', '阅读理解': '#/practice/reading', '完形填空': '#/practice/cloze', '选词填空': '#/practice/banked', '选句填空': '#/practice/optional' };
     return map[g.part] || '#/practice/optional';
@@ -99,7 +101,7 @@
   var NAV = [
     ['home', '总', '学习总览'], ['plan', '计', '90→120 计划'], ['grammar', '法', '语法 17 讲'],
     ['skills', '题', '题型技巧'], ['vocab', '词', '高频词汇'], ['kuke', '库', '库课资料'], ['practice', '练', '专项训练'],
-    ['exam2025', '真', '真题 24-26'], ['mock', '模', '全真模考'], ['writing', '写', '写作模板'], ['wrong', '错', '错题本'], ['syllabus', '纲', '考纲与课程']
+    ['exam2025', '真', '真题 24-26'], ['sichuan', '向', '四川定向'], ['mock', '模', '全真模考'], ['writing', '写', '写作模板'], ['wrong', '错', '错题本'], ['syllabus', '纲', '考纲与课程']
   ];
   function navHTML() {
     return NAV.map(function (n) {
@@ -202,6 +204,7 @@
       fb.innerHTML = (ok ? '<b>✔ 回答正确。</b>' : '<b>✘ 选错了，正确答案是 ' + esc(item.q.ans) + '。</b>') + ' ' + fmt(item.q.exp || '');
     }
     refreshAllScores();
+    var ds = document.getElementById('diagSummary'); if (ds) ds.innerHTML = diagSummaryHTML();
     updateNav(document.body.getAttribute('data-page'));
   }
   function handlePick(btn) {
@@ -553,12 +556,28 @@
     }).join('');
     return '<div class="section"><div class="sec-h"><h2>四川考向：Part I 考点统计</h2><span class="sub">2024–2026 共60题</span></div><div class="tablewrap"><table><thead><tr><th>考点</th><th class="c">2024</th><th class="c">2025</th><th class="c">2026</th><th class="c">合计</th><th>对应专题</th></tr></thead><tbody>' + body + '</tbody></table></div><p class="note">优先学：词义辨析、虚拟语气、固定搭配/句型、从句、冠词/介词/代词、定语从句。</p></div>';
   }
+  function diagSummaryHTML() {
+    var g = GMAP['sichuan_diag']; if (!g) return '';
+    var rows = g.questions.map(function (q, i) {
+      var a = state.ans['sichuan_diag:' + (i + 1)];
+      var st = !a ? '<span class="muted">未答</span>' : (a.ok ? '<b style="color:#2f7a4e">✔ 对</b>' : '<b style="color:#b23a2e">✘ 错</b>');
+      return '<tr><td>Q' + (i + 1) + ' ' + esc(q.cat) + '</td><td class="c">' + st + '</td><td><a href="' + q.link + '">去补 →</a></td></tr>';
+    }).join('');
+    var wrongCats = g.questions.filter(function (q, i) { var a = state.ans['sichuan_diag:' + (i + 1)]; return a && !a.ok; }).map(function (q) { return q.cat; });
+    var done = g.questions.every(function (q, i) { return !!state.ans['sichuan_diag:' + (i + 1)]; });
+    var tip = !done ? '做完6题看补课顺序。' : (wrongCats.length ? '优先补：' + wrongCats.join('、') + '。' : '全对，转到下方高频考点表或直接做真题。');
+    return '<div class="section"><div class="sec-h"><h2>诊断结果</h2><span class="sub">答错先补对应专题</span></div><div class="tablewrap"><table><thead><tr><th>题号 / 考点</th><th class="c">结果</th><th>对应专题</th></tr></thead><tbody>' + rows + '</tbody></table></div><p class="note">' + esc(tip) + '</p></div>';
+  }
+  function renderSichuan() {
+    var quiz = D.sichuanDiag ? quizBlockHTML(GMAP['sichuan_diag']) : '';
+    return hero('四川定向学', '四川考向', '先做6题诊断，再按高频考点补课。', '<a href="#/home">← 返回总览</a>') +
+      '<div class="wrap">' + quiz + '<div style="margin:4px 0 8px"><button type="button" class="btn ghost small" id="diagReset">重置诊断</button></div><div id="diagSummary">' + diagSummaryHTML() + '</div>' + sichuanFocusHTML() + '</div>';
+  }
   function renderExam2025() {
     var g24 = D.exam2024 ? quizBlockHTML(D.exam2024) : '';
     var g26 = D.exam2026 ? quizBlockHTML(D.exam2026) : '';
     return hero('2024–2026 真题 · Part I', '三年共60题', '2024、2025按库课公开页核对；2026为公开回忆版。', '<a href="#/home">← 返回总览</a>') +
-      '<div class="wrap"><div class="callout">2026翻译在 <a href="#/practice/translate">翻译专项</a>；专项训练里的阅读、完形为原创/回忆版练习。</div>' +
-      sichuanFocusHTML() +
+      '<div class="wrap"><div class="callout">2026翻译在 <a href="#/practice/translate">翻译专项</a>；考向诊断与统计在 <a href="#/sichuan">四川定向</a>。</div>' +
       '<div class="section"><div class="sec-h"><h2>2024 年真题回忆版 · Part I</h2><span class="sub">题目、答案核对自库课公开真题页；解析为本站补充</span></div>' + g24 + '</div>' +
       '<div class="section"><div class="sec-h"><h2>2025 年真题回忆版 · Part I</h2><span class="sub">题目、答案核对自库课公开真题页；解析为本站补充</span></div>' + quizBlockHTML(D.exam2025) + '</div>' +
       '<div class="section"><div class="sec-h"><h2>2026 年真题回忆版 · Part I</h2><span class="sub">来源为公开回忆版，非官方原卷；答案与解析供练习参考</span></div>' + g26 + '</div>' +
@@ -709,6 +728,7 @@
     else if (page === 'vocab3400') html = renderVocab3400();
     else if (page === 'practice') html = renderPractice(arg || 'dialogue');
     else if (page === 'exam2025') html = renderExam2025();
+    else if (page === 'sichuan') html = renderSichuan();
     else if (page === 'mock') html = renderMock(arg);
     else if (page === 'writing') html = renderWriting();
     else if (page === 'wrong') html = renderWrong();
@@ -728,6 +748,7 @@
       vocab3400: '大纲3400词表｜小野寺英语提分站',
       practice: '专项训练｜小野寺英语提分站',
       exam2025: '真题 Part I 2024-2026｜小野寺英语提分站',
+      sichuan: '四川定向学｜小野寺英语提分站',
       mock: '全真模拟卷｜小野寺英语提分站',
       writing: '写作模板｜小野寺英语提分站',
       wrong: '错题本｜小野寺英语提分站',
@@ -802,6 +823,7 @@
     var vl = t.getAttribute ? t.getAttribute('data-vletter') : null;
     if (vl) { v3400Letter = vl; v3400Limit = 100; Array.prototype.forEach.call(document.querySelectorAll('#v3400Letters button'), function (b) { b.classList.toggle('on', b.getAttribute('data-vletter') === v3400Letter); }); updateV3400List(); return; }
     if (t.id === 'v3400More') { v3400Limit += 200; updateV3400List(); return; }
+    if (t.id === 'diagReset') { var dg = GMAP['sichuan_diag']; if (dg) dg.questions.forEach(function (q, i) { var qid = 'sichuan_diag:' + (i + 1); delete state.ans[qid]; delete state.wrong[qid]; }); saveState(); render(); return; }
     if (t.id === 'kukeMore') {
       kukeLimit += kukeTab === 'forms' ? 80 : 40;
       updateKukeList(); return;
