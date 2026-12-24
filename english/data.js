@@ -26846,6 +26846,109 @@ window.ENG_DATA = {
      "exp": "全文讲的是一场没有题目、只有黑点的特殊考试及教授借它讲的人生道理，An Unusual Test 最贴切，选 A。"
     }
    ]
+  },
+  {
+   "id": "reading2024a",
+   "part": "阅读理解",
+   "kind": "reading",
+   "title": "2024真题阅读 Passage One · Teacher of the Week",
+   "intro": "2024年四川专升本英语真题阅读第一篇（海报题材），4道原题，答案与解析据库课真题讲解课整理。",
+   "source": "原文与题目：库课《2024年真题》讲解课视频画面；答案：A B B A",
+   "passage": "TEACHER OF THE WEEK\n\nTeacher's Name: Mr Scanlon\nSchool: RGS Worcester, Upper Tything, Worcestershire\n\n\"Mr Scanlon is the best teacher because he is really supportive. If we find things hard, he helps us a lot. I didn't use to enjoy maths, but now it is my favourite subject because of him. He always has a laugh with us, which makes the lessons fun.\"\n— James\n\nIf we pick your teacher as Teacher of the Week, we'll send your school three free issues of The Week Junior. Send your nominations, along with a picture of your teacher and your school's full name and address, to: theweekjunior@... (email).",
+   "questions": [
+    {
+     "stem": "What do we know about Mr Scanlon?",
+     "opts": [
+      [
+       "A",
+       "He's been given an honor."
+      ],
+      [
+       "B",
+       "He's on duty this week."
+      ],
+      [
+       "C",
+       "He's a boring young teacher."
+      ],
+      [
+       "D",
+       "He teaches a new class."
+      ]
+     ],
+     "ans": "A",
+     "exp": "海报标题是 Teacher of the Week（本周教师之星），说明斯坎伦老师获得了一项荣誉，选 A。B、C、D 原文均无依据。"
+    },
+    {
+     "stem": "James is Mr Scanlon's ______.",
+     "opts": [
+      [
+       "A",
+       "colleague"
+      ],
+      [
+       "B",
+       "student"
+      ],
+      [
+       "C",
+       "friend"
+      ],
+      [
+       "D",
+       "classmate"
+      ]
+     ],
+     "ans": "B",
+     "exp": "James 说 Mr Scanlon 是最好的老师、教他们数学并让他喜欢上数学，说明 James 是斯坎伦老师的学生，选 B。"
+    },
+    {
+     "stem": "What does the quoted part in the middle imply about Mr Scanlon?",
+     "opts": [
+      [
+       "A",
+       "He dislikes maths."
+      ],
+      [
+       "B",
+       "He is good at teaching."
+      ],
+      [
+       "C",
+       "He studies hard at school."
+      ],
+      [
+       "D",
+       "He often laughs at students."
+      ]
+     ],
+     "ans": "B",
+     "exp": "James 原来不喜欢数学，遇到斯坎伦老师后数学成了最喜欢的科目，说明他善于教学，选 B。laugh with us 是“和我们一起笑”，不是嘲笑学生。"
+    },
+    {
+     "stem": "The Week Junior is most likely to be ______.",
+     "opts": [
+      [
+       "A",
+       "a magazine"
+      ],
+      [
+       "B",
+       "a dictionary"
+      ],
+      [
+       "C",
+       "an organization"
+      ],
+      [
+       "D",
+       "an award"
+      ]
+     ],
+     "ans": "A",
+     "exp": "海报说入选后给学校寄三期免费杂志 The Week Junior，并要推荐语、老师照片和学校地址，符合杂志征稿/推荐栏目的特点，选 A。"
+    }
+   ]
   }
  ],
  "sichuanDiag": {
@@ -29001,5 +29104,5 @@ window.ENG_DATA = {
    }
   ]
  },
- "quizCount": 355
+ "quizCount": 359
 };
