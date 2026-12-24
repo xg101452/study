@@ -115,7 +115,7 @@ window.ENG_DATA = {
     },
     {
      "id": "p1-2",
-     "t": "语法16讲：完成词法7讲（名词→词义辨析），每讲先看规则再刷3–4题"
+     "t": "语法17讲：完成词法7讲（名词→词义辨析），每讲先看规则再刷3–4题"
     },
     {
      "id": "p1-3",
@@ -474,7 +474,7 @@ window.ENG_DATA = {
    "en": "Official Scope",
    "score": "官方考纲：约3500词 + 语法项目表",
    "tag": "考纲要求",
-   "intro": "官方要求掌握约3500个常用单词及搭配，并掌握考纲附录的语法项目；本站按库课145课目录压缩为16个语法专题 + 9类题型。",
+   "intro": "官方要求掌握约3500个常用单词及搭配，并掌握考纲附录的语法项目；本站按库课145课目录压缩为17个语法专题（含零基础入门） + 9类题型。",
    "steps": [
     "先掌握高频词和固定搭配，再扩充大纲词。",
     "语法按专题学，每个专题只记核心规则 + 例句 + 错题。",
@@ -739,6 +739,173 @@ window.ENG_DATA = {
   }
  ],
  "grammar": [
+  {
+   "id": "g00",
+   "part": "基础",
+   "title": "零基础入门：词性、句子成分与五大句型",
+   "kuke": "第1节 英语零基础入门 · 课时35–41（英语知识入门01–06 + 随堂检测）",
+   "lead": "看懂句子的顺序：先认词性，再找句子成分，最后套进五大基本句型。这一讲是后面词法、句法专题的地基。",
+   "sections": [
+    {
+     "h": "一、十大词性：先看它在句中干什么",
+     "body": "**名词 n.** 人/物/概念：student, advice；**代词 pron.** 代替名词：he, it, this；**数词 num.** 数量/顺序：two, first；**冠词 art.** a/an/the；**形容词 adj.** 修饰名词：good, useful；**副词 adv.** 修饰动词/形容词/整句：carefully, very；**动词 v.** 表动作/状态：study, be；**介词 prep.** 后接名词/代词/doing：in, on, of；**连词 conj.** 连接词/句：and, because；**感叹词 interj.** Oh, Wow。\n**考场用法：** 空格前有冠词或形容词 → 多半填名词；空格修饰名词 → 填形容词；修饰动词或形容词 → 填副词；be 动词后作表语 → 形容词或名词。"
+    },
+    {
+     "h": "二、句子成分：一句话由谁构成",
+     "body": "**主语**：动作的发出者或陈述对象（The teacher...）；**谓语**：主语的动作或状态（teaches / gives / is）；**宾语**：动作的对象（English）；**表语**：系动词后说明主语（is a teacher / is busy）；**定语**：修饰名词（English book）；**状语**：修饰动作，表时间、地点、原因、方式等（every day / in Chengdu）；**补语**：补充说明宾语（make me happy 中 happy 是宾补）。\n**找成分顺序：** 先找谓语动词 → 再问“谁/什么”找主语 → 及物动词后再问“对谁/什么”找宾语 → be / 系动词后找表语。"
+    },
+    {
+     "h": "三、五大基本句型：所有长难句的骨架",
+     "body": "① **主+谓 (SV)**：The sun rises. ② **主+系+表 (SVP)**：She is happy. ③ **主+谓+宾 (SVO)**：I like English. ④ **主+谓+双宾 (SVOO)**：He gave me a book.（give sb sth）⑤ **主+谓+宾+宾补 (SVOC)**：We made him happy. / They elected him monitor.\n**判断口诀：** 先把主谓找，再看后面是何宝；能直接作宾语 → SVO；两个宾语“人+物” → SVOO；宾语和后面词能说“是/使成为” → SVOC；be / 系动词后 → SVP。"
+    },
+    {
+     "h": "四、把长句拆短：三步读句子",
+     "body": "**第1步：圈谓语动词**（句中核心动作或状态，一个主句只能有一个谓语；从句、非谓语另算）。**第2步：找主语**（谓语前“谁/什么”）。**第3步：看后面缺什么**（缺宾语、表语还是补语），再看待修饰成分：介词短语、定语从句、状语从句先划掉，主干就出来了。\n**例：** The book **that I bought yesterday** **is** very useful. → 划掉 that I bought yesterday（定语从句），主干 The book is useful（SVP）。"
+    }
+   ],
+   "examples": [
+    {
+     "en": "The teacher gave us some useful advice.",
+     "zh": "老师给了我们一些有用的建议。（主语 The teacher + 谓语 gave + 间接宾语 us + 直接宾语 advice）"
+    },
+    {
+     "en": "The news made everyone excited.",
+     "zh": "这个消息让大家都很兴奋。（主语 The news + 谓语 made + 宾语 everyone + 宾补 excited）"
+    },
+    {
+     "en": "The book that I bought yesterday is very useful.",
+     "zh": "我昨天买的那本书非常有用。（主干 The book is useful，that 引导定语从句）"
+    }
+   ],
+   "traps": [
+    "一个句子只能有一个谓语动词；如果已有谓语，其他动词要考虑非谓语或加连词。",
+    "be 动词和实义动词不能直接连用：He is studies ×；改为 He studies 或 He is studying。",
+    "形容词不能直接作谓语：He happy ×；要加 be：He is happy.",
+    "宾语补足语和双宾语别混：give me a book 是双宾；make me happy 是宾补。"
+   ],
+   "quiz": [
+    {
+     "type": "single",
+     "stem": "The teacher gave us some useful ______ on how to learn English.",
+     "opts": [
+      [
+       "A",
+       "advice"
+      ],
+      [
+       "B",
+       "advices"
+      ],
+      [
+       "C",
+       "advise"
+      ],
+      [
+       "D",
+       "advising"
+      ]
+     ],
+     "ans": "A",
+     "exp": "some useful 后接名词，advice 不可数，不加 s；advise 是动词。"
+    },
+    {
+     "type": "single",
+     "stem": "The news made everyone ______.",
+     "opts": [
+      [
+       "A",
+       "excite"
+      ],
+      [
+       "B",
+       "exciting"
+      ],
+      [
+       "C",
+       "excited"
+      ],
+      [
+       "D",
+       "excitement"
+      ]
+     ],
+     "ans": "C",
+     "exp": "make + 宾语 + 形容词作宾补；everyone 感到兴奋，用 excited。"
+    },
+    {
+     "type": "single",
+     "stem": "Which sentence has the structure SVP (主+系+表)?",
+     "opts": [
+      [
+       "A",
+       "The sun rises."
+      ],
+      [
+       "B",
+       "She is happy."
+      ],
+      [
+       "C",
+       "I like English."
+      ],
+      [
+       "D",
+       "He gave me a book."
+      ]
+     ],
+     "ans": "B",
+     "exp": "be 动词 is 是系动词，happy 是表语，结构为主+系+表。"
+    },
+    {
+     "type": "single",
+     "stem": "The book ______ I bought yesterday is very useful.",
+     "opts": [
+      [
+       "A",
+       "who"
+      ],
+      [
+       "B",
+       "what"
+      ],
+      [
+       "C",
+       "that"
+      ],
+      [
+       "D",
+       "where"
+      ]
+     ],
+     "ans": "C",
+     "exp": "先行词 the book 是物，从句缺 bought 的宾语，用 that / which；选项中选 that。"
+    },
+    {
+     "type": "single",
+     "stem": "He is a good student, ______?",
+     "opts": [
+      [
+       "A",
+       "is he"
+      ],
+      [
+       "B",
+       "isn't he"
+      ],
+      [
+       "C",
+       "does he"
+      ],
+      [
+       "D",
+       "doesn't he"
+      ]
+     ],
+     "ans": "B",
+     "exp": "系动词 is 的肯定句，反意疑问部分用 isn't he。"
+    }
+   ]
+  },
   {
    "id": "g01",
    "part": "词法",
@@ -10464,5 +10631,5 @@ window.ENG_DATA = {
    }
   ]
  },
- "quizCount": 270
+ "quizCount": 275
 };
