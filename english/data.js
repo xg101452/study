@@ -870,6 +870,76 @@ window.ENG_DATA = {
    "note": "take place 发生（无被动）；which 引导非限制性定语从句指代前面整件事。"
   },
   {
+   "id": "t18",
+   "type": "英译汉",
+   "q": "A new library will be built in our town next year.",
+   "a": "我们镇明年将建一座新图书馆。",
+   "note": "will be built 一般将来时被动语态；next year 明年。"
+  },
+  {
+   "id": "t19",
+   "type": "英译汉",
+   "q": "He did not go to bed until he had finished all his homework.",
+   "a": "他直到完成所有作业才去睡觉。",
+   "note": "not...until... 直到……才……；had finished 过去完成时，表示先完成作业再睡觉。"
+  },
+  {
+   "id": "t20",
+   "type": "英译汉",
+   "q": "The box was so heavy that the little boy could not carry it.",
+   "a": "这个箱子太重了，小男孩搬不动。",
+   "note": "so + 形容词 + that 从句，如此……以至于……；carry 搬动。"
+  },
+  {
+   "id": "t21",
+   "type": "英译汉",
+   "q": "It took us three hours to get to the top of the mountain.",
+   "a": "我们花了三个小时才到达山顶。",
+   "note": "It takes/took sb. + 时间 + to do sth. 做某事花费某人多少时间。"
+  },
+  {
+   "id": "t22",
+   "type": "英译汉",
+   "q": "There is no doubt that reading widely is good for our growth.",
+   "a": "毫无疑问，广泛阅读对我们的成长有益。",
+   "note": "There is no doubt that... 毫无疑问……；be good for 对……有益。"
+  },
+  {
+   "id": "t23",
+   "type": "汉译英",
+   "q": "他不仅会说英语，还会说法语。",
+   "a": "He can speak not only English but also French.",
+   "note": "not only...but also... 不仅……而且……；can 后接动词原形。"
+  },
+  {
+   "id": "t24",
+   "type": "汉译英",
+   "q": "你越努力，取得的进步就越大。",
+   "a": "The harder you work, the greater progress you will make.",
+   "note": "the + 比较级..., the + 比较级... 越……越……；progress 不可数。"
+  },
+  {
+   "id": "t25",
+   "type": "汉译英",
+   "q": "只有每天坚持练习，你才能提高英语口语。",
+   "a": "Only by practicing every day can you improve your spoken English.",
+   "note": "Only + 状语位于句首，主句用部分倒装 can you...；by doing 通过做某事。"
+  },
+  {
+   "id": "t26",
+   "type": "汉译英",
+   "q": "虽然这份工作很累，但他从来没有抱怨过。",
+   "a": "Although the job is very tiring, he has never complained about it.",
+   "note": "although 引导让步状语从句，不能与 but 连用；complain about 抱怨……；现在完成时 has never complained。"
+  },
+  {
+   "id": "t27",
+   "type": "汉译英",
+   "q": "我们应该采取措施保护环境，而不是等待别人去做。",
+   "a": "We should take measures to protect the environment instead of waiting for others to do it.",
+   "note": "take measures to do sth. 采取措施做某事；instead of 而不是；wait for sb. to do sth. 等待某人做某事。"
+  },
+  {
    "id": "t26-1",
    "type": "2026真题·英译汉",
    "q": "With the development of technology, more and more people can work from home.",
