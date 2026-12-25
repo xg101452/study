@@ -681,12 +681,13 @@
     return seen ? 'review' : 'unseen';
   }
   function fpStats() {
-    var c = {mastered: 0, review: 0, unseen: 0, due: 0, wrong: 0}; var today = fpToday();
+    var c = {mastered: 0, review: 0, unseen: 0, due: 0, wrong: 0, attempts: 0, correct: 0}; var today = fpToday();
     FP.items.forEach(function (it) {
       var st = fpStatus(it); c[st]++;
       var r = state.forms[it.id];
       if (r && r.due && r.due <= today && st !== 'mastered') c.due++;
       if (r && r.wrong) c.wrong++;
+      if (r) { c.attempts += (r.attempts || 0); c.correct += (r.correct || 0); }
     });
     return c;
   }
@@ -731,7 +732,10 @@
       wr.sort(function (a, b) { return (state.forms[a.id].due || '').localeCompare(state.forms[b.id].due || ''); });
       return wr.slice(0, 10);
     }
-    if (mode === 'random') return fpShuffle(all).slice(0, 20);
+    if (mode === 'random') {
+      var seenItems = all.filter(function (it) { return fpStatus(it) !== 'unseen'; });
+      return fpShuffle(seenItems).slice(0, 20);
+    }
     var due = [], unseen = [], rest = [];
     all.forEach(function (it) {
       var r = state.forms[it.id], st = fpStatus(it);
@@ -745,7 +749,7 @@
   }
   function fpStart(mode) {
     var items = fpSelect(mode);
-    if (!items.length) { fpSession = {empty: true, mode: mode}; updateFormsPractice(); return; }
+    if (!items.length) { fpSession = {empty: true, mode: mode, emptyMsg: mode === 'wrong' ? '当前没有错题。先做今日练习。' : '还没有已练内容，先做今日练习。'}; updateFormsPractice(); return; }
     var hasNew = items.some(function (it) { return fpStatus(it) === 'unseen'; });
     fpSession = {mode: mode, items: items.map(function (it, i) { return fpQuestion(it, i); }), idx: 0, done: false, original: items.length, phase: (mode === 'daily' && hasNew) ? 'preview' : 'quiz'};
     updateFormsPractice();
@@ -770,25 +774,25 @@
   function fpSummaryHTML() {
     var qs = fpSession.items, first = qs.filter(function (q) { return !q.redo; });
     var ok = first.filter(function (q) { return q.ok; }).length;
-    var wrong = qs.filter(function (q) { return q.answered && !q.ok; });
+    var wrong = qs.filter(function (q) { return q.answered && !q.ok; }).filter(function (q, i, arr) { return arr.findIndex(function (x) { return x.item.id === q.item.id; }) === i; });
     var wrongHTML = wrong.length ? '<div class="fp-wrong"><b>错题：</b>' + wrong.map(function (q) { return '<div>' + esc(q.item.base) + ' → ' + esc(fpPosLabel(q.item.pos)) + ' <b>' + esc(q.item.word) + '</b>（' + esc(q.item.zh) + '）</div>'; }).join('') + '</div>' : '<p class="note">本轮全对。</p>';
     return '<div class="card fp-card"><h3>练习结果</h3><p style="margin:6px 0"><b style="font-size:22px;color:#b8466f">首次答对 ' + ok + ' / ' + first.length + '</b></p>' + wrongHTML + '<div class="subnav">' + (wrong.length ? '<button type="button" class="btn small" id="fpRedoWrong">重做错题</button>' : '') + '<button type="button" class="btn ghost small" id="fpExit">返回</button></div></div>';
   }
   function fpRender() {
     if (fpSession && fpSession.empty) {
-      return '<div class="card fp-card"><p class="note">当前没有错题。先做今日练习。</p><button type="button" class="btn ghost small" id="fpExit">返回</button></div>';
+      return '<div class="card fp-card"><p class="note">' + esc(fpSession.emptyMsg || '当前没有可练内容。') + '</p><button type="button" class="btn ghost small" id="fpExit">返回</button></div>';
     }
     if (fpSession && fpSession.done) return fpSummaryHTML();
     if (!fpSession) {
       var st = fpStats();
-      return '<div class="card fp-card"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><h3 style="margin:0">易错变形词练习</h3><span class="small muted">已掌握 ' + st.mastered + ' / 481 条 · 待巩固 ' + st.review + ' · 未练 ' + st.unseen + '</span></div><p class="note" style="margin:6px 0 8px">规则：看题作答，自动判分；答错本轮重做。3 个不同日期答对且含 1 次随机抽查才算已掌握。</p><div class="subnav"><button type="button" class="btn small" id="fpStartDaily">开始今日练习（10题）</button><button type="button" class="btn ghost small" id="fpStartRandom">随机抽查（20题）</button><button type="button" class="btn ghost small" id="fpStartWrong">错题重练（' + st.wrong + '）</button></div>' + (st.due ? '<p class="small muted" style="margin:6px 0 0">今日到期 ' + st.due + ' 条。</p>' : '') + '</div>';
+      return '<div class="card fp-card"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><h3 style="margin:0">易错变形词练习</h3><span class="small muted">400组 · 已掌握 ' + st.mastered + ' / 481 条 · 待巩固 ' + st.review + ' · 未练 ' + st.unseen + '</span></div><p class="note" style="margin:6px 0 8px">规则：看题作答，自动判分；答错本轮重做。3 个不同日期答对且含 1 次随机抽查才算已掌握。</p><div class="subnav"><button type="button" class="btn small" id="fpStartDaily">开始今日练习（10题）</button><button type="button" class="btn ghost small" id="fpStartRandom">随机抽查（20题）</button><button type="button" class="btn ghost small" id="fpStartWrong">错题重练（' + st.wrong + '）</button></div>' + ((st.due || st.attempts) ? '<p class="small muted" style="margin:6px 0 0">' + (st.due ? '今日到期 ' + st.due + ' 条。' : '') + (st.attempts ? ' 累计答题 ' + st.attempts + ' 次，正确率 ' + Math.round(st.correct * 100 / st.attempts) + '%。' : '') + '</p>' : '') + '</div>';
     }
     if (fpSession.phase === 'preview') {
       var seenG = {};
-      var rows = fpSession.items.filter(function (q) { if (seenG[q.item.gid]) return false; seenG[q.item.gid] = true; return true; }).map(function (q) {
+      var rows = fpSession.items.filter(function (q) { if (fpStatus(q.item) !== 'unseen') return false; if (seenG[q.item.gid]) return false; seenG[q.item.gid] = true; return true; }).map(function (q) {
         return '<div class="fp-preview-row"><b>' + esc(q.item.base) + '</b>（' + esc(q.item.baseZh) + '）→ ' + esc(q.item.raw.split('→').slice(1).join('→')) + '</div>';
       }).join('');
-      return '<div class="card fp-card"><h3>先看本轮词形</h3><p class="note" style="margin:6px 0 8px">先读一遍，再开始做题；不用背，认一认词形。</p><div class="fp-preview">' + rows + '</div><div class="subnav"><button type="button" class="btn small" id="fpBeginQuiz">看完了，开始做题</button><button type="button" class="btn ghost small" id="fpExit">退出</button></div></div>';
+      return '<div class="card fp-card"><h3>先看本轮新词</h3><p class="note" style="margin:6px 0 8px">先读一遍新词形，再开始做题；到期复习的旧词直接考。</p><div class="fp-preview">' + rows + '</div><div class="subnav"><button type="button" class="btn small" id="fpBeginQuiz">看完了，开始做题</button><button type="button" class="btn ghost small" id="fpExit">退出</button></div></div>';
     }
     var q = fpCurrent(); if (!q) return '';
     var total = fpSession.items.length;
