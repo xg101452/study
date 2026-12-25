@@ -259,6 +259,7 @@
       '</div><div class="scorebox"><div><div class="from">90</div><small>高考英语</small></div><div class="arrow">→</div><div><div class="to">120</div><small>专升本目标</small></div></div></div></div></header>' +
       '<div class="wrap">' +
       '<div class="statgrid"><div class="stat"><b>' + ansKeys.length + ' / ' + D.quizCount + '</b><span>已练题目</span></div><div class="stat"><b>' + rate + '%</b><span>正确率</span></div><div class="stat"><b>' + wrongCount() + '</b><span>错题</span></div><div class="stat"><b>' + planPct + '%</b><span>16周计划</span><div class="bar"><i style="width:' + planPct + '%"></i></div></div></div>' +
+      '<div class="callout"><b>今日练习：</b>易错变形词 已掌握 ' + fpStats().mastered + ' / 481 条 · 待巩固 ' + fpStats().review + ' · 今日到期 ' + fpStats().due + '　<a href="#/kuke/forms">开始练习 →</a></div>' +
       '<div class="section"><div class="sec-h"><h2>直接开始</h2><span class="sub">点开就学</span></div><div class="grid grid-3">' +
       '<a class="qcard-link" href="#/grammar"><b>语法 17 讲</b><span>规则 + 例题 + 每讲5题以上</span><em>开始学 →</em></a>' +
       '<a class="qcard-link" href="#/vocab"><b>高频词汇</b><span>488核心词块 + 400组变形词 + 3016条大纲词表</span><em>去背词 →</em></a>' +
@@ -727,6 +728,12 @@
     }
     return q;
   }
+  function fpRuleHint(item) {
+    var w = item.word || '';
+    var rules = [[/(tion|sion)$/, '词尾 -tion/-sion 常构成名词'], [/(ity|ty)$/, '词尾 -ity/-ty 常构成名词'], [/ment$/, '词尾 -ment 常构成名词'], [/ness$/, '词尾 -ness 常构成名词'], [/(ance|ence)$/, '词尾 -ance/-ence 常构成名词'], [/(able|ible)$/, '词尾 -able/-ible 常构成形容词'], [/(ful|less|ous|ive|al)$/, '词尾 -ful/-ous/-ive/-al 常构成形容词'], [/ly$/, '词尾 -ly 常构成副词'], [/(ize|ise|ify)$/, '词尾 -ize/-ify 常构成动词']];
+    for (var i = 0; i < rules.length; i++) { if (rules[i][0].test(w)) return rules[i][1]; }
+    return '';
+  }
   function fpSelect(mode) {
     var today = fpToday(), all = FP.items.slice();
     if (mode === 'wrong') {
@@ -748,6 +755,26 @@
     due.sort(function (a, b) { return (state.forms[a.id].due || '').localeCompare(state.forms[b.id].due || ''); });
     var picked = due.concat(unseen, fpShuffle(rest)).slice(0, 10);
     return fpShuffle(picked);
+  }
+  function fpSelectRange(start, end) {
+    var today = fpToday(), all = FP.items.filter(function (it) { return it.idx >= start && it.idx <= end; });
+    var due = [], unseen = [], rest = [];
+    all.forEach(function (it) {
+      var r = state.forms[it.id], st = fpStatus(it);
+      if (r && r.due && r.due <= today) due.push(it);
+      else if (st === 'unseen') unseen.push(it);
+      else rest.push(it);
+    });
+    due.sort(function (a, b) { return (state.forms[a.id].due || '').localeCompare(state.forms[b.id].due || ''); });
+    return fpShuffle(due.concat(unseen, fpShuffle(rest)).slice(0, 10));
+  }
+  function fpStartRange() {
+    var sel = document.getElementById('fpRange'); var val = sel ? sel.value : '1-50';
+    var parts = val.split('-'); var items = fpSelectRange(Number(parts[0]), Number(parts[1]));
+    if (!items.length) { fpSession = {empty: true, mode: 'range', emptyMsg: '这个范围没有可练内容。'}; updateFormsPractice(); return; }
+    var hasNew = items.some(function (it) { return fpStatus(it) === 'unseen'; });
+    fpSession = {mode: 'range', items: items.map(function (it, i) { return fpQuestion(it, i); }), idx: 0, done: false, original: items.length, phase: hasNew ? 'preview' : 'quiz', wrongItems: []};
+    updateFormsPractice();
   }
   function fpStart(mode) {
     var items = fpSelect(mode);
@@ -787,7 +814,7 @@
     if (fpSession && fpSession.done) return fpSummaryHTML();
     if (!fpSession) {
       var st = fpStats();
-      return '<div class="card fp-card"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><h3 style="margin:0">易错变形词练习</h3><span class="small muted">400组 · 已掌握 ' + st.mastered + ' / 481 条 · 待巩固 ' + st.review + ' · 未练 ' + st.unseen + '</span></div><p class="note" style="margin:6px 0 8px">规则：看题作答，自动判分；答错本轮重做。3 个不同日期答对且含 1 次随机抽查才算已掌握；已掌握每 30 天抽查一次。</p><div class="subnav"><button type="button" class="btn small" id="fpStartDaily">开始今日练习（10题）</button><button type="button" class="btn ghost small" id="fpStartRandom">随机抽查（20题）</button><button type="button" class="btn ghost small" id="fpStartWrong">错题重练（' + st.wrong + '）</button></div>' + ((st.due || st.attempts) ? '<p class="small muted" style="margin:6px 0 0">' + (st.due ? '今日到期 ' + st.due + ' 条。' : '') + (st.attempts ? ' 累计答题 ' + st.attempts + ' 次，正确率 ' + Math.round(st.correct * 100 / st.attempts) + '%。' : '') + '</p>' : '') + '</div>';
+      return '<div class="card fp-card"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><h3 style="margin:0">易错变形词练习</h3><span class="small muted">400组 · 已掌握 ' + st.mastered + ' / 481 条 · 待巩固 ' + st.review + ' · 未练 ' + st.unseen + '</span></div><p class="note" style="margin:6px 0 8px">规则：看题作答，自动判分；答错本轮重做。3 个不同日期答对且含 1 次随机抽查才算已掌握；已掌握每 30 天抽查一次。</p><div class="subnav"><button type="button" class="btn small" id="fpStartDaily">开始今日练习（10题）</button><button type="button" class="btn ghost small" id="fpStartRandom">随机抽查（20题）</button><button type="button" class="btn ghost small" id="fpStartWrong">错题重练（' + st.wrong + '）</button></div><div class="subnav" style="margin-top:6px"><select id="fpRange" class="fp-range"><option value="1-50">第1–50组</option><option value="51-100">第51–100组</option><option value="101-150">第101–150组</option><option value="151-200">第151–200组</option><option value="201-250">第201–250组</option><option value="251-300">第251–300组</option><option value="301-350">第301–350组</option><option value="351-400">第351–400组</option></select><button type="button" class="btn ghost small" id="fpStartRange">练这个范围（10题）</button></div>' + ((st.due || st.attempts) ? '<p class="small muted" style="margin:6px 0 0">' + (st.due ? '今日到期 ' + st.due + ' 条。' : '') + (st.attempts ? ' 累计答题 ' + st.attempts + ' 次，正确率 ' + Math.round(st.correct * 100 / st.attempts) + '%。' : '') + '</p>' : '') + '</div>';
     }
     if (fpSession.phase === 'preview') {
       var seenG = {};
@@ -814,9 +841,10 @@
     }
     var fb = '';
     if (answered) {
-      fb = '<div class="qfb show ' + (q.ok ? 'ok' : 'bad') + '">' + (q.ok ? '<b>✔ 答对。</b>' : '<b>✘ 答错，正确答案：' + esc(q.item.word) + '。</b>') + ' ' + esc(q.item.base) + ' → ' + esc(q.item.word) + '（' + esc(q.item.zh) + '）</div><div style="margin-top:8px"><button type="button" class="btn small" id="fpNext">' + (fpSession.idx + 1 < total ? '下一题' : '查看结果') + '</button></div>';
+      var hint = fpRuleHint(q.item);
+      fb = '<div class="qfb show ' + (q.ok ? 'ok' : 'bad') + '">' + (q.ok ? '<b>✔ 答对。</b>' : '<b>✘ 答错，正确答案：' + esc(q.item.word) + '。</b>') + ' ' + esc(q.item.base) + ' → ' + esc(q.item.word) + '（' + esc(q.item.zh) + '）' + (hint ? '<br><span class="small muted">' + esc(hint) + '</span>' : '') + '</div><div style="margin-top:8px"><button type="button" class="btn small" id="fpNext">' + (fpSession.idx + 1 < total ? '下一题' : '查看结果') + '</button></div>';
     }
-    return '<div class="card fp-card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="small muted">' + (fpSession.mode === 'random' ? '随机抽查' : (fpSession.mode === 'wrong' ? '错题重练' : '今日练习')) + ' · 第 ' + (fpSession.idx + 1) + ' / ' + total + ' 题' + (q.redo ? ' · 错题重做' : '') + '</span><button type="button" class="btn ghost small" id="fpExit">退出</button></div><div class="fp-progress"><i style="width:' + Math.round(fpSession.idx * 100 / total) + '%"></i></div>' + prompt + fb + '</div>';
+    return '<div class="card fp-card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="small muted">' + (fpSession.mode === 'random' ? '随机抽查' : (fpSession.mode === 'wrong' ? '错题重练' : (fpSession.mode === 'range' ? '范围练习' : '今日练习'))) + ' · 第 ' + (fpSession.idx + 1) + ' / ' + total + ' 题' + (q.redo ? ' · 错题重做' : '') + '</span><button type="button" class="btn ghost small" id="fpExit">退出</button></div><div class="fp-progress"><i style="width:' + Math.round(fpSession.idx * 100 / total) + '%"></i></div>' + prompt + fb + '</div>';
   }
   function updateFormsPractice() {
     var el = document.getElementById('formsPractice'); if (el) el.innerHTML = fpRender();
@@ -957,6 +985,7 @@
     var opt = t.closest ? t.closest('.opt') : null;
     if (opt) { handleOpt(opt); return; }
     if (t.id === 'fpBeginQuiz') { if (fpSession) { fpSession.phase = 'quiz'; updateFormsPractice(); } return; }
+    if (t.id === 'fpStartRange') { fpStartRange(); return; }
     if (t.id === 'fpStartDaily') { fpStart('daily'); return; }
     if (t.id === 'fpStartRandom') { fpStart('random'); return; }
     if (t.id === 'fpStartWrong') { fpStart('wrong'); return; }
