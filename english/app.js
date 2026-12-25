@@ -770,7 +770,7 @@
     if (!fpSession || fpSession.done) return;
     if (!fpSession.items[fpSession.idx] || !fpSession.items[fpSession.idx].answered) return;
     if (fpSession.idx + 1 < fpSession.items.length) fpSession.idx++;
-    else fpSession.done = true;
+    else { fpSession.done = true; updateFormsPractice(); fpRefreshList(); return; }
     updateFormsPractice();
   }
   function fpSummaryHTML() {
@@ -821,6 +821,9 @@
   function updateFormsPractice() {
     var el = document.getElementById('formsPractice'); if (el) el.innerHTML = fpRender();
     var inp = document.getElementById('fpInput'); if (inp) { inp.focus(); }
+  }
+  function fpRefreshList() {
+    var el = document.getElementById('kukeList'); if (el && kukeTab === 'forms') el.innerHTML = kukeListHTML();
   }
 
   function kukeItems(tab) {
@@ -959,7 +962,7 @@
     if (t.id === 'fpStartWrong') { fpStart('wrong'); return; }
     if (t.id === 'fpSubmit') { var fi = document.getElementById('fpInput'); fpSubmitAnswer(fi ? fi.value : ''); return; }
     if (t.id === 'fpNext') { fpNext(); return; }
-    if (t.id === 'fpExit') { fpSession = null; updateFormsPractice(); return; }
+    if (t.id === 'fpExit') { fpSession = null; updateFormsPractice(); fpRefreshList(); return; }
     if (t.id === 'fpRedoWrong') {
       var wi = (fpSession && fpSession.wrongItems) ? fpSession.wrongItems.slice(0, 10) : [];
       if (wi.length) { fpSession = {mode: 'wrong', items: wi.map(function (it, i) { return fpQuestion(it, i); }), idx: 0, done: false, original: wi.length, phase: 'quiz', wrongItems: []}; updateFormsPractice(); }
