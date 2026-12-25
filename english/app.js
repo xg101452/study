@@ -685,7 +685,7 @@
     FP.items.forEach(function (it) {
       var st = fpStatus(it); c[st]++;
       var r = state.forms[it.id];
-      if (r && r.due && r.due <= today && st !== 'mastered') c.due++;
+      if (r && r.due && r.due <= today) c.due++;
       if (r && r.wrong) c.wrong++;
       if (r) { c.attempts += (r.attempts || 0); c.correct += (r.correct || 0); }
     });
@@ -701,7 +701,8 @@
       if (mode === 'random') r.random = true;
       r.wrong = false;
       var n = r.dates.length;
-      r.due = fpAddDays(today, n >= 4 ? 14 : (n === 3 ? 7 : (n === 2 ? 3 : 1)));
+      var masteredNow = n >= 3 && r.random;
+      r.due = fpAddDays(today, masteredNow ? 30 : (n >= 4 ? 14 : (n === 3 ? 7 : (n === 2 ? 3 : 1))));
     } else {
       r.wrong = true; r.wrongCount = (r.wrongCount || 0) + 1;
       r.dates = []; r.random = false; r.due = today;
@@ -714,11 +715,12 @@
   }
   function fpShuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function fpQuestion(item, i) {
-    var type = i % 3 === 2 ? 'choice' : 'spell';
+    var type = i % 5 === 4 ? 'choice' : 'spell';
     var q = {item: item, type: type, answered: false, ok: false, picked: '', redo: false, options: []};
     if (type === 'choice') {
       var zh = item.zh, opts = [zh];
-      var pool = FP.items.filter(function (x) { return x.zh !== zh; });
+      var pool = FP.items.filter(function (x) { return x.zh !== zh && x.pos === item.pos; });
+      if (pool.length < 3) pool = FP.items.filter(function (x) { return x.zh !== zh; });
       fpShuffle(pool);
       for (var k = 0; k < pool.length && opts.length < 4; k++) { if (opts.indexOf(pool[k].zh) < 0) opts.push(pool[k].zh); }
       q.options = fpShuffle(opts);
@@ -739,7 +741,7 @@
     var due = [], unseen = [], rest = [];
     all.forEach(function (it) {
       var r = state.forms[it.id], st = fpStatus(it);
-      if (r && r.due && r.due <= today && st !== 'mastered') due.push(it);
+      if (r && r.due && r.due <= today) due.push(it);
       else if (st === 'unseen') unseen.push(it);
       else rest.push(it);
     });
@@ -785,7 +787,7 @@
     if (fpSession && fpSession.done) return fpSummaryHTML();
     if (!fpSession) {
       var st = fpStats();
-      return '<div class="card fp-card"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><h3 style="margin:0">易错变形词练习</h3><span class="small muted">400组 · 已掌握 ' + st.mastered + ' / 481 条 · 待巩固 ' + st.review + ' · 未练 ' + st.unseen + '</span></div><p class="note" style="margin:6px 0 8px">规则：看题作答，自动判分；答错本轮重做。3 个不同日期答对且含 1 次随机抽查才算已掌握。</p><div class="subnav"><button type="button" class="btn small" id="fpStartDaily">开始今日练习（10题）</button><button type="button" class="btn ghost small" id="fpStartRandom">随机抽查（20题）</button><button type="button" class="btn ghost small" id="fpStartWrong">错题重练（' + st.wrong + '）</button></div>' + ((st.due || st.attempts) ? '<p class="small muted" style="margin:6px 0 0">' + (st.due ? '今日到期 ' + st.due + ' 条。' : '') + (st.attempts ? ' 累计答题 ' + st.attempts + ' 次，正确率 ' + Math.round(st.correct * 100 / st.attempts) + '%。' : '') + '</p>' : '') + '</div>';
+      return '<div class="card fp-card"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><h3 style="margin:0">易错变形词练习</h3><span class="small muted">400组 · 已掌握 ' + st.mastered + ' / 481 条 · 待巩固 ' + st.review + ' · 未练 ' + st.unseen + '</span></div><p class="note" style="margin:6px 0 8px">规则：看题作答，自动判分；答错本轮重做。3 个不同日期答对且含 1 次随机抽查才算已掌握；已掌握每 30 天抽查一次。</p><div class="subnav"><button type="button" class="btn small" id="fpStartDaily">开始今日练习（10题）</button><button type="button" class="btn ghost small" id="fpStartRandom">随机抽查（20题）</button><button type="button" class="btn ghost small" id="fpStartWrong">错题重练（' + st.wrong + '）</button></div>' + ((st.due || st.attempts) ? '<p class="small muted" style="margin:6px 0 0">' + (st.due ? '今日到期 ' + st.due + ' 条。' : '') + (st.attempts ? ' 累计答题 ' + st.attempts + ' 次，正确率 ' + Math.round(st.correct * 100 / st.attempts) + '%。' : '') + '</p>' : '') + '</div>';
     }
     if (fpSession.phase === 'preview') {
       var seenG = {};
