@@ -746,10 +746,11 @@
   function fpStart(mode) {
     var items = fpSelect(mode);
     if (!items.length) { fpSession = {empty: true, mode: mode}; updateFormsPractice(); return; }
-    fpSession = {mode: mode, items: items.map(function (it, i) { return fpQuestion(it, i); }), idx: 0, done: false, original: items.length};
+    var hasNew = items.some(function (it) { return fpStatus(it) === 'unseen'; });
+    fpSession = {mode: mode, items: items.map(function (it, i) { return fpQuestion(it, i); }), idx: 0, done: false, original: items.length, phase: (mode === 'daily' && hasNew) ? 'preview' : 'quiz'};
     updateFormsPractice();
   }
-  function fpCurrent() { return fpSession && !fpSession.done ? fpSession.items[fpSession.idx] : null; }
+  function fpCurrent() { return fpSession && !fpSession.done && fpSession.phase === 'quiz' ? fpSession.items[fpSession.idx] : null; }
   function fpSubmitAnswer(val) {
     var q = fpCurrent(); if (!q || q.answered) return;
     var norm = String(val || '').trim().toLowerCase().replace(/\s+/g, '');
@@ -781,6 +782,13 @@
     if (!fpSession) {
       var st = fpStats();
       return '<div class="card fp-card"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><h3 style="margin:0">易错变形词练习</h3><span class="small muted">已掌握 ' + st.mastered + ' / 481 条 · 待巩固 ' + st.review + ' · 未练 ' + st.unseen + '</span></div><p class="note" style="margin:6px 0 8px">规则：看题作答，自动判分；答错本轮重做。3 个不同日期答对且含 1 次随机抽查才算已掌握。</p><div class="subnav"><button type="button" class="btn small" id="fpStartDaily">开始今日练习（10题）</button><button type="button" class="btn ghost small" id="fpStartRandom">随机抽查（20题）</button><button type="button" class="btn ghost small" id="fpStartWrong">错题重练（' + st.wrong + '）</button></div>' + (st.due ? '<p class="small muted" style="margin:6px 0 0">今日到期 ' + st.due + ' 条。</p>' : '') + '</div>';
+    }
+    if (fpSession.phase === 'preview') {
+      var seenG = {};
+      var rows = fpSession.items.filter(function (q) { if (seenG[q.item.gid]) return false; seenG[q.item.gid] = true; return true; }).map(function (q) {
+        return '<div class="fp-preview-row"><b>' + esc(q.item.base) + '</b>（' + esc(q.item.baseZh) + '）→ ' + esc(q.item.raw.split('→').slice(1).join('→')) + '</div>';
+      }).join('');
+      return '<div class="card fp-card"><h3>先看本轮词形</h3><p class="note" style="margin:6px 0 8px">先读一遍，再开始做题；不用背，认一认词形。</p><div class="fp-preview">' + rows + '</div><div class="subnav"><button type="button" class="btn small" id="fpBeginQuiz">看完了，开始做题</button><button type="button" class="btn ghost small" id="fpExit">退出</button></div></div>';
     }
     var q = fpCurrent(); if (!q) return '';
     var total = fpSession.items.length;
@@ -937,6 +945,7 @@
     if (fpo) { fpSubmitAnswer(fpo.getAttribute('data-val')); return; }
     var opt = t.closest ? t.closest('.opt') : null;
     if (opt) { handleOpt(opt); return; }
+    if (t.id === 'fpBeginQuiz') { if (fpSession) { fpSession.phase = 'quiz'; updateFormsPractice(); } return; }
     if (t.id === 'fpStartDaily') { fpStart('daily'); return; }
     if (t.id === 'fpStartRandom') { fpStart('random'); return; }
     if (t.id === 'fpStartWrong') { fpStart('wrong'); return; }

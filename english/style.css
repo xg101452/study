@@ -244,3 +244,6 @@ details.model summary{cursor:pointer;font-size:13.2px;font-weight:700;color:var(
 .fp-progress{height:5px;background:#f4dfe8;border-radius:4px;overflow:hidden;margin:8px 0 2px}
 .fp-progress i{display:block;height:100%;background:#c96b91;border-radius:4px;transition:width .2s}
 .fp-wrong{margin:8px 0;padding:9px 11px;background:#fff5f7;border:1px solid #f0d3de;border-radius:8px;font-size:13px;line-height:1.7}
+
+.fp-preview{display:grid;gap:6px;margin:8px 0 10px}
+.fp-preview-row{padding:7px 10px;background:#fff7fa;border:1px solid #f3d9e4;border-radius:8px;font-size:14px;line-height:1.6}
