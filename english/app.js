@@ -8,6 +8,7 @@
   var vocabHide = false;
   var v3400Query = '', v3400Letter = '全部', v3400Limit = 100;
   var K = window.KUKE_DATA || { forms: [], phrases: [], w100: [], formulas: [], tips: [] };
+  var FP = window.FORMS_PRACTICE || { groups: [], items: [] };
   var kukeTab = 'forms';
   var kukeQuery = '';
   var kukeLimit = 80;
@@ -52,7 +53,7 @@
   });
 
   function loadState() {
-    var base = { ans: {}, wrong: {}, plan: {}, vocab: {}, draft: {}, kuke: {}, mocks: {}, kukePlan: {}, examVideos: {} };
+    var base = { ans: {}, wrong: {}, plan: {}, vocab: {}, draft: {}, kuke: {}, mocks: {}, kukePlan: {}, examVideos: {}, forms: {} };
     try {
       var raw = JSON.parse(localStorage.getItem(LS) || '{}');
       Object.keys(base).forEach(function (k) { if (raw[k] && typeof raw[k] === 'object') base[k] = raw[k]; });
@@ -661,6 +662,151 @@
     ['formulas', '语法公式 64'], ['tips', '提分秘籍 30']
   ];
   function kukeDefaultLimit(tab) { return tab === 'forms' ? 80 : (tab === 'phrases' ? 40 : (tab === 'sentences' ? 30 : (tab === 'formulas' ? 30 : 99))); }
+  /* ---------- 易错变形词：客观练习 ---------- */
+  var fpSession = null;
+  function fpToday() { var d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  function fpAddDays(iso, n) { var p = iso.split('-'); var d = new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2])); d.setDate(d.getDate() + n); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  function fpStatus(item) {
+    var r = state.forms[item.id];
+    if (!r || !r.seen) return 'unseen';
+    if (r.dates && r.dates.length >= 3 && r.random && !r.wrong) return 'mastered';
+    return 'review';
+  }
+  function fpGroupStatus(gid) {
+    var g = FP.groups.filter(function (x) { return x.id === gid; })[0];
+    if (!g || !g.targets.length) return 'unseen';
+    var mastered = 0, seen = 0;
+    g.targets.forEach(function (t, i) { var st = fpStatus({id: gid + '_' + i}); if (st === 'mastered') mastered++; if (st !== 'unseen') seen++; });
+    if (mastered === g.targets.length) return 'mastered';
+    return seen ? 'review' : 'unseen';
+  }
+  function fpStats() {
+    var c = {mastered: 0, review: 0, unseen: 0, due: 0, wrong: 0}; var today = fpToday();
+    FP.items.forEach(function (it) {
+      var st = fpStatus(it); c[st]++;
+      var r = state.forms[it.id];
+      if (r && r.due && r.due <= today && st !== 'mastered') c.due++;
+      if (r && r.wrong) c.wrong++;
+    });
+    return c;
+  }
+  function fpRecord(item, ok, mode) {
+    var today = fpToday();
+    var r = state.forms[item.id] || {dates: [], random: false, wrong: false, wrongCount: 0, attempts: 0, correct: 0, seen: true};
+    r.seen = true; r.attempts++;
+    if (ok) {
+      r.correct++;
+      if (r.dates.indexOf(today) < 0) r.dates.push(today);
+      if (mode === 'random') r.random = true;
+      r.wrong = false;
+      var n = r.dates.length;
+      r.due = fpAddDays(today, n >= 4 ? 14 : (n === 3 ? 7 : (n === 2 ? 3 : 1)));
+    } else {
+      r.wrong = true; r.wrongCount = (r.wrongCount || 0) + 1;
+      r.dates = []; r.random = false; r.due = today;
+    }
+    state.forms[item.id] = r; saveState();
+  }
+  function fpPosLabel(pos) {
+    var m = {n: '名词', v: '动词', adj: '形容词', adv: '副词', pl: '复数', sing: '单数', '反义': '反义词', '过去式': '过去式', '过去分词': '过去分词'};
+    return m[pos] || pos || '变形';
+  }
+  function fpShuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function fpQuestion(item, i) {
+    var type = i % 3 === 2 ? 'choice' : 'spell';
+    var q = {item: item, type: type, answered: false, ok: false, picked: '', redo: false, options: []};
+    if (type === 'choice') {
+      var zh = item.zh, opts = [zh];
+      var pool = FP.items.filter(function (x) { return x.zh !== zh; });
+      fpShuffle(pool);
+      for (var k = 0; k < pool.length && opts.length < 4; k++) { if (opts.indexOf(pool[k].zh) < 0) opts.push(pool[k].zh); }
+      q.options = fpShuffle(opts);
+    }
+    return q;
+  }
+  function fpSelect(mode) {
+    var today = fpToday(), all = FP.items.slice();
+    if (mode === 'wrong') {
+      var wr = all.filter(function (it) { var r = state.forms[it.id]; return r && r.wrong; });
+      wr.sort(function (a, b) { return (state.forms[a.id].due || '').localeCompare(state.forms[b.id].due || ''); });
+      return wr.slice(0, 10);
+    }
+    if (mode === 'random') return fpShuffle(all).slice(0, 20);
+    var due = [], unseen = [], rest = [];
+    all.forEach(function (it) {
+      var r = state.forms[it.id], st = fpStatus(it);
+      if (r && r.due && r.due <= today && st !== 'mastered') due.push(it);
+      else if (st === 'unseen') unseen.push(it);
+      else rest.push(it);
+    });
+    due.sort(function (a, b) { return (state.forms[a.id].due || '').localeCompare(state.forms[b.id].due || ''); });
+    var picked = due.concat(unseen, fpShuffle(rest)).slice(0, 10);
+    return fpShuffle(picked);
+  }
+  function fpStart(mode) {
+    var items = fpSelect(mode);
+    if (!items.length) { fpSession = {empty: true, mode: mode}; updateFormsPractice(); return; }
+    fpSession = {mode: mode, items: items.map(function (it, i) { return fpQuestion(it, i); }), idx: 0, done: false, original: items.length};
+    updateFormsPractice();
+  }
+  function fpCurrent() { return fpSession && !fpSession.done ? fpSession.items[fpSession.idx] : null; }
+  function fpSubmitAnswer(val) {
+    var q = fpCurrent(); if (!q || q.answered) return;
+    var norm = String(val || '').trim().toLowerCase().replace(/\s+/g, '');
+    var ok = q.type === 'spell' ? q.item.alts.indexOf(norm) >= 0 : norm === q.item.zh.toLowerCase();
+    q.answered = true; q.ok = ok; q.picked = String(val || '').trim();
+    fpRecord(q.item, ok, fpSession.mode);
+    if (!ok && !q.redo) { var clone = fpQuestion(q.item, fpSession.items.length); clone.redo = true; fpSession.items.push(clone); }
+    updateFormsPractice();
+  }
+  function fpNext() {
+    if (!fpSession || fpSession.done) return;
+    if (!fpSession.items[fpSession.idx] || !fpSession.items[fpSession.idx].answered) return;
+    if (fpSession.idx + 1 < fpSession.items.length) fpSession.idx++;
+    else fpSession.done = true;
+    updateFormsPractice();
+  }
+  function fpSummaryHTML() {
+    var qs = fpSession.items, first = qs.filter(function (q) { return !q.redo; });
+    var ok = first.filter(function (q) { return q.ok; }).length;
+    var wrong = qs.filter(function (q) { return q.answered && !q.ok; });
+    var wrongHTML = wrong.length ? '<div class="fp-wrong"><b>错题：</b>' + wrong.map(function (q) { return '<div>' + esc(q.item.base) + ' → ' + esc(fpPosLabel(q.item.pos)) + ' <b>' + esc(q.item.word) + '</b>（' + esc(q.item.zh) + '）</div>'; }).join('') + '</div>' : '<p class="note">本轮全对。</p>';
+    return '<div class="card fp-card"><h3>练习结果</h3><p style="margin:6px 0"><b style="font-size:22px;color:#b8466f">首次答对 ' + ok + ' / ' + first.length + '</b></p>' + wrongHTML + '<div class="subnav">' + (wrong.length ? '<button type="button" class="btn small" id="fpRedoWrong">重做错题</button>' : '') + '<button type="button" class="btn ghost small" id="fpExit">返回</button></div></div>';
+  }
+  function fpRender() {
+    if (fpSession && fpSession.empty) {
+      return '<div class="card fp-card"><p class="note">当前没有错题。先做今日练习。</p><button type="button" class="btn ghost small" id="fpExit">返回</button></div>';
+    }
+    if (fpSession && fpSession.done) return fpSummaryHTML();
+    if (!fpSession) {
+      var st = fpStats();
+      return '<div class="card fp-card"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><h3 style="margin:0">易错变形词练习</h3><span class="small muted">已掌握 ' + st.mastered + ' / 481 条 · 待巩固 ' + st.review + ' · 未练 ' + st.unseen + '</span></div><p class="note" style="margin:6px 0 8px">规则：看题作答，自动判分；答错本轮重做。3 个不同日期答对且含 1 次随机抽查才算已掌握。</p><div class="subnav"><button type="button" class="btn small" id="fpStartDaily">开始今日练习（10题）</button><button type="button" class="btn ghost small" id="fpStartRandom">随机抽查（20题）</button><button type="button" class="btn ghost small" id="fpStartWrong">错题重练（' + st.wrong + '）</button></div>' + (st.due ? '<p class="small muted" style="margin:6px 0 0">今日到期 ' + st.due + ' 条。</p>' : '') + '</div>';
+    }
+    var q = fpCurrent(); if (!q) return '';
+    var total = fpSession.items.length;
+    var answered = q.answered;
+    var prompt;
+    if (q.type === 'spell') {
+      prompt = '<div class="fp-prompt"><b>' + esc(q.item.base) + '</b>（' + esc(q.item.baseZh) + '）→ ' + esc(fpPosLabel(q.item.pos)) + '：<b>______</b>（' + esc(q.item.zh) + '）</div><div class="fp-inputrow"><input id="fpInput" class="fp-input" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="输入英文变形"' + (answered ? ' disabled' : '') + '><button type="button" class="btn small" id="fpSubmit"' + (answered ? ' disabled' : '') + '>提交</button></div>';
+    } else {
+      var opts = q.options.map(function (o) {
+        var cls = 'opt fp-opt';
+        if (answered) { if (o === q.item.zh) cls += ' correct'; if (o === q.picked && !q.ok) cls += ' wrong'; }
+        return '<button type="button" class="' + cls + '" data-val="' + esc(o) + '"' + (answered ? ' disabled' : '') + '>' + esc(o) + '</button>';
+      }).join('');
+      prompt = '<div class="fp-prompt"><b>' + esc(q.item.word) + '</b> 的中文意思是？</div><div class="fp-opts">' + opts + '</div>';
+    }
+    var fb = '';
+    if (answered) {
+      fb = '<div class="qfb show ' + (q.ok ? 'ok' : 'bad') + '">' + (q.ok ? '<b>✔ 答对。</b>' : '<b>✘ 答错，正确答案：' + esc(q.item.word) + '。</b>') + ' ' + esc(q.item.base) + ' → ' + esc(q.item.word) + '（' + esc(q.item.zh) + '）</div><div style="margin-top:8px"><button type="button" class="btn small" id="fpNext">' + (fpSession.idx + 1 < total ? '下一题' : '查看结果') + '</button></div>';
+    }
+    return '<div class="card fp-card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="small muted">' + (fpSession.mode === 'random' ? '随机抽查' : (fpSession.mode === 'wrong' ? '错题重练' : '今日练习')) + ' · 第 ' + (fpSession.idx + 1) + ' / ' + total + ' 题' + (q.redo ? ' · 错题重做' : '') + '</span><button type="button" class="btn ghost small" id="fpExit">退出</button></div><div class="fp-progress"><i style="width:' + Math.round(fpSession.idx * 100 / total) + '%"></i></div>' + prompt + fb + '</div>';
+  }
+  function updateFormsPractice() {
+    var el = document.getElementById('formsPractice'); if (el) el.innerHTML = fpRender();
+    var inp = document.getElementById('fpInput'); if (inp) { inp.focus(); }
+  }
+
   function kukeItems(tab) {
     if (tab === 'forms') return K.forms.map(function (x, i) { return { n: i + 1, text: x, key: 'f' + (i + 1) }; });
     if (tab === 'phrases') return K.phrases.map(function (x) { return { n: x.n, head: x.head, text: x.body, key: 'p' + x.n }; });
@@ -683,6 +829,7 @@
     var cards = shown.map(function (it) {
       var on = !!state.kuke[it.key];
       var btn = tab === 'tips' ? '' : '<button type="button" class="vbtn kbtn' + (on ? ' on' : '') + '" data-key="' + it.key + '">' + (on ? '已会 ✓' : '标记已会') + '</button>';
+      if (tab === 'forms') { var gst = fpGroupStatus(it.key); btn = '<span class="tag ' + (gst === 'mastered' ? 'pink' : 'gray') + '">' + (gst === 'mastered' ? '已掌握' : (gst === 'review' ? '待巩固' : '未练')) + '</span>'; }
       if (tab === 'phrases') {
         return '<div class="kcard"><div class="vtop"><div><span class="knum">' + it.n + '</span> <b class="khead">' + esc(it.head || '') + '</b></div>' + btn + '</div><div class="kbody">' + esc(it.text) + '</div></div>';
       }
@@ -690,7 +837,8 @@
     }).join('');
     if (!cards) cards = '<div class="empty">没有找到匹配内容，换个关键词试试。</div>';
     var more = list.length > shown.length ? '<div style="text-align:center;margin:12px 0"><button type="button" class="btn ghost" id="kukeMore">加载更多（已显示 ' + shown.length + ' / ' + total + '）</button></div>' : '';
-    return '<div class="kcount">当前显示 ' + shown.length + ' / ' + total + ' 条 · 全部 ' + all.length + ' 条 · 已标记已会 ' + mastered + ' 条</div><div class="klist">' + cards + '</div>' + more;
+    var countText = tab === 'forms' ? ('当前显示 ' + shown.length + ' / ' + total + ' 组 · 全部 ' + all.length + ' 组 · 已掌握 ' + fpStats().mastered + ' / 481 条变形') : ('当前显示 ' + shown.length + ' / ' + total + ' 条 · 全部 ' + all.length + ' 条 · 已标记已会 ' + mastered + ' 条');
+    return '<div class="kcount">' + countText + '</div><div class="klist">' + cards + '</div>' + more;
   }
   function updateKukeList() {
     var el = document.getElementById('kukeList');
@@ -705,8 +853,9 @@
     var tabs = KUKE_TABS.map(function (t) { return '<a href="#/kuke/' + t[0] + '" class="' + (t[0] === tab ? 'on' : '') + '">' + t[1] + '</a>'; }).join('');
     var desc = '内容取自库课《2027年-四川-大学英语》第一章赠品讲义 PDF：400组高频易错变形词、近5年真题必背高频短语（120个词头，讲义标注632个短语）、100个写作万能高分句型、语法必背公式（PDF正文可提取64条编号公式）和30条考前提分急救秘籍。原始讲义的文字和顺序保留，只清理了页码与排版符号。';
     return hero('库课讲义资料库', 'KUKE · 库课赠品讲义原文整理', desc, '<a href="#/home">← 返回总览</a>') +
-      '<div class="wrap"><div class="callout">易错变形词每天1组；短语按词头背；视频进度在 <a href="#/kukeplan">145课进度表</a> 打勾。</div>' +
+      '<div class="wrap"><div class="callout">易错变形词先做“今日练习”，自动判分；其他资料先浏览，视频进度在 <a href="#/kukeplan">145课进度表</a> 打勾。</div>' +
       '<div class="subnav" style="margin-top:12px">' + tabs + '</div>' +
+      (tab === 'forms' ? '<div id="formsPractice">' + fpRender() + '</div>' : '') +
       '<div class="vocab-tools"><input id="kukeSearch" type="search" placeholder="搜索单词、短语、句型或公式，例如：absorb / whether / 建议"><span class="small muted">搜索会显示全部匹配项</span></div>' +
       '<div id="kukeList">' + kukeListHTML() + '</div>' +
       '<p class="note" style="margin-top:12px">来源：库课《2027年-四川-大学英语》第一章赠品资料（课时1–4、30–34讲义）。讲义封面标注“400组/632个/100个/86个/30个”，其中语法公式 PDF 可直接提取64条编号公式，其余以正文实际条目为准；本站未改写原意。</p></div>';
@@ -784,8 +933,17 @@
   /* ---------- events ---------- */
   document.addEventListener('click', function (e) {
     var t = e.target;
+    var fpo = t.closest ? t.closest('.fp-opt') : null;
+    if (fpo) { fpSubmitAnswer(fpo.getAttribute('data-val')); return; }
     var opt = t.closest ? t.closest('.opt') : null;
     if (opt) { handleOpt(opt); return; }
+    if (t.id === 'fpStartDaily') { fpStart('daily'); return; }
+    if (t.id === 'fpStartRandom') { fpStart('random'); return; }
+    if (t.id === 'fpStartWrong') { fpStart('wrong'); return; }
+    if (t.id === 'fpSubmit') { var fi = document.getElementById('fpInput'); fpSubmitAnswer(fi ? fi.value : ''); return; }
+    if (t.id === 'fpNext') { fpNext(); return; }
+    if (t.id === 'fpExit') { fpSession = null; updateFormsPractice(); return; }
+    if (t.id === 'fpRedoWrong') { fpSession = null; fpStart('wrong'); return; }
     if (t.id === 'mockStart') {
       var mStart = activeMock || D.mock; var stStart = mockState(mStart);
       stStart.start = Date.now(); stStart.submitted = false; stStart.used = 0; saveState(); render(); return;
@@ -849,6 +1007,10 @@
       kukeLimit += kukeTab === 'forms' ? 80 : 40;
       updateKukeList(); return;
     }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && e.target && e.target.id === 'fpInput') { e.preventDefault(); fpSubmitAnswer(e.target.value); return; }
+    if (e.key === 'Enter' && fpSession && !fpSession.done) { var cq = fpCurrent(); if (cq && cq.answered) { e.preventDefault(); fpNext(); } }
   });
   document.addEventListener('input', function (e) {
     var t = e.target;

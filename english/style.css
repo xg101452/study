@@ -231,3 +231,16 @@ details.model summary{cursor:pointer;font-size:13.2px;font-weight:700;color:var(
 .khead{font-size:15px;color:#3a2430}
 .kbody{font-size:13.5px;line-height:1.85;color:var(--ink2);margin-top:4px;word-break:break-word}
 .ktext{font-size:13.8px;line-height:1.85;color:var(--ink2);word-break:break-word}
+
+
+/* 易错变形词练习 */
+.fp-card{margin:12px 0}
+.fp-prompt{font-size:17px;line-height:1.7;margin:10px 0 8px;color:var(--ink)}
+.fp-inputrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.fp-input{flex:1;min-width:200px;padding:9px 11px;border:1px solid #e5c8d4;border-radius:8px;font-size:16px;outline:none}
+.fp-input:focus{border-color:#c96b91;box-shadow:0 0 0 2px rgba(201,107,145,.15)}
+.fp-opts{display:grid;gap:7px;margin:10px 0}
+.fp-opts .opt{text-align:left}
+.fp-progress{height:5px;background:#f4dfe8;border-radius:4px;overflow:hidden;margin:8px 0 2px}
+.fp-progress i{display:block;height:100%;background:#c96b91;border-radius:4px;transition:width .2s}
+.fp-wrong{margin:8px 0;padding:9px 11px;background:#fff5f7;border:1px solid #f0d3de;border-radius:8px;font-size:13px;line-height:1.7}
