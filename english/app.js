@@ -9,6 +9,8 @@
   var v3400Query = '', v3400Letter = '全部', v3400Limit = 100;
   var K = window.KUKE_DATA || { forms: [], phrases: [], w100: [], formulas: [], tips: [] };
   var FP = window.FORMS_PRACTICE || { groups: [], items: [] };
+  var PH = window.PHRASES_PRACTICE || { groups: [], items: [] };
+  var phSession = null;
   var kukeTab = 'forms';
   var kukeQuery = '';
   var kukeLimit = 80;
@@ -53,7 +55,7 @@
   });
 
   function loadState() {
-    var base = { ans: {}, wrong: {}, plan: {}, vocab: {}, draft: {}, kuke: {}, mocks: {}, kukePlan: {}, examVideos: {}, forms: {} };
+    var base = { ans: {}, wrong: {}, plan: {}, vocab: {}, draft: {}, kuke: {}, mocks: {}, kukePlan: {}, examVideos: {}, forms: {}, phrases: {} };
     try {
       var raw = JSON.parse(localStorage.getItem(LS) || '{}');
       Object.keys(base).forEach(function (k) { if (raw[k] && typeof raw[k] === 'object') base[k] = raw[k]; });
@@ -259,7 +261,7 @@
       '</div><div class="scorebox"><div><div class="from">90</div><small>高考英语</small></div><div class="arrow">→</div><div><div class="to">120</div><small>专升本目标</small></div></div></div></div></header>' +
       '<div class="wrap">' +
       '<div class="statgrid"><div class="stat"><b>' + ansKeys.length + ' / ' + D.quizCount + '</b><span>已练题目</span></div><div class="stat"><b>' + rate + '%</b><span>正确率</span></div><div class="stat"><b>' + wrongCount() + '</b><span>错题</span></div><div class="stat"><b>' + planPct + '%</b><span>16周计划</span><div class="bar"><i style="width:' + planPct + '%"></i></div></div></div>' +
-      '<div class="callout"><b>今日练习：</b>易错变形词 已掌握 ' + fpStats().mastered + ' / 481 条 · 待巩固 ' + fpStats().review + ' · 今日到期 ' + fpStats().due + '　<a href="#/kuke/forms">开始练习 →</a></div>' +
+      '<div class="callout"><b>今日练习：</b>变形词 已掌握 ' + fpStats().mastered + ' / 481 条 · 待巩固 ' + fpStats().review + ' · 今日到期 ' + fpStats().due + '　<a href="#/kuke/forms">练变形词 →</a>　｜　短语 已掌握 ' + phStats().mastered + ' / ' + PH.items.length + ' 条　<a href="#/kuke/phrases">练短语 →</a></div>' +
       '<div class="section"><div class="sec-h"><h2>直接开始</h2><span class="sub">点开就学</span></div><div class="grid grid-3">' +
       '<a class="qcard-link" href="#/grammar"><b>语法 17 讲</b><span>规则 + 例题 + 每讲5题以上</span><em>开始学 →</em></a>' +
       '<a class="qcard-link" href="#/vocab"><b>高频词汇</b><span>488核心词块 + 400组变形词 + 3016条大纲词表</span><em>去背词 →</em></a>' +
@@ -878,19 +880,159 @@
       var btn = tab === 'tips' ? '' : '<button type="button" class="vbtn kbtn' + (on ? ' on' : '') + '" data-key="' + it.key + '">' + (on ? '已会 ✓' : '标记已会') + '</button>';
       if (tab === 'forms') { var gst = fpGroupStatus(it.key); btn = '<span class="tag ' + (gst === 'mastered' ? 'pink' : 'gray') + '">' + (gst === 'mastered' ? '已掌握' : (gst === 'review' ? '待巩固' : '未练')) + '</span>'; }
       if (tab === 'phrases') {
+        var pst = phGroupStatus(it.n); btn = '<span class="tag ' + (pst === 'mastered' ? 'pink' : 'gray') + '">' + (pst === 'mastered' ? '已掌握' : (pst === 'review' ? '待巩固' : '未练')) + '</span>';
         return '<div class="kcard"><div class="vtop"><div><span class="knum">' + it.n + '</span> <b class="khead">' + esc(it.head || '') + '</b></div>' + btn + '</div><div class="kbody">' + esc(it.text) + '</div></div>';
       }
       return '<div class="kcard"><div class="vtop"><div class="ktext"><span class="knum">' + it.n + '</span> ' + esc(it.text) + '</div>' + btn + '</div></div>';
     }).join('');
     if (!cards) cards = '<div class="empty">没有找到匹配内容，换个关键词试试。</div>';
     var more = list.length > shown.length ? '<div style="text-align:center;margin:12px 0"><button type="button" class="btn ghost" id="kukeMore">加载更多（已显示 ' + shown.length + ' / ' + total + '）</button></div>' : '';
-    var countText = tab === 'forms' ? ('当前显示 ' + shown.length + ' / ' + total + ' 组 · 全部 ' + all.length + ' 组 · 已掌握 ' + fpStats().mastered + ' / 481 条变形') : ('当前显示 ' + shown.length + ' / ' + total + ' 条 · 全部 ' + all.length + ' 条 · 已标记已会 ' + mastered + ' 条');
+    var countText = tab === 'forms' ? ('当前显示 ' + shown.length + ' / ' + total + ' 组 · 全部 ' + all.length + ' 组 · 已掌握 ' + fpStats().mastered + ' / 481 条变形') : (tab === 'phrases' ? ('当前显示 ' + shown.length + ' / ' + total + ' 条 · 全部 ' + all.length + ' 条 · 已掌握 ' + phStats().mastered + ' / ' + PH.items.length + ' 条短语') : ('当前显示 ' + shown.length + ' / ' + total + ' 条 · 全部 ' + all.length + ' 条 · 已标记已会 ' + mastered + ' 条'));
     return '<div class="kcount">' + countText + '</div><div class="klist">' + cards + '</div>' + more;
   }
   function updateKukeList() {
     var el = document.getElementById('kukeList');
     if (el) el.innerHTML = kukeListHTML();
   }
+
+  /* ---------- 高频短语客观练习 ---------- */
+  function phStatus(item) {
+    var r = state.phrases[item.id];
+    if (!r || !r.seen) return 'unseen';
+    if (r.dates && r.dates.length >= 3 && r.random && !r.wrong) return 'mastered';
+    return 'review';
+  }
+  function phStats() {
+    var today = fpToday(), out = {total: PH.items.length, seen: 0, mastered: 0, review: 0, unseen: 0, due: 0, wrong: 0, attempts: 0, correct: 0};
+    PH.items.forEach(function (it) {
+      var r = state.phrases[it.id], st = phStatus(it);
+      if (st === 'unseen') out.unseen++;
+      else { out.seen++; if (st === 'mastered') out.mastered++; else out.review++; }
+      if (r && r.wrong) out.wrong++;
+      if (r && r.due && r.due <= today) out.due++;
+      if (r) { out.attempts += (r.attempts || 0); out.correct += (r.correct || 0); }
+    });
+    return out;
+  }
+  function phGroupStatus(n) {
+    var its = PH.items.filter(function (x) { return x.n === n; });
+    if (!its.length) return 'unseen';
+    var seen = 0, mas = 0;
+    its.forEach(function (it) { var st = phStatus(it); if (st !== 'unseen') seen++; if (st === 'mastered') mas++; });
+    if (!seen) return 'unseen';
+    return mas === its.length ? 'mastered' : 'review';
+  }
+  function phMark(item, ok) {
+    var r = state.phrases[item.id] || {dates: [], random: false, wrong: false, wrongCount: 0, attempts: 0, correct: 0, seen: true};
+    if (!r.dates) r.dates = [];
+    r.seen = true; r.attempts++;
+    if (ok) {
+      r.correct++;
+      var today = fpToday(), n = 0;
+      for (var i = 0; i < r.dates.length; i++) if (r.dates[i] !== today) n++;
+      if (phSession && phSession.mode === 'random') r.random = true;
+      if (r.dates.indexOf(today) < 0) r.dates.push(today);
+      r.wrong = false;
+      var masteredNow = r.dates.length >= 3 && r.random && !r.wrong;
+      r.due = masteredNow ? fpAddDays(today, 30) : (n === 0 ? fpAddDays(today, 1) : (n === 1 ? fpAddDays(today, 3) : (n === 2 ? fpAddDays(today, 7) : fpAddDays(today, 14))));
+    } else {
+      r.wrong = true; r.wrongCount = (r.wrongCount || 0) + 1; r.dates = []; r.random = false; r.due = fpToday();
+    }
+    state.phrases[item.id] = r; saveState();
+  }
+  function phQuestion(item, i) {
+    var dir = i % 2 === 0 ? 'en2zh' : 'zh2en';
+    var field = dir === 'en2zh' ? 'zh' : 'en';
+    var pool = PH.items.filter(function (x) { return x.id !== item.id && x[field] !== item[field]; });
+    var same = pool.filter(function (x) { return x.n === item.n; });
+    var src = same.length >= 3 ? same : pool;
+    var labels = [item[field]];
+    fpShuffle(src.slice()).forEach(function (x) { if (labels.length < 4 && labels.indexOf(x[field]) < 0) labels.push(x[field]); });
+    if (labels.length < 4) fpShuffle(pool.slice()).forEach(function (x) { if (labels.length < 4 && labels.indexOf(x[field]) < 0) labels.push(x[field]); });
+    return {item: item, dir: dir, prompt: dir === 'en2zh' ? item.en : item.zh, opts: fpShuffle(labels), answer: item[field], picked: null, answered: false, ok: false};
+  }
+  function phSelect(mode, startN, endN) {
+    var today = fpToday(), all = PH.items.filter(function (it) { return !startN || (it.n >= startN && it.n <= endN); });
+    if (mode === 'wrong') {
+      var wr = all.filter(function (it) { var r = state.phrases[it.id]; return r && r.wrong; });
+      wr.sort(function (a, b) { return (state.phrases[a.id].due || '').localeCompare(state.phrases[b.id].due || ''); });
+      return wr.slice(0, 10);
+    }
+    if (mode === 'random') {
+      return fpShuffle(all.filter(function (it) { return phStatus(it) !== 'unseen'; })).slice(0, 20);
+    }
+    var due = [], unseen = [], rest = [];
+    all.forEach(function (it) {
+      var r = state.phrases[it.id], st = phStatus(it);
+      if (r && r.due && r.due <= today) due.push(it);
+      else if (st === 'unseen') unseen.push(it);
+      else rest.push(it);
+    });
+    due.sort(function (a, b) { return (state.phrases[a.id].due || '').localeCompare(state.phrases[b.id].due || ''); });
+    return fpShuffle(due.concat(unseen, fpShuffle(rest)).slice(0, 10));
+  }
+  function phStart(mode, startN, endN) {
+    var items = phSelect(mode, startN, endN);
+    if (!items.length) { phSession = {empty: true, mode: mode, emptyMsg: mode === 'wrong' ? '当前没有短语错题。先做今日练习。' : '还没有已练短语，先做今日练习。'}; updatePhPractice(); return; }
+    var hasNew = items.some(function (it) { return phStatus(it) === 'unseen'; });
+    phSession = {mode: mode, items: items.map(function (it, i) { return phQuestion(it, i); }), idx: 0, done: false, original: items.length, phase: hasNew ? 'preview' : 'quiz', wrongItems: [], firstCorrect: 0};
+    updatePhPractice();
+  }
+  function phStartRange() {
+    var sel = document.getElementById('phRange'); var val = sel ? sel.value : '1-20'; var parts = val.split('-');
+    phStart('range', Number(parts[0]), Number(parts[1]));
+  }
+  function phModeName(mode) { return mode === 'random' ? '随机抽查' : (mode === 'wrong' ? '错题重练' : (mode === 'range' ? '范围练习' : '今日练习')); }
+  function phChoose(val) {
+    if (!phSession || phSession.phase !== 'quiz' || phSession.done) return;
+    var q = phSession.items[phSession.idx]; if (!q || q.answered) return;
+    q.picked = val; q.answered = true; q.ok = val === q.answer;
+    if (q.ok) phSession.firstCorrect = (phSession.firstCorrect || 0) + 1;
+    phMark(q.item, q.ok);
+    if (!q.ok && !phSession.wrongItems.some(function (x) { return x.id === q.item.id; })) phSession.wrongItems.push(q.item);
+    updatePhPractice();
+  }
+  function phNext() {
+    if (!phSession) return;
+    if (phSession.idx + 1 < phSession.items.length) phSession.idx++;
+    else { phSession.done = true; updatePhPractice(); phRefreshPhList(); return; }
+    updatePhPractice();
+  }
+  function phSummaryHTML() {
+    var total = phSession.original || phSession.items.length, first = phSession.firstCorrect || 0;
+    var pct = total ? Math.round(first * 100 / total) : 0;
+    var wrongs = phSession.wrongItems || [];
+    return '<div class="card fp-card"><h3 style="margin:0 0 6px">本轮完成</h3><p class="note">首次答对 ' + first + ' / ' + total + '（' + pct + '%）。答错已加入错题并重做。</p>' +
+      (wrongs.length ? '<div class="fp-wrong"><b>本轮错题</b>' + wrongs.map(function (it) { return '<div class="fp-preview-row">' + esc(it.en) + ' — ' + esc(it.zh) + '</div>'; }).join('') + '</div>' : '<p class="small muted">本轮全对。</p>') +
+      '<div class="subnav">' + (wrongs.length ? '<button type="button" class="btn small" id="phRedoWrong">只练错题</button>' : '') + '<button type="button" class="btn ghost small" id="phExit">返回</button></div></div>';
+  }
+  function phRender() {
+    if (phSession && phSession.empty) {
+      return '<div class="card fp-card"><p class="note">' + esc(phSession.emptyMsg || '当前没有可练内容。') + '</p><button type="button" class="btn ghost small" id="phExit">返回</button></div>';
+    }
+    if (phSession && phSession.done) return phSummaryHTML();
+    if (!phSession) {
+      var st = phStats();
+      return '<div class="card fp-card"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><h3 style="margin:0">高频短语练习</h3><span class="small muted">' + PH.items.length + ' 条 · 已掌握 ' + st.mastered + ' · 待巩固 ' + st.review + ' · 未练 ' + st.unseen + '</span></div><p class="note" style="margin:6px 0 8px">看英文选中文 / 看中文选英文，自动判分；答错本轮重做。3 个不同日期答对且含 1 次随机抽查才算已掌握。</p><div class="subnav"><button type="button" class="btn small" id="phStartDaily">开始今日练习（10题）</button><button type="button" class="btn ghost small" id="phStartRandom">随机抽查（20题）</button><button type="button" class="btn ghost small" id="phStartWrong">错题重练（' + st.wrong + '）</button></div><div class="subnav" style="margin-top:6px"><select id="phRange" class="fp-range"><option value="1-20">第1–20词头</option><option value="21-40">第21–40词头</option><option value="41-60">第41–60词头</option><option value="61-80">第61–80词头</option><option value="81-100">第81–100词头</option><option value="101-120">第101–120词头</option></select><button type="button" class="btn ghost small" id="phStartRange">练这个范围（10题）</button></div></div>';
+    }
+    if (phSession.phase === 'preview') {
+      var rows = phSession.items.filter(function (q) { return phStatus(q.item) === 'unseen'; }).map(function (q) { return '<div class="fp-preview-row"><b>' + esc(q.item.en) + '</b>　' + esc(q.item.zh) + '</div>'; }).join('');
+      return '<div class="card fp-card"><div class="fp-top"><span>先看本轮新短语</span><span>' + phSession.original + ' 题</span></div>' + (rows || '<p class="note">本轮都是复习内容。</p>') + '<div class="subnav" style="margin-top:10px"><button type="button" class="btn small" id="phBeginQuiz">开始答题</button><button type="button" class="btn ghost small" id="phExit">返回</button></div></div>';
+    }
+    var q = phSession.items[phSession.idx];
+    var opts = q.opts.map(function (o) {
+      var cls = 'opt ph-opt';
+      if (q.answered) { if (o === q.answer) cls += ' ok'; else if (o === q.picked) cls += ' bad'; }
+      return '<button type="button" class="' + cls + '" data-val="' + esc(o) + '">' + esc(o) + '</button>';
+    }).join('');
+    var fb = q.answered ? '<div class="qfb show ' + (q.ok ? 'ok' : 'bad') + '">' + (q.ok ? '<b>✔ 答对。</b>' : '<b>✘ 答错，正确答案：' + esc(q.answer) + '。</b>') + ' <span class="small">' + esc(q.item.en) + ' — ' + esc(q.item.zh) + '</span></div><div style="margin-top:8px"><button type="button" class="btn small" id="phNext">' + (phSession.idx + 1 < phSession.items.length ? '下一题' : '看结果') + '</button></div>' : '';
+    var prompt = q.dir === 'en2zh' ? '<b>' + esc(q.prompt) + '</b> 的中文意思是？' : '“' + esc(q.prompt) + '” 的英文短语是？';
+    return '<div class="card fp-card"><div class="fp-top"><span>高频短语 · ' + phModeName(phSession.mode) + '</span><span>' + (phSession.idx + 1) + ' / ' + phSession.items.length + '</span></div><div class="fp-prompt">' + prompt + '</div><div class="fp-opts">' + opts + '</div>' + fb + '</div>';
+  }
+  function updatePhPractice() { var el = document.getElementById('phrasesPractice'); if (el) el.innerHTML = phRender(); }
+  function phRefreshPhList() { var el = document.getElementById('kukeList'); if (el && kukeTab === 'phrases') el.innerHTML = kukeListHTML(); }
+  function phRefreshList() { phRefreshPhList(); }
+
   function renderKuke(tab) {
     var valid = KUKE_TABS.some(function (t) { return t[0] === tab; });
     if (!valid) tab = 'forms';
@@ -900,9 +1042,10 @@
     var tabs = KUKE_TABS.map(function (t) { return '<a href="#/kuke/' + t[0] + '" class="' + (t[0] === tab ? 'on' : '') + '">' + t[1] + '</a>'; }).join('');
     var desc = '内容取自库课《2027年-四川-大学英语》第一章赠品讲义 PDF：400组高频易错变形词、近5年真题必背高频短语（120个词头，讲义标注632个短语）、100个写作万能高分句型、语法必背公式（PDF正文可提取64条编号公式）和30条考前提分急救秘籍。原始讲义的文字和顺序保留，只清理了页码与排版符号。';
     return hero('库课讲义资料库', 'KUKE · 库课赠品讲义原文整理', desc, '<a href="#/home">← 返回总览</a>') +
-      '<div class="wrap"><div class="callout">易错变形词先做“今日练习”，自动判分；其他资料先浏览，视频进度在 <a href="#/kukeplan">145课进度表</a> 打勾。</div>' +
+      '<div class="wrap"><div class="callout">易错变形词和高频短语都可直接练习，自动判分；其他资料先浏览，视频进度在 <a href="#/kukeplan">145课进度表</a> 打勾。</div>' +
       '<div class="subnav" style="margin-top:12px">' + tabs + '</div>' +
       (tab === 'forms' ? '<div id="formsPractice">' + fpRender() + '</div>' : '') +
+      (tab === 'phrases' ? '<div id="phrasesPractice">' + phRender() + '</div>' : '') +
       '<div class="vocab-tools"><input id="kukeSearch" type="search" placeholder="搜索单词、短语、句型或公式，例如：absorb / whether / 建议"><span class="small muted">搜索会显示全部匹配项</span></div>' +
       '<div id="kukeList">' + kukeListHTML() + '</div>' +
       '<p class="note" style="margin-top:12px">来源：库课《2027年-四川-大学英语》第一章赠品资料（课时1–4、30–34讲义）。讲义封面标注“400组/632个/100个/86个/30个”，其中语法公式 PDF 可直接提取64条编号公式，其余以正文实际条目为准；本站未改写原意。</p></div>';
@@ -980,8 +1123,23 @@
   /* ---------- events ---------- */
   document.addEventListener('click', function (e) {
     var t = e.target;
+    var pho = t.closest ? t.closest('.ph-opt') : null;
+    if (pho) { phChoose(pho.getAttribute('data-val')); return; }
     var fpo = t.closest ? t.closest('.fp-opt') : null;
     if (fpo) { fpSubmitAnswer(fpo.getAttribute('data-val')); return; }
+    if (t.id === 'phBeginQuiz') { if (phSession) { phSession.phase = 'quiz'; updatePhPractice(); } return; }
+    if (t.id === 'phStartRange') { phStartRange(); return; }
+    if (t.id === 'phStartDaily') { phStart('daily'); return; }
+    if (t.id === 'phStartRandom') { phStart('random'); return; }
+    if (t.id === 'phStartWrong') { phStart('wrong'); return; }
+    if (t.id === 'phNext') { phNext(); return; }
+    if (t.id === 'phExit') { phSession = null; updatePhPractice(); phRefreshPhList(); return; }
+    if (t.id === 'phRedoWrong') {
+      var pwi = (phSession && phSession.wrongItems) ? phSession.wrongItems.slice(0, 10) : [];
+      if (pwi.length) { phSession = {mode: 'wrong', items: pwi.map(function (it, i) { return phQuestion(it, i); }), idx: 0, done: false, original: pwi.length, phase: 'quiz', wrongItems: [], firstCorrect: 0}; updatePhPractice(); }
+      else { phSession = null; phStart('wrong'); }
+      return;
+    }
     var opt = t.closest ? t.closest('.opt') : null;
     if (opt) { handleOpt(opt); return; }
     if (t.id === 'fpBeginQuiz') { if (fpSession) { fpSession.phase = 'quiz'; updateFormsPractice(); } return; }
