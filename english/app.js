@@ -710,7 +710,7 @@
     state.forms[item.id] = r; saveState();
   }
   function fpPosLabel(pos) {
-    var m = {n: '名词', v: '动词', adj: '形容词', adv: '副词', pl: '复数', sing: '单数', '反义': '反义词', '过去式': '过去式', '过去分词': '过去分词'};
+    var m = {n: '名词', v: '动词', adj: '形容词', adv: '副词', pl: '复数', sing: '单数', '反义': '反义词', '同义词': '同义词', '比较级': '比较级', '最高级': '最高级', '过去式': '过去式', '过去分词': '过去分词'};
     return m[pos] || pos || '变形';
   }
   function fpShuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
