@@ -751,7 +751,7 @@
     var items = fpSelect(mode);
     if (!items.length) { fpSession = {empty: true, mode: mode, emptyMsg: mode === 'wrong' ? '当前没有错题。先做今日练习。' : '还没有已练内容，先做今日练习。'}; updateFormsPractice(); return; }
     var hasNew = items.some(function (it) { return fpStatus(it) === 'unseen'; });
-    fpSession = {mode: mode, items: items.map(function (it, i) { return fpQuestion(it, i); }), idx: 0, done: false, original: items.length, phase: (mode === 'daily' && hasNew) ? 'preview' : 'quiz'};
+    fpSession = {mode: mode, items: items.map(function (it, i) { return fpQuestion(it, i); }), idx: 0, done: false, original: items.length, phase: (mode === 'daily' && hasNew) ? 'preview' : 'quiz', wrongItems: []};
     updateFormsPractice();
   }
   function fpCurrent() { return fpSession && !fpSession.done && fpSession.phase === 'quiz' ? fpSession.items[fpSession.idx] : null; }
@@ -761,7 +761,7 @@
     var ok = q.type === 'spell' ? q.item.alts.indexOf(norm) >= 0 : norm === q.item.zh.toLowerCase();
     q.answered = true; q.ok = ok; q.picked = String(val || '').trim();
     fpRecord(q.item, ok, fpSession.mode);
-    if (!ok && !q.redo) { var clone = fpQuestion(q.item, fpSession.items.length); clone.redo = true; fpSession.items.push(clone); }
+    if (!ok && !q.redo) { fpSession.wrongItems = fpSession.wrongItems || []; if (!fpSession.wrongItems.some(function (x) { return x.id === q.item.id; })) fpSession.wrongItems.push(q.item); var clone = fpQuestion(q.item, fpSession.items.length); clone.redo = true; fpSession.items.push(clone); }
     updateFormsPractice();
   }
   function fpNext() {
@@ -774,8 +774,8 @@
   function fpSummaryHTML() {
     var qs = fpSession.items, first = qs.filter(function (q) { return !q.redo; });
     var ok = first.filter(function (q) { return q.ok; }).length;
-    var wrong = qs.filter(function (q) { return q.answered && !q.ok; }).filter(function (q, i, arr) { return arr.findIndex(function (x) { return x.item.id === q.item.id; }) === i; });
-    var wrongHTML = wrong.length ? '<div class="fp-wrong"><b>错题：</b>' + wrong.map(function (q) { return '<div>' + esc(q.item.base) + ' → ' + esc(fpPosLabel(q.item.pos)) + ' <b>' + esc(q.item.word) + '</b>（' + esc(q.item.zh) + '）</div>'; }).join('') + '</div>' : '<p class="note">本轮全对。</p>';
+    var wrong = fpSession.wrongItems || [];
+    var wrongHTML = wrong.length ? '<div class="fp-wrong"><b>本轮错题：</b>' + wrong.map(function (it) { return '<div>' + esc(it.base) + ' → ' + esc(fpPosLabel(it.pos)) + ' <b>' + esc(it.word) + '</b>（' + esc(it.zh) + '）</div>'; }).join('') + '</div>' : '<p class="note">本轮全对。</p>';
     return '<div class="card fp-card"><h3>练习结果</h3><p style="margin:6px 0"><b style="font-size:22px;color:#b8466f">首次答对 ' + ok + ' / ' + first.length + '</b></p>' + wrongHTML + '<div class="subnav">' + (wrong.length ? '<button type="button" class="btn small" id="fpRedoWrong">重做错题</button>' : '') + '<button type="button" class="btn ghost small" id="fpExit">返回</button></div></div>';
   }
   function fpRender() {
@@ -790,7 +790,9 @@
     if (fpSession.phase === 'preview') {
       var seenG = {};
       var rows = fpSession.items.filter(function (q) { if (fpStatus(q.item) !== 'unseen') return false; if (seenG[q.item.gid]) return false; seenG[q.item.gid] = true; return true; }).map(function (q) {
-        return '<div class="fp-preview-row"><b>' + esc(q.item.base) + '</b>（' + esc(q.item.baseZh) + '）→ ' + esc(q.item.raw.split('→').slice(1).join('→')) + '</div>';
+        var g = FP.groups.filter(function (x) { return x.id === q.item.gid; })[0];
+        var forms = g ? g.targets.map(function (t) { return fpPosLabel(t.pos) + ' ' + t.word + '（' + t.zh + '）'; }).join('　') : q.item.word;
+        return '<div class="fp-preview-row"><b>' + esc(q.item.base) + '</b>（' + esc(q.item.baseZh) + '）　' + esc(forms) + '</div>';
       }).join('');
       return '<div class="card fp-card"><h3>先看本轮新词</h3><p class="note" style="margin:6px 0 8px">先读一遍新词形，再开始做题；到期复习的旧词直接考。</p><div class="fp-preview">' + rows + '</div><div class="subnav"><button type="button" class="btn small" id="fpBeginQuiz">看完了，开始做题</button><button type="button" class="btn ghost small" id="fpExit">退出</button></div></div>';
     }
@@ -956,7 +958,12 @@
     if (t.id === 'fpSubmit') { var fi = document.getElementById('fpInput'); fpSubmitAnswer(fi ? fi.value : ''); return; }
     if (t.id === 'fpNext') { fpNext(); return; }
     if (t.id === 'fpExit') { fpSession = null; updateFormsPractice(); return; }
-    if (t.id === 'fpRedoWrong') { fpSession = null; fpStart('wrong'); return; }
+    if (t.id === 'fpRedoWrong') {
+      var wi = (fpSession && fpSession.wrongItems) ? fpSession.wrongItems.slice(0, 10) : [];
+      if (wi.length) { fpSession = {mode: 'wrong', items: wi.map(function (it, i) { return fpQuestion(it, i); }), idx: 0, done: false, original: wi.length, phase: 'quiz', wrongItems: []}; updateFormsPractice(); }
+      else { fpSession = null; fpStart('wrong'); }
+      return;
+    }
     if (t.id === 'mockStart') {
       var mStart = activeMock || D.mock; var stStart = mockState(mStart);
       stStart.start = Date.now(); stStart.submitted = false; stStart.used = 0; saveState(); render(); return;
